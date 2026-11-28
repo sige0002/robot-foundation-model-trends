@@ -3,7 +3,7 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-14 records · Published date 降順（同日 ID 降順）
+15 records · Published date 降順（同日 ID 降順）
 
 ### RUIBench: What Makes a Good Robot-Use Interface?
 
@@ -54,6 +54,31 @@
 
 - Checked: 2026-11-20 · Review: verified
 - arXiv v1書誌・§§3–5を確認。実装MIT。公開critic重み: https://huggingface.co/cx-cmu/AgentRoboCritic-Muse-Glimmer-30B （カードのApache-2.0表示とMuse Glimmer Usage Policy注記を区別）。
+
+### Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks
+
+- ID: `AGENT-0193`
+- Published: 2026-11-18
+- Authors: Zirui Song; Jiadong Zhang; Zheng Lu; Xiaosong Ma; Xiaojun Chang; Xiuying Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.25179) · [PDF](https://arxiv.org/pdf/2611.25179)
+- Tags: SimAudit, benchmark-audit, success-checker, counterexample, robot-evaluation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+LLMが指示とシミュレーションの成功判定コードを対照し、食い違いが起きる場面を構成する。シミュレータで判定を実行し、多視点映像を見て指示上の成否を確認する。
+
+**主な貢献**
+
+不完全な実行を通す誤判定と、別の正しい実行を落とす誤判定の両方を監査。RoboTwin 2.0、RoboCasa365、RoboDojoの49タスクから、著者の確認・重複排除後に61件の固有不具合を報告。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§3–4・結論。論文はツール・修正判定器・反例の公開を述べるが、著者配布実体と実装ライセンスは独立に確認できず。報告された不具合数は網羅率ではない。
 
 ### JoyInside-VLM-Agent: Product-Conditioned Multimodal Policy Learning for Embodied Agents
 

@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-6 records · Published date 降順（同日 ID 降順）
+7 records · Published date 降順（同日 ID 降順）
+
+### EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation
+
+- ID: `HYBRID-0166`
+- Published: 2026-11-23
+- Authors: Fan Xu; Zhongtao Wang; Hao Wu; Yitong Zhu; Wenzhuo Ma; Long Li; Zhuohao Li; Zhisheng Chen; Rui Su; Kun Wang; Xian Wu; Wanli Ouyang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.31173) · [PDF](https://arxiv.org/pdf/2611.31173)
+- Tags: EmboEagle, adaptive-gating, latent-delta, WAM, geometric-recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+サブタスク条件付きWAMを通常実行に使い、行動チャンク前後の内部特徴からVLM介入の要否を判定する。介入時は把持や位置の記憶を利用して回復動作を選び、回復後に再確認する。
+
+**主な貢献**
+
+毎チャンクのVLM監視を潜在変化に基づく選択呼出しに置換。RMBench 9タスクで成功91.3%対密な監視93.7%、成功エピソードあたりの呼出しは3.93対15.26。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§4–5・Fig. 5を確認。論文記載 https://github.com/Markus-xu/EmboEagle は確認時に公開アクセス404。未公開との断定はせず、コード・重み・ライセンスは未確認。
 
 ### Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
 

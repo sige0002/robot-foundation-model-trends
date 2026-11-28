@@ -3,14 +3,14 @@
 
 [← データベース](../README.md)
 
-91 records · 正本: [papers.csv](../papers.csv)
+94 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 21 |
-| [code](code.md) | 19 |
-| [skill](skill.md) | 14 |
-| [tool](tool.md) | 14 |
+| [code](code.md) | 20 |
+| [skill](skill.md) | 15 |
+| [tool](tool.md) | 15 |
 | [memory](memory.md) | 11 |
 | [replanning](replanning.md) | 12 |
 
@@ -21,6 +21,8 @@
 - 2026-11-25 · [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](skill.md) · `AGENT-0189`
 - 2026-11-25 · [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](code.md) · `AGENT-0188`
 - 2026-11-25 · [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](memory.md) · `AGENT-0187`
+- 2026-11-24 · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](skill.md) · `AGENT-0192`
+- 2026-11-23 · [RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments](code.md) · `AGENT-0194`
 - 2026-11-23 · [ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation](replanning.md) · `AGENT-0185`
 - 2026-11-23 · [RUIBench: What Makes a Good Robot-Use Interface?](tool.md) · `AGENT-0184`
 - 2026-11-23 · [Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](code.md) · `AGENT-0183`
@@ -31,6 +33,7 @@
 - 2026-11-19 · [ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](planning.md) · `AGENT-0179`
 - 2026-11-19 · [Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience](skill.md) · `AGENT-0178`
 - 2026-11-19 · [AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](tool.md) · `AGENT-0176`
+- 2026-11-18 · [Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](tool.md) · `AGENT-0193`
 - 2026-11-06 · [On Agentic Manipulation Policies](code.md) · `AGENT-0177`
 - 2026-11-02 · [TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation](planning.md) · `AGENT-0175`
 - 2026-10-22 · [SCOPE: Scene-graph Construction Optimized by Plan Error-correction for Robot Long-term Planning Datasets](planning.md) · `AGENT-0174`

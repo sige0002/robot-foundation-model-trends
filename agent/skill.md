@@ -3,7 +3,7 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-14 records · Published date 降順（同日 ID 降順）
+15 records · Published date 降順（同日 ID 降順）
 
 ### CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution
 
@@ -54,6 +54,31 @@
 
 - Checked: 2026-11-27 · Review: verified
 - arXiv書誌・公式PDFリンク・HTML §3–4。固定モデル・同じプログラム改訂予算で評価。基盤LLMの重みは本手法の配布物と区別。
+
+### RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments
+
+- ID: `AGENT-0192`
+- Published: 2026-11-24 · Updated: 2026-11-25
+- Authors: Zheng Sun; Zhuo Li; Zhihao Li; Hengyi Sim; Ge Wang; Ziyue Zhu; Mingkai Jia; Fei Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.31894) · [PDF](https://arxiv.org/pdf/2611.31894) · [Code](https://github.com/ZainZh/RESET) · [Project](https://zainzh.github.io/RESET/)
+- Tags: RESET, real-to-sim, verified-world, frozen-scorer, skill-programs
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+各タスク1回の実演からシミュレーション環境と固定の成功判定器を組み立て、再生軌道とシルエットで環境を照合する。コーディングエージェントがシミュレーション内でノード単位の失敗を使って技能コードを更新する。
+
+**主な貢献**
+
+復元誤差の検証と技能改善を分離し、生成済みのコードは実行時にLLMを呼ばない。論文では4機体で実機223/280成功。うちG1の試験範囲は4タスク。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v2 §§3–4と公式README。2026-11-24初稿、11-25 v2。公開は再構築世界・32凍結プログラム・シミュレーション実行器・判定器・試験配置。エージェント改善パイプライン・生実演・実機スタックは配布範囲外。公開コードMIT: https://github.com/ZainZh/RESET/blob/main/LICENSE 。
 
 ### Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation
 

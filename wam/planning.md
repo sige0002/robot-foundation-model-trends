@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-33 records · Published date 降順（同日 ID 降順）
+35 records · Published date 降順（同日 ID 降順）
+
+### CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models
+
+- ID: `WAM-0183`
+- Published: 2026-11-25
+- Authors: Yuchen Lin; Kai Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.34054) · [PDF](https://arxiv.org/pdf/2611.34054)
+- Tags: CARE-WM, LeWM, self-conditioning, SIGReg, latent-planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+LeWMの構造とユークリッド距離に基づくプランナを保ち、予測潜在を再入力する学習と潜在の正則化強度を調整する仕組みを導入する。
+
+**主な貢献**
+
+同じ予測ホライズン内で自己予測への露出を増やし、SIGRegの強さを制約に沿って調整する。著者のシミュレーション5課題でLeWMより平均成功が高く、比較したLeWM系の学習予算は50エポック。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§4–5・Table 1。公式本文記載 https://github.com/KaidRommel/CARE-WM は確認時に公開アクセス404。実装・重み・ライセンスの公開実体は未確認。
+
+### WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation
+
+- ID: `WAM-0182`
+- Published: 2026-11-25
+- Authors: Xu Yang; Kailai Sun; Qianchuan Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.33745) · [PDF](https://arxiv.org/pdf/2611.33745)
+- Tags: WhatIf, counterfactual-planning, causal-graph, paired-rollouts, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物体と接触・制約を因子グラフで表現し、観測から推定した物理状態を共有したまま別の行動を仮想実行する世界モデルを提案する。
+
+**主な貢献**
+
+現行案と候補案を同一の潜在状況で比較し、性能差と悪化確率で候補を選ぶ理論枠組み。本文§4は実験設計で、比較成績や実機検証は提示されていない。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§3–4。介入動力学の同定には仮定がある。実装・重み・実装ライセンス未確認。理論・設計の支援的研究として登録。
 
 ### Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics
 

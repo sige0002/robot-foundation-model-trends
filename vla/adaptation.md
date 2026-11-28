@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-58 records · Published date 降順（同日 ID 降順）
+59 records · Published date 降順（同日 ID 降順）
+
+### DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
+
+- ID: `VLA-0268`
+- Published: 2026-11-25
+- Authors: Sergei Kurchev; Iaroslav Kolomiets; Filipp Maksimov; Elizaveta Semenyakina; Miguel Altamirano Cabrera; Artem Lykov; Dzmitry Tsetserukou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.34287) · [PDF](https://arxiv.org/pdf/2611.34287)
+- Tags: DataForgeVLA, synthetic-demonstrations, video-to-action, LeRobot, RoboHaMeR
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+生成した操作動画にRGBから推定したロボット状態と行動を付け、VLMで選別する。公開データのカードは合成340エピソードと採否を記載する。
+
+**主な貢献**
+
+採用300エピソードのみでGR00T N1.6を追加学習し、単一物体の実機pick-and-placeで16/20成功。実データ105エピソード版の18/20との差は少数試行かつ学習データ構成が異なる。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§3–6。https://huggingface.co/datasets/mws-physical-ai/dataforgevla-340 の公開データ一覧とMIT表記を確認。アーカイブの中身は未取得。生成・ラベル抽出の完全な実装、実装ライセンス、重みは未確認。
 
 ### M²AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation
 

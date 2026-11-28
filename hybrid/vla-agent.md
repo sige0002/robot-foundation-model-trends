@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+32 records · Published date 降順（同日 ID 降順）
+
+### Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
+
+- ID: `HYBRID-0167`
+- Published: 2026-11-25
+- Authors: Zilin Huang; Zhengyang Wan; Kangan Qian; Zihao Sheng; Sikai Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.33794) · [PDF](https://arxiv.org/pdf/2611.33794) · [Code](https://github.com/zilin-huang/SealedLoop) · [Project](https://zilin-huang.github.io/SealedLoop/)
+- Tags: SealedLoop, independent-evaluation, sequential-testing, rollback, self-improvement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+自己改善ループから隔離した評価器で現行と候補方策の結果を対にして測り、逐次検定で改善が裏付けられた候補だけを採用する。操作と自動運転のケースを扱う。
+
+**主な貢献**
+
+ループ内評価器の判定誤差と、未見データへの移行で消える改善を分離。運転の既知比較集合では改善12件中11件を採用し、悪化59件は採用なし。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§3–5。判定コード・再集計スクリプトと https://huggingface.co/datasets/zilinhuang/SealedLoop の評価記録を別確認。改善ループ一式は公開予定、実装ライセンスと学習済み重みは未確認。
 
 ### RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution
 

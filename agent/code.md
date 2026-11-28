@@ -3,7 +3,7 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-19 records · Published date 降順（同日 ID 降順）
+20 records · Published date 降順（同日 ID 降順）
 
 ### RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills
 
@@ -29,6 +29,31 @@ Code-as-Policyで実行中に採用する手順と、別試行へ持ち越すコ
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・要旨。158/180は著者のペア付きLIBERO-PRO条件で、実機成績ではない。公開実装・重み未確認。
+
+### RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
+
+- ID: `AGENT-0194`
+- Published: 2026-11-23
+- Authors: Jinkun Liu; Yingze Wang; Situ Wang; Deyao Hong; Mingju Gao; Wenyi Li; Yizhe Chi; Youjie Zheng; Kaisen Yang; Xiangyang Wang; Bingxiang He; Yuxin Zuo; Boyuan Chen; Yue Chen; Cheng Qian; Tianxing Chen; Huichi Zhou; Huaxiu Yao; Hao Tang; Hao Zhou; Ya-Qin Zhang; Calvin Xiao; Tiga Altman; Huan-ang Gao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.31002) · [PDF](https://arxiv.org/pdf/2611.31002)
+- Tags: RoboUniverse-10K, real-to-sim, robotics-harness, coding-agent, post-training
+- Model size: 35B total; 3B active
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実映像に由来する10,807のリセット可能な物理環境を構築する。エージェントから特権状態と採点ロジックを隠すハーネスを使い、別に検証した500課題でコード生成型ロボットエージェントを評価する。
+
+**主な貢献**
+
+学習環境と未見評価を分け、環境で得た対話・実行軌跡を教師あり学習に使用。著者評価では同一基盤モデルのゼロショット成功率が0.8%から21.2%に上昇。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§2–4。環境・学習済みモデルの公開を論文は述べるが、固有配布先と重みファイル・ライセンスは独立に確認できず。HarborやRoboDeskは別の成果物。
 
 ### Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness
 

@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-62 records · Published date 降順（同日 ID 降順）
+64 records · Published date 降順（同日 ID 降順）
 
 ### CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation
 
@@ -105,6 +105,31 @@
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・評価表。A100の単一入力・JAXでモデル応答25.1 ms、同重みPyTorch 63.1 ms。センサーから駆動までの遅延やエッジ実測ではない。著者GitHubはプロジェクトページで実装・重み未確認。
 
+### World Models as Native Latent Action Models
+
+- ID: `WAM-0180`
+- Published: 2026-11-23
+- Authors: Qinyue Li; Weijie Qiao; Qingyi Tao; Zerui Gong; Zhe Yang; Quanzhou Li; Taolin Zhang; Jinglin He; Zhonghua Wu; Chen Change Loy
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.30898) · [PDF](https://arxiv.org/pdf/2611.30898) · [Project](https://pawteam-eai.github.io/native-lam/)
+- Tags: Native-LAM, PAWlicy, latent-action, video-diffusion, counterfactual-pairs
+- Model size: PAWlicy 3.8B
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+事前学習済み動画拡散モデルを逆動力学と順動力学の両方に使い、人とロボットの動画から運動を表す潜在行動を抽出する。下流のPAWlicyは教師の潜在行動を予測して制御に使い、実行時に動画を生成しない。
+
+**主な貢献**
+
+開始フレームを共有する運動あり・静止の対を用いて、順モデルが潜在行動を無視する近道を抑える。Fig. 7は定性的な比較で、PAWlicyの93.6%はRoboTwin 2.0のドメインランダム化実演を含む学習条件。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§3–4・Fig. 7。公式プロジェクトと https://github.com/PAWTeam-EAI/native-lam を確認。リポジトリは論文・資料のみで実装はComing soon。公開ベースモデルと本研究の重みは別。
+
 ### VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control
 
 - ID: `WAM-0163`
@@ -179,6 +204,31 @@ Flow Latent Alignmentにより蒸留なしの1 ODEステップを評価。著者
 
 - Checked: 2026-11-25 · Review: verified
 - arXiv書誌・HTML方法と表4。実機値はタスク完了までの平均で単一推論時間ではない。有限試行で同じ観測成功率、同等性の証明ではない。公開実装・重み未確認。
+
+### Don't Lose the Future: Latent-Aware 4-Bit Quantization of World Action Models
+
+- ID: `WAM-0181`
+- Published: 2026-11-19
+- Authors: Yichen Guo; Yanlong Chen; Xinyue Zhang; Mohan Liu; Song Zhang; Yawei Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.25614) · [PDF](https://arxiv.org/pdf/2611.25614)
+- Tags: LAQ, W4A4KV4, quantization, future-latents, Fast-WAM, Cosmos-Policy
+- Model size: Fast-WAM 6B; Cosmos-Policy 2B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+将来予測を行動生成に使うWAMを低ビット化する。未来潜在の量子化誤差を、その潜在を読む行動側の感度と読み出し頻度で重み付けし、影響の大きいトークンを追加の4ビット計算で補う。
+
+**主な貢献**
+
+重み・活性・KVキャッシュを主に4ビット化し、一部入出力はBF16を保持。LIBERO-PlusのFast-WAMは76.4%対BF16の77.6%。A100上の観測から行動チャンクまでの計測は888 ms対1475 ms。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §5・Tables 3/6。A100の値をエッジ実測と混同しない。2モデルは量子化対象。LAQ固有の公開実装・量子化重み・実装ライセンスは未確認。
 
 ### LoopedWAM: Looped World Action Models for Elastic Inference
 

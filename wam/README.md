@@ -3,18 +3,20 @@
 
 [← データベース](../README.md)
 
-176 records · 正本: [papers.csv](../papers.csv)
+180 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 47 |
 | [dynamics](dynamics.md) | 21 |
-| [action-coupling](action-coupling.md) | 62 |
-| [planning](planning.md) | 33 |
+| [action-coupling](action-coupling.md) | 64 |
+| [planning](planning.md) | 35 |
 | [temporal-modeling](temporal-modeling.md) | 13 |
 
 ## 論文
 
+- 2026-11-25 · [CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models](planning.md) · `WAM-0183`
+- 2026-11-25 · [WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation](planning.md) · `WAM-0182`
 - 2026-11-25 · [Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics](planning.md) · `WAM-0179`
 - 2026-11-25 · [WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics](world-representation.md) · `WAM-0178`
 - 2026-11-25 · [CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation](action-coupling.md) · `WAM-0177`
@@ -26,6 +28,7 @@
 - 2026-11-24 · [Learning World Models through Contrastive Identification of Actions](world-representation.md) · `WAM-0176`
 - 2026-11-24 · [Relation Before Action: Explicit Relation Modeling for Latent Action Pretraining](action-coupling.md) · `WAM-0175`
 - 2026-11-24 · [LeanWAM: Learning Latent World Action Models from Frozen Video Models](action-coupling.md) · `WAM-0169`
+- 2026-11-23 · [World Models as Native Latent Action Models](action-coupling.md) · `WAM-0180`
 - 2026-11-23 · [Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation](world-representation.md) · `WAM-0168`
 - 2026-11-23 · [Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models](planning.md) · `WAM-0167`
 - 2026-11-23 · [VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control](action-coupling.md) · `WAM-0163`
@@ -33,6 +36,7 @@
 - 2026-11-20 · [EgoLAM: Learning Latent Actions from Hand and Head Motion](action-coupling.md) · `WAM-0166`
 - 2026-11-20 · [ReActWAM: Action-Consistent Caching for Efficient World-Action Models](action-coupling.md) · `WAM-0165`
 - 2026-11-20 · [SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning](planning.md) · `WAM-0161`
+- 2026-11-19 · [Don't Lose the Future: Latent-Aware 4-Bit Quantization of World Action Models](action-coupling.md) · `WAM-0181`
 - 2026-11-19 · [LoCo-WAM: Test-Time Training as Long Context for World-Action Models](temporal-modeling.md) · `WAM-0162`
 - 2026-11-19 · [LoopedWAM: Looped World Action Models for Elastic Inference](action-coupling.md) · `WAM-0159`
 - 2026-11-18 · [MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation](action-coupling.md) · `WAM-0158`

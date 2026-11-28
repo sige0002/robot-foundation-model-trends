@@ -3,7 +3,7 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-43 records · Published date 降順（同日 ID 降順）
+44 records · Published date 降順（同日 ID 降順）
 
 ### RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies
 
@@ -29,6 +29,31 @@
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 要旨・手法。LIBERO、RoboCasa-KitchenおよびFranka 3タスクの著者評価。成功試行の所要時間と全試行の成功率は別指標。公開実装・重み未確認。
+
+### DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies
+
+- ID: `VLA-0267`
+- Published: 2026-11-23
+- Authors: Hyeonjae Kim; Jeongsol Kim; Sunwoo Park; Chanyu Moon; Yoojin Oh; Youngjun Jun; Kyumin Choi; Jong Chul Ye
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.30534) · [PDF](https://arxiv.org/pdf/2611.30534) · [Code](https://github.com/present091/DelayOPSD)
+- Tags: DelayOPSD, asynchronous-execution, self-distillation, action-chunking, flow-matching
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+非同期実行で古い画像を見て次の行動を作る方策に、実際の実行時点の観測を見る同期版方策の出力を学習させる。遅延下で方策自身が訪れた状態から学ぶ。
+
+**主な貢献**
+
+実行中の既定動作を条件に、学生自身のデノイズ経路上で同期教師を模倣。LIBERO四スイート平均のSmolVLAは10ステップ遅延で78.70%、素の非同期70.40%。
+
+**確認記録**
+
+- Checked: 2026-11-28 · Review: verified
+- arXiv v1 §§4–5・Table 2、公式リポジトリの実装と Apache-2.0 LICENSEを確認。実機READMEは該当チェックポイントの取得リンクをcoming soonと記載。他のベースモデルとは区別。
 
 ### NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly
 
