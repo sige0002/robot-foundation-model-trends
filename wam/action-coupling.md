@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-64 records · Published date 降順（同日 ID 降順）
+67 records · Published date 降順（同日 ID 降順）
+
+### Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models
+
+- ID: `WAM-0187`
+- Published: 2026-11-25
+- Authors: Ziqiang Li; Shisheng Chen; Yunnan Wang; Wenyao Zhang; Zili Lin; Yuyang Zhang; Xudong Yang; Fangzhuo Jin; Chenyu Zhou; Wenjun Zeng; Xin Jin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.33799) · [PDF](https://arxiv.org/pdf/2611.33799)
+- Tags: sparse-dynamics, dense-supervision, CompactWAM
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在の観測を空間的文脈として残し、変化の予測を少数の潜在トークンに集約する。推論時に密な未来動画を生成しない。
+
+**主な貢献**
+
+行動教師に加え、学習時のみ密な未来分岐から行動への寄与と時間的な関係変化を教えるDynamic Forcingを導入した。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.1–3.4 を確認。公開実装、重み、実装ライセンスは未確認。
 
 ### CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation
 
@@ -55,6 +80,31 @@
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・評価、公式READMEとLICENSE。公開版はRoboTwinの開発ヘッドで、未来画像を入力せず停止する。論文の完全版の訓練コード・退避・危険データと区別。完全版重み未確認。 実装ライセンス: Apache-2.0 (https://github.com/maxiaovivi/WAtcher/blob/HEAD/LICENSE)。
 
+### iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction
+
+- ID: `WAM-0186`
+- Published: 2026-11-24
+- Authors: Vansh Kapoor; Max Sobol Mark; Sreyas Venkataraman; Max Simchowitz; Aviral Kumar
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.33141) · [PDF](https://arxiv.org/pdf/2611.33141)
+- Tags: implicit-future, flow-inversion, efficient-policy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+将来画像を逐次生成する代わりに、動画モデルの一回の評価で得られる中間特徴を行動方策に使う。
+
+**主な貢献**
+
+学習時の未来をflowの逆写像でノイズ潜在へ戻し、双方向のflow mapを用いて未来の識別に役立つ特徴を学習する。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §5.2–5.4 を確認。公開実装、重み、実装ライセンスは未確認。
+
 ### Relation Before Action: Explicit Relation Modeling for Latent Action Pretraining
 
 - ID: `WAM-0175`
@@ -104,6 +154,31 @@
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・評価表。A100の単一入力・JAXでモデル応答25.1 ms、同重みPyTorch 63.1 ms。センサーから駆動までの遅延やエッジ実測ではない。著者GitHubはプロジェクトページで実装・重み未確認。
+
+### VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning
+
+- ID: `WAM-0185`
+- Published: 2026-11-23
+- Authors: Shuxun Wang; Xiaonan Jiang; Zhaoyu Wang; Ziyuan Chu; Xihang Yue; Pengfei Liu; Haodong Zhu; Shiqi Liu; Mingzhi Zheng; Liang Su; Linchao Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.30572) · [PDF](https://arxiv.org/pdf/2611.30572) · [Project](https://zjuscl.github.io/veritouch/)
+- Tags: tactile, synthetic-demonstrations, verification
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+初期画像と言語から操作動画と触覚系列を生成し、検証を経た合成実演をロボット方策学習に使う。
+
+**主な貢献**
+
+動画モデルに触覚用の専門モジュールを組み合わせ、生成された接触の整合性や行動の妥当性を確認するデータ生成パイプラインを設計した。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.2 を確認。公式ページで実演例を確認。論文中の基盤モデルやシミュレータの参照先を本研究の実装と区別。
 
 ### World Models as Native Latent Action Models
 

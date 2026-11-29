@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+22 records · Published date 降順（同日 ID 降順）
 
 ### Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures
 
@@ -29,6 +29,31 @@
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・評価。Cosmos3 Nanoでの物体軌跡誤差の改善は著者設定。公式コードと https://huggingface.co/WorldReforge/Cosmos3-Nano-WorldReforge の重み7シャードを確認。重みの利用条件はコードと別、未確認。 実装ライセンス: Apache-2.0 (https://github.com/aim-uofa/WorldReforge/blob/HEAD/LICENSE)。
+
+### SplatWAM: Splatting World Action Models for Real-Time 3D Imagination
+
+- ID: `WAM-0189`
+- Published: 2026-11-24
+- Authors: Frank Tsu-Fang Lu; Karthik Sundar Senthilkumar; Christopher Thirgood; Oscar Mendez; Simon Hadfield
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.33467) · [PDF](https://arxiv.org/pdf/2611.33467)
+- Tags: gaussian-splatting, 3D-dynamics, novel-view, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数視点を一定数の3D Gaussianトークンに圧縮し、行動に応じたトークンの変化を予測する。
+
+**主な貢献**
+
+各行動を一回の順伝播で予測して同じ3D状態を異なる視点へ描画し、さらにGaussian表現を軽量なflow-matching方策へ接続した。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3 を確認。公開実装、重み、実装ライセンスは未確認。
 
 ### PhysiCalWorld: In-Context Physics Calibration for World Models
 

@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### X-World: Transferring Video Priors to Cross-Embodiment Robot Control
+
+- ID: `HYBRID-0168`
+- Published: 2026-11-25
+- Authors: Chun Gu; Xiaofei Wei; Yiming Chen; Juntong Zhang; Li Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.33914) · [PDF](https://arxiv.org/pdf/2611.33914) · [Project](https://logosintelligencelab.github.io/X-World/)
+- Tags: video-priors, flow-matching, action-chunk, cross-embodiment
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人とロボットの動画で事前適応した動画モデルを使い、言語で指定された操作の行動チャンクを生成する。
+
+**主な貢献**
+
+動画モデルの隠れ状態をQ-Formerで圧縮し、身体別の状態・行動投影を備えた共有flow-matchingヘッドに渡す。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.1–3.4 を確認。著者サイトは別副題の同著者版。公式GitHubはサイトと原稿および素材整形スクリプトで、方策実装・重みの公開を確認できず。
 
 ### Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation
 
@@ -29,6 +54,31 @@
 
 - Checked: 2026-11-27 · Review: verified
 - arXiv書誌・公式PDFリンク・HTML §III–IV。DOMシミュレーションで著者再現DynamicVLAと比較。約2.45Mは追加学習パラメータ。
+
+### JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation
+
+- ID: `HYBRID-0170`
+- Published: 2026-11-23
+- Authors: Tingjun Dai; Jianxiang He; Mingfei Han; Qihao Yu; Longtao Jiang; Changlin Li; Minghao Jin; Zhihui Li; Xiaojun Chang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.30516) · [PDF](https://arxiv.org/pdf/2611.30516)
+- Tags: JEPA, in-context, progress-alignment, latent-planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+サブタスク完了までの状態列をJEPA特徴空間で予測し、進行状況に合う実演の区間を探して操作に利用する。
+
+**主な貢献**
+
+同じ潜在計画を行動生成と実演の進捗照合に使い、実演から得た文脈を計画・行動を出す共有方策の学習へ返す。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.2–3.4 を確認。公開実装、重み、実装ライセンスは未確認。
 
 ### CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control
 

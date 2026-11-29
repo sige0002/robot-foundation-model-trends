@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-35 records · Published date 降順（同日 ID 降順）
+36 records · Published date 降順（同日 ID 降順）
 
 ### CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models
 
@@ -129,6 +129,31 @@ LeWMの構造とユークリッド距離に基づくプランナを保ち、予�
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 要旨・実験。PointMazeとPush-Tは著者の遠距離目標設定。公式リポジトリのplannerとLICENSEを確認。既存LeWMチェックポイントを用いる方式で本手法固有の重みは未確認。 実装ライセンス: MIT (https://github.com/syed-nazmus-sakib/graph-anchors/blob/HEAD/LICENSE)。
+
+### DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation
+
+- ID: `WAM-0184`
+- Published: 2026-11-23
+- Authors: Vinay Udit Mohan; Xuchuan Huang; Rolandos Alexandros Potamias
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.30907) · [PDF](https://arxiv.org/pdf/2611.30907) · [Code](https://github.com/VinayMohan0409/DexLatentWorld) · [Project](https://vinaymohan0409.github.io/DexLatentWorld/)
+- Tags: latent-action, point-cloud, cross-embodiment, MPC
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unavailable / unknown
+
+**概要（日本語）**
+
+人の操作実演を複数の手形状へリターゲットして得た点群から、連続潜在行動で条件付けた3Dダイナミクスを学ぶ。
+
+**主な貢献**
+
+異なる身体の動きを対照学習で対応付け、粒子ベースの予測と潜在行動空間でのMPCを接続する。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.2–3.4 を確認。公式repoのsrcとscriptsを確認。READMEでは学習済みチェックポイントは別途公開予定。依存部分の個別ライセンスは実装全体に適用しない。
 
 ### Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models
 

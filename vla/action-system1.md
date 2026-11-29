@@ -3,7 +3,7 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-44 records · Published date 降順（同日 ID 降順）
+45 records · Published date 降順（同日 ID 降順）
 
 ### RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies
 
@@ -29,6 +29,31 @@
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 要旨・手法。LIBERO、RoboCasa-KitchenおよびFranka 3タスクの著者評価。成功試行の所要時間と全試行の成功率は別指標。公開実装・重み未確認。
+
+### DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations
+
+- ID: `VLA-0271`
+- Published: 2026-11-23
+- Authors: Haoran Zhang; Haokai Ding; Han Zhou; Zuxing Lu; Heng Zhang; Xingxing Zuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.30495) · [PDF](https://arxiv.org/pdf/2611.30495) · [Code](https://github.com/HaoranZhangumich/DexDuet) · [Project](https://rcl-robotics.github.io/Dexduet.io/)
+- Tags: bimanual, dexterous, contact-preservation, imitation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+人の両手操作実演から、物体軌道だけでなく手と物体の接触関係を保つ両手指の操作方策を学ぶ。
+
+**主な貢献**
+
+相手の手の状態を条件とする重み共有の片手方策と、相対配置・接触を保つ報酬を組み合わせた。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.2–3.3 を確認。公式コードとMITライセンス https://github.com/HaoranZhangumich/DexDuet/blob/HEAD/LICENSE を確認。モデル一覧 https://huggingface.co/oldTOM/dexduet-checkpoints でチェックポイントアーカイブとMITの表記を別途確認。外部素材は別条件。
 
 ### DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies
 

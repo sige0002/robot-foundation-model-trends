@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-47 records · Published date 降順（同日 ID 降順）
+48 records · Published date 降順（同日 ID 降順）
+
+### Can Visual World Models See Force?
+
+- ID: `WAM-0188`
+- Published: 2026-11-25
+- Authors: Felix Tristram; Benjamin D. Killeen; Nassir Navab
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.34422) · [PDF](https://arxiv.org/pdf/2611.34422)
+- Tags: force-probe, contact, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同期した映像と力計測を使い、凍結した画像・動画・世界モデル・方策表現から接触の有無や力の量を読み出せるか調べる。
+
+**主な貢献**
+
+接触時点、時間変化、力の大きさの推定を分離した比較により、接触を検出しやすいことと力の量を復元できることが別だと示した。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3、§4.3 を確認。公開実装、重み、実装ライセンスは未確認。
 
 ### WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics
 

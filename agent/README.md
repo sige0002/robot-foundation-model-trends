@@ -3,12 +3,12 @@
 
 [← データベース](../README.md)
 
-94 records · 正本: [papers.csv](../papers.csv)
+95 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 21 |
-| [code](code.md) | 20 |
+| [code](code.md) | 21 |
 | [skill](skill.md) | 15 |
 | [tool](tool.md) | 15 |
 | [memory](memory.md) | 11 |
@@ -21,6 +21,7 @@
 - 2026-11-25 · [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](skill.md) · `AGENT-0189`
 - 2026-11-25 · [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](code.md) · `AGENT-0188`
 - 2026-11-25 · [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](memory.md) · `AGENT-0187`
+- 2026-11-24 · [PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](code.md) · `AGENT-0195`
 - 2026-11-24 · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](skill.md) · `AGENT-0192`
 - 2026-11-23 · [RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments](code.md) · `AGENT-0194`
 - 2026-11-23 · [ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation](replanning.md) · `AGENT-0185`

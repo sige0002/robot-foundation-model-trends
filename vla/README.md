@@ -3,15 +3,15 @@
 
 [← データベース](../README.md)
 
-168 records · 正本: [papers.csv](../papers.csv)
+171 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 40 |
+| [perception-representation](perception-representation.md) | 41 |
 | [reasoning-system2](reasoning-system2.md) | 10 |
-| [action-system1](action-system1.md) | 44 |
+| [action-system1](action-system1.md) | 45 |
 | [memory-temporal](memory-temporal.md) | 15 |
-| [adaptation](adaptation.md) | 59 |
+| [adaptation](adaptation.md) | 60 |
 
 ## 論文
 
@@ -25,6 +25,9 @@
 - 2026-11-25 · [Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs](adaptation.md) · `VLA-0259`
 - 2026-11-24 · [Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models](perception-representation.md) · `VLA-0256`
 - 2026-11-24 · [OmniAct: One Policy, One Million Embodiments](adaptation.md) · `VLA-0255`
+- 2026-11-23 · [DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations](action-system1.md) · `VLA-0271`
+- 2026-11-23 · [Policy-intrinsic Demonstration Curation](adaptation.md) · `VLA-0270`
+- 2026-11-23 · [Hi3R-VLA: Grounding Semantics and Actions in 3D](perception-representation.md) · `VLA-0269`
 - 2026-11-23 · [DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies](action-system1.md) · `VLA-0267`
 - 2026-11-23 · [WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models](perception-representation.md) · `VLA-0257`
 - 2026-11-23 · [NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly](action-system1.md) · `VLA-0253`

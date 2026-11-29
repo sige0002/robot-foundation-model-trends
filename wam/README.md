@@ -3,18 +3,20 @@
 
 [← データベース](../README.md)
 
-180 records · 正本: [papers.csv](../papers.csv)
+186 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 47 |
-| [dynamics](dynamics.md) | 21 |
-| [action-coupling](action-coupling.md) | 64 |
-| [planning](planning.md) | 35 |
+| [world-representation](world-representation.md) | 48 |
+| [dynamics](dynamics.md) | 22 |
+| [action-coupling](action-coupling.md) | 67 |
+| [planning](planning.md) | 36 |
 | [temporal-modeling](temporal-modeling.md) | 13 |
 
 ## 論文
 
+- 2026-11-25 · [Can Visual World Models See Force?](world-representation.md) · `WAM-0188`
+- 2026-11-25 · [Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models](action-coupling.md) · `WAM-0187`
 - 2026-11-25 · [CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models](planning.md) · `WAM-0183`
 - 2026-11-25 · [WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation](planning.md) · `WAM-0182`
 - 2026-11-25 · [Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics](planning.md) · `WAM-0179`
@@ -25,9 +27,13 @@
 - 2026-11-25 · [Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures](dynamics.md) · `WAM-0172`
 - 2026-11-25 · [μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation](planning.md) · `WAM-0171`
 - 2026-11-25 · [Long-Horizon Planning with Latent World Models via Graph Anchors](planning.md) · `WAM-0170`
+- 2026-11-24 · [SplatWAM: Splatting World Action Models for Real-Time 3D Imagination](dynamics.md) · `WAM-0189`
+- 2026-11-24 · [iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction](action-coupling.md) · `WAM-0186`
 - 2026-11-24 · [Learning World Models through Contrastive Identification of Actions](world-representation.md) · `WAM-0176`
 - 2026-11-24 · [Relation Before Action: Explicit Relation Modeling for Latent Action Pretraining](action-coupling.md) · `WAM-0175`
 - 2026-11-24 · [LeanWAM: Learning Latent World Action Models from Frozen Video Models](action-coupling.md) · `WAM-0169`
+- 2026-11-23 · [VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning](action-coupling.md) · `WAM-0185`
+- 2026-11-23 · [DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation](planning.md) · `WAM-0184`
 - 2026-11-23 · [World Models as Native Latent Action Models](action-coupling.md) · `WAM-0180`
 - 2026-11-23 · [Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation](world-representation.md) · `WAM-0168`
 - 2026-11-23 · [Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models](planning.md) · `WAM-0167`

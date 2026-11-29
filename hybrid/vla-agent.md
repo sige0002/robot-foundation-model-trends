@@ -3,7 +3,7 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-32 records · Published date 降順（同日 ID 降順）
+34 records · Published date 降順（同日 ID 降順）
 
 ### Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
 
@@ -54,6 +54,56 @@
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・評価。GitHubで実装のソースを確認、コードライセンス未確認。 https://huggingface.co/Liukaikai/RoboEvo2 にゲート付き重みファイルの掲載を確認。全評価用ランタイムは未確認。
+
+### Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning
+
+- ID: `HYBRID-0171`
+- Published: 2026-11-24
+- Authors: Kaidi Zhang; Pengyuan Guo; Zhengtong Xu; Caiyi Zhang; Huayi Gou; Guanlin Huang; Aaron Lim; Anas Rafei; Yu She
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.32813) · [PDF](https://arxiv.org/pdf/2611.32813) · [Project](https://aaronzkd.github.io/atomic-policy/)
+- Tags: PDDL, skill-composition, point-steering, replanning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLMで場面と目標を記号化し、PDDLの計画に従って学習済みの操作スキルを組み合わせる。
+
+**主な貢献**
+
+言語・視覚ポイントでスキルを誘導する共通のフェーズ単位インターフェースと、実行結果の確認から再計画へ戻る手順を設計した。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3 を確認。著者プロジェクトを確認。方策・ハーネスの実装と学習済み重みは未確認。
+
+### Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation
+
+- ID: `HYBRID-0169`
+- Published: 2026-11-24
+- Authors: Jiayi Liu; Ke Ye; Jiaming Zhou; Yufei Huang; Haotian Liang; Kun-Yu Lin; Junwei Liang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.32533) · [PDF](https://arxiv.org/pdf/2611.32533)
+- Tags: executor-routing, recovery, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+高精度な低レベル操作を担う方策と、推論や復旧を担うマルチモーダルエージェントを実行中に切り替える。
+
+**主な貢献**
+
+エージェントを毎回呼び出さずに、現在の実行状況を軽量分類器で判定するAgent Invocation Controllerを導入した。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.2–3.3 を確認。公開実装、重み、実装ライセンスは未確認。
 
 ### Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero
 

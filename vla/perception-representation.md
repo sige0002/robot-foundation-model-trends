@@ -3,7 +3,7 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-40 records · Published date 降順（同日 ID 降順）
+41 records · Published date 降順（同日 ID 降順）
 
 ### FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models
 
@@ -54,6 +54,31 @@
 
 - Checked: 2026-11-25 · Review: verified
 - arXiv書誌・HTML §§3–4と表5確認。実機ケーブル把持の26/30対24/30は別の有無比較であり、遅延インデックス単独の効果ではない。実装・重み未確認。
+
+### Hi3R-VLA: Grounding Semantics and Actions in 3D
+
+- ID: `VLA-0269`
+- Published: 2026-11-23
+- Authors: Shizhe Chen; Paul Pacaud; Cordelia Schmid
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.31535) · [PDF](https://arxiv.org/pdf/2611.31535) · [Project](https://cshizhe.github.io/projects/hi3r_vla.html)
+- Tags: RGB-D, 3D-RoPE, action-to-point
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / available / unknown
+
+**概要（日本語）**
+
+RGB-Dから作った点群に視覚特徴と言語条件を重ね、共通の3D座標系で手先の制御を予測する。
+
+**主な貢献**
+
+粗密の異なる点群特徴を、3D相対位置を反映するaction-to-point attentionで行動予測に結び付ける。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.2–3.3 を確認。公式ページはコードを案内するがリンク先の実装を確認できず。配布モデルのファイル一覧 https://huggingface.co/cshizhe/hi3r\_vla で複数タスクのsafetensorsを確認。重みのライセンスは未確認。
 
 ### WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models
 

@@ -3,21 +3,25 @@
 
 [← データベース](../README.md)
 
-70 records · 正本: [papers.csv](../papers.csv)
+74 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 32 |
-| [vla-wam](vla-wam.md) | 26 |
+| [vla-agent](vla-agent.md) | 34 |
+| [vla-wam](vla-wam.md) | 28 |
 | [wam-agent](wam-agent.md) | 7 |
 | [vla-wam-agent](vla-wam-agent.md) | 5 |
 
 ## 論文
 
+- 2026-11-25 · [X-World: Transferring Video Priors to Cross-Embodiment Robot Control](vla-wam.md) · `HYBRID-0168`
 - 2026-11-25 · [Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies](vla-agent.md) · `HYBRID-0167`
 - 2026-11-25 · [Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation](vla-wam.md) · `HYBRID-0165`
 - 2026-11-25 · [RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](vla-agent.md) · `HYBRID-0164`
 - 2026-11-25 · [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](vla-wam-agent.md) · `HYBRID-0163`
+- 2026-11-24 · [Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning](vla-agent.md) · `HYBRID-0171`
+- 2026-11-24 · [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](vla-agent.md) · `HYBRID-0169`
+- 2026-11-23 · [JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation](vla-wam.md) · `HYBRID-0170`
 - 2026-11-23 · [EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation](wam-agent.md) · `HYBRID-0166`
 - 2026-11-23 · [Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](vla-agent.md) · `HYBRID-0162`
 - 2026-11-23 · [Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](wam-agent.md) · `HYBRID-0159`

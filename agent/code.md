@@ -3,7 +3,7 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-20 records · Published date 降順（同日 ID 降順）
+21 records · Published date 降順（同日 ID 降順）
 
 ### RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills
 
@@ -29,6 +29,31 @@ Code-as-Policyで実行中に採用する手順と、別試行へ持ち越すコ
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・要旨。158/180は著者のペア付きLIBERO-PRO条件で、実機成績ではない。公開実装・重み未確認。
+
+### PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
+
+- ID: `AGENT-0195`
+- Published: 2026-11-24
+- Authors: Feixiang Ruan; Guodong Lv; Kewei Zhang; Wenbo Huang; Yintianrun Zhang; Qiang Wang; Ruiyang Si; Shunyu Yang; Shulong Jiang; Weicheng Duan; Rui Ni; Jianxin Bi; Lekai Wang; Yuze Fan; Haobo Li; Zeliang Fu; Jiankun Zhang; Duomin Wang; Enze Xie; Daquan Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.33144) · [PDF](https://arxiv.org/pdf/2611.33144) · [Project](https://vme0522.github.io/PyRUA-Dex/)
+- Tags: programmatic-policy, dexterous, coding-agent, bimanual
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+人の実演なしに、コーディングエージェントが器用な両手操作のためのプログラム方策を作る。
+
+**主な貢献**
+
+並列探索で得た成功例をスキルライブラリと操作プログラムへ集約し、配置を変えた試行で方策を改良する二段構成を示した。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §3.2–3.5 を確認。公式 https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex はREADMEと素材のみ。ハーネスのコードは公開予定と明記。
 
 ### RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
 

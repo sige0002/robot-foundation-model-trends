@@ -3,7 +3,7 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-59 records · Published date 降順（同日 ID 降順）
+60 records · Published date 降順（同日 ID 降順）
 
 ### DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
 
@@ -179,6 +179,31 @@
 
 - Checked: 2026-11-25 · Review: verified
 - arXiv書誌とHTML §§2–3を確認。HTML表題は One Policy, One Million Manipulators、書誌と同一arXiv ID。著者記載の https://omniact.github.io/ は到達未確認。実装・重み未確認。
+
+### Policy-intrinsic Demonstration Curation
+
+- ID: `VLA-0270`
+- Published: 2026-11-23 · Updated: 2026-11-24
+- Authors: Sunjae Jeong; Geunhyeok Yu; Dowoon Lee; Hyoseok Hwang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.30099) · [PDF](https://arxiv.org/pdf/2611.30099)
+- Tags: PICKER, demonstration-selection, forward-only
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+少数の対象タスク実演で方策を適応させる前に、他タスクの候補実演から役立ちそうなものを選ぶ。
+
+**主な貢献**
+
+既知の対象タスク誤差と候補実演の誤差の整合性を、事前学習済み生成方策の順伝播から評価する。選別時に候補ごとの再学習をしない。
+
+**確認記録**
+
+- Checked: 2026-11-29 · Review: verified
+- arXivの投稿履歴、要旨、HTML本文 §4 を確認。公開実装、重み、実装ライセンスは未確認。
 
 ### FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models
 
