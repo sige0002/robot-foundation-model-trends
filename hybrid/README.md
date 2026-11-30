@@ -3,17 +3,19 @@
 
 [← データベース](../README.md)
 
-74 records · 正本: [papers.csv](../papers.csv)
+76 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 34 |
+| [vla-agent](vla-agent.md) | 36 |
 | [vla-wam](vla-wam.md) | 28 |
 | [wam-agent](wam-agent.md) | 7 |
 | [vla-wam-agent](vla-wam-agent.md) | 5 |
 
 ## 論文
 
+- 2026-11-27 · [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](vla-agent.md) · `HYBRID-0172`
+- 2026-11-26 · [Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](vla-agent.md) · `HYBRID-0173`
 - 2026-11-25 · [X-World: Transferring Video Priors to Cross-Embodiment Robot Control](vla-wam.md) · `HYBRID-0168`
 - 2026-11-25 · [Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies](vla-agent.md) · `HYBRID-0167`
 - 2026-11-25 · [Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation](vla-wam.md) · `HYBRID-0165`

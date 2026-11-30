@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-11 records · Published date 降順（同日 ID 降順）
+12 records · Published date 降順（同日 ID 降順）
+
+### RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies
+
+- ID: `AGENT-0196`
+- Published: 2026-11-27
+- Authors: Shilin Ma; Mu Lin; Chubin Zhang; Deyi Zhu; Geyi Fan; Jingqi Tian; Changyuan Wang; Xulong Bai; Xuantang Xiong; Yansong Tang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37041) · [PDF](https://arxiv.org/pdf/2611.37041)
+- Tags: RoboMite, cross-task-dependencies, multi-turn, agent-benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+以前の操作や観察、証拠、推定した嗜好に依存する後続操作を含む17系列で、ロボットAgentを評価する。VLAとコード実行を共通の評価枠で比較した。
+
+**主な貢献**
+
+独立エピソードでは捉えにくいタスク間依存を4種類に分け、構造化した履歴や、特権的な物体姿勢を与える対照実験を用意する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
 
 ### SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
 

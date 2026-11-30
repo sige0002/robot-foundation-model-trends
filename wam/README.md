@@ -3,18 +3,26 @@
 
 [← データベース](../README.md)
 
-186 records · 正本: [papers.csv](../papers.csv)
+194 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 48 |
+| [world-representation](world-representation.md) | 49 |
 | [dynamics](dynamics.md) | 22 |
-| [action-coupling](action-coupling.md) | 67 |
-| [planning](planning.md) | 36 |
-| [temporal-modeling](temporal-modeling.md) | 13 |
+| [action-coupling](action-coupling.md) | 70 |
+| [planning](planning.md) | 37 |
+| [temporal-modeling](temporal-modeling.md) | 16 |
 
 ## 論文
 
+- 2026-11-27 · [SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models](temporal-modeling.md) · `WAM-0194`
+- 2026-11-27 · [Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation](temporal-modeling.md) · `WAM-0193`
+- 2026-11-27 · [CMC-WAM: Causal Mechanism Coupling for World Action Models](action-coupling.md) · `WAM-0192`
+- 2026-11-27 · [M-WAM: Motion-Centric World Action Model](world-representation.md) · `WAM-0191`
+- 2026-11-27 · [Parvulus: A 10M-Scale World Action Model for Robot Manipulation](action-coupling.md) · `WAM-0190`
+- 2026-11-26 · [Endogenous and Exogenous Memory for World Action Models](temporal-modeling.md) · `WAM-0197`
+- 2026-11-26 · [Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling](action-coupling.md) · `WAM-0196`
+- 2026-11-26 · [SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models](planning.md) · `WAM-0195`
 - 2026-11-25 · [Can Visual World Models See Force?](world-representation.md) · `WAM-0188`
 - 2026-11-25 · [Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models](action-coupling.md) · `WAM-0187`
 - 2026-11-25 · [CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models](planning.md) · `WAM-0183`

@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-34 records · Published date 降順（同日 ID 降順）
+36 records · Published date 降順（同日 ID 降順）
+
+### COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+
+- ID: `HYBRID-0172`
+- Published: 2026-11-27
+- Authors: Xiaoshen Han; Jiahang Cao; Xinghang Li; Tao Kong; Hang Lai; Weinan Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37941) · [PDF](https://arxiv.org/pdf/2611.37941) · [Project](https://compass-field.github.io/)
+- Tags: COMPASS, compiled-task-fields, action-steering, bimanual
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLMが実行前に指示と場面を解釈し、実行中は固定方策が提案した行動チャンクをタスク場で評価する。4つの実機双腕タスクで比較した。
+
+**主な貢献**
+
+進捗を保持するポテンシャル場に高レベル判断をコンパイルし、チャンクを選別・補正しつつ、目標近傍では方策に制御を戻す。制御ループ内でVLMに再問い合わせしない。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 公式ページがリンクするCOMPASS実装は確認時に404。別リンクの汎用デプロイ基盤は本手法の実装と区別。
+
+### Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation
+
+- ID: `HYBRID-0173`
+- Published: 2026-11-26
+- Authors: Yuchen Sun; Haoyu Wang; Hang Zhang; Qihang Yan; Qi Jia; Guangtao Zhai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.35981) · [PDF](https://arxiv.org/pdf/2611.35981) · [Code](https://github.com/embodied-manipulation/stage-robotics)
+- Tags: STAGE, code-as-policy, executor-handoff, context-retention
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+VLMが進捗に応じて操作段階と完了条件を管理し、同じ段階内でVLAとコード実行を切り替える。RoboCasa365とLIBERO-PROのシミュレーションで評価した。
+
+**主な貢献**
+
+実行器の交代と目標段階の変更を分離し、段階内だけVLAの実行文脈を保持して、段階変更時は新しい観測で初期化する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 著者リポジトリのstage実装と公開ロールアウト案内を確認。既存VLAチェックポイントや軌跡データは本手法の新規重みとは区別。
 
 ### Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
 

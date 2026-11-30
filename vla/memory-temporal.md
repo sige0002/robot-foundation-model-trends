@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-15 records · Published date 降順（同日 ID 降順）
+16 records · Published date 降順（同日 ID 降順）
+
+### Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training
+
+- ID: `VLA-0275`
+- Published: 2026-11-26
+- Authors: Mingzhe Ye; Xiao Xia; Congsheng Xu; Zhongxi Chen; Jianbo Zhou; Wenchao Yue; Xinjun Sheng; Zhijie Deng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.35793) · [PDF](https://arxiv.org/pdf/2611.35793) · [Project](https://mem-ttt.github.io/)
+- Tags: Mem-TTT, timestamped-recall, hierarchical-memory, VLA
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚トークンと実行済み動作の履歴を短い窓の高速重みに記録し、窓を階層的に集約する、既存VLA向けのメモリを提案する。
+
+**主な貢献**
+
+時刻を指定した過去特徴・動作の再構成で記憶を方策と別に学習し、因果的な履歴をオフラインでキャッシュして軽量アダプタを訓練する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
 
 ### Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation
 

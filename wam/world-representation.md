@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-48 records · Published date 降順（同日 ID 降順）
+49 records · Published date 降順（同日 ID 降順）
+
+### M-WAM: Motion-Centric World Action Model
+
+- ID: `WAM-0191`
+- Published: 2026-11-27
+- Authors: Guangyang Wu; Dingyi Zhao; Xiaohong Liu; Xiufeng Song; Qi Li; Qiuhong Shen; Guangzhao Li; Yueming Lyu; Guangtao Zhai; Xinchao Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37674) · [PDF](https://arxiv.org/pdf/2611.37674) · [Code](https://github.com/WHUZhaoDingyi/M-WAM) · [Project](https://whuzhaodingyi.github.io/M-WAM/)
+- Tags: M-WAM, 3D-motion, dense-supervision, no-future-decode
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+将来のRGB画像ではなく、現在画素に対応した3次元点の軌跡を教師信号として方策を学習する。RoboTwin、LIBERO-Plusと実機操作で比較した。
+
+**主な貢献**
+
+フレームごとのシミュレータ幾何から必要な3次元軌跡を学習時に構成し、全フレーム対の前計算を不要にする。実行時は軌跡をデコードしない。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 論文は公開予定と記すが、公式サイトがリンクする公開ツリーにsrcと学習スクリプトを確認。方策重みは別途未確認。 実装コードはMIT: https://github.com/WHUZhaoDingyi/M-WAM/blob/main/LICENSE 。
 
 ### Can Visual World Models See Force?
 

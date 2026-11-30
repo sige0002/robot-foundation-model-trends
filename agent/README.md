@@ -3,19 +3,22 @@
 
 [← データベース](../README.md)
 
-95 records · 正本: [papers.csv](../papers.csv)
+98 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 21 |
-| [code](code.md) | 21 |
+| [code](code.md) | 22 |
 | [skill](skill.md) | 15 |
 | [tool](tool.md) | 15 |
-| [memory](memory.md) | 11 |
-| [replanning](replanning.md) | 12 |
+| [memory](memory.md) | 12 |
+| [replanning](replanning.md) | 13 |
 
 ## 論文
 
+- 2026-11-27 · [Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](code.md) · `AGENT-0197`
+- 2026-11-27 · [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](memory.md) · `AGENT-0196`
+- 2026-11-26 · [LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?](replanning.md) · `AGENT-0198`
 - 2026-11-25 · [SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](planning.md) · `AGENT-0191`
 - 2026-11-25 · [CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution](skill.md) · `AGENT-0190`
 - 2026-11-25 · [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](skill.md) · `AGENT-0189`

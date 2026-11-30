@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-36 records · Published date 降順（同日 ID 降順）
+37 records · Published date 降順（同日 ID 降順）
+
+### SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models
+
+- ID: `WAM-0195`
+- Published: 2026-11-26
+- Authors: Ruiqi Xie; Tianchen Zhao; Yiran Shi; Feng Gao; Chao Yu; Qingmin Liao; Yu Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.36361) · [PDF](https://arxiv.org/pdf/2611.36361)
+- Tags: SAVE-WAM, asynchronous-control, speculative-verification, replanning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+非同期に生成した行動を暫定案とみなし、実行途中の新しい観測で同期軌道との差を判定し、必要時に再計画する。シミュレーションと実機で評価した。
+
+**主な貢献**
+
+生成済みのチャンクに学習不要の事後検証を加え、推論と実行の重複を残しながら古い観測に由来するずれを抑える。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
 
 ### CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models
 

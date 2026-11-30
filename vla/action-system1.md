@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-45 records · Published date 降順（同日 ID 降順）
+46 records · Published date 降順（同日 ID 降順）
+
+### Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference
+
+- ID: `VLA-0274`
+- Published: 2026-11-26
+- Authors: Yuhang Huang; Yueheng Zhang; Xinrui Shen; Zhiqiang Que
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.36267) · [PDF](https://arxiv.org/pdf/2611.36267)
+- Tags: SmolVLA, Jetson-Orin-Nano, closed-loop-latency, quantization
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+SmolVLAの高速化を、部品単体、方策呼び出し、HTTP経由のJetson推論、PC上のLIBERO-Spatialエピソードの各境界で測る。
+
+**主な貢献**
+
+単一のチェックポイントと機器で、量子化によるメモリ削減がFP16に対するJetsonの方策遅延短縮につながらないことを報告する。実機の非同期制御は未評価。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 §3–5。実機ロボットではなく、PCシミュレーションとJetson推論の組合せ。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
 
 ### RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies
 

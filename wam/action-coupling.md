@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-67 records · Published date 降順（同日 ID 降順）
+70 records · Published date 降順（同日 ID 降順）
+
+### CMC-WAM: Causal Mechanism Coupling for World Action Models
+
+- ID: `WAM-0192`
+- Published: 2026-11-27
+- Authors: Yao Zhou; Fengge Wu; Changwen Zheng; Wenwen Qiang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37450) · [PDF](https://arxiv.org/pdf/2611.37450)
+- Tags: CMC-WAM, asymmetric-coupling, expert-routing, DiT
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動作生成と世界予測を扱う統合DiTの内部表現を、共有成分と役割固有成分に分ける。RoboCasaとLIBEROで比較し、双腕実機での操作も報告した。
+
+**主な貢献**
+
+別々のルータとエキスパートを設け、行動候補は世界予測の条件、未来状態は行動選択の手掛かりとして非対称に連結する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
+
+### Parvulus: A 10M-Scale World Action Model for Robot Manipulation
+
+- ID: `WAM-0190`
+- Published: 2026-11-27
+- Authors: Abdullah Ali Sivas; Peter Cho-Ho Lam; Zirui Zhou; Yong Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37870) · [PDF](https://arxiv.org/pdf/2611.37870) · [Code](https://github.com/aasivas/Parvulus) · [Project](https://aasivas.github.io/Parvulus)
+- Tags: Parvulus, compact-policy, auxiliary-prediction, LIBERO
+- Model size: 9.9M (inference policy)
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+ロボットの言語条件付き操作方策を、空間構造や動態を予測する補助デコーダと共同で学習する。LIBEROの操作タスクで評価した。
+
+**主な貢献**
+
+補助予測ヘッドで潜在表現を物理的に制約し、推論時には予測ヘッドを切り離して方策だけを動かす。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 著者GitHubにtrain.pyと実装ディレクトリ。公式モデルのsafetensors一覧: https://huggingface.co/aasivas/Parvulus/tree/main 。 実装コードはApache-2.0: https://github.com/aasivas/Parvulus/blob/main/LICENSE 。
+
+### Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling
+
+- ID: `WAM-0196`
+- Published: 2026-11-26
+- Authors: Jingpeng Yang; Yikun Wang; Panjun Liu; Xinyao Zhuang; Weiye Xu; Jiajun Deng; Wengang Zhou; Houqiang Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.36219) · [PDF](https://arxiv.org/pdf/2611.36219) · [Code](https://github.com/Looped-WAM/Looped-WAM) · [Project](https://looped-wam.github.io/)
+- Tags: Looped-WAM, looped-transformer, parameter-sharing, adaptive-depth
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+ブロックを反復適用する軽量WAMを構成し、LIBERO-Plus、RoboTwin 2.0および実機操作で反復深さと性能の関係を評価した。
+
+**主な貢献**
+
+反復間で重みを共有し、実行時に深さを調整する。推論計算とタスク完了までにロボットが実行した動作数を別々に評価する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 著者GitHubにsrcと評価コード。READMEにはモデルカードのみとあるが、Hugging Faceの現行ファイル一覧にRoboTwin方策と動画バックボーンの.ptを確認: https://huggingface.co/flyflying/Looped-WAM/tree/main 。他の構成の網羅性は未確認。 実装コードはMIT: https://github.com/Looped-WAM/Looped-WAM/blob/main/LICENSE 。
 
 ### Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models
 

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-12 records · Published date 降順（同日 ID 降順）
+13 records · Published date 降順（同日 ID 降順）
+
+### LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?
+
+- ID: `AGENT-0198`
+- Published: 2026-11-26
+- Authors: Yuxiang Xie; Chenyu Zhang; Ho-Jui Fang; Enqiao Lu; Yu-Chiao Huang; Xuanting Ding; Jiaxin Fang; Junqi Jing; Pingyue Sheng; Weikang Wan; Yuxiang Gao; Mengdi Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.36670) · [PDF](https://arxiv.org/pdf/2611.36670) · [Project](https://peter-cuhk.github.io/LEAF/)
+- Tags: LEAF, failure-diagnosis, memory-free-retry, agent-harness
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+隠れた失敗要因を含む40の操作タスクで、ツールを用いるAgentの診断と回復を評価する。試行内の修正と試行間の回復を区別する。
+
+**主な貢献**
+
+記憶なしの再試行と原因を明示した対照を使い、成功率の改善を再サンプリング効果と原因診断に切り分ける。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 論文はコード公開を記載するが、確認時の公式プロジェクトのコードボタンは公開予定。著者のリプレイデータは公開ファイルを確認: https://huggingface.co/datasets/COCOMatrix/LEAF-Bench/tree/main 。方策重みとは別。
 
 ### ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation
 

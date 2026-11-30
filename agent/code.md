@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+22 records · Published date 降順（同日 ID 降順）
+
+### Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
+
+- ID: `AGENT-0197`
+- Published: 2026-11-27
+- Authors: Ge Wang; Zhixin Mai; Zheng Sun; Mingkai Jia; Ziyue Zhu; Zhen Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.36808) · [PDF](https://arxiv.org/pdf/2611.36808)
+- Tags: Predictive-Code-World, fault-injection, recovery, code-as-policy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コードを書くロボットAgentが、測定事実と進捗を管理するタスクモデルを先に実装する。シミュレーション上で外乱の検出と回復を評価した。
+
+**主な貢献**
+
+サブゴールごとの観測予測を開発時の故障注入で評価し、基準を満たした判定だけにロールバックを許す。実機での安全認証を意味しない。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
 
 ### RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills
 

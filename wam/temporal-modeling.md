@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-13 records · Published date 降順（同日 ID 降順）
+16 records · Published date 降順（同日 ID 降順）
+
+### SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models
+
+- ID: `WAM-0194`
+- Published: 2026-11-27
+- Authors: Hang Yu; Wenrui Bao; Kunyang Li; Anh Dao; Yuzhang Shang; Mubarak Shah
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.36798) · [PDF](https://arxiv.org/pdf/2611.36798)
+- Tags: SReWAM, V-JEPA, test-time-training, one-step-policy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測履歴をフレーム列ではなく更新可能な高速重みに保持し、1ステップの行動生成に条件として加える。LIBERO-Plusと単一の実機操作タスクで評価した。
+
+**主な貢献**
+
+V-JEPA特徴から直接メモリを書き込み、選択した行動エキスパート層で読み出すことで追加パラメータを抑える。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時と要旨を確認。 公開HTMLの本文を確認できなかったため、要旨の範囲で記述。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
+
+### Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation
+
+- ID: `WAM-0193`
+- Published: 2026-11-27
+- Authors: Ji Pei
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37173) · [PDF](https://arxiv.org/pdf/2611.37173)
+- Tags: bimanual, latency, history-ablation, action-chunking
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同一実演データと動作空間で学習したVLAと動画拡散WAMを、双腕の長期操作における保留データ上で比較する。閉ループ実機比較は提案段階。
+
+**主な貢献**
+
+密な視覚履歴で見られたWAMの誤差上の利点が単一フレーム条件で失われ、実測遅延を反映したオフライン採点ではVLAが優位になることを報告する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 §III–VI。データを保持したオフライン評価と実機プロトコルを区別。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
+
+### Endogenous and Exogenous Memory for World Action Models
+
+- ID: `WAM-0197`
+- Published: 2026-11-26
+- Authors: Zerui Gong; Marina Barannikov; Zhonghua Wu; Shanshan Lu; Junjie Gao; Zhe Yang; Jinglin He; Quanzhou Li; Weijie Qiao; Qinyue Li; Qingyi Tao; Chen Change Loy
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.35690) · [PDF](https://arxiv.org/pdf/2611.35690) · [Project](https://pawteam-eai.github.io/em-wam/)
+- Tags: EM-WAM, endogenous-memory, surprise, RMBench-Dynamic
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unavailable / unknown
+
+**概要（日本語）**
+
+WAMの動画エキスパートから、目標に沿った進捗を表す記憶と、一時的な予期しない事象の記憶を構成する。双腕の記憶ベンチマークと実機で評価した。
+
+**主な貢献**
+
+状態更新スコアによるフレーム選別と、予想外の事象の記録による行動調整を分け、観測から消えた事象にも対応する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 著者GitHubはREADMEと資料のみでコード・モデル公開は予定と記載。公式Hugging Faceコレクションに公開重み項目なし: https://github.com/PAWTeam-EAI/em-wam 。
 
 ### M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models
 

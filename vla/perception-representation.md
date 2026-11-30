@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-41 records · Published date 降順（同日 ID 降順）
+43 records · Published date 降順（同日 ID 降順）
+
+### Metric-VLA: Closing the Loop Between 3D Object Pose and Action
+
+- ID: `VLA-0273`
+- Published: 2026-11-27
+- Authors: Weihang Li; Junwen Huang; Muayad Chalabi; Yuan Feng; Yuming Li; Junsheng Ding; Yuan Tian; Can Lin; Slobodan Ilic; Benjamin Busam
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37830) · [PDF](https://arxiv.org/pdf/2611.37830) · [Project](https://colin-de.github.io/Metric-VLA/)
+- Tags: Metric-VLA, pose-residual, object-tracking, LIBERO-Pose
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unavailable / unknown
+
+**概要（日本語）**
+
+距離・方向を指定する指示を3次元目標姿勢に変換し、物体の追跡結果で行動チャンクごとに残差を更新する。LIBERO-Poseと実機ROPで評価した。
+
+**主な貢献**
+
+現在姿勢と目標までの残差を行動エキスパートに連続値トークンとして与え、視覚追跡と把持器の運動学を融合して閉ループ化する。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 著者の公開リポジトリはREADMEと資料のみで、実装・重み・ベンチマークは公開予定と明記: https://github.com/colin-de/Metric-VLA 。
+
+### CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+
+- ID: `VLA-0272`
+- Published: 2026-11-27
+- Authors: Yaobo Liang; Lin Luo; Chengtang Yao; Zhenhua Liu; Xi Chen; Sicheng Xu; Xingyuming Liu; Qingwen Yang; Huizhi Liang; Lingyu Kong; Zili Lin; Huanshuo Dong; Zhiyan Zhang; Qixiu Li; ZhiYuan Feng; Yuchen Lin; Yizhong Zhang; Hao Chen; Lijun Sun; Chenren Xu; Ziqing GU; Xin Jin; Baining Guo; Jiaolong Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.37948) · [PDF](https://arxiv.org/pdf/2611.37948) · [Code](https://github.com/microsoft/CogACT2) · [Project](https://microsoft.github.io/CogACT2)
+- Tags: CogACT2, ImageAct, camera-space-actions, pretraining
+- Model size: 2.4B
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+カメラ座標へ統一した異種ロボット実演と静止画由来の教師信号で、視覚言語モデルと行動Transformerを事前学習する。複数のシミュレーションベンチマークと3種の実機で操作を評価した。
+
+**主な貢献**
+
+カメラ較正による行動表現の共通化と、画像の幾何から静止画に操作教師を付与するImageActを組み合わせる。
+
+**確認記録**
+
+- Checked: 2026-11-30 · Review: verified
+- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 Microsoftの公開実装ツリーを確認。公式Hugging FaceのLIBEROモデルにweights\_ema.pt: https://huggingface.co/microsoft/CogACT2-LIBERO/tree/main 。 実装コードはMIT: https://github.com/microsoft/CogACT2/blob/main/LICENCE.txt 。
 
 ### FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models
 

@@ -3,18 +3,22 @@
 
 [← データベース](../README.md)
 
-171 records · 正本: [papers.csv](../papers.csv)
+175 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 41 |
+| [perception-representation](perception-representation.md) | 43 |
 | [reasoning-system2](reasoning-system2.md) | 10 |
-| [action-system1](action-system1.md) | 45 |
-| [memory-temporal](memory-temporal.md) | 15 |
+| [action-system1](action-system1.md) | 46 |
+| [memory-temporal](memory-temporal.md) | 16 |
 | [adaptation](adaptation.md) | 60 |
 
 ## 論文
 
+- 2026-11-27 · [Metric-VLA: Closing the Loop Between 3D Object Pose and Action](perception-representation.md) · `VLA-0273`
+- 2026-11-27 · [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](perception-representation.md) · `VLA-0272`
+- 2026-11-26 · [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](memory-temporal.md) · `VLA-0275`
+- 2026-11-26 · [Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference](action-system1.md) · `VLA-0274`
 - 2026-11-25 · [DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training](adaptation.md) · `VLA-0268`
 - 2026-11-25 · [M²AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation](adaptation.md) · `VLA-0266`
 - 2026-11-25 · [FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers](adaptation.md) · `VLA-0265`
