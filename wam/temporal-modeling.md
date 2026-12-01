@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+17 records · Published date 降順（同日 ID 降順）
+
+### Streaming Visual Memory for Generative World-Action Models
+
+- ID: `WAM-0203`
+- Published: 2026-11-30
+- Authors: Shizhuo Zhang; Jiajun Wen; Yuanpeng He; Hao Tang; Fan He; Liang Chai; Hao Wang; Zhiliang Chen; Yifan Zhao; Yuchen Liu; Huixin Zhang; Jianhua Han; Hang Xu; Xiaodan Liang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.40433) · [PDF](https://arxiv.org/pdf/2611.40433)
+- Tags: streaming-memory, gated-delta-rule, fixed-size-state, ewam
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+過去の視覚観測を固定長状態に圧縮し、現在の視点から読み出して生成型WAMに渡す。記憶を要するRoboDojoの6課題で比較。
+
+**主な貢献**
+
+新着フレームのみで状態を更新し、読み出した記憶トークンを同じ推論要求内の全デノイズ反復で再利用する。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法確認。著者評価では30K更新のEWAMベースで履歴なし7.7%とストリーミング21.3%。コード・重み未確認。
 
 ### SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models
 

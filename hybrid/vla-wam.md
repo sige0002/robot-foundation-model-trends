@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+30 records · Published date 降順（同日 ID 降順）
+
+### ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing
+
+- ID: `HYBRID-0177`
+- Published: 2026-11-30
+- Authors: Xiaowen Chang; Haoming Xu; Yiqi Deng; Yaqing Xu; Xiurui Guo; Wenchao Xue; Jiafeng Xu; Hao Dong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41252) · [PDF](https://arxiv.org/pdf/2611.41252) · [Code](https://github.com/zhaChang2/ReCal-VLA) · [Project](https://zhachang2.github.io/ReCal-VLA-page/)
+- Tags: grpo, world-model-rl, replay-calibration, sample-efficiency
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+実環境と学習済み世界モデルからのロールアウトを併用してVLAを後学習し、モデル誤差への過適応を抑える。
+
+**主な貢献**
+
+保存済み実環境行動を世界モデルで再生し、両者のGRPO advantage間の回帰から、モデル側の勾配重みと次段階の環境サンプリング率を別に決める。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法、実装ツリーとREADMEのApache-2.0を確認。パッチ対象は元のライセンスに従う。学習済み重みは未確認。
+
+### DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space
+
+- ID: `HYBRID-0176`
+- Published: 2026-11-30
+- Authors: Davood Soleymanzadeh; Zuoxu Wang; Zhiyuan Zhang; Zhiwen Fan; Yu She; Xiao Liang; Minghui Zheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41489) · [PDF](https://arxiv.org/pdf/2611.41489) · [Project](https://davoodsz.github.io/DINO-WAM.github.io/)
+- Tags: compact-wam, dino, flow-matching, future-feature-supervision
+- Model size: 0.4B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+小型の操作方策で事前学習済み視覚特徴を予測対象に使い、特徴・視点・時間密度・行動との結合を比較した。
+
+**主な貢献**
+
+構造化注意マスクで未来予測を補助課題にし、近未来を密に絶対特徴で監督する構成を評価。著者の実機解体比較は行動のみ68.3%に対し79.2%。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML実験・実機条件および公式プロジェクトを確認。配布リンクはcoming soon。
 
 ### X-World: Transferring Video Priors to Cross-Embodiment Robot Control
 

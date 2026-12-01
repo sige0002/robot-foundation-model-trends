@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-60 records · Published date 降順（同日 ID 降順）
+61 records · Published date 降順（同日 ID 降順）
+
+### RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation
+
+- ID: `VLA-0276`
+- Published: 2026-11-30
+- Authors: Kun Song; Luyao Zhang; Wenqi Ge; Yin Zhang; Zejia Liu; Tengye Xu; Dongjie Yu; Zhen Fu; Hua Chen; Jia Pan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41658) · [PDF](https://arxiv.org/pdf/2611.41658) · [Project](https://song-kun.github.io/RAPID/)
+- Tags: humanoid, black-box-distillation, human-intervention, offline-rl
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLA・WAMなどのブラックボックス教師を使い、教師の重みを参照せず小型のヒューマノイド全身方策を後学習する。
+
+**主な貢献**
+
+事前蒸留・教師が引き継ぐオンポリシー蒸留・人間の連続的な介入からのチャンク単位IQLを組み合わせる。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法および公式サイトを確認。実機での報告は4課題。公開実装・重み未確認。
 
 ### DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
 

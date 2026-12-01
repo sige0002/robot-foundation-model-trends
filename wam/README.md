@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-194 records · 正本: [papers.csv](../papers.csv)
+201 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 49 |
+| [world-representation](world-representation.md) | 52 |
 | [dynamics](dynamics.md) | 22 |
-| [action-coupling](action-coupling.md) | 70 |
-| [planning](planning.md) | 37 |
-| [temporal-modeling](temporal-modeling.md) | 16 |
+| [action-coupling](action-coupling.md) | 72 |
+| [planning](planning.md) | 38 |
+| [temporal-modeling](temporal-modeling.md) | 17 |
 
 ## 論文
 
+- 2026-11-30 · [Streaming Visual Memory for Generative World-Action Models](temporal-modeling.md) · `WAM-0203`
+- 2026-11-30 · [Gravis: Embodied-Native Pretraining for Generalizable World Action Models](action-coupling.md) · `WAM-0202`
+- 2026-11-30 · [Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models](world-representation.md) · `WAM-0201`
+- 2026-11-30 · [GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction](world-representation.md) · `WAM-0200`
+- 2026-11-30 · [Reciprocal World Models: Mutual Refinement of Planning and Imagination](planning.md) · `WAM-0199`
+- 2026-11-30 · [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](world-representation.md) · `WAM-0198`
 - 2026-11-27 · [SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models](temporal-modeling.md) · `WAM-0194`
 - 2026-11-27 · [Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation](temporal-modeling.md) · `WAM-0193`
 - 2026-11-27 · [CMC-WAM: Causal Mechanism Coupling for World Action Models](action-coupling.md) · `WAM-0192`
@@ -35,6 +41,7 @@
 - 2026-11-25 · [Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures](dynamics.md) · `WAM-0172`
 - 2026-11-25 · [μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation](planning.md) · `WAM-0171`
 - 2026-11-25 · [Long-Horizon Planning with Latent World Models via Graph Anchors](planning.md) · `WAM-0170`
+- 2026-11-24 · [Learning Agent States for Latent Action Modeling](action-coupling.md) · `WAM-0204`
 - 2026-11-24 · [SplatWAM: Splatting World Action Models for Real-Time 3D Imagination](dynamics.md) · `WAM-0189`
 - 2026-11-24 · [iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction](action-coupling.md) · `WAM-0186`
 - 2026-11-24 · [Learning World Models through Contrastive Identification of Actions](world-representation.md) · `WAM-0176`

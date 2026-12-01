@@ -3,7 +3,7 @@
 
 [← データベース](../README.md)
 
-175 records · 正本: [papers.csv](../papers.csv)
+176 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
@@ -11,10 +11,11 @@
 | [reasoning-system2](reasoning-system2.md) | 10 |
 | [action-system1](action-system1.md) | 46 |
 | [memory-temporal](memory-temporal.md) | 16 |
-| [adaptation](adaptation.md) | 60 |
+| [adaptation](adaptation.md) | 61 |
 
 ## 論文
 
+- 2026-11-30 · [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](adaptation.md) · `VLA-0276`
 - 2026-11-27 · [Metric-VLA: Closing the Loop Between 3D Object Pose and Action](perception-representation.md) · `VLA-0273`
 - 2026-11-27 · [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](perception-representation.md) · `VLA-0272`
 - 2026-11-26 · [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](memory-temporal.md) · `VLA-0275`

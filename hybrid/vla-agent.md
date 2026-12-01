@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-36 records · Published date 降順（同日 ID 降順）
+38 records · Published date 降順（同日 ID 降順）
+
+### RoboVerify: A Self-Verification Framework for Agentic Robotics
+
+- ID: `HYBRID-0178`
+- Published: 2026-11-30
+- Authors: Yize Liu; Jacky Kwok; Yining Hong; Luis Pabon; Jadelynn Dao; Zhi Cao; Chongkai Gao; Yejin Choi; Azalia Mirhoseini; Leonidas Guibas; Marco Pavone
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.40769) · [PDF](https://arxiv.org/pdf/2611.40769) · [Project](https://roboverify.github.io/)
+- Tags: failure-recovery, self-verification, geometric-evidence, takeover-520
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLAが失敗した区間で複数の復旧行動を生成し、同じモデルで比較して選ぶ。シミュレーションのπ0.5失敗520件と実機の全タスクで評価。
+
+**主な貢献**
+
+候補の文章説明ではなく、コードで計算した幾何学的な証拠をまとめて検証に使う。追加学習は不要。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法と公式サイト確認。サイトのGitHubボタンはcoming soon。本文中のORAは基盤実装。
+
+### Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
+
+- ID: `HYBRID-0174`
+- Published: 2026-11-30
+- Authors: Zekai Li; Jiayi Yu; Jinlu Zhang; Leyao Wei; Xinze Liu; Zekun Qi; Yuxuan Wan; Luyang Niu; Sikai Liang; Ruixi Yu; Xuchuan Chen; Zhuo Cao; Dairu Liu; Yintianrun Zhang; YingSheng Zhang; He Wang; Yizhou Wang; Li Yi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41846) · [PDF](https://arxiv.org/pdf/2611.41846) · [Project](https://galaxygeneralrobotics.github.io/Harness-2/)
+- Tags: robot-harness, reinforcement-learning, skill-distillation, precision-insertion
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外側のコーディングエージェントが精密作業を分解し、必要な段階の視覚位置推定器と動作スキルをシミュレーションで学習する。内側のVLMは実行時にそれらを呼ぶ。
+
+**主な貢献**
+
+計測可能な段階成功条件で道具の割当と改良を判断し、特権状態のRL教師から画像・自己状態入力のπ0.5へ蒸留する。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML §3–4と公式サイトを確認。実機の比較は2種類の挿入課題。公開実装・重み未確認。
 
 ### COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
 

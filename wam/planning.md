@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-37 records · Published date 降順（同日 ID 降順）
+38 records · Published date 降順（同日 ID 降順）
+
+### Reciprocal World Models: Mutual Refinement of Planning and Imagination
+
+- ID: `WAM-0199`
+- Published: 2026-11-30
+- Authors: Yifei Dong; Fengyi Wu; Yetong Sha; Lingdong Kong; Wei Chow; Qi Dai; Jiachen Li; Karen Leung; Zhi-Qi Cheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41827) · [PDF](https://arxiv.org/pdf/2611.41827) · [Code](https://github.com/F1y1113/RecWM)
+- Tags: discrete-diffusion, reciprocal-decoding, egocentric-navigation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+推論・行動・将来観測をマスク付き離散拡散で生成し、想像中の観測に照らして行動決定を見直す。評価範囲はゲームと一人称ナビゲーション。
+
+**主な貢献**
+
+同じロールアウト段階で行動と観測の整合性を双方から再評価し、根拠の弱いトークンだけマスクし直す。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法と公式GitHubの学習・評価コードを確認。リポジトリ全体のライセンスは未確認。READMEの公開ベース重みはRecWM学習済み重みと区別。
 
 ### SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models
 

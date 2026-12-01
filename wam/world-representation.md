@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-49 records · Published date 降順（同日 ID 降順）
+52 records · Published date 降順（同日 ID 降順）
+
+### Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models
+
+- ID: `WAM-0201`
+- Published: 2026-11-30
+- Authors: Junming Zhao; Shi Sheng; Jiacheng You; Chenxi Li; Bowen Hu; Chengbo Yuan; Yingdong Hu; Weirui Ye; Yang Gao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41351) · [PDF](https://arxiv.org/pdf/2611.41351) · [Project](https://e2ewam.github.io/)
+- Tags: e2ewam, slow-feature-shortcut, spectral-loss, patch-masking
+- Model size: 1.6B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+WAMの視覚潜在表現を方策・未来予測と同時学習する。全体の分散が残っていても、動画内の動きが弱まる近道を実験で切り分けた。
+
+**主な貢献**
+
+静的パッチの除外と時間スペクトル損失を組み合わせ、時間変化を維持する。規模を拡大した実験では同じ事前学習条件の固定特徴方式と比較。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML §3.3–4および公式サイト確認。公開実装・重み未確認。
+
+### GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction
+
+- ID: `WAM-0200`
+- Published: 2026-11-30
+- Authors: Adriano Donninelli; Emanuele Panizon
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41536) · [PDF](https://arxiv.org/pdf/2611.41536)
+- Tags: jepa, slot-attention, sigreg, object-centric-planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画素再構成や事前学習を使わずに物体スロットと行動条件付きダイナミクスを学習し、4つの視覚制御環境で評価する。
+
+**主な貢献**
+
+共有エンコーダに全体のSIGReg付き予測とスロット予測を置き、後者では経験分散で誤差を正規化する。計画ではゴール画像のスロットとの距離を使う。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML §3–4確認。公開実装・重み未確認。
+
+### LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control
+
+- ID: `WAM-0198`
+- Published: 2026-11-30
+- Authors: Shu Han; Bohan Li; Shuaiwei Wang; Gen Li; Hangyu Li; Yu Dong; Ji Wu; Hao Zhao; Xiaopeng Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41903) · [PDF](https://arxiv.org/pdf/2611.41903)
+- Tags: 4d-world-model, camera-conditioning, looped-transformer, pointmap
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+カメラとロボット動作を条件にRGB映像と3D点マップを予測する。視点の異なるRoboTwin設定で予測と方策へのデータ拡張を評価した。
+
+**主な貢献**
+
+カメラ光線場と動作場を同じ画素格子にそろえ、重みを再利用する二流の拡散Transformerで推論の反復深さを調節する。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法を確認。本文の他研究リンクは本研究の配布ではない。
 
 ### M-WAM: Motion-Centric World Action Model
 

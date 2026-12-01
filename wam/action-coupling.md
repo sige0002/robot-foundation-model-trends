@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-70 records · Published date 降順（同日 ID 降順）
+72 records · Published date 降順（同日 ID 降順）
+
+### Gravis: Embodied-Native Pretraining for Generalizable World Action Models
+
+- ID: `WAM-0202`
+- Published: 2026-11-30
+- Authors: Shuhe Huang; Hengkai Tan; Gang Yue; Chendong Xiang; Zeyuan Wang; Xiaolong Liu; Rongxu Cui; Xiao Liu; Jiangfeng Liu; Zihao Sun; Chengwen Zhang; Ruowen Zhao; Jun Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.40617) · [PDF](https://arxiv.org/pdf/2611.40617)
+- Tags: embodied-pretraining, cross-embodiment, multiview, video-pretraining
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物理的連続性を重視して選んだ実動画から事前学習し、異なる人・ロボットの経験を使って実行可能な動作へ移す二段階モデル。
+
+**主な貢献**
+
+マルチビューを直接扱い、共通行動表現に機体条件を加えて、異構成データの空間・機体情報を維持したまま学習する。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法確認。公開コード・重みを未確認。
 
 ### CMC-WAM: Causal Mechanism Coupling for World Action Models
 
@@ -154,6 +179,31 @@
 
 - Checked: 2026-11-26 · Review: verified
 - arXiv v1 手法・評価、公式READMEとLICENSE。公開版はRoboTwinの開発ヘッドで、未来画像を入力せず停止する。論文の完全版の訓練コード・退避・危険データと区別。完全版重み未確認。 実装ライセンス: Apache-2.0 (https://github.com/maxiaovivi/WAtcher/blob/HEAD/LICENSE)。
+
+### Learning Agent States for Latent Action Modeling
+
+- ID: `WAM-0204`
+- Published: 2026-11-24
+- Authors: Shaoan Xie; Fan Feng; Peiyuan Zhu; Peter Spirtes; Kun Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.32017) · [PDF](https://arxiv.org/pdf/2611.32017) · [Code](https://github.com/Mid-Push/Agent-State-LAM)
+- Tags: latent-action, agent-state, temporal-discrimination, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+未ラベル動画から潜在行動を学ぶとき、背景や見た目に依存する手掛かりを減らし、変化する身体状態に焦点を合わせる。
+
+**主な貢献**
+
+位置を固定しない局所特徴照合で、近傍フレームに共通する背景・外観が時間識別の近道になりにくくし、その状態上で逆・順方向を学ぶ。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。公式実装Apache-2.0。HF https://huggingface.co/Shaoan/Agent-State-LAM/tree/39584dfe8d8bd894346dd29556a476e87c0285dc はApache-2.0表示、DCS4件と実動画6件の重みファイル一覧確認。重み未実行。
 
 ### iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction
 

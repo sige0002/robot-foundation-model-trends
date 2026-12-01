@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-7 records · Published date 降順（同日 ID 降順）
+8 records · Published date 降順（同日 ID 降順）
+
+### WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation
+
+- ID: `HYBRID-0175`
+- Published: 2026-11-30
+- Authors: Chengzhi Wang; Yuke Zhao; Zanyang Huang; Zeyu Zhang; Shiyuan Zhang; Weijie Wang; Akide Liu; Jiasheng Tang; Yinghao Yu; Bohan Zhuang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.41757) · [PDF](https://arxiv.org/pdf/2611.41757) · [Code](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2) · [Project](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2)
+- Tags: worldolympiad, evaluation-harness, trajectory-fidelity, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+世界モデル評価を担うエージェントが参照エピソードの構築・実行インターフェースへの変換・採点を管理する。実際のロボット方策を自己改善する研究ではない。
+
+**主な貢献**
+
+RGBロールアウトから連続軌道を復元し、経路形状のずれと時間整合した速度のずれを分けてスコア化。採点規則を変えずに評価ツールを回帰テスト付きで更新する。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法、公式v2ブランチのコードツリーとデータ https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0 を確認。データは重みではない。既定ブランチのMITをv2の全コードに外挿しない。
 
 ### EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation
 

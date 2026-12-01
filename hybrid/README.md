@@ -3,17 +3,23 @@
 
 [← データベース](../README.md)
 
-76 records · 正本: [papers.csv](../papers.csv)
+82 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 36 |
-| [vla-wam](vla-wam.md) | 28 |
-| [wam-agent](wam-agent.md) | 7 |
-| [vla-wam-agent](vla-wam-agent.md) | 5 |
+| [vla-agent](vla-agent.md) | 38 |
+| [vla-wam](vla-wam.md) | 30 |
+| [wam-agent](wam-agent.md) | 8 |
+| [vla-wam-agent](vla-wam-agent.md) | 6 |
 
 ## 論文
 
+- 2026-11-30 · [RoboVerify: A Self-Verification Framework for Agentic Robotics](vla-agent.md) · `HYBRID-0178`
+- 2026-11-30 · [ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing](vla-wam.md) · `HYBRID-0177`
+- 2026-11-30 · [DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space](vla-wam.md) · `HYBRID-0176`
+- 2026-11-30 · [WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation](wam-agent.md) · `HYBRID-0175`
+- 2026-11-30 · [Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](vla-agent.md) · `HYBRID-0174`
+- 2026-11-29 · [AWAM-0: Agentic World Action Model for Embodied Intelligence](vla-wam-agent.md) · `HYBRID-0179`
 - 2026-11-27 · [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](vla-agent.md) · `HYBRID-0172`
 - 2026-11-26 · [Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](vla-agent.md) · `HYBRID-0173`
 - 2026-11-25 · [X-World: Transferring Video Priors to Cross-Embodiment Robot Control](vla-wam.md) · `HYBRID-0168`

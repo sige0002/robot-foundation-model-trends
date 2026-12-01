@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-5 records · Published date 降順（同日 ID 降順）
+6 records · Published date 降順（同日 ID 降順）
+
+### AWAM-0: Agentic World Action Model for Embodied Intelligence
+
+- ID: `HYBRID-0179`
+- Published: 2026-11-29
+- Authors: Ruiqi Song; Baiyong Ding; Shimin Shu; Chenming Zhang; Ruilin Wang; Dujun Nie; Yuanhui Huang; Lei Fan; Yuchen Li; Wenzhao Zheng; Yuhang He; Chen Lv; Hangbin Wu; Long Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.39553) · [PDF](https://arxiv.org/pdf/2611.39553) · [Project](https://ruiqi-song.github.io/AWAM/)
+- Tags: agentic-wam, closed-loop-deliberation, experience-memory, world-evidence
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+高レベル推論と未来・動作生成を分け、記憶検索と予測された物理結果を使って動作意図を更新する。
+
+**主な貢献**
+
+学習時は同一状態からの複数意図をシミュレーションで採点し、推論時は一つの意図を実行して必要時に再推論する。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML §3–6参照。公式GitHub https://github.com/ruiqi-song/AWAM はREADME/ライセンスのみ。公式HFモデル・データは.gitattributesのみで、本体公開ではない。
 
 ### Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
 

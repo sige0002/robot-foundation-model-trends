@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-15 records · Published date 降順（同日 ID 降順）
+16 records · Published date 降順（同日 ID 降順）
+
+### RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling
+
+- ID: `AGENT-0199`
+- Published: 2026-11-30
+- Authors: Chi Zhang; Shumin Meng; Yingge Xie; Xiao Long; Zhaoxi Chen; Wanpeng Zhang; Sipeng Zheng; Zongqing Lu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2611.40946) · [PDF](https://arxiv.org/pdf/2611.40946)
+- Tags: asynchronous-execution, skill-scheduling, dagger, latency
+- Model size: 9B (local planner)
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+計画と実行を並行させるロボットエージェント。スキル実行中に次を準備するか、新しい観測を待つか、中間報告で再計画するかを選ぶ。
+
+**主な貢献**
+
+遅い教師が生徒の観測状態で判断を付ける遅延整合型DAggerで、同じ実時間予算下の計画器を学習する。
+
+**確認記録**
+
+- Checked: 2026-12-01 · Review: verified
+- arXiv書誌・投稿履歴・要旨を確認。HTML手法を確認。報告された9Bはローカル計画器。公開実装・重み未確認。
 
 ### CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution
 
