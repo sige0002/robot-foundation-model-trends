@@ -3,7 +3,182 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-72 records · Published date 降順（同日 ID 降順）
+79 records · Published date 降順（同日 ID 降順）
+
+### SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation
+
+- ID: `WAM-0213`
+- Published: 2026-12-01
+- Authors: Guan, Zihan; Ni, Chaojun; Wang, Zhekai; Zhou, Xinyu; Wang, Xiaofeng; He, Zhenliang; Zhou, Shiji; Zhu, Zheng; Shan, Shiguang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.02078) · [PDF](https://arxiv.org/pdf/2612.02078) · [Project](https://speedwam.github.io/)
+- Tags: speed-conditioning, execution-time, adaptive-control
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同じ実演から時間間隔を変えて行動と映像の教師を作り、一つのWAMが複数の速度候補を出せるよう学習する。RoboTwinと実機で評価した。
+
+**主な貢献**
+
+現在の状態と実行履歴を使って速度候補をチャンクごとに選ぶ。評価対象の加速はタスク完了時間であり、モデル推論の高速化とは別。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式デモとGitHubリンクは確認済みだが、実装の公開ファイルは未確認。
+
+### LeanWAM: Lean Imagination for Efficient World Action Model Training
+
+- ID: `WAM-0212`
+- Published: 2026-12-01
+- Authors: Yu, Ruonan; Hu, Junyi; Chen, Zigeng; Tan, Zhenxiong; Li, Heshuai; Yu, Weihao; Liu, Songhua; Wang, Xinchao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.02077) · [PDF](https://arxiv.org/pdf/2612.02077) · [Code](https://github.com/Lexie-YU/LeanWAM)
+- Tags: training-efficiency, sparse-routing, video-supervision
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+未来フレームを予測する教師信号は維持しつつ、未来トークンを一部の層でだけ更新するWAM学習法。三つの行動・未来の結合方式で評価した。
+
+**主な貢献**
+
+共有バックボーン内で観測側と未来側の計算深度を非対称にする。凍結動画モデルを蒸留する別論文のLeanWAMとは異なる。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公開srcとLICENSE本文を確認（第三者ファイルは別）。Hugging Face https://huggingface.co/roseannelexie/LeanWAM/tree/main にLIBERO・RoboTwin 2.0向けの.ptが計6件。実ファイル未取得。WAM-0169とは別著者・別arXiv ID・別手法。
+
+### World Action Models Are Strong Semi-Supervised Imitation Learners
+
+- ID: `WAM-0211`
+- Published: 2026-12-01
+- Authors: Jiang, Jiachen; Mai, Zheda; Zhu, Huminhao; Yao, Yifei; Zhu, Zhihui
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.02020) · [PDF](https://arxiv.org/pdf/2612.02020)
+- Tags: semi-supervised, imitation, video-only, data-collection
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+少数の行動付き実演と多数の動画のみの実演でWAMを事後学習する。二つのシミュレーションで、全実演に行動が付く条件や少数実演のみの条件と比較した。
+
+**主な貢献**
+
+行動疑似ラベルを付けずに動画のみの例を使い、未来予測と行動読み出しが異なるデータ量を必要とすることをプローブで調べた。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
+
+### DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation
+
+- ID: `WAM-0210`
+- Published: 2026-12-01
+- Authors: Zheng, Haotian; Zhang, Evan; Chen, Haoyuan; Su, Yue; Tang, Weidong; Xu, Bin; Zhou, Pengfei; Wan, Zhenglin; Wang, Wei; Zhao, Wangbo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01719) · [PDF](https://arxiv.org/pdf/2612.01719)
+- Tags: adaptive-compute, denoising, token-routing
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+場面ごとに必要な想像計算量が違うという観察から、WAMの推論計算を動的に配分する。OpenWAM/LIBEROでFLOPsと行動チャンク遅延を別々に評価した。
+
+**主な貢献**
+
+デノイズステップ・世界と行動の分岐・世界トークンの3段階で、行動誤差と計算量を考慮する学習型ルータを設けた。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
+
+### BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling
+
+- ID: `WAM-0207`
+- Published: 2026-12-01
+- Authors: Fu, Hongming; Yang, Yuqi; Zhou, Zhimu; Zhang, Junsen; Lin, Yixin; Zuo, Binhua; Zhao, Bo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01138) · [PDF](https://arxiv.org/pdf/2612.01138)
+- Tags: bimanual, causal-masking, intermediate-states, compact
+- Model size: 0.44B / 0.84B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+片腕ごとの視覚状態を抽出し、両腕の動作候補から中間状態を予測する両腕WAM。RoboTwin 2.0で通常条件とランダム化条件を分けて評価する。
+
+**主な貢献**
+
+各中間予測を後続の行動位置からだけ参照させ、両腕の因果的な相互作用と行動を共同学習する。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
+
+### Contact-WAM: Unifying Geometry and Touch in World Action Models
+
+- ID: `WAM-0206`
+- Published: 2026-12-01
+- Authors: Akbari, Arman; Zhang, Fan; Hazard, Christopher; Li, Haoming; Bhatt, Mahimana; Fei, Cheng; Ding, Yu; Zheng, Jian
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01086) · [PDF](https://arxiv.org/pdf/2612.01086) · [Project](https://roboforce-ai.github.io/contact-wam/)
+- Tags: tactile, geometry, contact-rich, ODE-decoder
+- Model size: 10.5B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+未来の画像・3D幾何・意味特徴・触覚と行動をまとめて学習する接触操作モデル。触覚入力を任意とし、実機挿入で入力あり・なしも比較する。
+
+**主な貢献**
+
+共有Transformerに触覚専用エキスパートを加え、行動チャンクには単一順伝播のODEデコーダを採用した。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
+
+### DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation
+
+- ID: `WAM-0205`
+- Published: 2026-12-01
+- Authors: Zhao, Yuheng; Hu, Jianshu; Guan, Zhiyuan; Li, Shujia; Ban, Yutong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.00916) · [PDF](https://arxiv.org/pdf/2612.00916) · [Code](https://github.com/jiduster/DexLaWAM)
+- Tags: dexterity, latent-futures, object-pose, bimanual
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+両手の器用操作で、将来の物体姿勢と手先との関係を学習時の教師に使う。推論時は明示的な物体姿勢入力なしで行動チャンクを出す。
+
+**主な貢献**
+
+予測した未来特徴を専用クエリで圧縮し、幾何教師で整えた相互作用トークンを行動エキスパートに供給する。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。論文記載のリポジトリに学習実装あり。実装ライセンス未確認。論文の重みリンクは公開ファイル一覧を確認できず、unknown。
 
 ### Gravis: Embodied-Native Pretraining for Generalizable World Action Models
 

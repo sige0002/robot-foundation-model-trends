@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-38 records · Published date 降順（同日 ID 降順）
+39 records · Published date 降順（同日 ID 降順）
+
+### ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts
+
+- ID: `WAM-0208`
+- Published: 2026-12-01
+- Authors: Ye, Xu-Jing; Wang, Yuan-Gen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01237) · [PDF](https://arxiv.org/pdf/2612.01237)
+- Tags: dynamics-shift, latent-planning, LeWM, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作・ナビゲーション4タスクでエピソード途中に力学条件が変わるベンチマーク。凍結LeWMを使い、候補探索の改善と変化後の回復を切り分ける。
+
+**主な貢献**
+
+予測残差から応答仮説の分布を推定し、計画候補の配分と順位付けを変更する。接触摩擦の近似では悪化する条件も報告した。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### Reciprocal World Models: Mutual Refinement of Planning and Imagination
 

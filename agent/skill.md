@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+17 records · Published date 降順（同日 ID 降順）
+
+### GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots
+
+- ID: `AGENT-0202`
+- Published: 2026-12-01
+- Authors: Cherepanov, Egor; Kachaev, Nikita; Ermakov, Aleksandr; Staroverov, Aleksei; Onishchenko, Anatoly; Shodiev, Damir; Pshenitsyn, Artem; Spiridonov, Andrei; Soshin, Konstantin; Krapukhin, Alexander; Zinkovich, Viktoriia; Smirnova, Victoria; Shakhuro, Vlad; Yudin, Dmitry; Panov, Aleksandr I.; Kovalev, Alexey K.; Zemskova, Tatiana
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.02290) · [PDF](https://arxiv.org/pdf/2612.02290) · [Project](https://gigaevo-robotics.github.io)
+- Tags: evolutionary-search, paired-rollouts, failure-driven, skill-reuse
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コーディングエージェントがロボットの閉ループ制御コードを書き、ロールアウトに基づいて進化的に改善する。獲得したスキルや知見、プランナーを次の探索に再利用する。
+
+**主な貢献**
+
+親と派生制御器を同一の条件で走らせ、改善と回帰を比較して候補選択とスキル蓄積に反映する。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式デモとGitHubリンクは確認済みだが、実装の公開ファイルは未確認。
 
 ### RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling
 

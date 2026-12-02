@@ -3,18 +3,27 @@
 
 [← データベース](../README.md)
 
-201 records · 正本: [papers.csv](../papers.csv)
+210 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 52 |
+| [world-representation](world-representation.md) | 53 |
 | [dynamics](dynamics.md) | 22 |
-| [action-coupling](action-coupling.md) | 72 |
-| [planning](planning.md) | 38 |
+| [action-coupling](action-coupling.md) | 79 |
+| [planning](planning.md) | 39 |
 | [temporal-modeling](temporal-modeling.md) | 17 |
 
 ## 論文
 
+- 2026-12-01 · [SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation](action-coupling.md) · `WAM-0213`
+- 2026-12-01 · [LeanWAM: Lean Imagination for Efficient World Action Model Training](action-coupling.md) · `WAM-0212`
+- 2026-12-01 · [World Action Models Are Strong Semi-Supervised Imitation Learners](action-coupling.md) · `WAM-0211`
+- 2026-12-01 · [DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation](action-coupling.md) · `WAM-0210`
+- 2026-12-01 · [GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation](world-representation.md) · `WAM-0209`
+- 2026-12-01 · [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](planning.md) · `WAM-0208`
+- 2026-12-01 · [BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling](action-coupling.md) · `WAM-0207`
+- 2026-12-01 · [Contact-WAM: Unifying Geometry and Touch in World Action Models](action-coupling.md) · `WAM-0206`
+- 2026-12-01 · [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](action-coupling.md) · `WAM-0205`
 - 2026-11-30 · [Streaming Visual Memory for Generative World-Action Models](temporal-modeling.md) · `WAM-0203`
 - 2026-11-30 · [Gravis: Embodied-Native Pretraining for Generalizable World Action Models](action-coupling.md) · `WAM-0202`
 - 2026-11-30 · [Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models](world-representation.md) · `WAM-0201`

@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-61 records · Published date 降順（同日 ID 降順）
+64 records · Published date 降順（同日 ID 降順）
+
+### Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations
+
+- ID: `VLA-0279`
+- Published: 2026-12-01
+- Authors: Gu, Weiwei; Rath, Prabin Kumar; Adireddi, Prabhath; Pangaonkar, Kartikay Milind; Gupta, Anmol; Sah, Anant; Gottapu, Anudeep Sai; Gopalan, Nakul
+- Venue: HRI 2027
+- Links: [Paper](https://arxiv.org/abs/2612.02385) · [PDF](https://arxiv.org/pdf/2612.02385)
+- Tags: human-study, data-collection, teleoperation, accessibility
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+若年・高齢成人を対象に、卓上操作でVLAへの言語指示と人による操作を比較し、若年群ではGELLOとVRによる実演収集も検討した。
+
+**主な貢献**
+
+実演を教える課題の違いが事後学習の成績に影響した一方、この実験では収集機器の差は有意と判定されなかった。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。HRI 2027の会議名はarXivコメント。
+
+### CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation
+
+- ID: `VLA-0278`
+- Published: 2026-12-01
+- Authors: An, Yi; Zhang, Ziling; He, Zijue; Zhou, Jingtang; Sun, Yujia; Gao, Qing; Ju, Zhaojie
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01383) · [PDF](https://arxiv.org/pdf/2612.01383) · [Code](https://github.com/chelseaalex/CUEVLA)
+- Tags: query-reuse, latency, target-grounding
+- Model size: 2.96M additional trainable parameters
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+凍結VLAの過去の計画を、対象物の対応付けと最近の動作履歴に基づいて補正・再利用する。RoboTwin 2.0とLIBERO-Objectで評価した。
+
+**主な貢献**
+
+再問い合わせの判断を新旧コマンドの不一致から学び、問い合わせを省いたときの時間アンサンブル後のコマンドも直接教師にする。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公開リポジトリのsrc・設定・LICENSEを確認。専用重みは未確認。
+
+### iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation
+
+- ID: `VLA-0277`
+- Published: 2026-11-30
+- Authors: Rojas, Miguel; Araya, Mauricio
+- Venue: IEEE ICDL 2026
+- Links: [Paper](https://arxiv.org/abs/2612.00389) · [PDF](https://arxiv.org/pdf/2612.00389) · [Project](https://camada-utfsm.github.io/icub-lerobot/)
+- Tags: teleoperation, data-collection, iCub, VR
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VRでiCubを操作し、固有感覚・視線・触覚をLeRobot形式へ記録する収集基盤。検証はMuJoCoの片腕実証で、実機や両腕への対応は設計上の位置づけ。
+
+**主な貢献**
+
+ヒューマノイドの複数センサーを、VLA学習に使える共通のデータ形式に接続した。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式プロジェクトのGitHubはサイト資料のみ確認。実装と重みの配布は未確認。IEEE ICDL 2026の採択表記はarXivコメント。
 
 ### RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation
 

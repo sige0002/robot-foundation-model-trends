@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-38 records · Published date 降順（同日 ID 降順）
+39 records · Published date 降順（同日 ID 降順）
+
+### LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions
+
+- ID: `HYBRID-0180`
+- Published: 2026-12-01
+- Authors: An, Yi; Zhang, Ziling; Weng, Pengfei; Sun, Yujia; Gao, Qing; Ju, Zhaojie
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01416) · [PDF](https://arxiv.org/pdf/2612.01416) · [Code](https://github.com/chelseaalex/LATCH-VLA)
+- Tags: video-memory, object-ledger, event-grounding
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+過去の映像からイベントを特定し、その対象を現在の場面で追跡して操作する。実行結果で物体ごとの履歴を更新し、RoboMMEで検証した。
+
+**主な貢献**
+
+過去の出来事の認識と、今まさにどの物体を触るかの制御を、対象物に結びついたゴールトークンで接続する。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公開リポジトリのsrcとLICENSEを確認。READMEは配布に専用重みを含まないと明記し、取得スクリプトの他モデル用重みと区別。
 
 ### RoboVerify: A Self-Verification Framework for Agentic Robotics
 

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-12 records · Published date 降順（同日 ID 降順）
+13 records · Published date 降順（同日 ID 降順）
+
+### TouchMem: Improving Embodied Coding Agents with Tactile Memory
+
+- ID: `AGENT-0200`
+- Published: 2026-12-01
+- Authors: Li, Jizhong; Shi, Mufan; Min, Nan; Zhou, DaLi; Lu, Shunlin; Ye, Ziyi; Wu, Zuxuan; Jiang, Yu-Gang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01109) · [PDF](https://arxiv.org/pdf/2612.01109)
+- Tags: tactile-memory, code-as-policies, contact-rich
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚言語モデルによるコード方策に、触覚履歴と再利用可能な操作スキルを組み込む。シミュレーション8タスクと実機2タスクを使う。
+
+**主な貢献**
+
+生の触覚入力を物理特徴へ変換し、接触履歴を圧縮・検索した後にオンラインのセンサー情報で適用可否を確認する。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies
 

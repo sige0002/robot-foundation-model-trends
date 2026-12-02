@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-52 records · Published date 降順（同日 ID 降順）
+53 records · Published date 降順（同日 ID 降順）
+
+### GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation
+
+- ID: `WAM-0209`
+- Published: 2026-12-01
+- Authors: Zhao, Chengzhi; Duan, Hongbo; Weng, Yueyang; Zhang, Xiaopeng; Mu, Yongjin; Qian, Bin; Li, Yanjie
+- Venue: CoRL 2026
+- Links: [Paper](https://arxiv.org/abs/2612.01342) · [PDF](https://arxiv.org/pdf/2612.01342) · [Project](https://xyz1206.github.io/GSWAM/)
+- Tags: 3DGS, spatial-anchors, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+3D Gaussian Splattingで表した場面とロボット行動を、共通の3D座標系でモデル化する。模擬・実機操作で行動と未来場面予測を評価する。
+
+**主な貢献**
+
+3Dアンカー上で場面と行動を結合しつつ、二つの生成モダリティに別々のフロー時刻を与える。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。CoRL 2026の会議名はarXivコメント。
 
 ### Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models
 

@@ -3,19 +3,23 @@
 
 [← データベース](../README.md)
 
-99 records · 正本: [papers.csv](../papers.csv)
+103 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 21 |
+| [planning](planning.md) | 22 |
 | [code](code.md) | 22 |
-| [skill](skill.md) | 16 |
+| [skill](skill.md) | 17 |
 | [tool](tool.md) | 15 |
-| [memory](memory.md) | 12 |
-| [replanning](replanning.md) | 13 |
+| [memory](memory.md) | 13 |
+| [replanning](replanning.md) | 14 |
 
 ## 論文
 
+- 2026-12-01 · [Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation](planning.md) · `AGENT-0203`
+- 2026-12-01 · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](skill.md) · `AGENT-0202`
+- 2026-12-01 · [SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](replanning.md) · `AGENT-0201`
+- 2026-12-01 · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](memory.md) · `AGENT-0200`
 - 2026-11-30 · [RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](skill.md) · `AGENT-0199`
 - 2026-11-27 · [Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](code.md) · `AGENT-0197`
 - 2026-11-27 · [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](memory.md) · `AGENT-0196`

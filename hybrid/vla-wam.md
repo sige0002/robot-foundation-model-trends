@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-30 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation
+
+- ID: `HYBRID-0181`
+- Published: 2026-12-01
+- Authors: Hao, Shuyang; Liu, Shuaijun; Zhang, Chenglong; You, Feiyang; Su, Ningxin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01845) · [PDF](https://arxiv.org/pdf/2612.01845)
+- Tags: skill-conditioned, geometry, world-tokens
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+予想する高レベルのスキルに応じて、複雑な操作に必要な局所の物理変化を予測する。予測した潜在状態を連続制御に渡す。
+
+**主な貢献**
+
+スキル条件付きの潜在ボトルネックを、多段の運動追跡と局所3Dレンダリングの教師で制約する。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing
 

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+22 records · Published date 降順（同日 ID 降順）
+
+### Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation
+
+- ID: `AGENT-0203`
+- Published: 2026-12-01
+- Authors: Ekpo, Daniel; Puranik, Pranav; Udhayanan, Prateksha; Gupta, Anubhav; Kumar, Pulkit; Shrivastava, Abhinav
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.02433) · [PDF](https://arxiv.org/pdf/2612.02433) · [Code](https://github.com/relate2act/robocasa_relations) · [Project](https://relate2act.github.io/)
+- Tags: object-relations, diffusion-policy, long-horizon
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+長期操作で現在の指示と対象・行き先を推定し、物体間の関係が成立したかを使って工程と対象を更新する。
+
+**主な貢献**
+
+関係の成立判定による進行管理を、選択された2物体の幾何と関係を条件とする拡散行動デコーダに結び付けた。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式リンク先のベンチマーク実装src・testsとMITライセンスを確認。方策本体や学習済み重みの提供確認とは区別。
 
 ### SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator
 

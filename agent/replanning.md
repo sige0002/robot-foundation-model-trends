@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-13 records · Published date 降順（同日 ID 降順）
+14 records · Published date 降順（同日 ID 降順）
+
+### SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation
+
+- ID: `AGENT-0201`
+- Published: 2026-12-01
+- Authors: Rao, Zhifeng; Guo, Xiaoyu; Ren, Bo; Tian, Zhen; Wang, Min; Zheng, Mingkai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.01225) · [PDF](https://arxiv.org/pdf/2612.01225)
+- Tags: stage-contracts, code-policy, verification, skill-reuse
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+多段階操作で持ち物・グリッパの空き・シーン安定性などを次工程前に再確認する。完了済み工程を台帳で保持し、詰まった部分のみ再計画する。
+
+**主な貢献**
+
+型付きの完了証跡と最新状態の検査を組み合わせ、局所的なスキル完了を次工程の準備完了と区別する。
+
+**確認記録**
+
+- Checked: 2026-12-02 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?
 

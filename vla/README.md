@@ -3,7 +3,7 @@
 
 [← データベース](../README.md)
 
-176 records · 正本: [papers.csv](../papers.csv)
+179 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
@@ -11,10 +11,13 @@
 | [reasoning-system2](reasoning-system2.md) | 10 |
 | [action-system1](action-system1.md) | 46 |
 | [memory-temporal](memory-temporal.md) | 16 |
-| [adaptation](adaptation.md) | 61 |
+| [adaptation](adaptation.md) | 64 |
 
 ## 論文
 
+- 2026-12-01 · [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](adaptation.md) · `VLA-0279`
+- 2026-12-01 · [CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation](adaptation.md) · `VLA-0278`
+- 2026-11-30 · [iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation](adaptation.md) · `VLA-0277`
 - 2026-11-30 · [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](adaptation.md) · `VLA-0276`
 - 2026-11-27 · [Metric-VLA: Closing the Loop Between 3D Object Pose and Action](perception-representation.md) · `VLA-0273`
 - 2026-11-27 · [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](perception-representation.md) · `VLA-0272`
