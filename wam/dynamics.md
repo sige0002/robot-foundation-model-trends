@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-22 records · Published date 降順（同日 ID 降順）
+23 records · Published date 降順（同日 ID 降順）
+
+### RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos
+
+- ID: `WAM-0215`
+- Published: 2026-12-02
+- Authors: Wu, Jiayi; Alzayer, Hadi; He, Botao; He, Zihao; Fermuller, Cornelia; Huang, Jia-Bin; Huang, Furong; Liu, Ruoshi; Aloimonos, Yiannis
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03019) · [PDF](https://arxiv.org/pdf/2612.03019)
+- Tags: human-video, cross-embodiment, contact-prediction, egocentric
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人の一人称動画だけで事後学習した動画世界モデルを、グリッパや多指ハンドの映像・接触予測へ転移する。候補の順位付けはオフラインで検証した。
+
+**主な貢献**
+
+観測カメラ座標で稠密な表面法線と接触場を表し、指や関節の番号に依存しない行動条件と接触出力を設ける。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。論文記載のプロジェクトリンクは表示未確認。コード・重み・実装ライセンスはunknown。
 
 ### Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures
 

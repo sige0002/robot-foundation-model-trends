@@ -3,19 +3,21 @@
 
 [← データベース](../README.md)
 
-103 records · 正本: [papers.csv](../papers.csv)
+105 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
 | [code](code.md) | 22 |
 | [skill](skill.md) | 17 |
-| [tool](tool.md) | 15 |
-| [memory](memory.md) | 13 |
+| [tool](tool.md) | 16 |
+| [memory](memory.md) | 14 |
 | [replanning](replanning.md) | 14 |
 
 ## 論文
 
+- 2026-12-02 · [DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](tool.md) · `AGENT-0205`
+- 2026-12-02 · [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](memory.md) · `AGENT-0204`
 - 2026-12-01 · [Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation](planning.md) · `AGENT-0203`
 - 2026-12-01 · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](skill.md) · `AGENT-0202`
 - 2026-12-01 · [SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](replanning.md) · `AGENT-0201`

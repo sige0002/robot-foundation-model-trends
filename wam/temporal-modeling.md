@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-17 records · Published date 降順（同日 ID 降順）
+18 records · Published date 降順（同日 ID 降順）
+
+### MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision
+
+- ID: `WAM-0217`
+- Published: 2026-12-02
+- Authors: Wang, Mingxin; Wang, Enyi; Wang, Yikun; Wu, Haoning; Xu, Chuxi; Jing, Bowen; Qian, Bin; Hu, Yingdong; Wang, Yan; Liu, Houde
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03426) · [PDF](https://arxiv.org/pdf/2612.03426) · [Project](https://thu-wangmx.github.io/MemE-WAM/)
+- Tags: multiscale-memory, latent-transition, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+直近の画像は高い時間・空間解像度で保持し、遠い履歴ほど圧縮する記憶付きWAM。RMBench、RoboMMEおよび実機操作で評価した。
+
+**主な貢献**
+
+潜在行動による過去・未来の遷移予測を学習時だけ要求し、圧縮した履歴に動作情報を保持させる。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。著者リンク先GitHubはプロジェクトサイトのファイルのみ確認し、学習実装・重みは未確認。
 
 ### Streaming Visual Memory for Generative World-Action Models
 

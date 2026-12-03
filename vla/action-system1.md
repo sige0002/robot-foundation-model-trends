@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-46 records · Published date 降順（同日 ID 降順）
+47 records · Published date 降順（同日 ID 降順）
+
+### AnyH: One Action-Chunking Policy for Any Execution Horizon
+
+- ID: `VLA-0283`
+- Published: 2026-12-02
+- Authors: Fang, Guian; Ci, Hai; Shou, Mike Zheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04360) · [PDF](https://arxiv.org/pdf/2612.04360) · [Code](https://github.com/Enderfga/AnyH) · [Project](https://enderfga.cn/AnyH)
+- Tags: action-chunking, execution-horizon, flow-map, latency
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+実行する行動チャンクの長さを推論時に指定できる方策。短い先読みは遅延で行動が途切れ、長い先読みは観測が古くなるという課題を、模擬環境とFrankaで調べた。
+
+**主な貢献**
+
+少数の長さで学習した一つの方策で未学習の整数長にも対応し、長さの選択を方策の一回の生成処理から切り離す。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公開anyh・scripts・LICENSEを確認。専用重みの配布は未確認。
 
 ### Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference
 

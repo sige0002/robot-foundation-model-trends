@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-64 records · Published date 降順（同日 ID 降順）
+66 records · Published date 降順（同日 ID 降順）
+
+### EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
+
+- ID: `VLA-0284`
+- Published: 2026-12-02
+- Authors: Li, Chengyang; Xu, Bai; Su, Chi; Li, Anqi; Sun, Haowen; Wu, Kui; Lin, Li; Shi, Yiming; Ren, Jinshan; Tian, Fengrui; Li, Chenhao; Schmitz, Maximilian; Dou, Zhiyang; Wu, Zhen; Wang, Zihan; Xie, Shuangyu; Chen, Kaiyuan; Chen, Yuxin; Tian, Thomas; Ivanovic, Boris; Wang, Yi Ru; Hou, Kolento; Kuang, Yuxuan; Yao, Xiangtong; Xie, Yi; Lei, Jiahui; Zhu, Wentao; Wang, Yizhou; Duan, Yueqi; Long, Mingsheng; Ding, Mingyu; Knoll, Alois; Peters, Jan; Kragic, Danica; Billard, Aude; Katzschmann, Robert; Shah, Dhruv; Matusik, Wojciech; Pavone, Marco; Gupta, Abhishek; Fox, Dieter; Tomizuka, Masayoshi; Goldberg, Ken; Malik, Jitendra; Li, Zhaoshuo; Liu, C. Karen; Wu, Jiajun; Yang, Jianfei; Song, Shuran; Fan, Linxi "Jim"; Liu, Ming-Yu; Abbeel, Pieter; Wu, Jialong; Liu, Fangfu; Lyu, Jiangran
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04362) · [PDF](https://arxiv.org/pdf/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse) · [Project](https://embodiverse.github.io)
+- Tags: benchmark, cross-embodiment, sensor-fault, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / unknown / non-open-source
+
+**概要（日本語）**
+
+143種の機体と1,000タスクを含む、シミュレーションの物理AI評価基盤。通常条件に加え、構成情報の欠落やセンサー・アクチュエータの故障も扱う。
+
+**主な貢献**
+
+見慣れない機体での移動・操作と故障への適応を横断評価する。公開SDKとシミュレーション資産の配布条件は別。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公開SDK・例・テストと用途を限定するLICENSE本文を確認。個別のシミュレーション資産や評価器の配布・ライセンスとは区別。方策重み未確認。
 
 ### Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations
 
@@ -404,6 +429,31 @@ VLA・WAMなどのブラックボックス教師を使い、教師の重みを�
 
 - Checked: 2026-11-21 · Review: verified
 - arXiv v1のみ（2026-11-17）。本文§§2–4/6と公式掲載先を確認。20万時間超は収集の背景規模で、全量を使った比較実験ではない。品質比較は限定課題と単一方策・行動表現で、一部は人工的校正ずれまたは単一学習ラン。公式プロジェクトURLは論文コメントに明記、個別の研究コード・追加学習重み・データ公開・コードライセンスは未確認。公式PDFリンクは取得上限超過のためPDF欄空欄。
+
+### LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation Policies
+
+- ID: `VLA-0280`
+- Published: 2026-11-11
+- Authors: Cowling, Simon
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.02474) · [PDF](https://arxiv.org/pdf/2612.02474)
+- Tags: SO-101, physical-evaluation, self-reset, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+SO-101向けに、試験後の初期化と採点を環境側で自動化するモジュール式タスクボードを設計した。初期構成はスイッチ、ダイヤル、押し引き機構、スライダーの4種。
+
+**主な貢献**
+
+各モジュールのサーボを、非通電時の受動関節、採点用エンコーダ、初期状態へ戻す駆動器として兼用する。v1は設計提案で実機結果なし。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。arXivのv1履歴は11月11日、12月3日公示一覧で発見。著者は付属CADを案内。動作ソフト・実機の検証結果は今後の版と明記。
 
 ### Post-hoc Epistemic Uncertainty for Vision-Language-Action Policies
 

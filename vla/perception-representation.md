@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-43 records · Published date 降順（同日 ID 降順）
+44 records · Published date 降順（同日 ID 降順）
+
+### Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models
+
+- ID: `VLA-0281`
+- Published: 2026-12-02
+- Authors: Chen, Xiwen; Li, Zelin; Zhou, Zhiruo; Wang, Chenwei; Chen, Huiming; Zhu, Xiaojun; Liu, Houde
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03325) · [PDF](https://arxiv.org/pdf/2612.03325)
+- Tags: spatial-grounding, flow-matching, typed-tokens
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結した視覚言語モデルの隠れ状態から、座標点、物体の機能部位、動きの通過点を抽出し、行動モデルに渡す。模擬環境と実機のピック・プレースで評価した。
+
+**主な貢献**
+
+言語から行動に至る接続を検査可能な幾何トークンだけに限定し、自己回帰による座標文字列の生成を不要にする。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### Metric-VLA: Closing the Loop Between 3D Object Pose and Action
 

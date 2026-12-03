@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-39 records · Published date 降順（同日 ID 降順）
+40 records · Published date 降順（同日 ID 降順）
+
+### Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection
+
+- ID: `HYBRID-0183`
+- Published: 2026-12-02
+- Authors: Han, Xu; Liu, Ziyi; Liu, Xin; Li, Tao; Tan, Qichen; Li, Zhijun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03777) · [PDF](https://arxiv.org/pdf/2612.03777) · [Project](https://mr-hanxu.github.io/VLA-Handoff/)
+- Tags: handoff, capability-region, motion-planning, LIBERO
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+モーションコントローラから凍結VLAへ制御を渡す直前に、下流方策が把持しやすい姿勢を選ぶ。到達を検証した後の把持結果で学習し、LIBERO-Objectの入れ替え場面で評価した。
+
+**主な貢献**
+
+到達可能性と下流方策の成功しやすさを分け、後者を候補姿勢の分類・順位付けとして学習する。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。本文とプロジェクトを確認。本文のコードリンクは公開実装を確認できず、unknown。
 
 ### LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions
 

@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-79 records · Published date 降順（同日 ID 降順）
+83 records · Published date 降順（同日 ID 降順）
+
+### SomaWAM: Learning How the Body Meets the World
+
+- ID: `WAM-0219`
+- Published: 2026-12-02
+- Authors: Wang, Yinxi; Zhang, Yiming; Liu, Jiaming; Chen, Hao; Xi, Zeping; Xi, Zean; Shu, Yankai; Zhi, Peiyuan; Yang, Zihan; Gu, Chenyang; Chen, Sixiang; Tan, Huajie; Zhang, Shanghang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04358) · [PDF](https://arxiv.org/pdf/2612.04358) · [Project](https://wang-yinxi.github.io/SomaWAM/)
+- Tags: humanoid, loco-manipulation, torque, relation-code
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+将来映像と行動に加え、全身の複数視点の骨格マップと接触関係のコードを統合する。SIMPLEとUnitree G1の実機タスクで評価した。
+
+**主な貢献**
+
+骨格マップに関節トルクを色で表現し、身体部位と周囲の物体との関係や時間変化を構造化して行動生成に渡す。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
+
+### Praxis-1: From Video Pretraining to Robot Control
+
+- ID: `WAM-0218`
+- Published: 2026-12-02
+- Authors: Gupta, Aarush; Germanidis, Anastasis; Chen, Andy; Pankratov, Anton; Filkey, Áron; Bellot-Gurlet, Baptiste; Wang, Cindy; Garry, Cole; Mendelevitch, Daniel; Rosenthal, Ethan; Savva, Georgy; Zhang, Hui; Couser, Jill; Yang, Jimei; Mozley, Kyra; Kabela, Lucas; Khalifi, Omar El; Fossey, Oscar; Pernías, Pablo; Gengo, Pedro; Esposito, Piero; Heijdens, Rik; Ayed, Tarek; Rossi, Thomas; Zhang, Wei; Tahi, Yassine; Tang, Ziyi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04352) · [PDF](https://arxiv.org/pdf/2612.04352) · [Code](https://github.com/runwayml/praxis-1-oss) · [Project](https://runway.com/research/praxis-1-video-pretraining-to-robot-control)
+- Tags: video-pretraining, mixture-of-experts, DROID, open-weights
+- Model size: 27B video backbone
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+動画基盤モデルと小規模な行動エキスパートで未来映像と行動チャンクを並行予測する。DROIDの保持データでは真の未来と予測した未来を読む条件を比較した。
+
+**主な貢献**
+
+未来予測と行動読み出しの誤差を分け、保持データで前者が大きな誤差要因だと示した。実機向けの複数チェックポイントを提供。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。コードのLICENSEと実装を確認。Hugging Faceのrunwayml/praxis-1-base、praxis-1-droid、praxis-1-yam、praxis-1-so101にsafetensors収録。各モデルカードはApache-2.0、取得にはHugging Faceのアクセス手続きが必要（gated=auto）。
+
+### UA-WAM: Unified Action Representation For World Action Model
+
+- ID: `WAM-0216`
+- Published: 2026-12-02
+- Authors: Fang, Dong; Wu, Youjun; Huang, Feixuan; Gao, Yuxiang; Zhang, Rui; Wang, Yunlong; Zhong, Yuanxin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03374) · [PDF](https://arxiv.org/pdf/2612.03374)
+- Tags: dexterity, cross-embodiment, action-representation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+異なる多指ハンドと人の手のデータを共通表現で扱い、ロボット操作の世界・行動モデルを学習する。手姿勢の再構成と実機操作を別に評価した。
+
+**主な貢献**
+
+手の構造が異なっても共有空間で動作を表せるようにし、別機体のデータを学習に加えたときの効果を測る。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
+
+### To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment
+
+- ID: `WAM-0214`
+- Published: 2026-12-02
+- Authors: Wang, Shengyuan; Zhang, Honglin; Xu, Fengli; Wu, Wei; Gao, Chen; Li, Yong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03011) · [PDF](https://arxiv.org/pdf/2612.03011)
+- Tags: post-training, credit-assignment, RoboTwin, rollout
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同じ履歴から生成した未来候補を対応する行動で実行し、その成否で世界側と行動側を事後学習する。RoboTwin 2.0で行動側だけの更新などと比較した。
+
+**主な貢献**
+
+未来生成と条件付き行動を二段の意思決定として分け、成功に結び付く未来を学びながら実際の行動結果との整合を保つ。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation
 

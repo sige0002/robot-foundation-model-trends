@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-15 records · Published date 降順（同日 ID 降順）
+16 records · Published date 降順（同日 ID 降順）
+
+### DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale
+
+- ID: `AGENT-0205`
+- Published: 2026-12-02
+- Authors: Mady, Sam; Bhardwaj, Mohak; Rana, Asif; Blauch, Nicholas; Yin, Jessica; Lee, Jayjun; Yin, Patrick; Van Wyk, Karl; Handa, Ankur; Ratliff, Nathan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04162) · [PDF](https://arxiv.org/pdf/2612.04162) · [Project](https://dex-scale-framework.github.io/)
+- Tags: agentic-training, reinforcement-learning, infrastructure, continual-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+シミュレーション、GPUバッファ、学習器を分離し、継続中のロボット強化学習の構成を研究者やエージェントが変更できるようにする。
+
+**主な貢献**
+
+変更時に何を保持し何を再初期化するかを明確にし、タスクやデータ源と計算資源を変更しても学習全体を再起動しない構成を示す。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。本文は公開予定の旨を記すが、著者プロジェクトのGitHubボタンはComing soon。実装・重み・ライセンスはunknown。
 
 ### RUIBench: What Makes a Good Robot-Use Interface?
 

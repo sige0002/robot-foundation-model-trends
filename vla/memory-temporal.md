@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+17 records · Published date 降順（同日 ID 降順）
+
+### SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models
+
+- ID: `VLA-0282`
+- Published: 2026-12-02
+- Authors: Chiang, Lufang; Lin, Yu-Cheng; Li, Kang-Shuo; Huang, Chi-Pin; Yang, Fu-En; Wang, Yu-Chiang Frank
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03522) · [PDF](https://arxiv.org/pdf/2612.03522) · [Project](https://lexvvcy.github.io/SnapAct/)
+- Tags: visual-action-memory, action-reconstruction, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+各方策呼び出しの画像と、呼び出し間に実行した行動列の要約をペアで保存するVLA。記憶が必要な長期操作ベンチマークで評価した。
+
+**主な貢献**
+
+画像アンカー間の実行行動を自己教師あり再構成で一つのトークンに符号化し、後で行動列を復号できる記憶にする。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式プロジェクトからリンクするGitHubの学習実装・重みは確認できず、unknown。
 
 ### Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training
 

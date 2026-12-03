@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-8 records · Published date 降順（同日 ID 降順）
+10 records · Published date 降順（同日 ID 降順）
+
+### Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation
+
+- ID: `HYBRID-0184`
+- Published: 2026-12-02
+- Authors: Yi, Yang; Yang, Heqing; Xu, Haojun; Huang, Linjiang; Liu, Si
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04330) · [PDF](https://arxiv.org/pdf/2612.04330) · [Code](https://github.com/yy-yi/StageCraft)
+- Tags: rehearsal, articulation, scene-reconstruction, robot-evaluation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+エージェントが関節を持つタスク関連の3D場面を再構成し、動作を事前試行する。失敗時は場面または行動を修正し、新鮮な観測や速度制限を確認してから実行する。
+
+**主な貢献**
+
+仮想場面での試行と実行時の観測を往復し、再利用する場面資産・関節モデル・スキルの更新に両方の証拠を用いる。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。論文リンク先のsrc・設定・LICENSEを確認。依存先の認識モデルと本論文固有の重みは区別した。
+
+### From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making
+
+- ID: `HYBRID-0182`
+- Published: 2026-12-02
+- Authors: Mao, Peng-zhe; Zhan, Yu-Wei; Pan, Qihe; Liu, Xiao-Qian; Chen, Zhen-Duo; Luo, Xin; Chen, Wenzheng; Xu, Xin-Shun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03548) · [PDF](https://arxiv.org/pdf/2612.03548)
+- Tags: task-state, termination, world-model, decision-fusion
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+環境そのものの変化とは区別して、指示に対する進捗を潜在状態として更新する。視覚言語モデルと組み合わせ、ナビゲーションなどで行動選択と終了判定を評価した。
+
+**主な貢献**
+
+現在の場面の意味情報と行動後の進捗予測を別の根拠として使い、行動選択と終了判定で融合方法を分ける。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation
 

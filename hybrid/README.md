@@ -3,17 +3,20 @@
 
 [← データベース](../README.md)
 
-84 records · 正本: [papers.csv](../papers.csv)
+87 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 39 |
+| [vla-agent](vla-agent.md) | 40 |
 | [vla-wam](vla-wam.md) | 31 |
-| [wam-agent](wam-agent.md) | 8 |
+| [wam-agent](wam-agent.md) | 10 |
 | [vla-wam-agent](vla-wam-agent.md) | 6 |
 
 ## 論文
 
+- 2026-12-02 · [Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](wam-agent.md) · `HYBRID-0184`
+- 2026-12-02 · [Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection](vla-agent.md) · `HYBRID-0183`
+- 2026-12-02 · [From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making](wam-agent.md) · `HYBRID-0182`
 - 2026-12-01 · [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](vla-wam.md) · `HYBRID-0181`
 - 2026-12-01 · [LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions](vla-agent.md) · `HYBRID-0180`
 - 2026-11-30 · [RoboVerify: A Self-Verification Framework for Agentic Robotics](vla-agent.md) · `HYBRID-0178`

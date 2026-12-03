@@ -3,18 +3,22 @@
 
 [← データベース](../README.md)
 
-179 records · 正本: [papers.csv](../papers.csv)
+184 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 43 |
+| [perception-representation](perception-representation.md) | 44 |
 | [reasoning-system2](reasoning-system2.md) | 10 |
-| [action-system1](action-system1.md) | 46 |
-| [memory-temporal](memory-temporal.md) | 16 |
-| [adaptation](adaptation.md) | 64 |
+| [action-system1](action-system1.md) | 47 |
+| [memory-temporal](memory-temporal.md) | 17 |
+| [adaptation](adaptation.md) | 66 |
 
 ## 論文
 
+- 2026-12-02 · [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](adaptation.md) · `VLA-0284`
+- 2026-12-02 · [AnyH: One Action-Chunking Policy for Any Execution Horizon](action-system1.md) · `VLA-0283`
+- 2026-12-02 · [SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](memory-temporal.md) · `VLA-0282`
+- 2026-12-02 · [Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models](perception-representation.md) · `VLA-0281`
 - 2026-12-01 · [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](adaptation.md) · `VLA-0279`
 - 2026-12-01 · [CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation](adaptation.md) · `VLA-0278`
 - 2026-11-30 · [iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation](adaptation.md) · `VLA-0277`
@@ -49,6 +53,7 @@
 - 2026-11-17 · [CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation](reasoning-system2.md) · `VLA-0240`
 - 2026-11-16 · [ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters](perception-representation.md) · `VLA-0242`
 - 2026-11-15 · [NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning](action-system1.md) · `VLA-0247`
+- 2026-11-11 · [LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation Policies](adaptation.md) · `VLA-0280`
 - 2026-11-09 · [APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models](perception-representation.md) · `VLA-0245`
 - 2026-11-04 · [From Pixels to Actions--Towards Native Vision-Language-Action Policies](perception-representation.md) · `VLA-0238`
 - 2026-11-02 · [VLALagBench: Understanding When and Why VLA Inference Latency Matters](action-system1.md) · `VLA-0246`

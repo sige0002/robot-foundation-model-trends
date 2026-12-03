@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-210 records · 正本: [papers.csv](../papers.csv)
+216 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 53 |
-| [dynamics](dynamics.md) | 22 |
-| [action-coupling](action-coupling.md) | 79 |
+| [dynamics](dynamics.md) | 23 |
+| [action-coupling](action-coupling.md) | 83 |
 | [planning](planning.md) | 39 |
-| [temporal-modeling](temporal-modeling.md) | 17 |
+| [temporal-modeling](temporal-modeling.md) | 18 |
 
 ## 論文
 
+- 2026-12-02 · [SomaWAM: Learning How the Body Meets the World](action-coupling.md) · `WAM-0219`
+- 2026-12-02 · [Praxis-1: From Video Pretraining to Robot Control](action-coupling.md) · `WAM-0218`
+- 2026-12-02 · [MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](temporal-modeling.md) · `WAM-0217`
+- 2026-12-02 · [UA-WAM: Unified Action Representation For World Action Model](action-coupling.md) · `WAM-0216`
+- 2026-12-02 · [RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos](dynamics.md) · `WAM-0215`
+- 2026-12-02 · [To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment](action-coupling.md) · `WAM-0214`
 - 2026-12-01 · [SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation](action-coupling.md) · `WAM-0213`
 - 2026-12-01 · [LeanWAM: Lean Imagination for Efficient World Action Model Training](action-coupling.md) · `WAM-0212`
 - 2026-12-01 · [World Action Models Are Strong Semi-Supervised Imitation Learners](action-coupling.md) · `WAM-0211`

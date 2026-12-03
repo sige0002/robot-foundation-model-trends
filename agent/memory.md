@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-13 records · Published date 降順（同日 ID 降順）
+14 records · Published date 降順（同日 ID 降順）
+
+### EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
+
+- ID: `AGENT-0204`
+- Published: 2026-12-02
+- Authors: Gu, Zhifeng; Chen, Ying; Hu, Zhe; Jiang, Rui; Zhang, Zhengjie; Yi, Lei; Zhang, Wenwei; Ge, Yixiao; Wang, Bing
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03276) · [PDF](https://arxiv.org/pdf/2612.03276)
+- Tags: experience-graph, self-improvement, continual-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実行結果に基づきエージェントの経験を継続更新する。現在状態から目標状態までをつなぐ経験を組み合わせ、既存の経験と関係が古くなる場合にも対応する。
+
+**主な貢献**
+
+経験同士の依存関係をグラフに表し、個々の経験とその適用関係をまとめて更新する。評価は公開のシミュレーション系ベンチマーク。
+
+**確認記録**
+
+- Checked: 2026-12-03 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。公式実装・重み・実装ライセンスは未確認。
 
 ### TouchMem: Improving Embodied Coding Agents with Tactile Memory
 
