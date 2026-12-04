@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-184 records · 正本: [papers.csv](../papers.csv)
+190 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 44 |
-| [reasoning-system2](reasoning-system2.md) | 10 |
+| [perception-representation](perception-representation.md) | 46 |
+| [reasoning-system2](reasoning-system2.md) | 11 |
 | [action-system1](action-system1.md) | 47 |
-| [memory-temporal](memory-temporal.md) | 17 |
-| [adaptation](adaptation.md) | 66 |
+| [memory-temporal](memory-temporal.md) | 19 |
+| [adaptation](adaptation.md) | 67 |
 
 ## 論文
 
+- 2026-12-03 · [CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies](perception-representation.md) · `VLA-0290`
+- 2026-12-03 · [What Transfers to Action: Linking VLM Capabilities to VLA Performance](perception-representation.md) · `VLA-0289`
+- 2026-12-03 · [What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control](memory-temporal.md) · `VLA-0288`
+- 2026-12-03 · [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](adaptation.md) · `VLA-0287`
+- 2026-12-03 · [Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](reasoning-system2.md) · `VLA-0286`
+- 2026-12-03 · [Introspective Features for Failure Prediction in Vision-Language-Action Models](memory-temporal.md) · `VLA-0285`
 - 2026-12-02 · [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](adaptation.md) · `VLA-0284`
 - 2026-12-02 · [AnyH: One Action-Chunking Policy for Any Execution Horizon](action-system1.md) · `VLA-0283`
 - 2026-12-02 · [SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](memory-temporal.md) · `VLA-0282`

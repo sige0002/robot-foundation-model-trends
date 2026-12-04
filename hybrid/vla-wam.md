@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+32 records · Published date 降順（同日 ID 降順）
+
+### Next-WAM: Any-to-any World Action Model for Robotic Manipulation
+
+- ID: `HYBRID-0185`
+- Published: 2026-12-03
+- Authors: Dongming Wu; Xilin He; Yijia Fan; Hangjian Ye; Jiaxu Wang; Ryan Ji; Shuo Jiang; Runwei Guan; Peiwen Sun; Fei Zhou; Chuang Yu; Mingxing Wen; Xiangyu Yue
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05971) · [PDF](https://arxiv.org/pdf/2612.05971)
+- Tags: Next-WAM, mixture-of-transformers, subtask-reasoning, future-image-masking
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚履歴からサブタスクの言語指示、未来観測、連続行動チャンクを生成する。理解・生成・行動に独立パラメータを持つ専門器を用いる。
+
+**主な貢献**
+
+行動側から未来画像潜在への注意をマスクし、未来予測を学習に利用しながら、行動推論時の画像生成を省く。LIBERO系のシミュレーションと実機操作を評価した。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–4を確認。v1に実装・重みを公開予定と記載。公開物とライセンスは未確認。
 
 ### Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation
 

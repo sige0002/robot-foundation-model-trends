@@ -3,17 +3,19 @@
 
 [← データベース](../README.md)
 
-87 records · 正本: [papers.csv](../papers.csv)
+89 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [vla-agent](vla-agent.md) | 40 |
-| [vla-wam](vla-wam.md) | 31 |
-| [wam-agent](wam-agent.md) | 10 |
+| [vla-wam](vla-wam.md) | 32 |
+| [wam-agent](wam-agent.md) | 11 |
 | [vla-wam-agent](vla-wam-agent.md) | 6 |
 
 ## 論文
 
+- 2026-12-03 · [HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation](wam-agent.md) · `HYBRID-0186`
+- 2026-12-03 · [Next-WAM: Any-to-any World Action Model for Robotic Manipulation](vla-wam.md) · `HYBRID-0185`
 - 2026-12-02 · [Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](wam-agent.md) · `HYBRID-0184`
 - 2026-12-02 · [Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection](vla-agent.md) · `HYBRID-0183`
 - 2026-12-02 · [From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making](wam-agent.md) · `HYBRID-0182`

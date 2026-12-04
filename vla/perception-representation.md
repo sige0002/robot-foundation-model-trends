@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-44 records · Published date 降順（同日 ID 降順）
+46 records · Published date 降順（同日 ID 降順）
+
+### CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies
+
+- ID: `VLA-0290`
+- Published: 2026-12-03
+- Authors: Youwen Xu; Yunjie Tan; Rongxiang Zeng; Jing Guo; Zhijian Wu; Zhiyu Zhang; Yixian Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05230) · [PDF](https://arxiv.org/pdf/2612.05230)
+- Tags: CLOSURE-VLA, narrow-visual-state, distillation, token-efficiency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画像トークンを捨てず、共有前段の後に64位置だけを全幅のまま計算し、残り448位置を元の位置にある128次元状態として更新する。
+
+**主な貢献**
+
+凍結バックボーンに狭幅経路を蒸留し、計算量が近い削除方式とも比較した。OpenVLA-OFTのLIBERO評価では方策全体が1.34倍に高速化し、平均成功率は96.95%から96.35%になった。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–4を確認。論文固有の実装・重み・実装ライセンスは未確認。
+
+### What Transfers to Action: Linking VLM Capabilities to VLA Performance
+
+- ID: `VLA-0289`
+- Published: 2026-12-03
+- Authors: Pengyu Yan; Yichen Zhu; Kaixuan Wang; Zecong Tang; Shaojia Xing; Yechi Liu; Haoran Li; Lingyi Meng; Songkai Cheng; Tianjian Gao; Bolin Zhang; Ping Luo; Yu Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05699) · [PDF](https://arxiv.org/pdf/2612.05699)
+- Tags: VLM-VLA-Bench, activation-patching, representation-transfer, manipulation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作に関わるVLM能力を測り、同じVLMをバックボーンにしたVLAの閉ループ成績と行動出力との関係を分析した。
+
+**主な貢献**
+
+スコア相関に加え、反事実的な特徴への置換による行動変化と、VLMからVLAの行動感度が高いチャネル位置への線形対応を検査した。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–4を確認。論文固有の実装・重み・実装ライセンスは未確認。
 
 ### Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models
 

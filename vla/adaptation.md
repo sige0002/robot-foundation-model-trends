@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-66 records · Published date 降順（同日 ID 降順）
+67 records · Published date 降順（同日 ID 降順）
+
+### LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts
+
+- ID: `VLA-0287`
+- Published: 2026-12-03
+- Authors: Bofang Jia; Runxu He; Xinyang Song; Fengyin Ke; Jingbo Gao; Qi Zhang; Wei Xiao; Zhenyu Wu; Haichao Liu; Haoqian Wang; Shizhe Zhang; Jingsong Liang; Yingqi Zheng; Peizhi Tang; Minghui Lin; Yuquan Xue; Xiaofeng Wang; Zheng Zhu; Wanhua Li; Ziwei Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06147) · [PDF](https://arxiv.org/pdf/2612.06147) · [Code](https://github.com/BofangJia/LoopEngine) · [Project](https://bofangjia.github.io/LoopEngine/)
+- Tags: LoopEngine, deployment-rollouts, binary-feedback, recursive-post-training
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+汎用ロボット方策を再実行して蓄積した成功・失敗軌跡を使い、二値のタスク結果だけで反復的に追加学習する。
+
+**主な貢献**
+
+成功軌跡の模倣に、同じタスクの現ラウンドと前ラウンドを基準にした相対フィードバックを加える。現ラウンドの結果が一様でも、過去の結果を比較に使える。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–4を確認。公式実装のApache-2.0と、著者のHugging Faceコレクション https://huggingface.co/collections/bofang1227/loopengine の4モデルで非ゲートのparamsファイル一覧を確認。重みのライセンスと動作は未確認。
 
 ### EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
 

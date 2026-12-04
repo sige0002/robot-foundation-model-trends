@@ -58,14 +58,14 @@
 ### SplatWAM: Splatting World Action Models for Real-Time 3D Imagination
 
 - ID: `WAM-0189`
-- Published: 2026-11-24
+- Published: 2026-11-24 · Updated: 2026-12-02
 - Authors: Frank Tsu-Fang Lu; Karthik Sundar Senthilkumar; Christopher Thirgood; Oscar Mendez; Simon Hadfield
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2611.33467) · [PDF](https://arxiv.org/pdf/2611.33467)
+- Links: [Paper](https://arxiv.org/abs/2611.33467) · [PDF](https://arxiv.org/pdf/2611.33467) · [Project](https://frankcholula.com/splatwam)
 - Tags: gaussian-splatting, 3D-dynamics, novel-view, flow-matching
 - Model size: unknown / 未確認
 - Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Code / weights / license: unavailable / unavailable / unknown
 
 **概要（日本語）**
 
@@ -77,8 +77,8 @@
 
 **確認記録**
 
-- Checked: 2026-11-29 · Review: verified
-- arXivの投稿履歴、要旨、HTML本文 §3 を確認。公開実装、重み、実装ライセンスは未確認。
+- Checked: 2026-12-04 · Review: verified
+- arXiv履歴で初稿11月24日、v2は12月1日、v3は12月2日。v1/v3のHTMLを比較し、図参照・補足説明の更新を確認。要旨の主張は同一。v3に記載の公式プロジェクトで実装・重みは公開予定と明記。実装ライセンスは未確認。
 
 ### PhysiCalWorld: In-Context Physics Calibration for World Models
 

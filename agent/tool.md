@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+17 records · Published date 降順（同日 ID 降順）
+
+### Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+
+- ID: `AGENT-0206`
+- Published: 2026-12-03
+- Authors: Yanjiang Guo; Haodong Yan; Zhide Zhong; Tun Ban; Xiang Ji; Chenxin Liu; Yichen Liu; Qingzhou Lu; Yibo Ma; Chengming Shi; Qingyuan Yang; Puzhen Yuan; Shunkai Zhou; Xiang Zhu; Haoang Li; Jianyu Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06021) · [PDF](https://arxiv.org/pdf/2612.06021) · [Project](https://roboterax.github.io/Fast-RUA/)
+- Tags: Fast-RUA, 3D-perception-tools, concise-reasoning, post-training
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+開放系の基盤モデルを出発点に、ロボット利用エージェントを短い推論の教師データで微調整し、シミュレーションで強化学習する。
+
+**主な貢献**
+
+カメラ幾何や空間計算を専用3D知覚ツールに分担し、短い推論と組み合わせてツール呼び出しを高速化する。報告された1秒未満の呼び出しはタスク完了時間とは異なる。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–4を確認。著者のプロジェクトと公式リポジトリを確認。実装は公開予定と明記。学習元のQwen重みとFast-RUAの学習済み重みを区別し、後者の公開・実装ライセンスは未確認。
 
 ### DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale
 

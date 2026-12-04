@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-39 records · Published date 降順（同日 ID 降順）
+40 records · Published date 降順（同日 ID 降順）
+
+### Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules
+
+- ID: `WAM-0222`
+- Published: 2026-12-03
+- Authors: Tianqi Wang; Yang Chen; Jie Zhang; Li Shen; Dongjie Wang; Chuan Guo; Jingcai Guo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04886) · [PDF](https://arxiv.org/pdf/2612.04886)
+- Tags: WISES, continual-imitation, catastrophic-forgetting, skill-selection
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+逐次模倣学習で世界・行動モデルのどの部品が以前のタスクを忘れるかを調べ、旧データを再生しない適応法を提案した。
+
+**主な貢献**
+
+共有世界モデルを凍結し、文脈理解と行動生成にタスク別の拡張を加える。指示と観測で候補を絞り、予測変化とスキル固有の動態の一致で再選択する。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§4–6を確認。論文固有の実装・重み・実装ライセンスは未確認。
 
 ### ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts
 

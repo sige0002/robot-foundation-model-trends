@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-17 records · Published date 降順（同日 ID 降順）
+19 records · Published date 降順（同日 ID 降順）
+
+### What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control
+
+- ID: `VLA-0288`
+- Published: 2026-12-03
+- Authors: Junyang Shu; Yongtao Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05151) · [PDF](https://arxiv.org/pdf/2612.05151)
+- Tags: PSM, fixed-capacity-memory, event-queries, non-Markovian-control
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+今の画像に残らない物体状態や完了済みの操作を扱うため、行動予測と同時に固定容量のオンライン記憶を学習する。
+
+**主な貢献**
+
+学習可能なイベントクエリをスロットへ対応づけ、維持・書込・蓄積・忘却の混合で更新する。履歴全体や外部エピソードバンクなしで記憶依存操作を評価した。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文のMethod・Experimentsを確認。論文コメントでAAAI-27採択と著者が記載。公式リポジトリ https://github.com/VDIGPKU/PSM は実装公開予定。重みと実装ライセンスは未確認。
+
+### Introspective Features for Failure Prediction in Vision-Language-Action Models
+
+- ID: `VLA-0285`
+- Published: 2026-12-03
+- Authors: Ziyao Shangguan; Ann Song; Tesca Fitzgerald
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06308) · [PDF](https://arxiv.org/pdf/2612.06308)
+- Tags: WAIT, failure-prediction, introspection, temporal-features
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLAの実行ログから注意、値ベクトル、隠れ状態の関係を時系列で抽出し、エピソード単位の成功・失敗ラベルで失敗予測器を学習する。
+
+**主な貢献**
+
+世界変化への感度、注意と帰属の一致、内部協調、時間的一貫性を特徴群として定義し、3方策系・2種類のLIBERO系設定で早期失敗検出と未見タスクへの転移を評価した。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–5を確認。論文固有の実装・重み・実装ライセンスは未確認。
 
 ### SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models
 

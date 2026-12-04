@@ -3,18 +3,21 @@
 
 [← データベース](../README.md)
 
-216 records · 正本: [papers.csv](../papers.csv)
+219 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 53 |
 | [dynamics](dynamics.md) | 23 |
-| [action-coupling](action-coupling.md) | 83 |
-| [planning](planning.md) | 39 |
+| [action-coupling](action-coupling.md) | 85 |
+| [planning](planning.md) | 40 |
 | [temporal-modeling](temporal-modeling.md) | 18 |
 
 ## 論文
 
+- 2026-12-03 · [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](planning.md) · `WAM-0222`
+- 2026-12-03 · [FWC-WAM: Learning Action-Relevant Perception from Future World Changes](action-coupling.md) · `WAM-0221`
+- 2026-12-03 · [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](action-coupling.md) · `WAM-0220`
 - 2026-12-02 · [SomaWAM: Learning How the Body Meets the World](action-coupling.md) · `WAM-0219`
 - 2026-12-02 · [Praxis-1: From Video Pretraining to Robot Control](action-coupling.md) · `WAM-0218`
 - 2026-12-02 · [MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](temporal-modeling.md) · `WAM-0217`

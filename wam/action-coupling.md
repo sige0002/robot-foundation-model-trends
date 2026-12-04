@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-83 records · Published date 降順（同日 ID 降順）
+85 records · Published date 降順（同日 ID 降順）
+
+### FWC-WAM: Learning Action-Relevant Perception from Future World Changes
+
+- ID: `WAM-0221`
+- Published: 2026-12-03
+- Authors: Xin Jin; Haisheng Su; Xin Zhang; Jingcheng Zhang; Zhenjie Yang; Wei Wu; Fei Hui
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05117) · [PDF](https://arxiv.org/pdf/2612.05117)
+- Tags: FWC-WAM, future-change, visual-grounding, attention-supervision
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+未来の変化を、行動選択に必要な現在画像の領域を学ぶ補助信号に使う。推論時の行動計算には将来画像生成を追加しない。
+
+**主な貢献**
+
+動画潜在の変化から視点に応じた軟らかい空間教師を作り、行動から観測への注意を整合する。変化に裏づけられない高注意領域は負例として抑制する。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文のMethod・Experimentsを確認。論文固有の実装・重み・実装ライセンスは未確認。
+
+### WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
+
+- ID: `WAM-0220`
+- Published: 2026-12-03
+- Authors: Zhihao Sun; Xinjiang Wang; Yujian Hu; Liu Liu; Yuhan Guo; Haoyi Jiang; Xia Chen; Taojun Ding; Zhizhong Su; Yu-Gang Jiang; Zuxuan Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06185) · [PDF](https://arxiv.org/pdf/2612.06185)
+- Tags: WAX, cross-embodiment, end-effector, human-video, video-to-action
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人間とロボットのデータで共通の手先運動を学んだ後、機体固有の関節教師を加え、グリッパと多指ハンドの操作を扱う。
+
+**主な貢献**
+
+映像コンテキストで機体差を含む将来動態を条件づけ、未来特徴を映像側から行動側への有向注意で利用する。共有タスク空間と機体固有関節の教師信号を段階的に統合した。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–4を確認。著者が本文からリンクするWAXのサイトは確認時に404。実装、重み、実装ライセンスは未確認。
 
 ### SomaWAM: Learning How the Body Meets the World
 

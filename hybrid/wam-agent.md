@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-10 records · Published date 降順（同日 ID 降順）
+11 records · Published date 降順（同日 ID 降順）
+
+### HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation
+
+- ID: `HYBRID-0186`
+- Published: 2026-12-03
+- Authors: Haoyuan Hu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05107) · [PDF](https://arxiv.org/pdf/2612.05107)
+- Tags: HandoffSelect, skill-retrieval, action-conditioned-preview, skill-handoff
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外側のエージェントが不足する能力を補うスキルを探索・適応し、内側のエージェントが行動条件付き動画予測で候補を比較する。
+
+**主な貢献**
+
+次のスキル開始時に必要な状態が残るかを選択基準にする。卵ホルダーのRoboDojo模擬評価では接触の先行警告を調べたが、警告感度の改善に伴い誤警報も増えた。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§3–7を確認。論文固有の実装・重み・実装ライセンスは未確認。
 
 ### Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation
 

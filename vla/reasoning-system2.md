@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-10 records · Published date 降順（同日 ID 降順）
+11 records · Published date 降順（同日 ID 降順）
+
+### Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models
+
+- ID: `VLA-0286`
+- Published: 2026-12-03
+- Authors: Simon Sukup; Albert Wilcox; Giuliano Albanese; Carl Brander; Isar Meijer; Reuben Tan; Marc Pollefeys; Oier Mees
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05733) · [PDF](https://arxiv.org/pdf/2612.05733) · [Code](https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning) · [Project](https://adaptive-vla-reasoning.github.io/)
+- Tags: AWARE, adaptive-reasoning, self-distillation, manipulation-phase
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+毎ステップに長い推論列を生成するVLAから、現在の操作段階で行動予測に効く短い推論列を自己蒸留する。
+
+**主な貢献**
+
+元方策の行動予測との整合を利用して、推論するタイミング・内容・量を適応させる。正しい推論でも別の操作段階へ移すと性能が落ちることを介入で検証した。
+
+**確認記録**
+
+- Checked: 2026-12-04 · Review: verified
+- arXivのv1投稿履歴・要旨・HTML本文の§III–IVを確認。公式リポジトリの学習実装とMITライセンスを確認。READMEは変換手順と学習元のECoT重みを案内するが、AWAREの重み公開は未確認。
 
 ### PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity
 
