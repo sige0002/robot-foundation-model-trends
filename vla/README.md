@@ -3,18 +3,21 @@
 
 [← データベース](../README.md)
 
-190 records · 正本: [papers.csv](../papers.csv)
+193 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 46 |
+| [perception-representation](perception-representation.md) | 47 |
 | [reasoning-system2](reasoning-system2.md) | 11 |
 | [action-system1](action-system1.md) | 47 |
-| [memory-temporal](memory-temporal.md) | 19 |
-| [adaptation](adaptation.md) | 67 |
+| [memory-temporal](memory-temporal.md) | 20 |
+| [adaptation](adaptation.md) | 68 |
 
 ## 論文
 
+- 2026-12-03 · [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](adaptation.md) · `VLA-0293`
+- 2026-12-03 · [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](memory-temporal.md) · `VLA-0292`
+- 2026-12-03 · [Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation](perception-representation.md) · `VLA-0291`
 - 2026-12-03 · [CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies](perception-representation.md) · `VLA-0290`
 - 2026-12-03 · [What Transfers to Action: Linking VLM Capabilities to VLA Performance](perception-representation.md) · `VLA-0289`
 - 2026-12-03 · [What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control](memory-temporal.md) · `VLA-0288`

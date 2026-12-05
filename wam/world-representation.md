@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-53 records · Published date 降順（同日 ID 降順）
+54 records · Published date 降順（同日 ID 降順）
+
+### GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance
+
+- ID: `WAM-0224`
+- Published: 2026-12-03
+- Authors: Bin Han; Zhexin Zhang; Zhixin Wu; Yangyang Xu; Jun Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04926) · [PDF](https://arxiv.org/pdf/2612.04926)
+- Tags: GRIPWorld, action-conditioned-video, depth-guidance, interaction-region
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動条件付きロボット動画生成で、深度枝が予測窓ごとに一度だけ生成する幾何特徴をRGB側のデノイズに渡す。
+
+**主な貢献**
+
+将来深度と相互作用領域の補助教師を学習時に利用し、推論で完全な深度列を別途サンプリングせず操作部位の情報を強調。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。HTML本文の深度枝とROI補助損失およびRoboTwin 2.0アブレーションを確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation
 

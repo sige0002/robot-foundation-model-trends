@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-6 records · Published date 降順（同日 ID 降順）
+7 records · Published date 降順（同日 ID 降順）
+
+### RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution
+
+- ID: `HYBRID-0189`
+- Published: 2026-12-03
+- Authors: Cixiao Zhang; Jingwei Xu; Mufan Liu; Runhao Li; Yanhao Liu; Xiangyu Xu; Yehan Zhao; Zhenbo Yu; Yin Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05133) · [PDF](https://arxiv.org/pdf/2612.05133)
+- Tags: RoboIntervene, intervention-detection, tool-call-recovery, dataset
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数のVLA・WAMが三つのシミュレータで起こした失敗に介入点を付け、そこから局所回復を達成したツール呼び出しの軌跡を対応付ける。
+
+**主な貢献**
+
+タスク別規則と人のレビューを用いて介入判断と実行可能な修正生成の教師情報を作る。12,230は選別された成功修正軌跡の数で、総失敗数ではない。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。HTML本文の介入規則・修正選別を確認。データは論文で公開予定と記載。 公開実装・重み・実装ライセンスは未確認。
 
 ### AWAM-0: Agentic World Action Model for Embodied Intelligence
 

@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-23 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
+
+- ID: `WAM-0227`
+- Published: 2026-12-03
+- Authors: Tianhao Zang; Pengfei Zhou; Hanyu Zhou; Haidong Huang; Shixuan Chen; Wei Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06199) · [PDF](https://arxiv.org/pdf/2612.06199)
+- Tags: Toccata, differentiable-dynamics, dexterous-tracking, contact-wrench
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人の手と物体の動きをロボットハンドで追従するため、物体に働く接触レンチに基づく学習済み世界モデルを利用する。
+
+**主な貢献**
+
+接触前は符号付き距離で勾配を補い、接触後は予測レンチで物体運動を伝える。フェーズごとの勾配診断とランダム化動力学で評価。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
+
+### Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
+
+- ID: `WAM-0226`
+- Published: 2026-12-03
+- Authors: Han Yu; Yubiao Ma
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05318) · [PDF](https://arxiv.org/pdf/2612.05318)
+- Tags: differentiable-world-model, pathwise-gradient, contact, humanoid-tracking
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+接触を含む高速ヒューマノイド動作で、微分可能な世界モデルを通る勾配の歪みを、長期逆伝播・終端価値勾配・ロールアウト選択に分けて扱う。
+
+**主な貢献**
+
+頑健な勾配制限、追従と生存を分解した微分整合クリティック、モデル誤差を考慮した優先ロールアウトを組み合わせ、G1モデル上で3シード比較。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos
 

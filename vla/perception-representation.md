@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-46 records · Published date 降順（同日 ID 降順）
+47 records · Published date 降順（同日 ID 降順）
+
+### Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation
+
+- ID: `VLA-0291`
+- Published: 2026-12-03
+- Authors: Cheng Niu; Sheng-Jen Hsieh
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04817) · [PDF](https://arxiv.org/pdf/2612.04817)
+- Tags: Wand3D, camera-calibration, canonical-grid, cross-view, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外部カメラを移動したとき、ロボット自身の短い腕の動きを使ってカメラ姿勢を推定し、外部と手首の観測をロボット基準の格子に統合する。
+
+**主な貢献**
+
+カメラ位置が変わっても格子の各セルの物理的意味を保ち、方策の再学習なしで再利用する。評価はRLBenchの5タスク・未見40配置。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies
 

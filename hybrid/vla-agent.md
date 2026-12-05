@@ -3,7 +3,107 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-40 records · Published date 降順（同日 ID 降順）
+44 records · Published date 降順（同日 ID 降順）
+
+### Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
+
+- ID: `HYBRID-0192`
+- Published: 2026-12-03
+- Authors: Jianheng Hu; Yunpeng Zhang; Dongfang Xu; Dalong Du; Shuai Shen; Yang Li
+- Venue: AAAI 2027
+- Links: [Paper](https://arxiv.org/abs/2612.05317) · [PDF](https://arxiv.org/pdf/2612.05317) · [Code](https://github.com/dreamkeeperhu/Pass-Critic)
+- Tags: Pass-Critic, phase-verification, candidate-selection, dual-memory
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+凍結VLAが提案した行動チャンクを進展・時期尚早・冗長・実行不能に分類し、判定に応じて採用または回復を選ぶ。
+
+**主な貢献**
+
+段階ごとの受入判定に加え、直近判断とエピソード横断の検証済み経験を分けて蓄積・再利用する。受入校正の保証は論文の仮定とメモリなしの条件に限定。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。HTML校正節および公式MIT実装を確認。既存π0.5ベース重みと学習済みクリティックの公開は別。 コードライセンスMIT: https://github.com/dreamkeeperhu/Pass-Critic/blob/main/LICENSE。
+
+### PAT: A Local Physical Agent That Teaches Its Own VLA
+
+- ID: `HYBRID-0190`
+- Published: 2026-12-03
+- Authors: Juyi Lin; Siyuan Ma; Yu Qi; Jingwu Luo; Xiaomeng Yang; Chence Yang; Sen Fang; Geng Yuan; Yanzhi Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04896) · [PDF](https://arxiv.org/pdf/2612.04896) · [Project](https://lukelin-web.github.io/pat-website/)
+- Tags: PAT, local-vlm, executor-self-bootstrapping, distillation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚言語オーケストレータのサブゴールを実行するVLAを、階層システムが収集した成功例で学習させる。
+
+**主な貢献**
+
+実行器の自己更新とオーケストレータの蒸留を分け、クラウドAPIなしで動く階層方策を三つのシミュレータの八ベンチマークで評価。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
+
+### CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning
+
+- ID: `HYBRID-0188`
+- Published: 2026-12-03
+- Authors: Wei Wang; Lei Jia; Yang Luo; Jingyu Sun; Wentao Bu; EreJin; Guang Dai; Jingdong Wang; Mengmeng Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05148) · [PDF](https://arxiv.org/pdf/2612.05148)
+- Tags: CARE-VLA, step-level-retrieval, execution-memory, frozen-policy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結したVLAを使う外部プランナーに、プリミティブの実行前後の観測、文脈、結果を記録した経験を検索して渡す。
+
+**主な貢献**
+
+意思決定境界で文脈適合を絞り、言語と画像の順位と出典エピソードの多様性を使って局所的なMemory Cardを組む。LIBERO-ProとRoboTwin C2Rで評価。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
+
+### Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning
+
+- ID: `HYBRID-0187`
+- Published: 2026-12-03
+- Authors: Wenxuan Yuan; Haoyu Wang; Yiming Yang; Xiaohang Tang; Zhuo Sun; Xiaoyuan Cheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05579) · [PDF](https://arxiv.org/pdf/2612.05579)
+- Tags: agentic-search, policy-improvement, test-time-optimization, failure-recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗したロールアウトをもとにエージェントが局所的なシミュレータを構成し、修正チャンクを探索する。修正後の挙動を評価し、改善事例を方策へ学習させる。
+
+**主な貢献**
+
+探索時の推論計算と配備時の方策実行を分離。実機では局所シミュレーションで選んだ編集をロボットで実行し、人が結果を判定。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。HTML本文の実機評価を確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection
 

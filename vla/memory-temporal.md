@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-19 records · Published date 降順（同日 ID 降順）
+20 records · Published date 降順（同日 ID 降順）
+
+### S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models
+
+- ID: `VLA-0292`
+- Published: 2026-12-03
+- Authors: Jiahang Bai; Leyang Wang; Zixuan Huang; Wenxuan Guo; Xutao Sun; Kaixi Ying; Xiaowen Qin; Ze Chen; Erjin Zhou; Yixing Gao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06133) · [PDF](https://arxiv.org/pdf/2612.06133) · [Project](https://jiahangbai.github.io/S2Mem/)
+- Tags: S2Mem, keyframe-memory, proprioception, masked-reconstruction
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+短期映像、DCTで圧縮した固有感覚履歴、動的キーフレームを組み合わせ、過去の短い手がかりに依存する操作を扱う。
+
+**主な貢献**
+
+行動損失だけでは稀な履歴利用を学びにくい点に対し、マスクした過去イベントのDINOv2特徴再構成を追加。履歴を差し替えた目標選択も評価。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control
 

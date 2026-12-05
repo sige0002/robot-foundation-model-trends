@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-85 records · Published date 降順（同日 ID 降順）
+87 records · Published date 降順（同日 ID 降順）
+
+### Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
+
+- ID: `WAM-0225`
+- Published: 2026-12-03
+- Authors: Yingnan Guo; Jintao Kong; Zedong Chu; Minghua Luo; Zhicheng Liu; Yanfen Shen; Weihuang Chen; Yu Zhang; Xiaolong Wu; Mu Xu
+- Venue: AAAI 2027
+- Links: [Paper](https://arxiv.org/abs/2612.05977) · [PDF](https://arxiv.org/pdf/2612.05977)
+- Tags: NaviX-WAM, visual-action-consistency, waypoint-generation, navigation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+映像と移動ウェイポイントを同じ拡散モデルで生成するナビゲーションWAM。生成した映像と行動が同一の遷移を表すように学習する。
+
+**主な貢献**
+
+視覚・行動の疎なアンカーで事前学習し、事後学習では生成動画から復元した自己運動と生成軌道を整合。異なる移動形態への適応は個別に実施。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
+
+### Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models
+
+- ID: `WAM-0223`
+- Published: 2026-12-03
+- Authors: Bofang Jia; Xinyang Song; Runxu He; Wei Xiao; Fengyin Ke; Haichao Liu; Qi Zhang; Bairan Zhang; Zhenyu Wu; Peizhi Tang; Minghui Lin; Shizhe Zhang; Jingsong Liang; Jingbo Gao; Yuquan Xue; Yudong Lin; Wanhua Li; Ziwei Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06153) · [PDF](https://arxiv.org/pdf/2612.06153) · [Code](https://github.com/BofangJia/SIP) · [Project](https://bofangjia.github.io/SIP/)
+- Tags: SIP, post-training, inverse-dynamics, flow-matching
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+成功ロールアウトでモデル自身が予測した未来を学習標的に再利用し、その未来を行動へ変換する逆動力学エキスパートは固定する。
+
+**主な貢献**
+
+実観測への回帰と、固定エキスパートで実行できる未来への適合を区別。試行単位の二値成功で予測を選別し、世界モデルだけをフローマッチングで更新。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。公式プロジェクトとMITの学習・評価コードを確認。12/4にLIBERO-Plus既定ステップ予算を論文条件へ修正。ベース重みへの参照とSIP後学習済み重みの公開は別。 コードライセンスMIT: https://github.com/BofangJia/SIP/blob/main/LICENSE。
 
 ### FWC-WAM: Learning Action-Relevant Perception from Future World Changes
 

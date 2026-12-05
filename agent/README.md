@@ -3,19 +3,21 @@
 
 [← データベース](../README.md)
 
-106 records · 正本: [papers.csv](../papers.csv)
+108 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
-| [code](code.md) | 22 |
+| [code](code.md) | 23 |
 | [skill](skill.md) | 17 |
 | [tool](tool.md) | 17 |
 | [memory](memory.md) | 14 |
-| [replanning](replanning.md) | 14 |
+| [replanning](replanning.md) | 15 |
 
 ## 論文
 
+- 2026-12-03 · [Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](code.md) · `AGENT-0208`
+- 2026-12-03 · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](replanning.md) · `AGENT-0207`
 - 2026-12-03 · [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](tool.md) · `AGENT-0206`
 - 2026-12-02 · [DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](tool.md) · `AGENT-0205`
 - 2026-12-02 · [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](memory.md) · `AGENT-0204`

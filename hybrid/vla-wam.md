@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-32 records · Published date 降順（同日 ID 降順）
+33 records · Published date 降順（同日 ID 降順）
+
+### The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences
+
+- ID: `HYBRID-0191`
+- Published: 2026-12-03
+- Authors: Tuan Van Vo; Anamika J H; Ian Reid
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05956) · [PDF](https://arxiv.org/pdf/2612.05956) · [Project](https://vovantuan1999a.github.io/vicol-project/)
+- Tags: ViCoL, view-invariance, consequence-critic, camera-shift
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動条件付き動画モデルが予測する複数カメラの結果を集約し、状態と行動から結果を判定するクリティックを訓練する。
+
+**主な貢献**
+
+見た目ではなく行動の帰結の一致を方策の学習に用いる。推論時に動画生成とクリティックは動かさない。RoboCasaとカメラ変化を与えた実機等で評価。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### Next-WAM: Any-to-any World Action Model for Robotic Manipulation
 

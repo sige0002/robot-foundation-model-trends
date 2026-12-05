@@ -3,17 +3,23 @@
 
 [← データベース](../README.md)
 
-89 records · 正本: [papers.csv](../papers.csv)
+95 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 40 |
-| [vla-wam](vla-wam.md) | 32 |
+| [vla-agent](vla-agent.md) | 44 |
+| [vla-wam](vla-wam.md) | 33 |
 | [wam-agent](wam-agent.md) | 11 |
-| [vla-wam-agent](vla-wam-agent.md) | 6 |
+| [vla-wam-agent](vla-wam-agent.md) | 7 |
 
 ## 論文
 
+- 2026-12-03 · [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0192`
+- 2026-12-03 · [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](vla-wam.md) · `HYBRID-0191`
+- 2026-12-03 · [PAT: A Local Physical Agent That Teaches Its Own VLA](vla-agent.md) · `HYBRID-0190`
+- 2026-12-03 · [RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution](vla-wam-agent.md) · `HYBRID-0189`
+- 2026-12-03 · [CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](vla-agent.md) · `HYBRID-0188`
+- 2026-12-03 · [Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning](vla-agent.md) · `HYBRID-0187`
 - 2026-12-03 · [HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation](wam-agent.md) · `HYBRID-0186`
 - 2026-12-03 · [Next-WAM: Any-to-any World Action Model for Robotic Manipulation](vla-wam.md) · `HYBRID-0185`
 - 2026-12-02 · [Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](wam-agent.md) · `HYBRID-0184`

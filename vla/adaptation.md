@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-67 records · Published date 降順（同日 ID 降順）
+68 records · Published date 降順（同日 ID 降順）
+
+### SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning
+
+- ID: `VLA-0293`
+- Published: 2026-12-03
+- Authors: Aditya Dutt; Rong Xue; Benjamin J Kolligs; Junjie Ye; Yuliang Guo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06289) · [PDF](https://arxiv.org/pdf/2612.06289)
+- Tags: SuGA, gradient-conflict, multi-task, noise-scheduling, LoRA
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+接触操作のマルチタスク事後学習で、勾配干渉がノイズ水準や視覚・言語・行動モジュールごとに変わることを分析する。
+
+**主な貢献**
+
+タスクとノイズのサンプリング調整に加え、モジュール別の勾配ゲートとタスク別LoRAを使う。シミュレーションと実機双腕操作の双方で比較。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts
 

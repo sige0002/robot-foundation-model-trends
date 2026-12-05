@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-14 records · Published date 降順（同日 ID 降順）
+15 records · Published date 降順（同日 ID 降順）
+
+### ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
+
+- ID: `AGENT-0207`
+- Published: 2026-12-03
+- Authors: Wontaek Kim; Daesol Cho; Jeongeun Park; Minjung Kim; Chan Lee; Jennifer G. Kim; Sehoon Ha
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05833) · [PDF](https://arxiv.org/pdf/2612.05833) · [Project](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)
+- Tags: ADLIB, event-triggered-replanning, loco-manipulation, motion-library
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+言語エージェントがライブラリから動作を選び、高速の非生成型視覚言語モデルが対象や場面の変化に合わせて動作を編集する。
+
+**主な貢献**
+
+編集だけでは目標を満たせない場合だけ言語側に再計画を要求する。15のシミュレーション課題で評価し、実機は複数動作の事例を提示。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation
 

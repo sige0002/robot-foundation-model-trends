@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-22 records · Published date 降順（同日 ID 降順）
+23 records · Published date 降順（同日 ID 降順）
+
+### Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning
+
+- ID: `AGENT-0208`
+- Published: 2026-12-03
+- Authors: Hui Yang; Wei Sun; Licheng Zhong; Gim Hee Lee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05022) · [PDF](https://arxiv.org/pdf/2612.05022) · [Project](https://huiyang0613.github.io/CADRE-page/)
+- Tags: CADRE, reward-repair, failure-diagnosis, curriculum, physical-milestones
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+強化学習カリキュラムの停滞を、固定された物理マイルストーンと修正可能な段階報酬に分離して診断する。
+
+**主な貢献**
+
+最初に進行が止まる段階を特定し、候補報酬を共通の学習状態・予算・成功条件のもとで試す。成功基準を変えずに局所修正を比較。
+
+**確認記録**
+
+- Checked: 2026-12-05 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。HTML本文の診断と候補比較条件を確認。 公開実装・重み・実装ライセンスは未確認。
 
 ### Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
 
