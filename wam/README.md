@@ -3,18 +3,22 @@
 
 [← データベース](../README.md)
 
-224 records · 正本: [papers.csv](../papers.csv)
+228 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 54 |
-| [dynamics](dynamics.md) | 25 |
-| [action-coupling](action-coupling.md) | 87 |
+| [world-representation](world-representation.md) | 55 |
+| [dynamics](dynamics.md) | 26 |
+| [action-coupling](action-coupling.md) | 89 |
 | [planning](planning.md) | 40 |
 | [temporal-modeling](temporal-modeling.md) | 18 |
 
 ## 論文
 
+- 2026-12-03 · [CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation](action-coupling.md) · `WAM-0231`
+- 2026-12-03 · [Cosmos as a Few-Shot Robot Learner](world-representation.md) · `WAM-0230`
+- 2026-12-03 · [SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation](action-coupling.md) · `WAM-0229`
+- 2026-12-03 · [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](dynamics.md) · `WAM-0228`
 - 2026-12-03 · [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](dynamics.md) · `WAM-0227`
 - 2026-12-03 · [Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control](dynamics.md) · `WAM-0226`
 - 2026-12-03 · [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](action-coupling.md) · `WAM-0225`

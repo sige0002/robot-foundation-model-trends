@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-87 records · Published date 降順（同日 ID 降順）
+89 records · Published date 降順（同日 ID 降順）
+
+### CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation
+
+- ID: `WAM-0231`
+- Published: 2026-12-03
+- Authors: Li, Qiwei; Guo, Jun; Gong, Xicheng; Sun, Nan; Li, Peiyan; Li, Xinghang; Kong, Tao; Mu, Yadong; Zhou, Jiahuan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05268) · [PDF](https://arxiv.org/pdf/2612.05268) · [Code](https://github.com/qiweili00/CrossWAM) · [Project](https://qiweili00.github.io/CrossWAM-Page/)
+- Tags: CrossWAM, cross-embodiment, video-inpainting, closed-loop-refinement, RoboTwin
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+訓練時とは異なるロボットとカメラ配置に、対象機体の実演なしで操作を転移する。RoboTwin 2.0と二つの実機プラットフォームで評価した。
+
+**主な貢献**
+
+未来動画から元のアーム像を除去し、手先軌跡だけを描いて予測対象とする。実行後の観測と想像のずれから未実行の行動を修正し、近い未来を先にデノイズする。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。公式実装と公開モデル一覧のwam・refiner・pretrainの3ファイルを別確認。重みカードはCC-BY-NC-SA-4.0: https://huggingface.co/QiweiLi/CrossWAM/tree/main 。ファイル未取得・未実行。 実装ライセンス: Apache-2.0: https://github.com/qiweili00/CrossWAM/blob/main/LICENSE。
+
+### SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation
+
+- ID: `WAM-0229`
+- Published: 2026-12-03
+- Authors: Zhang, Zhiyuan; Prince, Md Rakibul Islam; Pesetski, Katherine; Soleymanzadeh, Davood; Zhang, Bihao; Lei, Jiuzhou; Wang, Yicong; Yadav, Parth; Khera, Adyaa; Chan, Cyrus; Li, Beiwen; Liang, Xiao; Zheng, Minghui; She, Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06044) · [PDF](https://arxiv.org/pdf/2612.06044) · [Code](https://github.com/ZhangZhiyuanZhang/SeeingTouch) · [Project](https://seeingtouch.github.io/)
+- Tags: SeeingTouch, tactile, physical-display, contact, training-only-world-model
+- Model size: 14.9M (deployed policy)
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+グリッパーに付けた小型RGB画面に共通形式の触覚を表示し、従来の視覚方策がカメラ経由で接触を読めるようにする。6種類の実機接触タスクと未学習の触覚センサーへの転移を評価した。
+
+**主な貢献**
+
+実演行動で条件付けた潜在世界モデルに未来の視覚特徴を予測させ、凍結した触覚VAEの表現と整合させる。追加学習モジュールは推論から外すが、触覚センサーと物理画面は残る。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。公式実装とHugging Faceの方策・触覚VAEファイル一覧を別々に確認。重みカードはCC-BY-4.0: https://huggingface.co/ZhiyuanZhangZhiyuan/SeeingTouch-Models/tree/main 。ファイル未取得・未実行。 実装ライセンス: Apache-2.0: https://github.com/ZhangZhiyuanZhang/SeeingTouch/blob/main/LICENSE。
 
 ### Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
 

@@ -3,18 +3,22 @@
 
 [← データベース](../README.md)
 
-193 records · 正本: [papers.csv](../papers.csv)
+197 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 47 |
+| [perception-representation](perception-representation.md) | 48 |
 | [reasoning-system2](reasoning-system2.md) | 11 |
 | [action-system1](action-system1.md) | 47 |
-| [memory-temporal](memory-temporal.md) | 20 |
-| [adaptation](adaptation.md) | 68 |
+| [memory-temporal](memory-temporal.md) | 21 |
+| [adaptation](adaptation.md) | 70 |
 
 ## 論文
 
+- 2026-12-03 · [Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL](adaptation.md) · `VLA-0297`
+- 2026-12-03 · [JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models](perception-representation.md) · `VLA-0296`
+- 2026-12-03 · [Learning Task Completion: Unified Training for VLA and Egocentric Video](memory-temporal.md) · `VLA-0295`
+- 2026-12-03 · [DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](adaptation.md) · `VLA-0294`
 - 2026-12-03 · [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](adaptation.md) · `VLA-0293`
 - 2026-12-03 · [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](memory-temporal.md) · `VLA-0292`
 - 2026-12-03 · [Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation](perception-representation.md) · `VLA-0291`

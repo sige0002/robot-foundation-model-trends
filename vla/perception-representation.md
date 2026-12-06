@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-47 records · Published date 降順（同日 ID 降順）
+48 records · Published date 降順（同日 ID 降順）
+
+### JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models
+
+- ID: `VLA-0296`
+- Published: 2026-12-03
+- Authors: Li, Zhengxin; Tian, Chongzhen; Yuan, Hui; Qian, Longyue; Zhou, Tao; Zhang, Jinglin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05108) · [PDF](https://arxiv.org/pdf/2612.05108)
+- Tags: JPT-Pruner, visual-patch-pruning, token-pruning, training-free, edge-inference
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLAの視覚エンコーダ前のパッチとLLM前の視覚トークンを、別の保持予算で間引く。π0.5のLIBERO評価に加え、OpenVLA-OFTおよび実機で評価する。
+
+**主な貢献**
+
+前観測のLLM注意マップを現在の観測に視覚マッチングで移して、追加の全トークン推論なしで重要度を推定する。エンコーダ削減とLLM側削減の効果を分けて測る。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。論文はコードの将来公開を記載。実装・重み・実装ライセンスは未確認。
 
 ### Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation
 

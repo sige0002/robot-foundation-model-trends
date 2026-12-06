@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-54 records · Published date 降順（同日 ID 降順）
+55 records · Published date 降順（同日 ID 降順）
+
+### Cosmos as a Few-Shot Robot Learner
+
+- ID: `WAM-0230`
+- Published: 2026-12-03
+- Authors: Chen, Zhuoyang; Cao, Jiahang; Guo, Hanzhong; Zheng, Qihao; Song, Chunfeng; Luo, Ping; Luo, Andrew F.
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05803) · [PDF](https://arxiv.org/pdf/2612.05803) · [Code](https://github.com/janChen0310/cosmos_few_shot)
+- Tags: Cosmos3, few-shot, frozen-backbone, feature-readout, behavior-cloning
+- Model size: 16B (frozen backbone)
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+凍結したCosmos3-Nanoから取り出した特徴に小さな行動模倣ヘッドを学習する。MetaWorld、Franka Kitchen、Adroitの計10タスクで、タスク当たり5・10・25実演を比較する。
+
+**主な貢献**
+
+世界モデルから制御に転用する特徴の取得層、デノイズ段階、機体状態入力を切り分ける。状態なしでは早いデノイズ段の生成特徴が後段より良く、選んだ特徴は5実演でR3Mに競合したが、実演が増える条件では劣った。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。公式実装を確認。関連Hugging Faceは実演・特徴・結果用のデータセット https://huggingface.co/datasets/JanChen001/cosmos\_few\_shot 。同研究の学習済み行動ヘッドは未確認。 実装ライセンス: MIT: https://github.com/janChen0310/cosmos\_few\_shot/blob/main/LICENSE。
 
 ### GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance
 

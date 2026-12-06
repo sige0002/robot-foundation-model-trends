@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-68 records · Published date 降順（同日 ID 降順）
+70 records · Published date 降順（同日 ID 降順）
+
+### Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL
+
+- ID: `VLA-0297`
+- Published: 2026-12-03
+- Authors: Kamiguchi, Shohei; Cuccaro, Fabio; Hernandez, Cristian C. Beltran; Hamaya, Masashi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05206) · [PDF](https://arxiv.org/pdf/2612.05206)
+- Tags: human-intervention, residual-RL, frozen-VLA, critic, residual-authority
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLAの出力を小さな残差方策で修正し、人間の介入を複数の学習信号として使う。無加工で経験再生に入れる基準法と実機の3操作タスクで比較した。
+
+**主な貢献**
+
+介入で提案との差分を残差方策に教え、乗っ取り直前の自律行動をクリティックで抑え、人間の修正が現在の上限を超える頻度から残差の許容幅も調整する。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨を確認。要旨記載の同一許容幅の追加比較を確認。公開実装・重み・実装ライセンス未確認。
+
+### DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks
+
+- ID: `VLA-0294`
+- Published: 2026-12-03
+- Authors: Liu, Minghao; Zhang, Xueyi; Bista, Hrishika; Wang, Kai; Wang, Tianyi; Cheng, Jielong; Li, Lei; Zhao, Xun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06043) · [PDF](https://arxiv.org/pdf/2612.06043) · [Project](https://demoprior2026.github.io/)
+- Tags: DemoPrior, one-shot, video-demonstration, action-prior, unseen-tasks
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単一の実演動画を条件として、タスク専用の重み更新なしで未見の操作を行う。実機ロボット、人間、生成動画、シミュレーションの実演を用いた評価を報告する。
+
+**主な貢献**
+
+実演から対象や相互作用の意味と、タスクに対する相対位置関係を抽出して現在の場面に移し、行動の下書きを作る。フロー型方策が新しい観測に基づき下書きを閉ループで修正する。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。公式プロジェクトあり。公式GitHubはREADMEのみでコード公開予定と記載。実装・重み・実装ライセンスは確認できず。
 
 ### SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning
 

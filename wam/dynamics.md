@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+26 records · Published date 降順（同日 ID 降順）
+
+### RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
+
+- ID: `WAM-0228`
+- Published: 2026-12-03
+- Authors: Dong, Chenhui; Wang, Zhipeng; Xu, Haozhe; Feng, Wenhao; Zhao, Yifei; Zhou, Yanmin; He, Bin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06159) · [PDF](https://arxiv.org/pdf/2612.06159) · [Project](https://Robo-Mo.github.io)
+- Tags: RoboMo, humanoid, whole-body, differentiable-dynamics, motion-tracking
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+テキストや音楽を条件とする拡散モデルでヒューマノイドの全身動作を生成し、物理実行しやすい動作へ補正する。長い指示は区間ごとに動作を作り、区間間の遷移を予測する。
+
+**主な貢献**
+
+追従方策を含む微分可能な世界モデルで生成動作をロールアウトし、追従誤差の勾配を生成側に戻す。運動学的に自然な動きと実機で追従可能な動きを区別する。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。公式プロジェクトのデモを確認。コード・重み・実装ライセンスは未確認。
 
 ### Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 

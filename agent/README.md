@@ -3,19 +3,23 @@
 
 [← データベース](../README.md)
 
-108 records · 正本: [papers.csv](../papers.csv)
+112 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
 | [code](code.md) | 23 |
-| [skill](skill.md) | 17 |
-| [tool](tool.md) | 17 |
-| [memory](memory.md) | 14 |
+| [skill](skill.md) | 19 |
+| [tool](tool.md) | 18 |
+| [memory](memory.md) | 15 |
 | [replanning](replanning.md) | 15 |
 
 ## 論文
 
+- 2026-12-03 · [DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning](skill.md) · `AGENT-0212`
+- 2026-12-03 · [ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use](skill.md) · `AGENT-0211`
+- 2026-12-03 · [Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents](tool.md) · `AGENT-0210`
+- 2026-12-03 · [Robots Should Not Start Over](memory.md) · `AGENT-0209`
 - 2026-12-03 · [Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](code.md) · `AGENT-0208`
 - 2026-12-03 · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](replanning.md) · `AGENT-0207`
 - 2026-12-03 · [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](tool.md) · `AGENT-0206`

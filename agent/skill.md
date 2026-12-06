@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-17 records · Published date 降順（同日 ID 降順）
+19 records · Published date 降順（同日 ID 降順）
+
+### DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning
+
+- ID: `AGENT-0212`
+- Published: 2026-12-03
+- Authors: Wang, Ruiqiang; Zhu, Fucai; Lai, Yanhou; Hashimoto, Koichi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05756) · [PDF](https://arxiv.org/pdf/2612.05756)
+- Tags: DexTacHIL-RL, dexterous, tactile, human-intervention, skill-coordinate
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視触覚を使った多指ハンドの実機強化学習で、人間の介入と方策を同じ操作座標へ写す。4種類の接触タスクで視覚のみの条件や模倣学習と比較した。
+
+**主な貢献**
+
+手で教えた少数の16自由度キーポーズをタスクごとの経路にし、進み具合を1次元で指示する。汎用的な16自由度制御を学ぶのではなく、経路に沿った操作に介入を絞る。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨を確認。公開実装・重み・実装ライセンス未確認。
+
+### ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use
+
+- ID: `AGENT-0211`
+- Published: 2026-12-03
+- Authors: Mandikal, Priyanka; Dass, Shivin; Martín-Martín, Roberto; Grauman, Kristen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04995) · [PDF](https://arxiv.org/pdf/2612.04995) · [Project](https://vision.cs.utexas.edu/projects/toolcraft)
+- Tags: ToolCraft, tool-use, motion-primitives, state-changing-manipulation, contact
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+切る・むく・つぶすといった対象物の状態を変える繰り返し作業を、実演から取り出した動作プリミティブで学習する。シミュレータと実機で、未見形状や人の動画由来の初期動作を扱う。
+
+**主な貢献**
+
+道具を作用させる位置と接触動作の仕方を分け、代表的なスキルから粗く探索して絞り込む。ToolCraftBenchで接触が継続する状態変化を評価する。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。公式プロジェクトのコードは公開予定、リンク先はREADMEのみ。実装・重み・実装ライセンス未確認。
 
 ### GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots
 

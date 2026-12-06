@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-14 records · Published date 降順（同日 ID 降順）
+15 records · Published date 降順（同日 ID 降順）
+
+### Robots Should Not Start Over
+
+- ID: `AGENT-0209`
+- Published: 2026-12-03
+- Authors: Lou, Zeyu; Zeng, Yanhong; Yu, Shaohan; Wang, Yong; Li, Ken; Wei, Jiazhe; Tan, Wende; Shen, Yujun; Cao, Yukang; Si, Chenyang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05284) · [PDF](https://arxiv.org/pdf/2612.05284)
+- Tags: SnowBall, execution-memory, conditional-reuse, RoboDojo, failure-recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+SnowBallは過去の成功・失敗の記録を整理し、重みを更新しないVLMの次回の操作判断に使う。RoboDojoのほか、実機でもタスクや機体をまたいだ事例の再利用を評価した。
+
+**主な貢献**
+
+経験を適用条件と根拠付きの事例・知識に変換し、現在の場面で不足する情報は新たに計測する。今回の実行結果で記憶側の適用条件と知識を再改訂する。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。本文のRoboDojo全体結果と固定ライブラリの未見設定評価は別条件。公開実装・重み・実装ライセンスは未確認。
 
 ### EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
 

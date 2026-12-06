@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-20 records · Published date 降順（同日 ID 降順）
+21 records · Published date 降順（同日 ID 降順）
+
+### Learning Task Completion: Unified Training for VLA and Egocentric Video
+
+- ID: `VLA-0295`
+- Published: 2026-12-03
+- Authors: Zhang, Binjie; Shou, Mike Zheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05789) · [PDF](https://arxiv.org/pdf/2612.05789)
+- Tags: CREST, task-completion, termination, event-memory, egocentric-video
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+見た目が似ていてもタスクの進み具合が異なる問題に対し、VLAの停止判断と一人称動画の手順認識に共通する学習枠組みを提案する。
+
+**主な貢献**
+
+完了が検証された実演からSTOP目標と短い指示付き軌跡を作り、完了イベントの累積数で因果的な記憶表現を教師あり学習する。補助プローブは学習後に外す。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。論文本文のプロジェクト・GitHub URLは確認時に404。公開実装・タスク用重み・実装ライセンスは未確認。
 
 ### S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models
 

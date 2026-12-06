@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-17 records · Published date 降順（同日 ID 降順）
+18 records · Published date 降順（同日 ID 降順）
+
+### Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents
+
+- ID: `AGENT-0210`
+- Published: 2026-12-03
+- Authors: Ye, Lei; Li, Xin; Wang, Annan; Wang, Zunhan; Yang, Lei; Song, Ziying; Hu, Jingyang; Chen, Xiaotian; Yang, Kehua; Yuen, Chau; Xiong, Jie; Jiang, Hongbo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05002) · [PDF](https://arxiv.org/pdf/2612.05002) · [Code](https://github.com/Harbara-Ai/ManipISA)
+- Tags: ManipISA, action-instructions, measured-execution, replanning, RoboDojo
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+LLMによる計画を、移動や到達条件を明示したロボット用命令に変換する。実行層が運動計画・監視・到達確認を受け持ち、シミュレーションで計画モデルごとの成功率とAPI費用を比較する。
+
+**主な貢献**
+
+目標の意味を保持したまま命令を実行し、観測と実測状態を返して次の計画を更新する。RoboDojoの報告値は特定のプランナーと実行層の組合せで、実機の成績ではない。
+
+**確認記録**
+
+- Checked: 2026-12-06 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。公式実装を確認。Open-Weightは利用可能な計画モデルの性質であり、この研究専用の学習済み重みの公開は未確認。 実装ライセンス: MIT: https://github.com/Harbara-Ai/ManipISA/blob/main/LICENSE。
 
 ### Fast-RUA: Post-Training a Real-Time Robot-Use Agent
 
