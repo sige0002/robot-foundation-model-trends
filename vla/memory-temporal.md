@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+22 records · Published date 降順（同日 ID 降順）
+
+### TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation
+
+- ID: `VLA-0298`
+- Published: 2026-12-04
+- Authors: Xu, Ziheng; Zhang, Huaidong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07906) · [PDF](https://arxiv.org/pdf/2612.07906)
+- Tags: TempoLAM, event-boundary, temporal-alignment, residual-conditioning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+長い操作を複数の行動チャンクにまたがるイベントとして保持し、実行速度や遅れに応じて時間条件を更新する。RoboCasa365、RoboDojoおよび実機で比較した。
+
+**主な貢献**
+
+イベント内容を切り替える境界と、タイムスタンプ付き視覚変化・過去コマンドから作る進行速度の表現を分離し、既学習方策へ加算型の条件付けを行う。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
 
 ### Learning Task Completion: Unified Training for VLA and Egocentric Video
 

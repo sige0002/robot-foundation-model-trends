@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-89 records · Published date 降順（同日 ID 降順）
+92 records · Published date 降順（同日 ID 降順）
+
+### Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation
+
+- ID: `WAM-0236`
+- Published: 2026-12-04
+- Authors: Xie, Shuaiyang; Zhang, Jingyi; Wang, Yuxi; Guan, He; Xia, Xiuze; Jia, Mingren; Dong, Junyu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06836) · [PDF](https://arxiv.org/pdf/2612.06836)
+- Tags: Phi-WAM, latent-transition, control-relevant-futures, residual-gating
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作の制御に関係する変化だけを潜在空間で予測し、現在観測を主経路として操作を出す。LIBERO、LIBERO-Plus Longと実機を評価した。
+
+**主な貢献**
+
+VLMから得た遷移仕様で未来表現を条件付け、現在観測との整合性を学習した残差ゲートで予測の寄与を制限する。RGBの未来映像は再構成しない。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
+
+### MaD-WAM: Unified Masked Discrete World-Action Modeling
+
+- ID: `WAM-0235`
+- Published: 2026-12-04
+- Authors: Yu, Heng; Zhang, Alan; Yuan, David D.; Zhang, Juze; Adeli, Ehsan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07090) · [PDF](https://arxiv.org/pdf/2612.07090)
+- Tags: MaD-WAM, discrete-tokens, masked-generation, asynchronous-control
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画と行動を離散トークンの単一系列として扱い、欠けている部分を補完する。LIBERO、目標を変えるPush-T、実機双腕操作を評価した。
+
+**主な貢献**
+
+可視トークンを変えるだけで動画と行動の同時生成、順・逆動力学を扱う。非同期実行時は実行確定済みの行動を固定し、残りだけ補完する。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
+
+### AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+
+- ID: `WAM-0233`
+- Published: 2026-12-04
+- Authors: Park, Jaden; Mei, Yiqun; Lee, Yong Jae; Pramanick, Shraman
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07980) · [PDF](https://arxiv.org/pdf/2612.07980)
+- Tags: AOPSI, on-policy, semantic-failure, scene-graph, RoboCasa
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+RoboCasaの複合作業で現行方策を実行し、失敗に合わせた補助の後に再試行する。得られた成功軌跡を加え、方策自身が訪れる状態を反復学習する。
+
+**主な貢献**
+
+シーンの物体関係や状態を述語で表し、模範軌跡のないタスクでも意味的な失敗を診断して補助を選ぶ。補助のある収集と独立した評価は区別する。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。論文にコード・データ・重みの公開予定。現時点の公開は未確認。
 
 ### CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation
 

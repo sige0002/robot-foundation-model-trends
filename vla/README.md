@@ -3,18 +3,21 @@
 
 [← データベース](../README.md)
 
-197 records · 正本: [papers.csv](../papers.csv)
+200 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [perception-representation](perception-representation.md) | 48 |
 | [reasoning-system2](reasoning-system2.md) | 11 |
-| [action-system1](action-system1.md) | 47 |
-| [memory-temporal](memory-temporal.md) | 21 |
+| [action-system1](action-system1.md) | 49 |
+| [memory-temporal](memory-temporal.md) | 22 |
 | [adaptation](adaptation.md) | 70 |
 
 ## 論文
 
+- 2026-12-04 · [TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](action-system1.md) · `VLA-0300`
+- 2026-12-04 · [LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](action-system1.md) · `VLA-0299`
+- 2026-12-04 · [TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation](memory-temporal.md) · `VLA-0298`
 - 2026-12-03 · [Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL](adaptation.md) · `VLA-0297`
 - 2026-12-03 · [JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models](perception-representation.md) · `VLA-0296`
 - 2026-12-03 · [Learning Task Completion: Unified Training for VLA and Egocentric Video](memory-temporal.md) · `VLA-0295`

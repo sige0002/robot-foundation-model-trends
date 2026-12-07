@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-33 records · Published date 降順（同日 ID 降順）
+34 records · Published date 降順（同日 ID 降順）
+
+### Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation
+
+- ID: `HYBRID-0195`
+- Published: 2026-12-03
+- Authors: Jing, Hongyi; Wang, Jionghao; Wei, Songlin; Yuan, Weiduo; Heng, Liang; Lin, Haoyi; Fu, Yunwan; Kim, Junsoo; Park, Andrew; Liu, Xiawei; Xu, Muchen; Li, Xin; Wang, Wenping; Huang, Di; Wang, Yue
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06431) · [PDF](https://arxiv.org/pdf/2612.06431)
+- Tags: Psi-0.1, future-image-conditioning, whole-body, loco-manipulation, human-assistance
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+時間条件付き世界モデルが生成した未来画像を目標として、VLAから全身の行動を生成する。実機の長時間操作と異なる物体・背景への転移を評価した。
+
+**主な貢献**
+
+現在観測と未来画像の間を埋める可変長行動チャンクを学習し、全身制御器に連続供給する。付録Jのステージ進捗と介助なしのタスク完了は別の指標。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。本文と付録J。既存の機体用データのリンクは専用重みの公開根拠ではない。公開実装・専用重み・実装ライセンス未確認。
 
 ### The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences
 

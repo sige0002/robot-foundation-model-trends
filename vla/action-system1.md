@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-47 records · Published date 降順（同日 ID 降順）
+49 records · Published date 降順（同日 ID 降順）
+
+### TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection
+
+- ID: `VLA-0300`
+- Published: 2026-12-04
+- Authors: Shen, Mingxiang; Lyu, Tianhao; Fu, Yutong; Chen, Yuting; Li, Qingchen; Ding, Guanglei; Chen, Jiajia; Zhang, Yijia; He, Guanghui; Xu, Ningyi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06941) · [PDF](https://arxiv.org/pdf/2612.06941)
+- Tags: TRACE, failure-detection, action-attention, closed-loop, no-resampling
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLA実行中の把持失敗や停滞を検出するため、行動チャンク内部の注意を使う。π0、π0.5、RhinoVLAを用いたシミュレーションと実機の評価を報告した。
+
+**主な貢献**
+
+同一チャンク内の行動間注意の構造と、再計画にまたがる推移を因果的にモデル化する。外部VLMや複数サンプリングを必要としないが、検出器の評価であり故障原因の特定や回復を保証しない。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
+
+### LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
+
+- ID: `VLA-0299`
+- Published: 2026-12-04
+- Authors: Zhan, Bo; Tan, Junhao; Ruan, Rouru; Li, Heshuai; Zhou, Dongxu; Zhang, Liang; Yang, Zhijun; Hu, Wenhai; Yu, Weihao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07734) · [PDF](https://arxiv.org/pdf/2612.07734) · [Code](https://github.com/aitu-tech/LiteVA)
+- Tags: LiteVA, task-id, industrial-workcell, edge-inference, vision-action
+- Model size: 9.54M
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+上位システムからタスクIDが渡る工場セルを想定し、自由文言語の解釈を省いた小型視覚行動方策を学習する。RoboTwin 2.0、実機4タスクとJetson上の推論を評価した。
+
+**主な貢献**
+
+画像と機体状態をタスクIDで条件付け、フローマッチングで行動チャンクを生成する。自由文や未定義タスクへの対応を含む一般VLAの比較とは異なる。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。Jetson計時はシミュレーション用チェックポイントのTensorRT構成。分類はVLAの実行層に関する周辺研究。実装・重みの公開状況は別確認。 公式リポジトリに学習・推論実装あり。事前学習バックボーンとデータの案内は専用方策重みと区別し、専用重みの配布は未確認。 コードライセンス: Apache-2.0 https://github.com/aitu-tech/LiteVA/blob/main/LICENSE。
 
 ### AnyH: One Action-Chunking Policy for Any Execution Horizon
 

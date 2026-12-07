@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-44 records · Published date 降順（同日 ID 降順）
+46 records · Published date 降順（同日 ID 降順）
+
+### DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation
+
+- ID: `HYBRID-0194`
+- Published: 2026-12-04
+- Authors: Zhang, Haoyue; Feng, Xuanzhi; Wang, Hanyong; Jiao, Ruolan; Gao, Weiheng; Liu, Yongjiang; Pang, Xiaoyi; Guo, Jingcai; Zhang, Jie; Guo, Song
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06747) · [PDF](https://arxiv.org/pdf/2612.06747)
+- Tags: DrillMem, hierarchical-memory, progressive-retrieval, RoboMemArena
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+作業記憶に残る疑問に応じて、過去イベントの要約、キーフレーム付き記録、動画を段階的に探す。得た証拠を上位計画へ渡し、固定VLAで実行する。
+
+**主な貢献**
+
+履歴の詳細検索を軽量な検索器と分担し、高価な計画モデルへは必要な情報だけを一度提示する。RoboMemArenaで複数シードの成功率と計画遅延を比較した。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。論文中の別研究の方策リンクを、本研究の学習済み検索器・方策の公開とはみなさない。公開実装・専用重み・実装ライセンスは未確認。
+
+### Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work
+
+- ID: `HYBRID-0193`
+- Published: 2026-12-04
+- Authors: Song, JianHeng; Pan, Mingjie; Zhou, Yue; Wang, Sukai; Ju, Runkun; Cai, Xiaowei; Wu, Shijie; Li, Shaowei; Zhang, Long; Peng, Youlun; Wang, Wangzheng; JiangHan; Wei, Yifei; Lu, Xiaoya; Chen, Sen; Chen, Zonghua; He, Xindong; Yao, Maoqing; Ren, Guanghui
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06958) · [PDF](https://arxiv.org/pdf/2612.06958)
+- Tags: Genie-Master-Harness, multi-robot, embodied-execution-protocol, task-continuity, RoboDojo
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+上位エージェント、複数のロボット技能、実行フィードバックをつなぎ、作業の再開や過去の知見の再利用を支援する。実機タスクとLIBERO-Pro・RoboDojoで評価した。
+
+**主な貢献**
+
+双方向の実行インターフェースを方策用の実演アノテーションと共同設計し、言語に加え画像上の指示や物体参照を下位方策へ渡す。RoboDojoでは再実行で改訂案も検証する。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
 
 ### Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
 

@@ -3,17 +3,20 @@
 
 [← データベース](../README.md)
 
-95 records · 正本: [papers.csv](../papers.csv)
+98 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 44 |
-| [vla-wam](vla-wam.md) | 33 |
+| [vla-agent](vla-agent.md) | 46 |
+| [vla-wam](vla-wam.md) | 34 |
 | [wam-agent](wam-agent.md) | 11 |
 | [vla-wam-agent](vla-wam-agent.md) | 7 |
 
 ## 論文
 
+- 2026-12-04 · [DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation](vla-agent.md) · `HYBRID-0194`
+- 2026-12-04 · [Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](vla-agent.md) · `HYBRID-0193`
+- 2026-12-03 · [Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](vla-wam.md) · `HYBRID-0195`
 - 2026-12-03 · [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0192`
 - 2026-12-03 · [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](vla-wam.md) · `HYBRID-0191`
 - 2026-12-03 · [PAT: A Local Physical Agent That Teaches Its Own VLA](vla-agent.md) · `HYBRID-0190`

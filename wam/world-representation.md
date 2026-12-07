@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-55 records · Published date 降順（同日 ID 降順）
+56 records · Published date 降順（同日 ID 降順）
+
+### A Simple World Action Model
+
+- ID: `WAM-0232`
+- Published: 2026-12-04
+- Authors: Li, Haodong; Liu, Shaoteng; Huang, Wei; Wang, Tianyu; Ge, Chongjian; Yang, Shuai; Liu, Chenzhi; Wang, Zanyi; Chen, Xi; Qi, Xiaojuan; Chen, Yukang; Lin, Zhe; Chandraker, Manmohan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07966) · [PDF](https://arxiv.org/pdf/2612.07966) · [Code](https://github.com/adobe-research/ASimpleWAM) · [Project](https://haodong2000.github.io/FAR/)
+- Tags: FAR, frozen-visual-features, direct-regression, conveyor, edge-inference
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / available / non-open-source
+
+**概要（日本語）**
+
+凍結した視覚基盤モデルに行動回帰ヘッドを付け、学習対象と同じタスクで次の行動チャンクを生成する。LIBERO、RoboTwin 2.0と実機コンベヤ把持で評価した。
+
+**主な貢献**
+
+下流の映像生成・未来の想像・反復デノイズを使わず、L1回帰と1回の推論で行動を出す。新規タスクへの汎化ではなく既知タスクでの比較。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の手法・評価節を確認。H100の推論比較は入出力を除外。公式実装のAdobe Research Licenseは非商用研究限定: https://github.com/adobe-research/ASimpleWAM/blob/main/LICENSE 。モデルカードはApache-2.0を表示し、LIBERO・RoboTwin 2.0用の公開チェックポイント14件をファイル一覧で別確認: https://huggingface.co/haodongli/FAR/tree/main 。コードと重みの条件を区別。重み未取得・未実行。
 
 ### Cosmos as a Few-Shot Robot Learner
 

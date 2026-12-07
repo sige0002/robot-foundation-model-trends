@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-228 records · 正本: [papers.csv](../papers.csv)
+234 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 55 |
+| [world-representation](world-representation.md) | 56 |
 | [dynamics](dynamics.md) | 26 |
-| [action-coupling](action-coupling.md) | 89 |
-| [planning](planning.md) | 40 |
+| [action-coupling](action-coupling.md) | 92 |
+| [planning](planning.md) | 42 |
 | [temporal-modeling](temporal-modeling.md) | 18 |
 
 ## 論文
 
+- 2026-12-04 · [World Model Predictive Safety Filtering](planning.md) · `WAM-0237`
+- 2026-12-04 · [Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](action-coupling.md) · `WAM-0236`
+- 2026-12-04 · [MaD-WAM: Unified Masked Discrete World-Action Modeling](action-coupling.md) · `WAM-0235`
+- 2026-12-04 · [Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models](planning.md) · `WAM-0234`
+- 2026-12-04 · [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](action-coupling.md) · `WAM-0233`
+- 2026-12-04 · [A Simple World Action Model](world-representation.md) · `WAM-0232`
 - 2026-12-03 · [CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation](action-coupling.md) · `WAM-0231`
 - 2026-12-03 · [Cosmos as a Few-Shot Robot Learner](world-representation.md) · `WAM-0230`
 - 2026-12-03 · [SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation](action-coupling.md) · `WAM-0229`

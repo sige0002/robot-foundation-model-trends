@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-15 records · Published date 降順（同日 ID 降順）
+17 records · Published date 降順（同日 ID 降順）
+
+### Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
+
+- ID: `AGENT-0216`
+- Published: 2026-12-03
+- Authors: He, Sida; Xie, Lingxi; Cao, Yunning; Chen, Pengfei; Duan, Kaiwen; Ge, Jiannan; Huo, Xinyue; Shao, Jiacheng; Tian, Qi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.05648) · [PDF](https://arxiv.org/pdf/2612.05648) · [Code](https://github.com/hesd10/trajectory-diagnosis)
+- Tags: trajectory-diagnosis, causal-evidence, RoboCasa365, harness-evaluation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+タスク失敗の時系列を観測と実行ログから整理し、物理事象・計画判断・原因候補を区別する。RoboCasa365の44タスク・193失敗軌跡を同一入力で比較した。
+
+**主な貢献**
+
+記述、整理、仮説評価、元証拠への再照合の4段階で、根拠不十分な断定と観測の抜けを別々に減らす。AIによる匿名化レビューの診断成績であり、方策改善率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。前回12月4日発表分からの繰越。著者の公開リポジトリを確認。 公開コードは診断成果のオフライン検証も含む。大容量の元証拠の取得とライブ再現は未確認。専用重みは未確認。 コードライセンス: Apache-2.0 https://github.com/hesd10/trajectory-diagnosis/blob/main/LICENSE。
+
+### Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution
+
+- ID: `AGENT-0215`
+- Published: 2026-12-03
+- Authors: Kang, Gyuree; Shim, David Hyunchul
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06597) · [PDF](https://arxiv.org/pdf/2612.06597)
+- Tags: failure-recovery, symbolic-validation, parameter-ranking, mobile-manipulator
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLMで生成した計画の違反と、実機の実行失敗を共通形式で表し、修復・再計画・終了を選ぶ。複数階の配送を含む移動マニピュレータのタスクで検証した。
+
+**主な貢献**
+
+回復戦略、補正動作、現在の候補集合に対する引数の順位付けを分ける。固定の引数語彙や自由文生成ではなく、環境の観測でパラメータを具体化する。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。100件の回復判断精度と実機タスク検証は異なる評価。公開実装・専用重み・実装ライセンスは未確認。
 
 ### ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
 

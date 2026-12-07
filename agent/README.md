@@ -3,19 +3,23 @@
 
 [← データベース](../README.md)
 
-112 records · 正本: [papers.csv](../papers.csv)
+116 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
-| [code](code.md) | 23 |
+| [code](code.md) | 25 |
 | [skill](skill.md) | 19 |
 | [tool](tool.md) | 18 |
 | [memory](memory.md) | 15 |
-| [replanning](replanning.md) | 15 |
+| [replanning](replanning.md) | 17 |
 
 ## 論文
 
+- 2026-12-04 · [BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](code.md) · `AGENT-0214`
+- 2026-12-04 · [Cléo: From Robot-Use To Robot-Dev Agents](code.md) · `AGENT-0213`
+- 2026-12-03 · [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](replanning.md) · `AGENT-0216`
+- 2026-12-03 · [Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution](replanning.md) · `AGENT-0215`
 - 2026-12-03 · [DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning](skill.md) · `AGENT-0212`
 - 2026-12-03 · [ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use](skill.md) · `AGENT-0211`
 - 2026-12-03 · [Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents](tool.md) · `AGENT-0210`

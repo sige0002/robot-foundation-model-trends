@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-23 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
+
+- ID: `AGENT-0214`
+- Published: 2026-12-04
+- Authors: Sun, Zheng; Wang, Ge; Jia, Mingkai; Zhu, Ziyue; Zhang, Rui; He, Qiang; Xiao, Zhiqi; Zhong, Yi; Pan, Quanxing; Tian, Ye; Shao, Lin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07080) · [PDF](https://arxiv.org/pdf/2612.07080) · [Code](https://github.com/Embodion/BennuFork) · [Project](https://embodion.github.io/BennuFork/)
+- Tags: BennuFork, development-time, paired-evaluation, RoboDojo, frozen-controller
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+停滞した操作タスクに複数の開発エージェントを割り当て、凍結した起点から異なる仮説を試す。採用した制御器は配備時にLLMやVLMを呼ばない。
+
+**主な貢献**
+
+シミュレーションの偶然による誤採用を減らすため、分岐の候補を事前設定した対応付き・交互実行のゲートで選ぶ。公開seed-2の自己評価と実機への転移例は別の検証。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の手法・評価節・制約を確認。公開seed-2は自己評価。公式リポジトリで実装を確認したが、プロジェクト全体のコードライセンスは未確認。READMEが案内する外部知覚資産は技能プログラムそのものと別。
+
+### Cléo: From Robot-Use To Robot-Dev Agents
+
+- ID: `AGENT-0213`
+- Published: 2026-12-04
+- Authors: Zhang, Junyi; Xiao, Wenli; Wang, Zihan; Ge, Jiaxin; Fu, Chuyao; Jiang, Haozhe; Zheng, Ken; Yin, Shaofeng; Li, Xiuyu; Abbeel, Pieter; Shi, Guanya; Darrell, Trevor; Kanazawa, Angjoo; Feng, Haiwen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07934) · [PDF](https://arxiv.org/pdf/2612.07934)
+- Tags: Cleo, robot-development-agent, simulation, policy-training, real-time
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コードを書くエージェントが環境作成、データ生成、方策学習、再試行を担当し、配備時は学習済み方策が高頻度で動作する。反応制御や精密操作、複数アーム協調を例示した。
+
+**主な貢献**
+
+実行時に大きなモデルで逐次推論する代わりに、開発時に計算を使う。タスク別の人間の実演ゼロという設定は、人による仕様や開発資源が不要という意味ではない。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
 
 ### Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning
 

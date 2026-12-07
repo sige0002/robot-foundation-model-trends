@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-40 records · Published date 降順（同日 ID 降順）
+42 records · Published date 降順（同日 ID 降順）
+
+### World Model Predictive Safety Filtering
+
+- ID: `WAM-0237`
+- Published: 2026-12-04
+- Authors: Bland, Madison; Lin, Albert; Bruno, Joseph; Bansal, Somil; Fisac, Jaime
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06735) · [PDF](https://arxiv.org/pdf/2612.06735)
+- Tags: WMPSF, predictive-safety-filter, fallback, action-conditioned-rollout
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動条件付き世界モデルで提案行動後の展開を予測し、下流の危険を見積もって介入する。平面車両のシミュレーションと、瓶を廃棄するマニピュレータで評価した。
+
+**主な貢献**
+
+候補行動に複数の退避動作をつないだ予測ロールアウトを比較する。予測映像を点検できるが、実験結果はモデル誤差がある実機全般の安全保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
+
+### Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models
+
+- ID: `WAM-0234`
+- Published: 2026-12-04
+- Authors: Li, Jing; Song, Ziying
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.07779) · [PDF](https://arxiv.org/pdf/2612.07779)
+- Tags: CALI, JEPA, inverse-dynamics, distraction, plan-ranking
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+JEPA世界モデルで、制御できない視覚的妨害が行動候補の順位を変える問題を調べる。PushTとTwo-Roomで既知・未見の妨害を評価した。
+
+**主な貢献**
+
+異なる妨害を受けた観測の予測表現を合わせるだけでなく、潜在変化から行動を当てる学習時の逆動力学損失を併用する。状態の線形デコードと、計画に使うコストの品質を別に測る。
+
+**確認記録**
+
+- Checked: 2026-12-07 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
 
 ### Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules
 
