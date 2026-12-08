@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-11 records · Published date 降順（同日 ID 降順）
+12 records · Published date 降順（同日 ID 降順）
+
+### SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation
+
+- ID: `VLA-0301`
+- Published: 2026-12-07
+- Authors: Wang, Bin; Chen, Xinyi; Ma, Mengchen; Zhang, Pingrui; Zhong, Weipeng; Xu, Xiaoxu; Lin, Jingli; Yang, Shuai; Cao, Jiafei; Wang, Jingbo; Li, Kailin; Zhang, Weinan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11628) · [PDF](https://arxiv.org/pdf/2612.11628) · [Project](https://blinleaf.github.io/spavla/)
+- Tags: 3D-geometry, spatial-QA, target-disambiguation, robot-control
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+3D特徴をVLMに融合し、軌道に対応する空間質問応答で学習する。推論時には指示から特定した対象や置き先を行動生成器に渡す。
+
+**主な貢献**
+
+空間理解を明示的な回答として動作へ接続し、20タスクのSimplerEnv-Spatialと実機で評価。HFモデルページにはカードのみで、重みファイルは確認できない。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式GitHubは空。https://huggingface.co/binwang02/SpaVLA-6B の確認時点のファイル一覧に重み本体なし（モデルカードはCC BY-NC 4.0）。実装ライセンスは未確認。 実行可能な学習済み重みは未確認。
 
 ### Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models
 

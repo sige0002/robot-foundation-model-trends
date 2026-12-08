@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator
+
+- ID: `WAM-0241`
+- Published: 2026-12-07
+- Authors: Yan, Hongyu; Cao, Jiahang; Lai, Hang; Ye, Hangjun; Kong, Tao; Li, Xinghang; Mu, Yadong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10559) · [PDF](https://arxiv.org/pdf/2612.10559)
+- Tags: video-world-model, multi-view, action-conditioning, robot-simulator
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+両手先の姿勢・グリッパ状態から頭部と左右手首の映像を予測する。視点に合わせた光線表現と座標変換を、事前学習済みの動画モデルに入力する。
+
+**主な貢献**
+
+姿勢条件の計算量をトークン数に対して線形に抑え、動画モデルの4ステップ蒸留で閉ループ生成。合成ロールアウトで学んだ下流方策をRoboTwin・LIBEROおよび実機で評価。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model
+
+- ID: `WAM-0238`
+- Published: 2026-12-07
+- Authors: Liang, Lifang; Cui, Leiyao; Ruan, Lecheng; Zhao, Zihang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11705) · [PDF](https://arxiv.org/pdf/2612.11705) · [Code](https://github.com/contactforge/ContactForge) · [Project](https://contactforge.github.io)
+- Tags: contact-dynamics, differentiable-world-model, dexterous, skill-transfer
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+複数の人間デモに対応する器用な手の方策が、手と物体の接触を予測する世界モデルを共有する。方策と価値関数はデモごとに別に学習する。
+
+**主な貢献**
+
+共有モデル上の予測軌道を通じて各方策を更新し、既習の接触ダイナミクスを新規デモの初期学習に再利用。公開実装の設定はSHARPAのpick-and-place向けで、論文中の全条件とは区別。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はApache-2.0（https://github.com/contactforge/ContactForge/blob/main/LICENSE）。 公開実装の範囲はSHARPAのpick-and-place設定。世界モデル重みを https://github.com/contactforge/ContactForge/blob/main/checkpoints/sharpa\_pick\_and\_place\_wm.pt で確認。方策重みは未確認。
 
 ### RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
 

@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-18 records · Published date 降順（同日 ID 降順）
+21 records · Published date 降順（同日 ID 降順）
+
+### CARIO: Coding Agents for Long-Horizon Mobile Manipulation
+
+- ID: `AGENT-0221`
+- Published: 2026-12-07
+- Authors: Jin, Honglei; Yu, Haoyang; Chen, Wenshuo; Jia, Haozhe; Liu, Cheng; Wang, Changyuan; Qian, Zhuyu; Zhang, Yuan; Xu, Fei; Zhang, Debang; Fu, Pinhan; Yue, Yutao; Guo, Xianda
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10357) · [PDF](https://arxiv.org/pdf/2612.10357)
+- Tags: coding-agent, mobile-manipulation, robot-tools, execution-feedback
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+汎用コーディングエージェントに観測・幾何照会・動作・実行結果のツールを与え、持続セッションで次の操作やコードを選ばせる。
+
+**主な貢献**
+
+高位エージェントを汎用のままにして、ロボット固有の機能をツールへ集約する構成をBEHAVIORと実機で評価。実機の収集・配達は同一タスク3回。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents
+
+- ID: `AGENT-0220`
+- Published: 2026-12-07
+- Authors: Zhang, Bohua; Ouyang, Weimin; Zhang, Yi; Wei, Xiaobao; Cao, Jiajun; Tang, Kai; Wu, Jixian; Xie, Jing; Wang, Ziyi; Song, Zhimo; Wang, Tinghao; Qin, Zhiyuan; Dai, Yong; Zhang, Jingming; Zhou, Shiji; Zhao, Fangyuan; Ju, Xiaozhu; Tang, Jian; Zhang, Shanghang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10501) · [PDF](https://arxiv.org/pdf/2612.10501) · [Code](https://github.com/roboquiz/roboquiz) · [Project](https://bbbbhua1.github.io/e2RUA-page/)
+- Tags: agent-benchmark, harness-optimization, failure-recovery, embodied-evaluation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+両腕操作24タスクで、知覚・計画を測る視覚質問と同じエピソードでのオンライン動作を組み合わせ、理解度と実行成績を分けて測る。
+
+**主な貢献**
+
+失敗を能力別に診断し、モデルと評価手順を固定したまま実行ハーネスを改訂。最終版を改訂に未使用のタスクでも評価。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/roboquiz/roboquiz/blob/main/LICENSE）。 実行可能な学習済み重みは未確認。
+
+### RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design
+
+- ID: `AGENT-0217`
+- Published: 2026-12-07
+- Authors: Zhou, Dongzhan; Zhou, Xinchi; Yang, Ming; Wu, Gang; Ouyang, Wanli; Zhang, Weinan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11103) · [PDF](https://arxiv.org/pdf/2612.11103)
+- Tags: hardware-harness-codesign, 3D-DRAM, single-stream-decoding, tool-layer
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット用エージェントの応答時間を、単一系列のトークン生成とツール実行に分けて分析する。3D積層DRAMのアクセラレータと、幾何計算や実行前チェックを受け持つツール層を同時設計した。
+
+**主な貢献**
+
+ツール層は公開モデルでRoboDojo成功率11.1%→29.4%と報告。アクセラレータのデコード性能はアーキテクチャシミュレーションで、実チップや工場での実測とは異なる。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 チップ性能はアーキテクチャシミュレーション。論文中のORAなどの引用先はRUAcc-3D実装の公開根拠に含めない。 実行可能な学習済み重みは未確認。
 
 ### Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents
 

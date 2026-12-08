@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+27 records · Published date 降順（同日 ID 降順）
+
+### ToaSt: Touch as a State for Agentic Robot Manipulation
+
+- ID: `AGENT-0219`
+- Published: 2026-12-07
+- Authors: Youm, Jaewon; Lee, Jimin; Shin, Jinwoo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10533) · [PDF](https://arxiv.org/pdf/2612.10533)
+- Tags: tactile-state, contact-reactivity, code-as-policies, closed-loop
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+触覚画像を学習済みの変換器でコンパクトな物理状態にし、視覚言語モデルにはテキストで、生成したプログラムには条件分岐できる状態変数として渡す。
+
+**主な貢献**
+
+実行中の接触反応をローカルなコードに任せることで、VLMに画像を送り直す回数を減らせるか評価。比較は触覚操作ベンチマークと継続進行するシミュレータ上。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+
+- ID: `AGENT-0218`
+- Published: 2026-12-07
+- Authors: Zhang, Honglin; Liu, Xvyuan; Wang, Zhaolu; Jiang, Wentao; Zheng, Zhiheng; Du, Yuwei; Zhu, Chunjia; Zhang, Zinuo; Wen, Changxi; Wang, Shengyuan; Qi, Xiaoqian; Jin, Xin; Yue, Zhaokun; Su, Haisheng; Wu, Wei; Xu, Fengli; Gao, Chen; Li, Yong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11024) · [PDF](https://arxiv.org/pdf/2612.11024)
+- Tags: recursive-improvement, tool-revision, execution-traces, held-out-tasks
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボットの実行履歴を別のエージェントが読み、共有指示・Pythonツール・実行設定の改訂を提案し、開発タスクで比較する。推論モデルと下位方策の重みは固定する。
+
+**主な貢献**
+
+獲得した修正を単一タスクのやり直しに閉じず、共有ハーネスに残す。未使用8タスクで60%成功と報告し、タスク別の退行も記載。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
 
 ### BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
 

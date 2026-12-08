@@ -3,18 +3,27 @@
 
 [← データベース](../README.md)
 
-234 records · 正本: [papers.csv](../papers.csv)
+243 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 56 |
-| [dynamics](dynamics.md) | 26 |
-| [action-coupling](action-coupling.md) | 92 |
-| [planning](planning.md) | 42 |
+| [dynamics](dynamics.md) | 28 |
+| [action-coupling](action-coupling.md) | 97 |
+| [planning](planning.md) | 44 |
 | [temporal-modeling](temporal-modeling.md) | 18 |
 
 ## 論文
 
+- 2026-12-07 · [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](dynamics.md) · `WAM-0241`
+- 2026-12-07 · [Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models](planning.md) · `WAM-0239`
+- 2026-12-07 · [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](dynamics.md) · `WAM-0238`
+- 2026-12-06 · [SpikeWAM: Spike-Based World Action Model](action-coupling.md) · `WAM-0246`
+- 2026-12-06 · [TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models](action-coupling.md) · `WAM-0243`
+- 2026-12-06 · [Zero-Shot Control from Latent World Models via Compiled Transition Memory](planning.md) · `WAM-0242`
+- 2026-12-05 · [EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation](action-coupling.md) · `WAM-0245`
+- 2026-12-05 · [RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding](action-coupling.md) · `WAM-0244`
+- 2026-12-04 · [JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control](action-coupling.md) · `WAM-0240`
 - 2026-12-04 · [World Model Predictive Safety Filtering](planning.md) · `WAM-0237`
 - 2026-12-04 · [Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](action-coupling.md) · `WAM-0236`
 - 2026-12-04 · [MaD-WAM: Unified Masked Discrete World-Action Modeling](action-coupling.md) · `WAM-0235`

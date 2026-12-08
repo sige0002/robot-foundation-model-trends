@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-42 records · Published date 降順（同日 ID 降順）
+44 records · Published date 降順（同日 ID 降順）
+
+### Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models
+
+- ID: `WAM-0239`
+- Published: 2026-12-07
+- Authors: Oved, Tal; Wolf, Lior
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11606) · [PDF](https://arxiv.org/pdf/2612.11606) · [Code](https://github.com/TalOved1/Short_Hops_WM)
+- Tags: JEPA, graph-search, long-horizon, short-horizon-MPC
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+長期目標への計画をオフライン軌道のグラフ探索に任せ、JEPAは選んだ中間点への短い動作区間だけを計画する。
+
+**主な貢献**
+
+短い探索では目標へ進みにくく、長い予測では誤差の悪用が起きることを分けて検証。HamJEPAのPushT・75ステップ設定で対照15%から63%（対応する200エピソード、3シード）。LeWMとSub-JEPAへの適用も報告。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/TalOved1/Short\_Hops\_WM/blob/main/LICENSE）。 実行可能な学習済み重みは未確認。
+
+### Zero-Shot Control from Latent World Models via Compiled Transition Memory
+
+- ID: `WAM-0242`
+- Published: 2026-12-06
+- Authors: Zhao, Yong; Sun, Wen; He, Jianhua; Dai, Yueyue; Wang, Qubeijian
+- Venue: arXiv（著者記載：AAAI-27 Main Track採択）
+- Links: [Paper](https://arxiv.org/abs/2612.09657) · [PDF](https://arxiv.org/pdf/2612.09657) · [Code](https://github.com/fndrkanlayte/jepa_cts)
+- Tags: JEPA, empirical-MDP, offline-transitions, reachability
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+近い潜在状態をまとめ、データで実際に観測された行動付き遷移だけを辺とするグラフを事前に作る。新しい報酬ごとにこのグラフ上で価値反復する。
+
+**主な貢献**
+
+潜在空間で近いことと到達できることを分離。長期の潜在ロールアウトを省く一方で、到達可能性はオフラインデータでカバーされた範囲に制約される。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式リポジトリに実装ファイルあり。実装ライセンスは確認できず、再配布可能とはみなさない。 実行可能な学習済み重みは未確認。
 
 ### World Model Predictive Safety Filtering
 

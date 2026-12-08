@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-70 records · Published date 降順（同日 ID 降順）
+71 records · Published date 降順（同日 ID 降順）
+
+### System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes
+
+- ID: `VLA-0302`
+- Published: 2026-12-05
+- Authors: Yun, Sangho; Kim, Minsoo; Yu, Hwanjo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.08624) · [PDF](https://arxiv.org/pdf/2612.08624) · [Project](https://devsangho.github.io/System0.5-public/)
+- Tags: frozen-VLA, control-interface, system-identification, nominal-execution
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結したVLAと低位制御器の間に、直近の命令と実測運動から動力学の変化を推定し、指令を補正する層を入れる。
+
+**主な貢献**
+
+指令そのものではなく、名目上の機体で実際に生じる動きを追従目標にする。学習で見ていない8種の低位変化を含むLIBEROで、π0.5の成功率76.9%→84.7%。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
 
 ### Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL
 

@@ -3,7 +3,132 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-92 records · Published date 降順（同日 ID 降順）
+97 records · Published date 降順（同日 ID 降順）
+
+### SpikeWAM: Spike-Based World Action Model
+
+- ID: `WAM-0246`
+- Published: 2026-12-06
+- Authors: Liu, Xiaoli; Zhang, Malu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.09558) · [PDF](https://arxiv.org/pdf/2612.09558)
+- Tags: SNN, spiking-attention, latent-future, energy-estimate
+- Model size: 0.32B（Meta-World評価構成）
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+スパイク型Transformerが連続の動作と将来の潜在特徴を学ぶ。フロー時刻に応じて膜電位保持と発火しきい値を調整する。
+
+**主な貢献**
+
+スパイク時間内の状態を連続値として読み出し、将来予測と制御を共有化。省エネルギーの数値は演算量等からの推定で、ニューロモーフィック実機での電力計測ではない。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models
+
+- ID: `WAM-0243`
+- Published: 2026-12-06
+- Authors: Zhou, Jianyi; Li, Yunhao; Pei, Jiangbo; Hong, Feiyang; Sun, Maosheng; Tang, Kai; Qu, Junyu; Zhang, Daoxuan; Wei, Yujie; Cen, Yongjue; Wang, Xushi; Dai, Weisheng; Gao, Ziteng; Hu, Kaiyu; Guan, Weili; Yang, Shuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.09653) · [PDF](https://arxiv.org/pdf/2612.09653) · [Code](https://github.com/PhanesAI/TouchWAM)
+- Tags: tactile-world-action, egocentric-demonstrations, contact-reflex, cross-embodiment
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+異なる手・腕座標・触覚センサを共通表現にそろえ、計測器のない人間動画から推定した接触も学習に加える。映像・行動・触覚を予測する。
+
+**主な貢献**
+
+計測触覚と予測のずれで実行を補正し、必要時は早めに再計画する。動画から推定する触覚と実測触覚を区別し、公開チェックポイントも用途別に分かれる。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はApache-2.0（https://github.com/PhanesAI/TouchWAM/blob/main/LICENSE）。 公式HFの https://huggingface.co/PHANES-AI/TouchWAM-Pretrain と https://huggingface.co/PHANES-AI/TouchWAM-DexJoCo-VA で model.safetensors とApache-2.0のカード表示を確認。
+
+### EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation
+
+- ID: `WAM-0245`
+- Published: 2026-12-05
+- Authors: Zhong, Dake; Wai, Choo Sin; Zhang, Jingye; Liu, Zhifang; Xiao, Siyao; Ding, Zirong; Zhang, Yuhong; Chen, Kangjie; Zhang, Dongbin; Song, Guorui; Wang, Guocun; Jiao, Peng; Wang, Haoqian
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.08581) · [PDF](https://arxiv.org/pdf/2612.08581)
+- Tags: edge-inference, one-step-decoder, Jetson-Orin-NX, kinematics
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画モデルの浅い16ブロックから行動特徴を読み出し、学習時のみ点群マップの補助損失を使う。運動学を考慮したデコーダが一度で動作チャンクを出力する。
+
+**主な貢献**
+
+Orin NX 16GB・TensorRT FP16で32動作のチャンク推論122 ms、最大6.0 GB。言語は事前符号化。AgileX PiPERの実機3タスク各20回で評価。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding
+
+- ID: `WAM-0244`
+- Published: 2026-12-05
+- Authors: Ma, Xiaoheng; Lai, Yichen; Zhang, Jinhao; Wang, Hongrui; Zhang, Fan; Chung, Law Fu; Hu, Biying; Liu, Yuyao; Yang, Can
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.08628) · [PDF](https://arxiv.org/pdf/2612.08628)
+- Tags: feature-intervention, selective-readout, compact-action-decoder, latency
+- Model size: 15.68M（action-only行動側、readout込み。全モデルではない）
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画バックボーンの複数深度から、タスク条件付きクエリで行動に必要な情報を読み出し、小型の動作デコーダへ渡す。
+
+**主な貢献**
+
+Fast-WAMとのaction-only比較で、デコーダへ渡す世界条件の要素数を圧縮し、同一RTX 5880上の方策呼出しを384.61→84.81 msに短縮（画像取得は含まない）。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control
+
+- ID: `WAM-0240`
+- Published: 2026-12-04
+- Authors: Meng, Yanxu; Yan, Yibin; Zhang, Ya; Xie, Weidi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10944) · [PDF](https://arxiv.org/pdf/2612.10944) · [Code](https://github.com/Mengmouxu/JAM) · [Project](https://mengmouxu.github.io/Jam/)
+- Tags: JEPA, latent-transition, compact-policy, closed-loop
+- Model size: 0.09B (LIBERO Small); 0.37B (RoboTwin Base)
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+多視点観測を時刻ごとに1状態トークンに圧縮し、遷移予測と動作生成を一つの因果予測器で学ぶ。言語指示に応じて閉ループで動作チャンクを出力する。
+
+**主な貢献**
+
+共有潜在空間を行動条件付き予測と直接制御の両方に利用。0.09B版でLIBERO 98.4%、0.37B版でRoboTwin 2.0を評価。実機エッジ遅延はこの数値からは分からない。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/Mengmouxu/JAM/blob/main/LICENSE）。 公式HFの https://huggingface.co/Mengmouxu/JAM-LIBERO-Small と https://huggingface.co/Mengmouxu/JAM-RoboTwin-Base で model.ckpt を確認。重みの条件はモデルカードと同梱のバックボーンライセンスを参照し、MIT実装とは区別。
 
 ### Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation
 

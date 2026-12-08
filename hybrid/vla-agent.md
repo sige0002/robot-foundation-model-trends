@@ -3,7 +3,132 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-46 records · Published date 降順（同日 ID 降順）
+51 records · Published date 降順（同日 ID 降順）
+
+### NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop
+
+- ID: `HYBRID-0201`
+- Published: 2026-12-07
+- Authors: Xu, Huaiyuan; Chen, Junliang; Jing, Yixiong; Lu, Hao; Lin, Sixu; Sun, Xuebin; Wang, Yi; Sheil, Brian; Wang, Guangming; Chau, Lap-Pui
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10197) · [PDF](https://arxiv.org/pdf/2612.10197) · [Project](https://metarobo.github.io/NeuRobot/)
+- Tags: task-discovery, visual-verification, autonomous-practice, policy-refinement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+目標とシーンからVLMが練習課題を提案し、実行軌道を同じVLMで判定して方策更新に用いる。
+
+**主な貢献**
+
+課題設計から自己評価・再学習までをループ化。ManiSkill・RoboTwinの複数方策と、実機のπ0.5の8タスクを評価。検証器の誤判定と方策改善は区別が必要。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式GitHub README（https://github.com/MetaRobo/NeuRobot）が実装未公開と明記。外枠のLICENSEを未公開の実装に適用しない。 実行可能な学習済み重みは未確認。
+
+### Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding
+
+- ID: `HYBRID-0198`
+- Published: 2026-12-07
+- Authors: Zhou, Shunkai; Yuan, Puzhen; Guo, Yanjiang; Cao, Yingdian; Chen, Jianyu; Zha, Hongbin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10332) · [PDF](https://arxiv.org/pdf/2612.10332) · [Project](https://shunkaizhou.github.io/code-as-dagger/)
+- Tags: DAgger, recovery-data, coding-agent, policy-training
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+エージェントが少数の実行映像とタスク構造から、失敗を起こす摂動と回復行動を一つの再利用可能なプログラムにまとめる。
+
+**主な貢献**
+
+ロールアウトごとのエージェント呼出しなしで回復データを収集し、π0.5を改善。RoboDojo 6タスクのClean・Random条件で比較し、実機への転用は本文で未検証。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?
+
+- ID: `HYBRID-0197`
+- Published: 2026-12-07
+- Authors: Koterov, Denis; Singh, Anukriti; Torshizi, Kasra; Tokekar, Pratap
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10458) · [PDF](https://arxiv.org/pdf/2612.10458)
+- Tags: weight-space-editing, SmolVLA, calibration, preliminary
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+LLMエージェントが学習済みSmolVLAの重みを勾配なしに編集し、差分と閉ループの挙動から補正効果を検査する予備研究。
+
+**主な貢献**
+
+SO-101の把持シミュレーションでは校正などのずれを補い、保持データで15/60→49/60。作業範囲外や取っ手把持への一般化には失敗し、実機結果も探索的。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation
+
+- ID: `HYBRID-0203`
+- Published: 2026-12-05
+- Authors: Yang, Ning; He, Ziheng; Yang, Jianhua; Yang, Jiabing; Ma, Qisen; Wang, Bing; Liu, Jing; Liu, Nianfeng; Huang, Yan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.08956) · [PDF](https://arxiv.org/pdf/2612.08956) · [Project](https://yangning-k.github.io/LoopVLN/)
+- Tags: navigation, dual-loop, short-action-chunks, route-memory
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+長期の経路判断を大モデル、近距離の視覚閉ループ制御を小型VLAに分離する。下位ループから完了・中断・予算超過を返して経路を見直す。
+
+**主な貢献**
+
+上位が各微小動作を判断しないナビゲーション構成。OpenNav等とUnitree G1で評価し、実機でも下位推論はWi-Fi経由のGPUサーバーで実行。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式プロジェクトのコードリンクが読み出せず、実装・重みの公開状態は未確認。 実行可能な学習済み重みは未確認。
+
+### SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models
+
+- ID: `HYBRID-0202`
+- Published: 2026-12-05
+- Authors: Zhu, Jiaqian; Zhang, Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.09158) · [PDF](https://arxiv.org/pdf/2612.09158)
+- Tags: event-triggered-replanning, state-estimation, execution-monitor, predicate-memory
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物体状態の推定を使い、目標条件の変化や予測からの逸脱が起きたときだけ凍結済みの高位プランナーを呼び直す。
+
+**主な貢献**
+
+定期的な再計画からイベント駆動に切り替え、進捗の記憶と実行時フィルタを共通の状態推定に接続。下位VLAの再学習を要しない。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
 
 ### DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation
 

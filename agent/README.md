@@ -3,19 +3,24 @@
 
 [← データベース](../README.md)
 
-116 records · 正本: [papers.csv](../papers.csv)
+121 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
-| [code](code.md) | 25 |
+| [code](code.md) | 27 |
 | [skill](skill.md) | 19 |
-| [tool](tool.md) | 18 |
+| [tool](tool.md) | 21 |
 | [memory](memory.md) | 15 |
 | [replanning](replanning.md) | 17 |
 
 ## 論文
 
+- 2026-12-07 · [CARIO: Coding Agents for Long-Horizon Mobile Manipulation](tool.md) · `AGENT-0221`
+- 2026-12-07 · [e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](tool.md) · `AGENT-0220`
+- 2026-12-07 · [ToaSt: Touch as a State for Agentic Robot Manipulation](code.md) · `AGENT-0219`
+- 2026-12-07 · [R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](code.md) · `AGENT-0218`
+- 2026-12-07 · [RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design](tool.md) · `AGENT-0217`
 - 2026-12-04 · [BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](code.md) · `AGENT-0214`
 - 2026-12-04 · [Cléo: From Robot-Use To Robot-Dev Agents](code.md) · `AGENT-0213`
 - 2026-12-03 · [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](replanning.md) · `AGENT-0216`

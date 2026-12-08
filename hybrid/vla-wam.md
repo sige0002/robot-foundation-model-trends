@@ -3,7 +3,82 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-34 records · Published date 降順（同日 ID 降順）
+37 records · Published date 降順（同日 ID 降順）
+
+### WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies
+
+- ID: `HYBRID-0200`
+- Published: 2026-12-07
+- Authors: Wang, Lurui; Cheng, Yongkang; Xu, Can
+- Venue: arXiv（著者記載：WACV 2027 Applications Track採択）
+- Links: [Paper](https://arxiv.org/abs/2612.10297) · [PDF](https://arxiv.org/pdf/2612.10297)
+- Tags: semantic-plan, latent-consequence, motion-prior, control
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLMの意味的な計画と、真の将来観測で監督された状態変化の潜在表現を、動作生成の内部で組み合わせる。
+
+**主な貢献**
+
+将来画像の追加レンダリングを実行時の前提にせず、予測される結果を動作設計に結び付ける。LIBEROとUR5eの描画で評価。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control
+
+- ID: `HYBRID-0199`
+- Published: 2026-12-07
+- Authors: Zhang, Yan; Dong, Zhiqiang; Xu, Rongjian; Li, Kun; Wu, Guoqiang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10340) · [PDF](https://arxiv.org/pdf/2612.10340)
+- Tags: meanflow, one-step-control, predictive-supervision, LoRA
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+適応時は入力観測を共有する画像側と行動側で、将来潜在特徴と行動を学ぶ。将来情報は行動側に直接入れず、推論時は画像予測枝を外す。
+
+**主な貢献**
+
+MeanFlowの区間速度で1回の動作生成を可能にする。著者のRTX 3090上のLIBERO比較では、LoRA版π0.5の10ステップと比較して174.471 ms対526.721 ms（中央値）。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+
+### AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion
+
+- ID: `HYBRID-0196`
+- Published: 2026-12-07
+- Authors: Chang, Chongkei; Deng, Zhidong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11135) · [PDF](https://arxiv.org/pdf/2612.11135)
+- Tags: occlusion, trajectory-intent, reactive-control, conveyor
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+遮蔽中も動く対象に対し、既存VLAの出力軌道とシーン観測を受けた別の世界モデルが、出現先に間に合うよう動作を生成し直す。
+
+**主な貢献**
+
+内部特徴ではなく出力軌道を共通インターフェースにする。33タスクのPeekabooで6種のVLAを比較し、実機ではコンベヤ上の荷物の選別を評価。
+
+**確認記録**
+
+- Checked: 2026-12-08 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
 
 ### Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation
 

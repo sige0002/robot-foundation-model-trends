@@ -3,18 +3,20 @@
 
 [← データベース](../README.md)
 
-200 records · 正本: [papers.csv](../papers.csv)
+202 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [perception-representation](perception-representation.md) | 48 |
-| [reasoning-system2](reasoning-system2.md) | 11 |
+| [reasoning-system2](reasoning-system2.md) | 12 |
 | [action-system1](action-system1.md) | 49 |
 | [memory-temporal](memory-temporal.md) | 22 |
-| [adaptation](adaptation.md) | 70 |
+| [adaptation](adaptation.md) | 71 |
 
 ## 論文
 
+- 2026-12-07 · [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](reasoning-system2.md) · `VLA-0301`
+- 2026-12-05 · [System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes](adaptation.md) · `VLA-0302`
 - 2026-12-04 · [TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](action-system1.md) · `VLA-0300`
 - 2026-12-04 · [LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](action-system1.md) · `VLA-0299`
 - 2026-12-04 · [TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation](memory-temporal.md) · `VLA-0298`

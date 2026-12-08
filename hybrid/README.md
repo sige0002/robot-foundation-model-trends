@@ -3,17 +3,25 @@
 
 [← データベース](../README.md)
 
-98 records · 正本: [papers.csv](../papers.csv)
+106 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 46 |
-| [vla-wam](vla-wam.md) | 34 |
+| [vla-agent](vla-agent.md) | 51 |
+| [vla-wam](vla-wam.md) | 37 |
 | [wam-agent](wam-agent.md) | 11 |
 | [vla-wam-agent](vla-wam-agent.md) | 7 |
 
 ## 論文
 
+- 2026-12-07 · [NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop](vla-agent.md) · `HYBRID-0201`
+- 2026-12-07 · [WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies](vla-wam.md) · `HYBRID-0200`
+- 2026-12-07 · [Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control](vla-wam.md) · `HYBRID-0199`
+- 2026-12-07 · [Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding](vla-agent.md) · `HYBRID-0198`
+- 2026-12-07 · [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](vla-agent.md) · `HYBRID-0197`
+- 2026-12-07 · [AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion](vla-wam.md) · `HYBRID-0196`
+- 2026-12-05 · [LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation](vla-agent.md) · `HYBRID-0203`
+- 2026-12-05 · [SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models](vla-agent.md) · `HYBRID-0202`
 - 2026-12-04 · [DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation](vla-agent.md) · `HYBRID-0194`
 - 2026-12-04 · [Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](vla-agent.md) · `HYBRID-0193`
 - 2026-12-03 · [Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](vla-wam.md) · `HYBRID-0195`
