@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-97 records · Published date 降順（同日 ID 降順）
+101 records · Published date 降順（同日 ID 降順）
+
+### What Do Continual World Action Models Actually Forget?
+
+- ID: `WAM-0249`
+- Published: 2026-12-08
+- Authors: Thengane, Vishal; Zhu, Bin; Wang, Xilu; Li, Yunpeng; Phung, Son Lam; Bouzerdoum, Abdesselam; Zhu, Xiatian; He, Shengfeng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13298) · [PDF](https://arxiv.org/pdf/2612.13298)
+- Tags: continual-learning, spark, inverse-dynamics, readout, generative-replay
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+継続学習したWAMの忘却を、元の行動ヘッドと予測未来から逆動力学で読み出した行動に分けて調べる。予測未来に残る情報の活用と、凍結した本体への接頭トークン追加を検証。
+
+**主な貢献**
+
+LIBEROの比較で元の行動誤差の増加が逆動力学経由より大きい。表現の消失と読み出しの不調を区別し、凍結表現上の模倣学習も対照にする。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 本文のReGen重みリンクは比較対象で、SPARK実装・重みの公開根拠とはしない。
+
+### Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation
+
+- ID: `WAM-0247`
+- Published: 2026-12-08
+- Authors: Liu, Moyang; Gao, Chen; Zheng, Yuhang; Zang, Yujie; Hu, Qingda; Zheng, Yupeng; Hong, Yizhou; Yang, Zhiwei; Yan, Shuicheng; Liu, Si; Ding, Wenchao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13532) · [PDF](https://arxiv.org/pdf/2612.13532) · [Project](https://bl9cksheep.github.io/touch-in-the-loop/)
+- Tags: touchcompass, touchatlas, tactile, multi-rate, contact-rich
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unavailable / unknown
+
+**概要（日本語）**
+
+105タスクの視覚・触覚・言語・行動データTouchAtlasと、触覚を予測と実行の両方に戻すTouchCompassを提案する。
+
+**主な貢献**
+
+低速の未来予測、高速の現在行動補正、中間の次チャンク調整を分ける。実機8タスク平均スコア73.75対最強比較50.75、追加事前学習後79.75（成功率ではない）。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式コードページ https://github.com/bl9cksheep/touch-in-the-loop-code はREADMEのみで今後公開と明記。https://huggingface.co/bl9cksheep/TouchCompass のファイル一覧では重み未公開。TouchAtlasのデータ案内とは別。
+
+### Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models
+
+- ID: `WAM-0252`
+- Published: 2026-12-07
+- Authors: Zhao, Haoyu; Xie, Shanrui; Lin, Xingyao; Tang, Pin; Wang, Xudong; Zhang, Guibin; Jin, Yeying; Ye, Ziyi; Yan, Shuicheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11911) · [PDF](https://arxiv.org/pdf/2612.11911) · [Code](https://github.com/gulucaptain/RoboKata) · [Project](https://gulucaptain.github.io/RoboKata/)
+- Tags: robokata, in-context-imitation, demonstration-fidelity, counterfactual
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+示範動画の特徴を行動生成側から直接参照し、予測未来の特徴に対応するコマを選ぶ。対象・経路等を一要因ずつ変える反事実ペアで学ぶ。
+
+**主な貢献**
+
+最終成功と指定経由点を通る厳密成功を区別する。RoboKata-Benchで厳密成功51.2%→63.2%。この数値は実機の汎用性能ではない。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/gulucaptain/RoboKata/blob/main/LICENSE）。 公式の https://huggingface.co/gulucaptain/RoboKata で adapter.safetensors とApache-2.0のカード表示を確認。MIT実装とは別で、基盤重み全体ではない。
+
+### FGA-WAM: Flexible Grounded Acceleration Across Autoregressive and Non-Autoregressive World Action Models through Joint Video-Action Signals
+
+- ID: `WAM-0250`
+- Published: 2026-12-07
+- Authors: Kim, Jinhee; Han, Seokho; Wang, Dongwei; Zheng, Yuxi; Tang, Zijia; Liu, Yudong; Shao, Zishan; Fu, Yuzhe; Jeon, Kang Eun; Chen, Yiran; Ko, Jong Hwan; Yang, Huanrui
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12151) · [PDF](https://arxiv.org/pdf/2612.12151)
+- Tags: action-expert, cross-modal-fingerprint, block-skipping, inference
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+映像の文脈と行動状態の両方に基づき、前回と重複しやすい行動エキスパートのブロックを判定して省略する。自己回帰型と非自己回帰型のWAMを対象にする。
+
+**主な貢献**
+
+4種類のWAMで行動側ブロックの51.6〜60.2%を省略。LIBEROで密な推論との差1.6ポイント以内、最大1.45倍はチャンク単位の比較。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
 
 ### SpikeWAM: Spike-Based World Action Model
 

@@ -3,17 +3,21 @@
 
 [← データベース](../README.md)
 
-106 records · 正本: [papers.csv](../papers.csv)
+110 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 51 |
+| [vla-agent](vla-agent.md) | 53 |
 | [vla-wam](vla-wam.md) | 37 |
-| [wam-agent](wam-agent.md) | 11 |
-| [vla-wam-agent](vla-wam-agent.md) | 7 |
+| [wam-agent](wam-agent.md) | 12 |
+| [vla-wam-agent](vla-wam-agent.md) | 8 |
 
 ## 論文
 
+- 2026-12-08 · [Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization](wam-agent.md) · `HYBRID-0207`
+- 2026-12-08 · [PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0206`
+- 2026-12-08 · [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](vla-wam-agent.md) · `HYBRID-0205`
+- 2026-12-08 · [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](vla-agent.md) · `HYBRID-0204`
 - 2026-12-07 · [NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop](vla-agent.md) · `HYBRID-0201`
 - 2026-12-07 · [WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies](vla-wam.md) · `HYBRID-0200`
 - 2026-12-07 · [Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control](vla-wam.md) · `HYBRID-0199`

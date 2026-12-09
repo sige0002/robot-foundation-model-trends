@@ -3,21 +3,29 @@
 
 [← データベース](../README.md)
 
-243 records · 正本: [papers.csv](../papers.csv)
+251 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 56 |
-| [dynamics](dynamics.md) | 28 |
-| [action-coupling](action-coupling.md) | 97 |
+| [world-representation](world-representation.md) | 57 |
+| [dynamics](dynamics.md) | 30 |
+| [action-coupling](action-coupling.md) | 101 |
 | [planning](planning.md) | 44 |
-| [temporal-modeling](temporal-modeling.md) | 18 |
+| [temporal-modeling](temporal-modeling.md) | 19 |
 
 ## 論文
 
+- 2026-12-08 · [What Do Continual World Action Models Actually Forget?](action-coupling.md) · `WAM-0249`
+- 2026-12-08 · [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](temporal-modeling.md) · `WAM-0248`
+- 2026-12-08 · [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](action-coupling.md) · `WAM-0247`
+- 2026-12-07 · [WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](dynamics.md) · `WAM-0253`
+- 2026-12-07 · [Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models](action-coupling.md) · `WAM-0252`
+- 2026-12-07 · [One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models](dynamics.md) · `WAM-0251`
+- 2026-12-07 · [FGA-WAM: Flexible Grounded Acceleration Across Autoregressive and Non-Autoregressive World Action Models through Joint Video-Action Signals](action-coupling.md) · `WAM-0250`
 - 2026-12-07 · [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](dynamics.md) · `WAM-0241`
 - 2026-12-07 · [Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models](planning.md) · `WAM-0239`
 - 2026-12-07 · [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](dynamics.md) · `WAM-0238`
+- 2026-12-06 · [StateWAM: Persistent World State for World Action Models](world-representation.md) · `WAM-0254`
 - 2026-12-06 · [SpikeWAM: Spike-Based World Action Model](action-coupling.md) · `WAM-0246`
 - 2026-12-06 · [TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models](action-coupling.md) · `WAM-0243`
 - 2026-12-06 · [Zero-Shot Control from Latent World Models via Compiled Transition Memory](planning.md) · `WAM-0242`

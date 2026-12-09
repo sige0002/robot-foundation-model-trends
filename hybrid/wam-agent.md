@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-11 records · Published date 降順（同日 ID 降順）
+12 records · Published date 降順（同日 ID 降順）
+
+### Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization
+
+- ID: `HYBRID-0207`
+- Published: 2026-12-08
+- Authors: Park, Sungjin; Lee, Woojin; Lee, Junho; Nam, Changjoo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12812) · [PDF](https://arxiv.org/pdf/2612.12812)
+- Tags: sling, symbolic-planning, latent-world-model, replanning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結潜在世界モデルの観測表現を記号状態に写し、操作の前提・効果で高水準の順序を決める。選ばれた操作を潜在サブゴールに戻して連続動作を計画する。
+
+**主な貢献**
+
+抽象化と具体化で記号計画と潜在動作計画を接続し、実行中の観測から前提を再確認する。評価範囲はOGBench SceneとCube-Triple。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
 
 ### HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation
 

@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-51 records · Published date 降順（同日 ID 降順）
+53 records · Published date 降順（同日 ID 降順）
+
+### PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies
+
+- ID: `HYBRID-0206`
+- Published: 2026-12-08
+- Authors: Li, Dongting; Ye, Zipeng; Xie, Yuchen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12919) · [PDF](https://arxiv.org/pdf/2612.12919)
+- Tags: inference-time-guidance, frozen-policy, waypoint, trace, resampling
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+エージェントが対象物・工程・行動区間を指定し、方策アダプタが凍結VLAのサンプリングに空間コストや経由点制約を加える。
+
+**主な貢献**
+
+上位判断から環境コマンドまで追跡可能にする。比較はレビュアーと試行条件で分ける。RoboCasa365の選抜16失敗状態のうち10回復は事後最良の診断で、オンライン選択結果ではない。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
+
+### CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation
+
+- ID: `HYBRID-0204`
+- Published: 2026-12-08
+- Authors: Hu, Hangtian; Wang, Zhekai; Wang, Hongcheng; Shen, Yan; Zheng, Shutian; Xu, Jiafeng; Li, Xiaoqi; Han, Nuowei; Jie, Shui; Wu, Ruihai; Dong, Hao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13474) · [PDF](https://arxiv.org/pdf/2612.13474)
+- Tags: dagger, recovery, agentic-teacher, handoff, continual-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗したVLAをシミュレータ内のエージェント教師が局所的に修復し、復帰後に制御を戻す。教師は成功と失敗の対比からスキルを更新し、生徒は回復軌跡から学ぶ。
+
+**主な貢献**
+
+同じスナップショットからの分岐と巻き戻しで教師の修復を選び、介入範囲を限定して既存能力を保つ。実機引き出し・ボウルはデジタルツインで訓練し評価。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
 
 ### NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop
 

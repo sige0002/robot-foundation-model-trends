@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-56 records · Published date 降順（同日 ID 降順）
+57 records · Published date 降順（同日 ID 降順）
+
+### StateWAM: Persistent World State for World Action Models
+
+- ID: `WAM-0254`
+- Published: 2026-12-06
+- Authors: Zhao, Guiyu; Guo, Longteng; Fu, Jun; Cao, Bin; Mei, Yanghong; Zhu, Junyou; Zhao, Rui; Liu, Jing
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11841) · [PDF](https://arxiv.org/pdf/2612.11841)
+- Tags: persistent-state, voxel-memory, recollection, occlusion
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数視点と過去の特徴を3Dボクセルへ統合し、可視性に基づいて古い情報を更新する。身体状態にひも付く履歴スナップショットも映像と行動の生成に与える。
+
+**主な貢献**
+
+空間状態の更新と時間履歴の保持を分け、訓練時のみ現在・未来の複数視点潜在を使って状態表現を監督。RoboTwin・RMBench・実機長期操作を別に評価。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
 
 ### A Simple World Action Model
 

@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-7 records · Published date 降順（同日 ID 降順）
+8 records · Published date 降順（同日 ID 降順）
+
+### GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling
+
+- ID: `HYBRID-0205`
+- Published: 2026-12-08
+- Authors: Long, Xin; Cao, Yue; Zhang, Ziyue; Guo, Guanqiu; Yan, Chuan; Gao, Haojia; Zou, Zhuo; Wang, Xueqian; Chen, Bokui
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13192) · [PDF](https://arxiv.org/pdf/2612.13192)
+- Tags: scene-graph, memory, verifiable-subgoals, change-history
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+シーングラフの時系列を型付きの変更履歴として保持し、誰が何を変えたかも記録する。タスク条件付きモデルが次の変化を予測し、VLAがサブゴールを実行する。
+
+**主な貢献**
+
+予測した変化と観測後の履歴を同じ形式で照合し、専用検証器を別に訓練せず進捗を判定。グラフのスナップショットと履歴をRoboMMEおよび実機課題で比較。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
 
 ### RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution
 

@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-71 records · Published date 降順（同日 ID 降順）
+72 records · Published date 降順（同日 ID 降順）
+
+### Structured Experience Distillation for VLA Self-Improvement
+
+- ID: `VLA-0305`
+- Published: 2026-12-08
+- Authors: Yang, Yuchen; Wu, Yue; Zhang, Shilin; Wu, Wenhao; Xie, Xinyi; Wang, Rui; Wang, Pichao; Wang, Junyan; Sun, Zhenhong; Wang, Zhi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12927) · [PDF](https://arxiv.org/pdf/2612.12927) · [Code](https://github.com/NJU-RL/StED)
+- Tags: mcts, experience-distillation, action-value, self-improvement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+同じ状態からの複数の行動を木探索で試し、成功経路と代替行動の経験価値を蒸留する。改善した方策と新しい価値評価器を次の探索に戻す。
+
+**主な貢献**
+
+成功例の一律模倣ではなく、複数の行動を残しつつ探索から得た相対価値で学習重みを変える。PiPER-Xの6実機タスク集計で38.3%→57.8%。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式GitHubに設定・訓練コードを確認。リポジトリ全体の実装ライセンスと公開済み学習チェックポイントは未確認。
 
 ### System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes
 

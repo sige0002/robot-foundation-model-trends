@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-49 records · Published date 降順（同日 ID 降順）
+52 records · Published date 降順（同日 ID 降順）
+
+### Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study
+
+- ID: `VLA-0306`
+- Published: 2026-12-08
+- Authors: Zhang, Ruiyang; Zhang, Tinghua; Yuan, Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12567) · [PDF](https://arxiv.org/pdf/2612.12567)
+- Tags: asynchronous, jetson-thor, compute-energy, preregistered, real-robot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+Jetson Thor上のπ₀.₅でSO101のpick-and-placeを実行し、ブロッキングと固定グリッド非同期処理について、失敗やタイムアウトも含む計算機入力エネルギーを比較する。
+
+**主な貢献**
+
+246組の実機試行で対ごとの差の推定値は−144 J（95%区間−174〜−112）。総エネルギー比0.92の区間0.82〜1.04は1を含む。アーム電力を含めた値ではない。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
+
+### vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics
+
+- ID: `VLA-0304`
+- Published: 2026-12-08
+- Authors: He, Alex; Luo, Andy
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13120) · [PDF](https://arxiv.org/pdf/2612.13120)
+- Tags: amd-apu, hip, inference, numeric-parity, edge
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+Radeon 8060S向けHIP推論基盤で11種類の公開方策を動かす。行動値の参照実装との一致、閉ループの成功、レイテンシを別々に調べる。
+
+**主な貢献**
+
+VLA特有の行数の少ない行列積と注意演算を最適化する。約65対123 msは同じAPU上でのGR00TとGEAR-SONICのシミュレーション構成であり、実機の制御周期ではない。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 本文§11はApache-2.0実装と公開リリースを案内するが、https://github.com/rocPAI-Forge/vla-hip の実体を確認できなかった。上流方策重みと当該ランタイムの配布は区別。
+
+### VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms
+
+- ID: `VLA-0303`
+- Published: 2026-12-08
+- Authors: Wu, Chen; Nourian, Amirhossein; Wei, Yubai; Haghbayan, Hashem
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13613) · [PDF](https://arxiv.org/pdf/2612.13613)
+- Tags: hardware-in-the-loop, embedded, closed-loop, energy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実物のJetson Orin NXでSmolVLAを推論し、ロボットと環境はIsaac Simで動かす閉ループ評価基盤。把持・押しタスクでCPU・GPUの周波数設定を比較する。
+
+**主な貢献**
+
+推論時間や消費エネルギーを、同じ閉ループで成功・衝突・動作の滑らかさと結び付けて測る。実機の組み込み演算を使うが、タスク実行はシミュレーション。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 論文の匿名実装リンクを確認したが、参照時にアクセスできず、実装・ライセンス・専用重みは未確認。
 
 ### TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection
 

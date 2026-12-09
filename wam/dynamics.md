@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+30 records · Published date 降順（同日 ID 降順）
+
+### WorldTruth: Benchmarking Failure Fidelity in Robotic World Models
+
+- ID: `WAM-0253`
+- Published: 2026-12-07
+- Authors: WorldMind Team
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11851) · [PDF](https://arxiv.org/pdf/2612.11851) · [Project](https://worldtruth-benchmark.github.io/)
+- Tags: failure-fidelity, benchmark, success-hallucination, agentic-harness
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗した行動を成功した映像として予測する現象を測るために、接近・接触・協調・配置の失敗を含むロボット操作ベンチマークを構築する。
+
+**主な貢献**
+
+エージェントによる実行・レビューで506の失敗テンプレートを用意し、画質や時間的一貫性とは別に失敗事象が保存されたかを評価する。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 本文・公式プロジェクトは公開予定の評価素材を案内。GitHub https://github.com/worldtruth-benchmark/WorldTruth のトップ階層はLICENSEのみで、同ファイルを未掲載実装の確認根拠としない。
+
+### One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models
+
+- ID: `WAM-0251`
+- Published: 2026-12-07
+- Authors: Sengupta, Biswa; Wang, Jinhua
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11970) · [PDF](https://arxiv.org/pdf/2612.11970)
+- Tags: touch, counterfactual, maniSkill, belief, calibration
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+一度の接触を観測した後、未実行行動の予測がどの程度変わるべきかを、局所摩擦を共有・再抽選する対のシミュレーションで測る。
+
+**主な貢献**
+
+行動ごとの周辺予測精度と触覚での更新量の妥当性を切り分ける。新規ManiSkill評価では幾何ゲート等が過大更新を抑えたが、短い摩擦場への分布変化では回復が乏しい。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
 
 ### LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator
 

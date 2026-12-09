@@ -3,19 +3,22 @@
 
 [← データベース](../README.md)
 
-121 records · 正本: [papers.csv](../papers.csv)
+124 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
-| [code](code.md) | 27 |
-| [skill](skill.md) | 19 |
-| [tool](tool.md) | 21 |
+| [code](code.md) | 28 |
+| [skill](skill.md) | 20 |
+| [tool](tool.md) | 22 |
 | [memory](memory.md) | 15 |
 | [replanning](replanning.md) | 17 |
 
 ## 論文
 
+- 2026-12-08 · [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](code.md) · `AGENT-0224`
+- 2026-12-08 · [Kinex: One Self-Improving Agent for Every Robot](skill.md) · `AGENT-0223`
+- 2026-12-08 · [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](tool.md) · `AGENT-0222`
 - 2026-12-07 · [CARIO: Coding Agents for Long-Horizon Mobile Manipulation](tool.md) · `AGENT-0221`
 - 2026-12-07 · [e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](tool.md) · `AGENT-0220`
 - 2026-12-07 · [ToaSt: Touch as a State for Agentic Robot Manipulation](code.md) · `AGENT-0219`

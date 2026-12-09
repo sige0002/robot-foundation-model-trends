@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+22 records · Published date 降順（同日 ID 降順）
+
+### Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents
+
+- ID: `AGENT-0222`
+- Published: 2026-12-08
+- Authors: Liu, Yunze; Wang, Jing; Cao, Jin; Ge, Haonan; He, Wenkun; Zhang, Zhuoyang; Niu, Dantong; Liu, Yunong; Li, Boyi; Dong, Zhen; Zhu, Yuke; Fan, Linxi "Jim"; Han, Song; Cai, Han
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13193) · [PDF](https://arxiv.org/pdf/2612.13193) · [Project](https://robota-ai.github.io/robota-rsi/)
+- Tags: robot-use-agent, harness, consolidation, code, self-improvement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+モデル重みを固定し、実行フィードバックを使って指示とツール実装を改良する。複数タスクで共通知識を蓄え、検査・復旧を含む処理をネイティブツール化してから対象タスクへ適応する。
+
+**主な貢献**
+
+事前学習・統合・タスク適応を分けて評価する。RoboDojo 34構成で同じOpusモデルの9.1%→49.4%。実機ではデジタルツインからの二つのタスクへの移行を別途例示。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 https://github.com/robota-ai/robota の公式READMEは完全な実装を今後公開すると明記。現時点では説明・素材のみを確認。固定の基盤モデルに対するハーネスであり、学習済み重みの公開は未確認。
 
 ### CARIO: Coding Agents for Long-Horizon Mobile Manipulation
 

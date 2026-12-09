@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-27 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing
+
+- ID: `AGENT-0224`
+- Published: 2026-12-08
+- Authors: Chen, Jason; Nguyen, Toan; Wang, Yue; Seita, Daniel
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12289) · [PDF](https://arxiv.org/pdf/2612.12289) · [Code](https://github.com/jasoon-chen/AgentMimic) · [Project](https://agentmimic.github.io/)
+- Tags: weight-editing, cross-embodiment, humanoid, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+4種の役割を担うLLMエージェントが、全身追従方策の内部を調べ、重みや接続を編集して別のヒューマノイドへ移す。シミュレーションの失敗を次の編集に使う。
+
+**主な貢献**
+
+G1向けSONIC・SuperMimicの既存重みを、勾配による再訓練なしにH2などへ移し、H2実機で例示する。汎用VLAの重み編集を実証した研究ではない。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/jasoon-chen/AgentMimic/blob/main/LICENSE）。 公開された専用チェックポイントは未確認。
 
 ### ToaSt: Touch as a State for Agentic Robot Manipulation
 

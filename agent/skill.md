@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-19 records · Published date 降順（同日 ID 降順）
+20 records · Published date 降順（同日 ID 降順）
+
+### Kinex: One Self-Improving Agent for Every Robot
+
+- ID: `AGENT-0223`
+- Published: 2026-12-08
+- Authors: Gao, Chenxiao; Qiang, Rushi; Ma, Haitong; Zhao, Yizhou; Tang, Huijie; Zhang, Yuyang; Li, Lening; Li, Na; Dai, Bo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12448) · [PDF](https://arxiv.org/pdf/2612.12448)
+- Tags: ros2, harness, code-as-policy, code-as-skill, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ROS 2機器層、非同期実行層、必要時に読み込むスキル層を分け、シミュレータと実機の時間処理を揃える。実行経験を単独プログラムか再利用スキルにまとめる。
+
+**主な貢献**
+
+LLM呼び出しなしで動くCode-as-Policyと、LLMが実行時に呼び出すCode-as-Skillを分ける。シミュレーションでのスキル転用と実機双腕の動作を別に評価。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 本文にROS 2構成と評価設定を確認。参照に挙がる別研究の公開物は本実装の公開根拠にしない。
 
 ### DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning
 

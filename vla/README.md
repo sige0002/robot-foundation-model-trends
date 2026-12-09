@@ -3,18 +3,22 @@
 
 [← データベース](../README.md)
 
-202 records · 正本: [papers.csv](../papers.csv)
+206 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [perception-representation](perception-representation.md) | 48 |
 | [reasoning-system2](reasoning-system2.md) | 12 |
-| [action-system1](action-system1.md) | 49 |
+| [action-system1](action-system1.md) | 52 |
 | [memory-temporal](memory-temporal.md) | 22 |
-| [adaptation](adaptation.md) | 71 |
+| [adaptation](adaptation.md) | 72 |
 
 ## 論文
 
+- 2026-12-08 · [Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study](action-system1.md) · `VLA-0306`
+- 2026-12-08 · [Structured Experience Distillation for VLA Self-Improvement](adaptation.md) · `VLA-0305`
+- 2026-12-08 · [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](action-system1.md) · `VLA-0304`
+- 2026-12-08 · [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](action-system1.md) · `VLA-0303`
 - 2026-12-07 · [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](reasoning-system2.md) · `VLA-0301`
 - 2026-12-05 · [System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes](adaptation.md) · `VLA-0302`
 - 2026-12-04 · [TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](action-system1.md) · `VLA-0300`

@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-18 records · Published date 降順（同日 ID 降順）
+19 records · Published date 降順（同日 ID 降順）
+
+### LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models
+
+- ID: `WAM-0248`
+- Published: 2026-12-08
+- Authors: Peng, Daojie; Liu, Pei; Zheng, Nan; Li, Zheng; Zhang, Lang; Feng, Mingyue; Wang, Yaonong; Ma, Jun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13438) · [PDF](https://arxiv.org/pdf/2612.13438) · [Code](https://github.com/LeapWM/leapbot-ce) · [Project](https://daojiepeng.github.io/LeapBot-CE)
+- Tags: cloud-edge, asynchronous, planning-token, stale-conditioning, latency
+- Model size: 5B（クラウド）; 1.02B（エッジ行動エキスパート）
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+クラウドの動画モデルの中間特徴を圧縮して送り、エッジ側が最新の画像・身体状態を加えて行動を出す。古い特徴も同じ現在観測・正解行動と組み合わせて訓練する。
+
+**主な貢献**
+
+LIBERO評価で動的プラン伝送量36.1 MB→0.34 MB。40ステップ遅延窓の成績はシミュレーション、RTX 4090D・Jetson AGX Orinによるプロファイルとは区別。
+
+**確認記録**
+
+- Checked: 2026-12-09 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/LeapWM/leapbot-ce/blob/main/LICENSE）。 公式の https://huggingface.co/DaojiePENG/leapbot-ce-libero と https://huggingface.co/DaojiePENG/leapbot-ce-robotwin2 にそれぞれ学習済みパラメータの .pt とMITのモデルカード表示を確認。READMEの記載では全バックボーンの単体重みではない。
 
 ### MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision
 
