@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-20 records · Published date 降順（同日 ID 降順）
+21 records · Published date 降順（同日 ID 降順）
+
+### RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
+
+- ID: `AGENT-0226`
+- Published: 2026-12-09
+- Authors: Bingxuan Li; Yizhuo Wu; Siqi Song; Rui Yang; Tong Zhang; Huan Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15093) · [PDF](https://arxiv.org/pdf/2612.15093) · [Project](https://robolive-latent2target.github.io)
+- Tags: latent-grounding, multi-rate-execution, VLM, robot-use-agent
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLMの注意から連続制御目標を直接読み出し、VLMが組み立てた動作ブロックを別周期で実行する。
+
+**主な貢献**
+
+文章による目標出力を省く読み出し器と20 Hzの制御を分離。シミュレータを止めない評価と実機への転移例を報告。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法。公開プロジェクトのコード導線はあるが実装の公開状態は未確認。
 
 ### Kinex: One Self-Improving Agent for Every Robot
 

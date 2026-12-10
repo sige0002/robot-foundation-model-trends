@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-53 records · Published date 降順（同日 ID 降順）
+55 records · Published date 降順（同日 ID 降順）
+
+### Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners
+
+- ID: `HYBRID-0209`
+- Published: 2026-12-09
+- Authors: Zirui Li; Zhiqi Mao; Kuiyu Chen; Zhi Hou; Yangang Ren; Dongming Wu; Qihang Huang; Ziwei Liu; Chen Lv
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14682) · [PDF](https://arxiv.org/pdf/2612.14682)
+- Tags: continual-learning, coding-agent, counterfactual-probes, skill-retention
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作工程の分解、反事実プローブ、対応付き検証をコーディングエージェントへ渡し、VLA追加学習の忘却を診断する。
+
+**主な貢献**
+
+LIBERO-Spatialの4課題で損失低下と実行成功の乖離を調べ、診断から経験再生ルールを組み立てた。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTMLを確認。シミュレーションの継続学習であり実機の自動改善を検証したものではない。
 
 ### PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies
 
@@ -229,6 +254,31 @@ SO-101の把持シミュレーションでは校正などのずれを補い、�
 
 - Checked: 2026-12-07 · Review: verified
 - arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
+
+### Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
+
+- ID: `HYBRID-0208`
+- Published: 2026-12-03 · Updated: 2026-12-07
+- Authors: Xinyue Zhu; Shuangyu Xie; Kaiyuan Chen; Uksang Yoo; Yuke Zhu; Linxi Fan; Spencer Huang; Ken Goldberg
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06252) · [PDF](https://arxiv.org/pdf/2612.06252) · [Code](https://github.com/XinyueZhuXY/agentic-data-curation) · [Project](https://xinyuezhu.com/agentic-data-curation/)
+- Tags: data-curation, coding-agent, imitation-learning, phase-diagnosis
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+コーディングエージェントがシミュレータの教師プログラム、収集データ、学習設定を反復修正し、失敗を工程単位で調べる。
+
+**主な貢献**
+
+比較可能な9単一タスクでは平均39.72%から98.39%。11タスク平均98.0%は別の分母で、実機は最終方策の評価。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v2の表2・4・8と付録D。単一タスク計173学習ジョブ。MIT実装と公開チェックポイント一覧を確認：https://huggingface.co/xinyue-zhu/agentic-data-curation
 
 ### Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
 

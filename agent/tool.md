@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-22 records · Published date 降順（同日 ID 降順）
+24 records · Published date 降順（同日 ID 降順）
+
+### RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring
+
+- ID: `AGENT-0229`
+- Published: 2026-12-09
+- Authors: Pang-Chi Lo; Kashu Yamazaki; Yash Jangir; Brian Yang; Yidi Zhang; Katerina Fragkiadaki
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15479) · [PDF](https://arxiv.org/pdf/2612.15479) · [Project](https://robotarena360.github.io/)
+- Tags: simulation-evaluation, agentic-scoring, digital-twin, process-milestones
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実環境の画像からシミュレーション用のデジタルツインを構築し、コーディングエージェントがタスクの採点プログラムを生成する。
+
+**主な貢献**
+
+シミュレータの内部状態で工程を採点し、推論時にVLMを使う映像採点と区別。DROID由来20環境で方策を比較した。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTMLおよびプロジェクト。実機の映像だけから同じ工程を採点できるとはしていない。
+
+### SpecRUA: Speculative Robot-Use Agents
+
+- ID: `AGENT-0225`
+- Published: 2026-12-09
+- Authors: Yu-Yang Qian; Xinghao Xie; Yuanbo Yang; Lanxiang Hu; Shaoxiong Duan; Hao Zhang; Peng Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14929) · [PDF](https://arxiv.org/pdf/2612.14929)
+- Tags: speculation, latency, read-only-tools, robot-use-agent
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット操作エージェントの推論と読み取りツールを並列化し、実行中に次段のツール呼び出しを準備する。
+
+**主な貢献**
+
+物理行動と異なり読み取りは先行可能と整理し、次段は実行後の新観測で確定。ベンチマークで最大19.0%の総遅延短縮。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨とHTML手法。著者リンク先にREADMEと素材のみを確認、実装・重みは未確認：https://github.com/LAMDA-effML/SpecRUA
 
 ### Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents
 

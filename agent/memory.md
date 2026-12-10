@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-15 records · Published date 降順（同日 ID 降順）
+16 records · Published date 降順（同日 ID 降順）
+
+### Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
+
+- ID: `AGENT-0227`
+- Published: 2026-12-09
+- Authors: Jiaji Deng; Hao Chen; Yue Wu; Zhaoyang Liu; Bolin Ding
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15352) · [PDF](https://arxiv.org/pdf/2612.15352) · [Code](https://github.com/tapeo-ai/robot-daily-exam) · [Project](https://www.robot-daily-exam.com)
+- Tags: robot-use-agent, persistent-memory, workplace-benchmark, physical-verification
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+六つの模擬職場で十日間の作業を連続実行し、対話から作業ノートや制御コードを残すロボットエージェントを評価する。
+
+**主な貢献**
+
+日をまたぐ記憶と隠れた職場制約への順応を比較。利用者シミュレータの判定は物理的な検証より成功を過大評価し得る。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML。MITのベンチマーク実装を確認。比較対象の基盤モデルは本論文で学習・公開した重みではない。
 
 ### Robots Should Not Start Over
 

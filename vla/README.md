@@ -3,18 +3,21 @@
 
 [← データベース](../README.md)
 
-206 records · 正本: [papers.csv](../papers.csv)
+209 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [perception-representation](perception-representation.md) | 48 |
 | [reasoning-system2](reasoning-system2.md) | 12 |
 | [action-system1](action-system1.md) | 52 |
-| [memory-temporal](memory-temporal.md) | 22 |
-| [adaptation](adaptation.md) | 72 |
+| [memory-temporal](memory-temporal.md) | 23 |
+| [adaptation](adaptation.md) | 74 |
 
 ## 論文
 
+- 2026-12-09 · [Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation](memory-temporal.md) · `VLA-0309`
+- 2026-12-09 · [ViewLA: Recovering Frozen VLA Performance through Active Camera Control](adaptation.md) · `VLA-0308`
+- 2026-12-09 · [Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](adaptation.md) · `VLA-0307`
 - 2026-12-08 · [Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study](action-system1.md) · `VLA-0306`
 - 2026-12-08 · [Structured Experience Distillation for VLA Self-Improvement](adaptation.md) · `VLA-0305`
 - 2026-12-08 · [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](action-system1.md) · `VLA-0304`

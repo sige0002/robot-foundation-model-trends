@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-37 records · Published date 降順（同日 ID 降順）
+38 records · Published date 降順（同日 ID 降順）
+
+### Genius-Holo: Unified Robot Learning with Semantic World Prediction
+
+- ID: `HYBRID-0211`
+- Published: 2026-12-09
+- Authors: Jianyu Wang; Qian Ye; Xinlin Wang; Siran Xianyu; Zhen Wang; Lu Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15208) · [PDF](https://arxiv.org/pdf/2612.15208)
+- Tags: semantic-world-prediction, temporal-autoencoder, mixture-of-transformers, video-action
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+時間整合な再構成と視覚意味特徴を一緒に学ぶ潜在を導入し、理解・世界予測・行動生成を統合する。
+
+**主な貢献**
+
+理解側で言語と観測の条件をまとめ、生成側で未来映像と行動を個別または同時に予測。LIBERO、RoboTwin、実機で検証。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法を確認。リンクが崩れた書誌抽出文字列はURLとして採用しない。
 
 ### WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies
 

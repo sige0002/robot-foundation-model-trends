@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-101 records · Published date 降順（同日 ID 降順）
+105 records · Published date 降順（同日 ID 降順）
+
+### Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models
+
+- ID: `WAM-0260`
+- Published: 2026-12-09
+- Authors: Kaiwen Song; Tenghui Wang; Kerui Ren; Yuping He; Jinkai Cui; Haoyu Guo; Chunhua Shen; Tao Lu; Junting Dong; Mulin Yu; Juyong Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15069) · [PDF](https://arxiv.org/pdf/2612.15069) · [Project](https://kevin2000a.github.io/lend_me_your_hands/)
+- Tags: egocentric-pretraining, human-demonstrations, action-representation, data-scaling
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人の一人称動画によるWAM事前学習について、行動座標系、動画のみの学習、外観やカメラ運動を比較する。
+
+**主な貢献**
+
+ロボット後学習を固定し、人動画17,500時間とロボット8,300時間を学習サンプル数を揃えて比較。改善幅を基準とした約90%で、絶対成功率90%ではない。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨とHTMLを確認。人のみは事前学習段階の条件で、ロボット後学習は別。
+
+### DAGR-WAM: Delayed Action-Gradient Release for World Action Models
+
+- ID: `WAM-0258`
+- Published: 2026-12-09
+- Authors: Enrique Sanchez; Brais Martinez; Isma Hadji; Georgios Tzimiropoulos
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14879) · [PDF](https://arxiv.org/pdf/2612.14879)
+- Tags: gradient-routing, video-backbone, joint-training, robustness
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画バックボーンと行動ヘッドの同時訓練で、学習初期のみ行動損失のバックボーンへの勾配を遮断する。
+
+**主な貢献**
+
+動画特徴を対象環境に先に適応させ、行動ヘッドは初期から訓練し、後で行動勾配を解放する。凍結後の微調整や勾配スケールと比較。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法を確認。潜在次元崩壊への直接対策ではない。
+
+### PAD-WAM: Predict As Needed in World Action Model
+
+- ID: `WAM-0257`
+- Published: 2026-12-09
+- Authors: Jun Sun; Hao Guo; Wanjun Cao; Jiaao Li; Yunfeng Wu; Ning Liu; Liang Dong; Liwei Xu; Juncheng Guo; Hongyin Zhang; Shangke Lyu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14844) · [PDF](https://arxiv.org/pdf/2612.14844)
+- Tags: adaptive-foresight, gating, action-distillation, efficient-inference
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在観測から、未来予測を使う経路と直接行動を生成する経路をチャンク単位で選ぶWAM。
+
+**主な貢献**
+
+報酬でゲートと直接経路を学習し、予測経路からも蒸留。LIBERO-Plusで成功73.7%、予測利用58.9%、常時予測比較で推論1.35倍。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法を確認。速度は論文内のFast-WAM-IDM比較で、エッジ機器一般の測定ではない。
 
 ### What Do Continual World Action Models Actually Forget?
 
@@ -54,6 +129,31 @@ LIBEROの比較で元の行動誤差の増加が逆動力学経由より大き�
 
 - Checked: 2026-12-09 · Review: verified
 - arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式コードページ https://github.com/bl9cksheep/touch-in-the-loop-code はREADMEのみで今後公開と明記。https://huggingface.co/bl9cksheep/TouchCompass のファイル一覧では重み未公開。TouchAtlasのデータ案内とは別。
+
+### UniWAVE: Unifying World as Video for Embodied Intelligence
+
+- ID: `WAM-0255`
+- Published: 2026-12-07
+- Authors: Yikun Miao; Hongrui Yin; Zhiming Liu; Teng Xi; Xiaoyi Pang; Quanxin Shou; Ziyu Wang; Bohai Gu; Haodong Wang; Guoxin Zhang; Pengfei Wan; Song Guo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.11656) · [PDF](https://arxiv.org/pdf/2612.11656) · [Project](https://joshmiao.github.io/UniWAVE/)
+- Tags: action-video, orthographic-projection, inverse-dynamics, video-latents
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手先位置・姿勢・グリッパ指令をロボット座標系の三面図に描き、動画生成モデルの表現へまとめる。
+
+**主な貢献**
+
+既知の指令の圧縮・復元試験で正投影CNNの位置誤差P95は3.938 mm、透視投影CNNは6.292 mm。実測軌道精度とは別。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の表S16・S18。803 msはA800で32指令生成、テキスト埋め込みキャッシュあり。公式ページの公開コード・重みは確認できず。
 
 ### Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models
 
@@ -158,8 +258,8 @@ LIBEROの比較で元の行動誤差の増加が逆動力学経由より大き�
 ### EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation
 
 - ID: `WAM-0245`
-- Published: 2026-12-05
-- Authors: Zhong, Dake; Wai, Choo Sin; Zhang, Jingye; Liu, Zhifang; Xiao, Siyao; Ding, Zirong; Zhang, Yuhong; Chen, Kangjie; Zhang, Dongbin; Song, Guorui; Wang, Guocun; Jiao, Peng; Wang, Haoqian
+- Published: 2026-12-05 · Updated: 2026-12-09
+- Authors: Zhong, Dake; Wai, Choo Sin; Zhang, Jingye; Ding, Zirong; Song, Guorui; Wang, Guocun; Zhang, Luyuan; Chen, Kangjie; Yang, Minghao; Xiao, Siyao; Zhang, Yuhong; Liu, Zhifang; Wang, Haoqian
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.08581) · [PDF](https://arxiv.org/pdf/2612.08581)
 - Tags: edge-inference, one-step-decoder, Jetson-Orin-NX, kinematics
@@ -177,8 +277,8 @@ Orin NX 16GB・TensorRT FP16で32動作のチャンク推論122 ms、最大6.0 G
 
 **確認記録**
 
-- Checked: 2026-12-08 · Review: verified
-- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+- Checked: 2026-12-10 · Review: verified
+- arXiv v2の著者・投稿履歴を確認。v1/v2のHTML本文テキストを比較し、手法・評価数値の変更は確認されず。実装と学習済み重みは未確認。
 
 ### RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding
 

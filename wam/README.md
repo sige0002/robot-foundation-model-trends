@@ -3,21 +3,28 @@
 
 [← データベース](../README.md)
 
-251 records · 正本: [papers.csv](../papers.csv)
+258 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 57 |
-| [dynamics](dynamics.md) | 30 |
-| [action-coupling](action-coupling.md) | 101 |
+| [world-representation](world-representation.md) | 58 |
+| [dynamics](dynamics.md) | 31 |
+| [action-coupling](action-coupling.md) | 105 |
 | [planning](planning.md) | 44 |
-| [temporal-modeling](temporal-modeling.md) | 19 |
+| [temporal-modeling](temporal-modeling.md) | 20 |
 
 ## 論文
 
+- 2026-12-09 · [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](temporal-modeling.md) · `WAM-0261`
+- 2026-12-09 · [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](action-coupling.md) · `WAM-0260`
+- 2026-12-09 · [AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models](dynamics.md) · `WAM-0259`
+- 2026-12-09 · [DAGR-WAM: Delayed Action-Gradient Release for World Action Models](action-coupling.md) · `WAM-0258`
+- 2026-12-09 · [PAD-WAM: Predict As Needed in World Action Model](action-coupling.md) · `WAM-0257`
+- 2026-12-08 · [Exploring Visual Representations for World-Action Models](world-representation.md) · `WAM-0256`
 - 2026-12-08 · [What Do Continual World Action Models Actually Forget?](action-coupling.md) · `WAM-0249`
 - 2026-12-08 · [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](temporal-modeling.md) · `WAM-0248`
 - 2026-12-08 · [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](action-coupling.md) · `WAM-0247`
+- 2026-12-07 · [UniWAVE: Unifying World as Video for Embodied Intelligence](action-coupling.md) · `WAM-0255`
 - 2026-12-07 · [WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](dynamics.md) · `WAM-0253`
 - 2026-12-07 · [Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models](action-coupling.md) · `WAM-0252`
 - 2026-12-07 · [One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models](dynamics.md) · `WAM-0251`

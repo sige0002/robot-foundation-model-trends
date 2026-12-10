@@ -3,17 +3,21 @@
 
 [← データベース](../README.md)
 
-110 records · 正本: [papers.csv](../papers.csv)
+115 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 53 |
-| [vla-wam](vla-wam.md) | 37 |
-| [wam-agent](wam-agent.md) | 12 |
-| [vla-wam-agent](vla-wam-agent.md) | 8 |
+| [vla-agent](vla-agent.md) | 55 |
+| [vla-wam](vla-wam.md) | 38 |
+| [wam-agent](wam-agent.md) | 13 |
+| [vla-wam-agent](vla-wam-agent.md) | 9 |
 
 ## 論文
 
+- 2026-12-09 · [Steer-S1: Scaling World-Action Models via Steerability Pretraining](vla-wam-agent.md) · `HYBRID-0212`
+- 2026-12-09 · [Genius-Holo: Unified Robot Learning with Semantic World Prediction](vla-wam.md) · `HYBRID-0211`
+- 2026-12-09 · [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](wam-agent.md) · `HYBRID-0210`
+- 2026-12-09 · [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](vla-agent.md) · `HYBRID-0209`
 - 2026-12-08 · [Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization](wam-agent.md) · `HYBRID-0207`
 - 2026-12-08 · [PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0206`
 - 2026-12-08 · [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](vla-wam-agent.md) · `HYBRID-0205`
@@ -28,6 +32,7 @@
 - 2026-12-05 · [SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models](vla-agent.md) · `HYBRID-0202`
 - 2026-12-04 · [DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation](vla-agent.md) · `HYBRID-0194`
 - 2026-12-04 · [Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](vla-agent.md) · `HYBRID-0193`
+- 2026-12-03 · [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](vla-agent.md) · `HYBRID-0208`
 - 2026-12-03 · [Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](vla-wam.md) · `HYBRID-0195`
 - 2026-12-03 · [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0192`
 - 2026-12-03 · [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](vla-wam.md) · `HYBRID-0191`

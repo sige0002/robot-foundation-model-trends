@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+29 records · Published date 降順（同日 ID 降順）
+
+### Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
+
+- ID: `AGENT-0228`
+- Published: 2026-12-09
+- Authors: Xvyuan Liu; Honglin Zhang; Zhiheng Zheng; Zhaolu Wang; Zhuohang Li; Jingbo Xu; Yuwei Du; Jianjie Fang; Xin Zhang; Rongze Tang; Wentao Jiang; Zinuo Zhang; Changxi Wen; Xinchang Zhang; Zekai Chen; Lihong Wang; Liangwei Qin; Yiping Ma; Shuohang Zhang; Haisheng Su; Fengli Xu; Chen Gao; Wei Wu; Yong Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15470) · [PDF](https://arxiv.org/pdf/2612.15470) · [Project](https://manifoldai-research.github.io/phycoder/)
+- Tags: physical-coding, online-RL, robot-use-agent, LIBERO
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在のRGBと検証済みの実行フィードバックを状態として、VLMが6自由度の動作チャンクを出すロボットエージェントをオンライン強化学習する。
+
+**主な貢献**
+
+履歴を伸ばし続けず、状態に対応づけた報酬割当と自己再生を組み合わせる。デモなしのシミュレーション学習を報告。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法。公開モデルは本文リンク先に実ファイルを確認できず、実装とは別に未確認。
 
 ### AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing
 

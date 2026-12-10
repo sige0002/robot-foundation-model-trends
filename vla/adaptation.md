@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-72 records · Published date 降順（同日 ID 降順）
+74 records · Published date 降順（同日 ID 降順）
+
+### ViewLA: Recovering Frozen VLA Performance through Active Camera Control
+
+- ID: `VLA-0308`
+- Published: 2026-12-09
+- Authors: Woojin Jang; Seojin Ji; Junseo Park; Seungchan Kim; Hyung-Sin Kim
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14488) · [PDF](https://arxiv.org/pdf/2612.14488)
+- Tags: active-camera, frozen-VLA, pan-tilt-zoom, calibration
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+既知の訓練時カメラ条件に観測を近づけるため、ロボット自身のキーポイントと姿勢情報でパン・チルト・ズームを補正する。
+
+**主な貢献**
+
+方策を凍結したまま開始前と動作チャンク間に視点を補正。カメラ中心固定・訓練時パラメータ既知が前提。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法を確認。任意のカメラ移設や内部パラメータ未知の適応とは区別。
+
+### Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers
+
+- ID: `VLA-0307`
+- Published: 2026-12-09
+- Authors: Linglin Jing; Junpan Wu; Yuki Huang; bin Hu; Jun Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14407) · [PDF](https://arxiv.org/pdf/2612.14407)
+- Tags: distillation, black-box-teacher, action-normalization, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+混合方策が訪れた状態で教師の物理行動を取得し、生徒側の正規化でフローマッチングの教師信号にする。
+
+**主な貢献**
+
+異なる内部表現・正規化・チャンク長の教師を同じ学習枠で利用し、汎用デモを混ぜて既存技能の保持を試す。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法を確認。教師内部の速度場を直接蒸留する方法とは別。
 
 ### Structured Experience Distillation for VLA Self-Improvement
 

@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-57 records · Published date 降順（同日 ID 降順）
+58 records · Published date 降順（同日 ID 降順）
+
+### Exploring Visual Representations for World-Action Models
+
+- ID: `WAM-0256`
+- Published: 2026-12-08 · Updated: 2026-12-09
+- Authors: Jiacheng Dong; Lin-Zhuo Chen; Fangyi Xu; Jiayi Zhang; Yongkun Wen; Kecheng Zheng; Yinghao Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12528) · [PDF](https://arxiv.org/pdf/2612.12528) · [Code](https://github.com/robbyant-research/VR4WAM) · [Project](https://robbyant-research.github.io/VR4WAM)
+- Tags: visual-representation, feature-forcing, V-JEPA, Wan-VAE, RoboTwin
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+WAMの予測状態を複数の事前学習済み視覚表現で比較し、一方の状態から他方を補助予測して行動生成に条件付ける。
+
+**主な貢献**
+
+RoboTwin外観変動で、単一V-JEPA 20.5%、同表現の補助予測31.1%、Wan VAE補助33.0%。事前学習後の同ベンチは67.1%対67.0%。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v2の表6・9。MIT実装を確認。Hugging Faceに事前学習・ベンチ別safetensors掲載：https://huggingface.co/Robbyant-Research/VR4WAM
 
 ### StateWAM: Persistent World State for World Action Models
 

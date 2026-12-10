@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-22 records · Published date 降順（同日 ID 降順）
+23 records · Published date 降順（同日 ID 降順）
+
+### Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation
+
+- ID: `VLA-0309`
+- Published: 2026-12-09
+- Authors: Jiacong Zhou; Jiaxu Miao; Yourun Lin; Tian Xu; Xiaoxing You; Jun Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14495) · [PDF](https://arxiv.org/pdf/2612.14495)
+- Tags: recurrent-memory, episodic-memory, visual-retrieval, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+短い回帰状態と、過去画像の特徴を保持するエピソード記憶を組み合わせたVLA。
+
+**主な貢献**
+
+注意のクエリごとに固定数の関連視覚記憶を読むことで、継続的な進捗要約と過去の局所証拠を分ける。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法を確認。固定取得数は記憶保存・検索全体の計算量が一定であることを意味しない。
 
 ### TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation
 

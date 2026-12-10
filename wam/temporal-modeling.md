@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-19 records · Published date 降順（同日 ID 降順）
+20 records · Published date 降順（同日 ID 降順）
+
+### Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data
+
+- ID: `WAM-0261`
+- Published: 2026-12-09
+- Authors: Xiaoquan Sun; Dongchen Zheng; Junyang Zheng; Xinyu Tong; Can Chen; Jiayu Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15177) · [PDF](https://arxiv.org/pdf/2612.15177)
+- Tags: continual-pretraining, egocentric-video, data-curation, progress-supervision
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人の一人称映像・実機・シミュレーションから約6,100時間を選別し、2段階でWAMを継続事前学習する。
+
+**主な貢献**
+
+過去データを各段階に再投入し、サブタスクの記憶と進捗予測を付加。時間反転の補助データで進捗と単純な時刻の一致を崩す。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法。参照データセットの公開と本モデルの重み公開は別。
 
 ### LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models
 

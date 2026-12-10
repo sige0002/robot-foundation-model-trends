@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-30 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models
+
+- ID: `WAM-0259`
+- Published: 2026-12-09
+- Authors: Le-Tuan Nguyen; Minh-Duong Nguyen; Dung D. Le
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15008) · [PDF](https://arxiv.org/pdf/2612.15008)
+- Tags: residual-motion, visual-world-model, action-sensitivity, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+過去の潜在状態を内容の基準に残し、行動で変わる成分を残差運動として予測する。
+
+**主な貢献**
+
+小さな運動表現を用い、行動に応じた未来の分離とロールアウト安定性を正則化で支援。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法。Atari100KおよびDeepMind Visual Controlによる支持的基礎研究。
 
 ### WorldTruth: Benchmarking Failure Fidelity in Robotic World Models
 

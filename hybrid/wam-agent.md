@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-12 records · Published date 降順（同日 ID 降順）
+13 records · Published date 降順（同日 ID 降順）
+
+### DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding
+
+- ID: `HYBRID-0210`
+- Published: 2026-12-09
+- Authors: Zheng Cao; Yuncong Yang; Jiaben Chen; Kushaan Naskar; Haoyu Zhen; Chuang Gan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15199) · [PDF](https://arxiv.org/pdf/2612.15199) · [Project](https://dejaworld.github.io)
+- Tags: in-context-dynamics, video-world-model, heterogeneous-embodiment, action-preview
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画と行動の文脈例を与えて、環境やロボットごとの指令の意味を推定する行動条件付き動画モデル。
+
+**主な貢献**
+
+未知の設定で再学習せずに文脈例から動力学を調整し、VLMによる候補行動の事前比較に予測を用いる。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法・プロジェクト。未知環境での普遍的な無校正保証ではない。
 
 ### Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization
 

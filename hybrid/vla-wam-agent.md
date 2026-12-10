@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-8 records · Published date 降順（同日 ID 降順）
+9 records · Published date 降順（同日 ID 降順）
+
+### Steer-S1: Scaling World-Action Models via Steerability Pretraining
+
+- ID: `HYBRID-0212`
+- Published: 2026-12-09
+- Authors: Hanyang Yu; Haitao Lin; Qijin She; Wun Lam Yeung; Yu Liu; Yutong Wang; Jingbo Zhang; Zeyu Huang; He Zhang; Zeming Li; Ping Tan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15277) · [PDF](https://arxiv.org/pdf/2612.15277) · [Code](https://github.com/hanyangyu1021/Steer-S1) · [Project](https://hanyangyu1021.github.io/Steer-S1/)
+- Tags: steerable-WAM, VLM-guidance, progress-prediction, RoboTwin
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+外部VLMのサブタスク指示、対象領域、2次元手先軌道を受け取り、WAMが制御と未来予測を担う。
+
+**主な貢献**
+
+6,500時間のガイダンス付き事前学習を構築し、ガイダンス進捗の学習で物理操作につなぐ。
+
+**確認記録**
+
+- Checked: 2026-12-10 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML。MIT実装と事前学習・RoboTwin・RoboDojo重みファイル一覧を確認：https://huggingface.co/Hanyangyu/Steer-S1-ckpt
 
 ### GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling
 
