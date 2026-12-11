@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-12 records · Published date 降順（同日 ID 降順）
+13 records · Published date 降順（同日 ID 降順）
+
+### Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back
+
+- ID: `VLA-0310`
+- Published: 2026-12-09
+- Authors: Yu-Fan Lin; Chih-Chung Hsu; Xin Li; Ming-Ching Chang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14234) · [PDF](https://arxiv.org/pdf/2612.14234) · [Project](https://vanlinlin.github.io/instruction-writeback/)
+- Tags: instruction-write-back, kv-intervention, language-grounding
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結したVLAで、指示と中立文の差が画像の鍵・値表現に表れる場合、その差分を推論時に増幅する。
+
+**主な貢献**
+
+指示されたマグを最初に向くが途中で別のマグに流れる失敗を分離し、再学習なしで指示信号を補強した。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–5確認。新しい開始条件のマグ実験で50.8→94.2%。LIBERO-CFでは改善するが、元のLIBEROでは4.05ポイント低下。全VLAに有効とは報告していない。
 
 ### SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation
 

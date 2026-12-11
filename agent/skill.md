@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+24 records · Published date 降順（同日 ID 降順）
+
+### From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
+
+- ID: `AGENT-0233`
+- Published: 2026-12-10
+- Authors: Peiyan Li; Tianyi Xia; Yunfan Lou; Yutao Wang; Xiyu Zhu; Tianle Jin; Chengdong Xu; Zihan Wang; Zeding Li; Junjian Chi; Qisen Ma; Wenke Xia; Zhi Wang; Wen Ye; Yixiang Chen; Jiabing Yang; Yuan Xu; Yuze Zhu; Yide Guan; Wenxuan Song; Qiwei Li; Jun Guo; Pinxin Liu; Yingdong Hu; Dong An; Keji He; Chenyang Si; Shiyu Huang; Zhibo Pang; Sizhe An; Xiao Ma; Hanwu Liu; Yan Huang; Liang Wang; Tao Kong; Baoqiu Cui; Tieniu Tan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17072) · [PDF](https://arxiv.org/pdf/2612.17072) · [Project](https://robot-opensauce.github.io/)
+- Tags: OpenSauce, skill-transfer, coding-agent, environment-mcp
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+開発・デバッグの経験を、コーディングエージェントが別機体へ持ち運べる明示的スキルに蒸留する。
+
+**主な貢献**
+
+機体に依存しない作業知識と環境固有の操作MCPを分け、新しいロボットごとにスキルを適応する。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–5・公式ページ確認。8シミュレーション基盤・2実機形態の評価は著者設定。転用側に実行・デバッグの試行が必要。
+
+### LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints
+
+- ID: `AGENT-0232`
+- Published: 2026-12-10
+- Authors: Meilin Suo; Jun Xie; Junliang Zhang; Huanxu Lin; Yangguang Sun; Zechen Bai; XiaoGuang Ma
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16642) · [PDF](https://arxiv.org/pdf/2612.16642) · [Code](https://github.com/Boxjod/LoopROS_Client) · [Project](https://loopmaster.ai/loopros/?lang=en)
+- Tags: LoopROS, self-improvement, physical-constraints, trajectory-editing
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+実演から得る論理的制約で動作区間の選択・評価・再利用を管理し、物理的条件を踏まえて区間ごとの軌道を調整する。
+
+**主な貢献**
+
+論理による経験再利用と、積み上がった軌道誤差を抑える局所調整を同じ自己改善ループに接続する。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4・公式ページ確認。RoboDojoのスコアと実機デモは別評価。公開クライアントと研究パイプライン全体の範囲は区別。デプロイ用クライアント実装。プランニングを行うBrainとは別。 実装GPL-3.0: https://github.com/Boxjod/LoopROS\_Client/blob/main/LICENSE 。
+
+### Dataset as Policy: Generalizing Dexterity through Agentic Composition
+
+- ID: `AGENT-0231`
+- Published: 2026-12-09
+- Authors: Jingliang Li; Daoyuan Zhu; Jindou Jia; Jiahua Dong; Tuo An; Yuxuan Hu; Yuman Gao; Jianfei Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.14378) · [PDF](https://arxiv.org/pdf/2612.14378) · [Project](https://jingliangli.com/DaP/)
+- Tags: DaP, contact-snippet, skill-graph, tactile-adaptation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指先の接触変化で実演を短い動作に分け、コーディングエージェントが検索・連結し、新しいロボット作業のプログラムを作る。
+
+**主な貢献**
+
+同一の手と物体クラスで接続候補を作り、実行時に物体座標系・触覚への適応と可動性や衝突の検査を行う。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§2–3・付録実機結果確認。実機40/50は対象機上でのプログラム調整後。公開SharpaDexは元データで、生成プログラムや重みの公開を意味しない。
 
 ### RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
 

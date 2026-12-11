@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-44 records · Published date 降順（同日 ID 降順）
+45 records · Published date 降順（同日 ID 降順）
+
+### ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models
+
+- ID: `WAM-0262`
+- Published: 2026-12-10
+- Authors: Jiaxiang Zhou; HaoRan Wang; Qiyuan Zhang; Xiao Liu; Yiqun Zhou; Fanqi Kong; Dehai Zhao; Ruoxiang Li; Ziming Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16079) · [PDF](https://arxiv.org/pdf/2612.16079)
+- Tags: ExFlow, rollout-grounding, LeWM, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結した行動条件付き世界モデルの上で、実行可能な行動列の圧縮表現と、目標に沿う候補列を出す生成器を段階的に学ぶ。
+
+**主な貢献**
+
+候補を再帰ロールアウトで評価し、低い予算でも実行可能性と目標到達の両方を反映して提案を学習する。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。LeWMの5シミュレーション課題で平均成功98.37%。報告の高速化はバッチ償却済みオンライン推論時間で、実機応答時間ではない。
 
 ### Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models
 

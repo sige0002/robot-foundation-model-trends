@@ -3,24 +3,30 @@
 
 [← データベース](../README.md)
 
-129 records · 正本: [papers.csv](../papers.csv)
+135 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
-| [code](code.md) | 29 |
-| [skill](skill.md) | 21 |
-| [tool](tool.md) | 24 |
+| [code](code.md) | 30 |
+| [skill](skill.md) | 24 |
+| [tool](tool.md) | 25 |
 | [memory](memory.md) | 16 |
-| [replanning](replanning.md) | 17 |
+| [replanning](replanning.md) | 18 |
 
 ## 論文
 
+- 2026-12-10 · [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](code.md) · `AGENT-0235`
+- 2026-12-10 · [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](tool.md) · `AGENT-0234`
+- 2026-12-10 · [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](skill.md) · `AGENT-0233`
+- 2026-12-10 · [LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints](skill.md) · `AGENT-0232`
+- 2026-12-09 · [Dataset as Policy: Generalizing Dexterity through Agentic Composition](skill.md) · `AGENT-0231`
 - 2026-12-09 · [RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](tool.md) · `AGENT-0229`
 - 2026-12-09 · [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](code.md) · `AGENT-0228`
 - 2026-12-09 · [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](memory.md) · `AGENT-0227`
 - 2026-12-09 · [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](skill.md) · `AGENT-0226`
 - 2026-12-09 · [SpecRUA: Speculative Robot-Use Agents](tool.md) · `AGENT-0225`
+- 2026-12-08 · [Agentic Progress Estimation for Robotic Tasks](replanning.md) · `AGENT-0230`
 - 2026-12-08 · [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](code.md) · `AGENT-0224`
 - 2026-12-08 · [Kinex: One Self-Improving Agent for Every Robot](skill.md) · `AGENT-0223`
 - 2026-12-08 · [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](tool.md) · `AGENT-0222`

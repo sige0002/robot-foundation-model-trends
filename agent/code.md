@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-29 records · Published date 降順（同日 ID 降順）
+30 records · Published date 降順（同日 ID 降順）
+
+### PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
+
+- ID: `AGENT-0235`
+- Published: 2026-12-10
+- Authors: Ruiyang Si; Guodong Lv; Jiayu Huang; Haoqing Wang; Xiaoyi Zhang; Kewei Zhang; Feixiang Ruan; Yintianrun Zhang; Yufan Deng; Yichen Liu; Xu Huang; Ye Huang; Yihao Zhang; Hao Chen; Shukai Gong; Duomin Wang; Haiwen Feng; Xiuyu Li; Zhen Dong; Daquan Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17172) · [PDF](https://arxiv.org/pdf/2612.17172) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/)
+- Tags: PyRUA-Coder, executable-code, tool-use, residual-contextual-reasoning
+- Model size: 27B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実行コードにタスクの前提など必要な文脈だけを注釈として持たせ、汎用の視覚言語モデルにロボット操作を行わせる。
+
+**主な貢献**
+
+直接の手先操作と高レベル関数呼び出しにコード表現を共有し、大きな独立推論文を使う比較手法に対してトークンを削減。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§2–5と公式サイト確認。RoboTwin 2.0と未知の双腕実機での評価は別。約1秒は推論ターンで制御周期ではない。論文のリンク先Coderブランチは公開予告のみ。基盤VLMの重みを本モデルの重みと区別。
 
 ### Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
 

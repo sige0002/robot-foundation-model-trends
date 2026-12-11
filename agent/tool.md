@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-24 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events
+
+- ID: `AGENT-0234`
+- Published: 2026-12-10
+- Authors: Zijian Wu; Mazeyu Ji; Yuelei Li; Xinglei Yu; Qiming Qiu; Zhongyuan Bao; Shengzhe Gan; Haowen Gong; Xun Cao; Hao Zhu; Fangneng Zhan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17163) · [PDF](https://arxiv.org/pdf/2612.17163) · [Project](https://zijian-wu.github.io/TouchMeter/)
+- Tags: TouchMeter, reward-model, contact, multimodal-supervision
+- Model size: 4B backbone
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+触覚変化や把持器状態をもとに接触イベントを抽出し、指示に沿った進捗を推定するロボット報酬モデルを学ぶ。
+
+**主な貢献**
+
+接触の主要時刻と次イベントまでの時間を補助監督とし、触覚ありの学習からRGBのみで使える経路も作る。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§2–5確認。イベント擬似ラベルと独立した実機接触真値は同一ではない。論文に公開予定の記載、成果物の現物は未確認。
 
 ### RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring
 

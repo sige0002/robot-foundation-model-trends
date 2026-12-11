@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-55 records · Published date 降順（同日 ID 降順）
+58 records · Published date 降順（同日 ID 降順）
+
+### Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning
+
+- ID: `HYBRID-0215`
+- Published: 2026-12-10
+- Authors: Zirui Li; Zhiqi Mao; Dongming Wu; Qihang Huang; Yangang Ren; Boyu Ma; Ziwei Liu; Chen Lv
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16706) · [PDF](https://arxiv.org/pdf/2612.16706) · [Code](https://github.com/lzrbit/ALTER)
+- Tags: ALTER, continual-learning, weight-space-programming, LoRA
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+LoRAでVLAに新しい作業を学習した後、LLMエージェントが重み更新の適用条件を編集し、古い作業での忘却を抑える。
+
+**主な貢献**
+
+新しいスキル学習と旧スキル保持を分離し、追加勾配学習なしの短い編集プログラムを、限られた練習ロールアウトから作る。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§III–IV確認。π0.5とLIBERO-PRO上の物体入替タスクで評価。実機や任意の新旧タスクへの一般化は未検証。実験用コードとHugging FaceのLoRA・編集済みアダプタのsafetensorsを確認: https://huggingface.co/datasets/lzrbit/ALTER/tree/main/adapters 。基盤モデルとは別。 実装MIT: https://github.com/lzrbit/ALTER/blob/main/LICENSE 。
+
+### SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery
+
+- ID: `HYBRID-0214`
+- Published: 2026-12-10
+- Authors: Boxiang Wang; Huizhi Chen; Zhiquan Wang; Zhaolin Yuan; Chao Yao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16278) · [PDF](https://arxiv.org/pdf/2612.16278)
+- Tags: SAVER, factor-diagnosis, execution-monitoring, local-recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+成功軌跡から状態の整合性と物理因子ごとの通常範囲を学び、実行中の異常を検出して局所的に復旧する。
+
+**主な貢献**
+
+擬似不整合を使う結合スコアで検出し、因子別の偏差から成功例の復旧先を選ぶ。方策全体を再学習しない。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。LIBERO-10でAUROC 92.70%の報告。因子推定の評価は実機の故障原因の完全同定とは異なる。
 
 ### Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners
 
@@ -79,6 +129,31 @@ LIBERO-Spatialの4課題で損失低下と実行成功の乖離を調べ、診�
 
 - Checked: 2026-12-09 · Review: verified
 - arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
+
+### Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation
+
+- ID: `HYBRID-0213`
+- Published: 2026-12-07
+- Authors: Jiahui Zhao; Yueyao Si; Yeying Jin; Mengxuan Tian; Haoran Chen; Jingxiang Guo; Ziyi Ye; Haoyu Zhao; Shuicheng Yan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10240) · [PDF](https://arxiv.org/pdf/2612.10240) · [Project](https://zhaooo1166.github.io/Sisyphus/)
+- Tags: Sisyphus, real-robot-reset, placement-verification
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚言語モデルで戻す物体と目標位置を選び、色や形の属性を指定してOutis-VLAで実機の作業台を復元する。
+
+**主な貢献**
+
+誤把持・配置・後続動作による再ずれを別々に検証する。表8の完全版は無介助13/15回、配置検証なしは7/15回。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4・付録H確認。2時間の25試行では試行間の初期配置を人が作り直した。別の同一方策比較では無介入化と試行処理量は別の結果。動画は公開、実装・重み未確認。
 
 ### NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop
 

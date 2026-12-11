@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-58 records · Published date 降順（同日 ID 降順）
+59 records · Published date 降順（同日 ID 降順）
+
+### Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction
+
+- ID: `WAM-0265`
+- Published: 2026-12-10
+- Authors: Adarsh Kappiyath; Xiatian Zhu; Lu Yin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16728) · [PDF](https://arxiv.org/pdf/2612.16728)
+- Tags: LeWM, JEPA, feature-suppression, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+潜在予測が表しにくい特徴を捨てる問題に対して、動画の時間的な近さと、予測誤差の大きさを自己教師信号にして補う。
+
+**主な貢献**
+
+Temporal DiscriminationとCAREを導入し、LeWMのロボット状態読み出しやDINOv2の属性プローブで表現の保持を評価した。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。BridgeData V2の平均NMSEはMotionJEPA比で線形4%、MLP18%低下。潜在次元崩壊や閉ループ方策成功の検証とは別。
 
 ### Exploring Visual Representations for World-Action Models
 

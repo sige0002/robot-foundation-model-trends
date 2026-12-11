@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-209 records · 正本: [papers.csv](../papers.csv)
+215 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 48 |
-| [reasoning-system2](reasoning-system2.md) | 12 |
-| [action-system1](action-system1.md) | 52 |
+| [perception-representation](perception-representation.md) | 50 |
+| [reasoning-system2](reasoning-system2.md) | 13 |
+| [action-system1](action-system1.md) | 53 |
 | [memory-temporal](memory-temporal.md) | 23 |
-| [adaptation](adaptation.md) | 74 |
+| [adaptation](adaptation.md) | 76 |
 
 ## 論文
 
+- 2026-12-10 · [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](adaptation.md) · `VLA-0315`
+- 2026-12-10 · [FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models](perception-representation.md) · `VLA-0314`
+- 2026-12-10 · [Visual State-Attention Stagnation for Detecting and Escaping VLA Failures](adaptation.md) · `VLA-0313`
+- 2026-12-10 · [How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies](action-system1.md) · `VLA-0312`
+- 2026-12-10 · [Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models](perception-representation.md) · `VLA-0311`
+- 2026-12-09 · [Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back](reasoning-system2.md) · `VLA-0310`
 - 2026-12-09 · [Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation](memory-temporal.md) · `VLA-0309`
 - 2026-12-09 · [ViewLA: Recovering Frozen VLA Performance through Active Camera Control](adaptation.md) · `VLA-0308`
 - 2026-12-09 · [Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](adaptation.md) · `VLA-0307`

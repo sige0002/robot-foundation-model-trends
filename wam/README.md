@@ -3,18 +3,26 @@
 
 [← データベース](../README.md)
 
-258 records · 正本: [papers.csv](../papers.csv)
+266 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 58 |
+| [world-representation](world-representation.md) | 59 |
 | [dynamics](dynamics.md) | 31 |
-| [action-coupling](action-coupling.md) | 105 |
-| [planning](planning.md) | 44 |
-| [temporal-modeling](temporal-modeling.md) | 20 |
+| [action-coupling](action-coupling.md) | 109 |
+| [planning](planning.md) | 45 |
+| [temporal-modeling](temporal-modeling.md) | 22 |
 
 ## 論文
 
+- 2026-12-10 · [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](action-coupling.md) · `WAM-0269`
+- 2026-12-10 · [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](temporal-modeling.md) · `WAM-0268`
+- 2026-12-10 · [Diagnose Before You Distill: Few-Step World-Action Models Without Training](action-coupling.md) · `WAM-0267`
+- 2026-12-10 · [Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models](action-coupling.md) · `WAM-0266`
+- 2026-12-10 · [Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction](world-representation.md) · `WAM-0265`
+- 2026-12-10 · [GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior](action-coupling.md) · `WAM-0264`
+- 2026-12-10 · [Learning Latent Skills for Hierarchical World Models](temporal-modeling.md) · `WAM-0263`
+- 2026-12-10 · [ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models](planning.md) · `WAM-0262`
 - 2026-12-09 · [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](temporal-modeling.md) · `WAM-0261`
 - 2026-12-09 · [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](action-coupling.md) · `WAM-0260`
 - 2026-12-09 · [AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models](dynamics.md) · `WAM-0259`

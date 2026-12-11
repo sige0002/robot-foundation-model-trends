@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-74 records · Published date 降順（同日 ID 降順）
+76 records · Published date 降順（同日 ID 降順）
+
+### MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
+
+- ID: `VLA-0315`
+- Published: 2026-12-10
+- Authors: Weiyu Zhao; Haozhe Xie; Shuo Yang; Sizhe Zhao; Huan Wang; Shuigen Wang; Qinglin Liu; Chenyang Wang; Shengping Zhang; Xiangyang Ji
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16918) · [PDF](https://arxiv.org/pdf/2612.16918) · [Code](https://github.com/Weiyu0726/MiDiVLA) · [Project](https://weiyu0726.github.io/midivla/)
+- Tags: MiDiVLA, latent-action, video-pretraining, multiscale-quantization
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+インターネット動画の量子化潜在を多段階で分析し、動作を表す擬似ラベルでVLAを事前学習してロボットデータに適応する。
+
+**主な貢献**
+
+動作の主成分を最粗スケールに寄せる制約と、複数時点の遷移を組み合わせる学習を導入する。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§III–VI・公式ページ確認。著者のEgoDex設定でFranka実機4課題平均38.7→61.7%。粗視化は全ての動作情報が単一スケールにあるという主張ではない。学習・出力スクリプトあり。一部上流LAPAはMITだが、リポジトリ全体の実装ライセンスは確認できず。リンク先の基盤重みとMiDiVLA学習済み重みを区別。
+
+### Visual State-Attention Stagnation for Detecting and Escaping VLA Failures
+
+- ID: `VLA-0313`
+- Published: 2026-12-10
+- Authors: Hyeonbeom Choi; Daechul Ahn; Taewook Kang; Jonghyun Choi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16143) · [PDF](https://arxiv.org/pdf/2612.16143) · [Project](https://hyeonbeomchoi.github.io/projects/vsas/)
+- Tags: VSAS, AVS, runtime-monitor, failure-recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚状態と行動に関わる視覚注意が連続してほとんど変わらない現象を、VLAの反復失敗を見つける信号に使う。
+
+**主な貢献**
+
+滞留スコアで小さな視覚変化の増幅を制御し、1判断1回の順伝播のまま失敗検出と行動の立て直しを試す。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–5・公式ページ確認。4方策を評価。停滞信号は接触の独立計測やすべての停止の原因同定ではない。
 
 ### ViewLA: Recovering Frozen VLA Performance through Active Camera Control
 

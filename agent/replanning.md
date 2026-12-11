@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-17 records · Published date 降順（同日 ID 降順）
+18 records · Published date 降順（同日 ID 降順）
+
+### Agentic Progress Estimation for Robotic Tasks
+
+- ID: `AGENT-0230`
+- Published: 2026-12-08
+- Authors: Minha Lee; Jonghoon Lee; Byungwoo Jeon; Seong Hyeon Park; Jinwoo Shin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.13848) · [PDF](https://arxiv.org/pdf/2612.13848)
+- Tags: APE, progress-estimation, physical-effects, failure-recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+把持器の動き、物体状態、接触をVLMベースの別々の担当に観測させ、実行の進み具合と失敗を推定する。
+
+**主な貢献**
+
+進捗を単一スコアで終わらせず、失敗時点・種類・再開点として記録し、予測した物理的効果と観測のずれを復旧判断につなげる。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。RoboCasa365の診断・復旧評価と実機のデータ選別実験は別。接触推定は独立センサーによる直接測定とは限らない。
 
 ### Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
 

@@ -3,17 +3,20 @@
 
 [← データベース](../README.md)
 
-115 records · 正本: [papers.csv](../papers.csv)
+119 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 55 |
-| [vla-wam](vla-wam.md) | 38 |
+| [vla-agent](vla-agent.md) | 58 |
+| [vla-wam](vla-wam.md) | 39 |
 | [wam-agent](wam-agent.md) | 13 |
 | [vla-wam-agent](vla-wam-agent.md) | 9 |
 
 ## 論文
 
+- 2026-12-10 · [Real-Time VLAs with World Model Foresight](vla-wam.md) · `HYBRID-0216`
+- 2026-12-10 · [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](vla-agent.md) · `HYBRID-0215`
+- 2026-12-10 · [SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery](vla-agent.md) · `HYBRID-0214`
 - 2026-12-09 · [Steer-S1: Scaling World-Action Models via Steerability Pretraining](vla-wam-agent.md) · `HYBRID-0212`
 - 2026-12-09 · [Genius-Holo: Unified Robot Learning with Semantic World Prediction](vla-wam.md) · `HYBRID-0211`
 - 2026-12-09 · [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](wam-agent.md) · `HYBRID-0210`
@@ -22,6 +25,7 @@
 - 2026-12-08 · [PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0206`
 - 2026-12-08 · [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](vla-wam-agent.md) · `HYBRID-0205`
 - 2026-12-08 · [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](vla-agent.md) · `HYBRID-0204`
+- 2026-12-07 · [Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation](vla-agent.md) · `HYBRID-0213`
 - 2026-12-07 · [NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop](vla-agent.md) · `HYBRID-0201`
 - 2026-12-07 · [WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies](vla-wam.md) · `HYBRID-0200`
 - 2026-12-07 · [Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control](vla-wam.md) · `HYBRID-0199`

@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-48 records · Published date 降順（同日 ID 降順）
+50 records · Published date 降順（同日 ID 降順）
+
+### FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models
+
+- ID: `VLA-0314`
+- Published: 2026-12-10
+- Authors: Shenli Zheng; Yu Zhong; Jiacheng Yang; Rongyu Zhang; Zhou Fang; Enyu Li; Peiwen Lin; Chuang Wang; Yuan Du; Yijiang Liu; Li Du
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16444) · [PDF](https://arxiv.org/pdf/2612.16444)
+- Tags: FocalRoute, visual-token-routing, multi-view, efficient-inference
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測と指示に応じて複数視点の詳しく残す領域を選び、残りの情報も少数の集約トークンで伝える。
+
+**主な貢献**
+
+固定の視覚予算を視点間で配分する選択器と、全視野を要約する集約器を併用し、局所詳細と背景文脈を分離する。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。π0.5・RTX 4090で128視覚トークン時16.76 ms、512トークン基準27.39 ms。実機制御の往復遅延とは別。Jetson AGX Orinの同論文比較では128トークン84.34 ms、512トークン153.27 ms。
+
+### Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models
+
+- ID: `VLA-0311`
+- Published: 2026-12-10
+- Authors: Sohyun An; Jieyu Lin; Anxhelo Diko; Ziyun Li; Vikas Natesh; Gianmarco Ottavi; Ennio Salemi; Cho-Jui Hsieh; Yuchen Cui; Chiao Liu; Barbara De Salvo; Stefano Ambrogio
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.15996) · [PDF](https://arxiv.org/pdf/2612.15996)
+- Tags: EE-VLA, multi-view, edge, token-compression
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+元のVLAの視覚言語経路を残し、追加カメラは軽量エキスパートで各1トークンに要約して行動生成に渡す。
+
+**主な貢献**
+
+補助視点を大型VLMに通さず、独立に並列処理できる経路を設計。GR00T N1.7とπ0.5で複数視点の効果を比較した。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4・付録A確認。1→5視点のFLOPs増加25.0%対214.5%は論文中の処理比較で、エッジ機器での速度実測とは別。
 
 ### JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models
 

@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-20 records · Published date 降順（同日 ID 降順）
+22 records · Published date 降順（同日 ID 降順）
+
+### Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
+
+- ID: `WAM-0268`
+- Published: 2026-12-10
+- Authors: Jessica Bader; Mateusz Pach; Serge Belongie; Bartosz ZieliÅski; Dawid Rymarczyk
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17284) · [PDF](https://arxiv.org/pdf/2612.17284) · [Code](https://github.com/gmum/aot-cheat)
+- Tags: arrow-of-time, codec-shortcut, video-evaluation, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+動画の時間方向を判別できるように見える世界モデルでも、圧縮由来の非対称な痕跡を利用している可能性を評価する。
+
+**主な貢献**
+
+COCOCHAOSと圧縮手掛かりを除いたAoT評価を使って、映像の意味とコーデック由来の手掛かりを比較する。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–7・公式リポジトリの実装ディレクトリ確認。ロボット行動成功の検証ではない。公開データと重みを区別。公開実験コードを確認。実装ライセンスの明示は確認できず。
+
+### Learning Latent Skills for Hierarchical World Models
+
+- ID: `WAM-0263`
+- Published: 2026-12-10
+- Authors: Muyang Lyu; Tianqiu Zhang; Fang Fang; Si Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16244) · [PDF](https://arxiv.org/pdf/2612.16244)
+- Tags: WISH, latent-skills, actionless-video, hierarchical-generation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動ラベルのない動画から得た短期潜在行動と長期指示を対応づけ、潜在スキルを使って動画を生成する階層世界モデル。
+
+**主な貢献**
+
+下位の潜在行動列を読むエンコーダと上位の指示条件付き方策を揃え、可変区間の分割とスキル表現を同時に学ぶ。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。人からロボットへの動画転移と下流方策は著者のデータ条件下。実装・重み未確認。
 
 ### Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data
 

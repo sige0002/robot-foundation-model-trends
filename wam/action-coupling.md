@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-105 records · Published date 降順（同日 ID 降順）
+109 records · Published date 降順（同日 ID 降順）
+
+### Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
+
+- ID: `WAM-0269`
+- Published: 2026-12-10
+- Authors: Elvis Hsieh; Wen-Han Hsieh; Zu Wang; Jiahe Pan; AndrÃ© GonÃ§alves Gomes; Xiaowen Qiu; Preston Culbertson; Zhenjia Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17334) · [PDF](https://arxiv.org/pdf/2612.17334) · [Project](https://generative-action-synthesis.github.io)
+- Tags: GAS, kinematic-demonstration, action-relabeling, contact
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手の観測関節角と実際の指令の差を、テレオペデータから学び、運動学だけを記録した実演に行動ラベルを補う。
+
+**主な貢献**
+
+視覚履歴・未来観測・手状態を使う条件付き生成で接触時の指令残差を推定し、状態コピーや固定オフセットと比較した。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–5と公式動画確認。未来フレームはオフライン再ラベル用で、展開時に未知の未来を入力する方策ではない。
+
+### Diagnose Before You Distill: Few-Step World-Action Models Without Training
+
+- ID: `WAM-0267`
+- Published: 2026-12-10
+- Authors: Zihan Su
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17052) · [PDF](https://arxiv.org/pdf/2612.17052)
+- Tags: EasyWAM, few-step-inference, training-free, denoising-ablation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+WAMのデノイズ回数を減らし、蒸留前にどの条件付けや推論設定が1ステップ性能を落とすか調べる。
+
+**主な貢献**
+
+動画から行動への条件付け不整合、過大なガイダンス、純ノイズ端点での速度推定を切り分け、再学習なしの補正を検証。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–6確認。RoboTwin 2.0のランダム化条件で補正LingBot-VA 88.6%、元設定比推論10.3倍との報告。実機サーボ速度ではない。OpenMOSS/EasyWAMは比較対象の公開実装。論文の全補正を再現する著者実装は未確認。
+
+### Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models
+
+- ID: `WAM-0266`
+- Published: 2026-12-10
+- Authors: Jiayi Zhou; Zuntao Liu; Xiuying Wang; Sifeng Shang; Chenyu Lin; Kaiyang Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16972) · [PDF](https://arxiv.org/pdf/2612.16972)
+- Tags: MIRAI, latent-world-action, future-marginalization, minimum-bayes-risk
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動なし動画で潜在行動モデルと動画世界モデルを学習し、推論時は複数の想像した未来から行動を選ぶ。
+
+**主な貢献**
+
+単一の未来に依存せず、最小ベイズリスク復号によって複数未来を考慮した潜在行動を選択する。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。CALVIN ABC-Dで連続達成数3.73→4.34の比較。行動ラベル不要なのは事前学習であり全工程ではない。
+
+### GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior
+
+- ID: `WAM-0264`
+- Published: 2026-12-10
+- Authors: Zirui Li; Yujie Yan; Zhi Hou; Runjia Tan; Lei Yang; Yangang Ren; Ziwei Liu; Chen Lv
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16256) · [PDF](https://arxiv.org/pdf/2612.16256) · [Project](https://lzrbit.github.io/GeoAlign-WAM/)
+- Tags: GeoAlign-WAM, pointmap, Cartesian-control, occlusion
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+基座座標系の画素整列3D点マップとRGBを動画事前モデルに与え、現在の観測から操作コマンドを生成する。
+
+**主な貢献**
+
+未来潜在から作る補助行動列を主行動列に対称損失で整合し、構造化注意により推論時は未来生成側を外せる。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§4–6・公式サイト確認。Fast WAM比はLIBERO-Occ +11.9ポイント、実機3課題平均+13.3ポイント。全ての摂動で改善するわけではない。
 
 ### Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models
 

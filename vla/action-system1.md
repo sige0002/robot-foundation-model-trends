@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-52 records · Published date 降順（同日 ID 降順）
+53 records · Published date 降順（同日 ID 降順）
+
+### How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies
+
+- ID: `VLA-0312`
+- Published: 2026-12-10
+- Authors: Ruoyu Wang; Mingyu Ma; Xintong Liu; Shengyao Zhou; Ying Wang; Rui Qian; Dawen Tian; Wenqi Ren
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16123) · [PDF](https://arxiv.org/pdf/2612.16123)
+- Tags: IGAC, action-chunking, gripper-feedback, wrist-camera
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLAで実行する行動列の長さを、候補間の不一致と接触に関する観測に応じて調整する。
+
+**主な貢献**
+
+候補の分散で初期の長さを設定し、把持器と手首画像を使う隠れセミマルコフモデルで実行中に見直す。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§3–4確認。シミュレーションと実機を評価。コード・重みの公開は予定として記載され、公開実体は未確認。
 
 ### Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study
 

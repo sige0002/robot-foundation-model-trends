@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-38 records · Published date 降順（同日 ID 降順）
+39 records · Published date 降順（同日 ID 降順）
+
+### Real-Time VLAs with World Model Foresight
+
+- ID: `HYBRID-0216`
+- Published: 2026-12-10
+- Authors: Kangye Ji; Lei Bai; Huanan Liu; Ye Li; Hanyun Cui; Liuyang Song; Chenglei Wu; Hongbo Zhang; Yuan Meng; Zhi Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17132) · [PDF](https://arxiv.org/pdf/2612.17132) · [Code](https://github.com/ky-ji/WM4VLA)
+- Tags: WM4VLA, asynchronous-inference, horizon-conditioning, observation-freshness
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+実行中の残りコマンドから次の行動列を開始する時点の観測を予測し、それをVLAの入力にする。
+
+**主な貢献**
+
+予測時間の長さを条件として中間フレームを省き、観測時刻と行動開始時刻のずれを抑える。
+
+**確認記録**
+
+- Checked: 2026-12-11 · Review: verified
+- arXiv書誌・版履歴確認。本文§4–6確認。RTX 4090で31.3 msは世界予測経路の測定で、VLA全体や実機応答ではない。動くコンベヤ上のピックも評価。Meta-Worldの世界モデルと方策ファイル一覧を確認: https://huggingface.co/Kerwin0001/WM4VLA 。重みの条件はコードと別、未実行。 実装Apache-2.0: https://github.com/ky-ji/WM4VLA/blob/main/LICENSE 。
 
 ### Genius-Holo: Unified Robot Learning with Semantic World Prediction
 
