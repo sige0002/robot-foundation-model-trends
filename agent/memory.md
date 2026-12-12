@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+17 records · Published date 降順（同日 ID 降順）
+
+### Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents
+
+- ID: `AGENT-0236`
+- Published: 2026-12-10
+- Authors: Siyuan Li; Zhiyong Lu; Taiyan Lang; Yichao Zhu; Jing He; Aoqi Yan; Peng Liu; Wangmeng Zuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16165) · [PDF](https://arxiv.org/pdf/2612.16165)
+- Tags: spatial-memory, hazard-retrieval, vlm-planning, replanning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+環境とのやり取りから得た危険の知識を空間に結び付け、後のタスクで参照するVLMベースの計画手法。
+
+**主な貢献**
+
+ランドマーク・物体からなる階層グラフを近傍から段階的に探索し、危険の根拠をプランナーへ返して実行前の再計画につなぐ。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨・HTML手法構成を確認。著者はシミュレーションと実機で評価。安全認証や未評価環境での保証ではない。TPAMIは投稿中として記載され、採択未確認。
 
 ### Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
 

@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-50 records · Published date 降順（同日 ID 降順）
+51 records · Published date 降順（同日 ID 降順）
+
+### What to Follow in In-Context Imitation Learning
+
+- ID: `VLA-0318`
+- Published: 2026-12-10
+- Authors: Xianjie Dai; Li Mi; Ahmad Mouri Zadeh Khaki; Kyunghwan Choi; Mohamed Elhoseiny; Heye Huang; Jian Ding
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16879) · [PDF](https://arxiv.org/pdf/2612.16879) · [Code](https://github.com/xianjiedai/OPTIC) · [Project](https://xianjiedai.github.io/what-to-follow-page/)
+- Tags: in-context-imitation, demonstration, object-vs-location, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+デモと実行先で対象物だけが一致する条件と、位置だけが一致する条件を作り、文脈内模倣の方策がどちらを追うか測る。
+
+**主な貢献**
+
+物体と位置を意図的にずらしたOPTICで、評価時の手掛かり分離と、訓練ペアの作り方による選好の変化を検証する。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨と実験構成を確認。6方策、配置・注ぎ・挿入のシミュレーション。報告される93.7%と1.7%は両手掛かり一致条件に対する成功率の保持比で、絶対成功率ではない。 公式OPTIC評価実装とApache-2.0を確認: https://github.com/xianjiedai/OPTIC/blob/main/LICENSE 。公開データ一覧 https://huggingface.co/datasets/daixianjie/OPTIC は重みの公開を示さない。
 
 ### FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models
 

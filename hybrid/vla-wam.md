@@ -11,7 +11,7 @@
 - Published: 2026-12-10
 - Authors: Kangye Ji; Lei Bai; Huanan Liu; Ye Li; Hanyun Cui; Liuyang Song; Chenglei Wu; Hongbo Zhang; Yuan Meng; Zhi Wang
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.17132) · [PDF](https://arxiv.org/pdf/2612.17132) · [Code](https://github.com/ky-ji/WM4VLA)
+- Links: [Paper](https://arxiv.org/abs/2612.17132) · [PDF](https://arxiv.org/pdf/2612.17132) · [Code](https://github.com/ky-ji/WM4VLA) · [Project](https://wm4vla.github.io/)
 - Tags: WM4VLA, asynchronous-inference, horizon-conditioning, observation-freshness
 - Model size: unknown / 未確認
 - Open-source: true
@@ -27,8 +27,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-11 · Review: verified
-- arXiv書誌・版履歴確認。本文§4–6確認。RTX 4090で31.3 msは世界予測経路の測定で、VLA全体や実機応答ではない。動くコンベヤ上のピックも評価。Meta-Worldの世界モデルと方策ファイル一覧を確認: https://huggingface.co/Kerwin0001/WM4VLA 。重みの条件はコードと別、未実行。 実装Apache-2.0: https://github.com/ky-ji/WM4VLA/blob/main/LICENSE 。
+- Checked: 2026-12-12 · Review: verified
+- arXiv書誌・版履歴確認。本文§4–6確認。RTX 4090で31.3 msは世界予測経路の測定で、VLA全体や実機応答ではない。動くコンベヤ上のピックも評価。Meta-Worldの世界モデルと方策ファイル一覧を確認: https://huggingface.co/Kerwin0001/WM4VLA 。重みの条件はコードと別、未実行。 実装Apache-2.0: https://github.com/ky-ji/WM4VLA/blob/main/LICENSE 。 12/12公式プロジェクトを確認。モデルリポジトリの12/12更新は論文リンク追加で、追加重みではない。
 
 ### Genius-Holo: Unified Robot Learning with Semantic World Prediction
 

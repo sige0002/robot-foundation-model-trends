@@ -3,18 +3,20 @@
 
 [← データベース](../README.md)
 
-266 records · 正本: [papers.csv](../papers.csv)
+269 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 59 |
-| [dynamics](dynamics.md) | 31 |
-| [action-coupling](action-coupling.md) | 109 |
-| [planning](planning.md) | 45 |
+| [dynamics](dynamics.md) | 32 |
+| [action-coupling](action-coupling.md) | 110 |
+| [planning](planning.md) | 46 |
 | [temporal-modeling](temporal-modeling.md) | 22 |
 
 ## 論文
 
+- 2026-12-10 · [When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models](planning.md) · `WAM-0272`
+- 2026-12-10 · [MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift](action-coupling.md) · `WAM-0270`
 - 2026-12-10 · [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](action-coupling.md) · `WAM-0269`
 - 2026-12-10 · [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](temporal-modeling.md) · `WAM-0268`
 - 2026-12-10 · [Diagnose Before You Distill: Few-Step World-Action Models Without Training](action-coupling.md) · `WAM-0267`
@@ -28,6 +30,7 @@
 - 2026-12-09 · [AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models](dynamics.md) · `WAM-0259`
 - 2026-12-09 · [DAGR-WAM: Delayed Action-Gradient Release for World Action Models](action-coupling.md) · `WAM-0258`
 - 2026-12-09 · [PAD-WAM: Predict As Needed in World Action Model](action-coupling.md) · `WAM-0257`
+- 2026-12-08 · [Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control](dynamics.md) · `WAM-0271`
 - 2026-12-08 · [Exploring Visual Representations for World-Action Models](world-representation.md) · `WAM-0256`
 - 2026-12-08 · [What Do Continual World Action Models Actually Forget?](action-coupling.md) · `WAM-0249`
 - 2026-12-08 · [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](temporal-modeling.md) · `WAM-0248`

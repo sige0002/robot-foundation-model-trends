@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-30 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### PhysHow: Grounding Procedural Knowledge into Physical Experience
+
+- ID: `AGENT-0237`
+- Published: 2026-12-10
+- Authors: Jieneng Chen; Ruihong Shen; Chengxin Qian; Evans Han; Haowen Zhou; Sean Wu; Joshua B. Tenenbaum; Zhanpeng He; James Zou; Jiajun Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17324) · [PDF](https://arxiv.org/pdf/2612.17324) · [Project](https://physhow.github.io/)
+- Tags: procedural-knowledge, environment-synthesis, fail-to-pass, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+文章の作業手順から、環境、成功条件、安全制約、物理的な状態遷移とエキスパート方策を生成し、検証したシミュレーションをロボットの練習に使う。
+
+**主な貢献**
+
+静止では失敗し、閉ループのエキスパートならサンプルした配置で成功する検査を組み合わせ、生成環境を修正する。評価方策と正解状態を読む検証器の入力を分離。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。本文と公式プロジェクトを確認。実機の試験管挿入は少数試行。公式ページでコード公開予定と表示。重み・実装ライセンスは未確認。
 
 ### PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
 

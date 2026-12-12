@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-76 records · Published date 降順（同日 ID 降順）
+78 records · Published date 降順（同日 ID 降順）
+
+### When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance
+
+- ID: `VLA-0319`
+- Published: 2026-12-10
+- Authors: Hong Li; Yue Xu; Yankang Dong; Yujun Shen; Nan Xue; Yong-Lu Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16040) · [PDF](https://arxiv.org/pdf/2612.16040)
+- Tags: supporting-foundation, UMI, pose-tracking, data-quality, imitation-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同じ運動を複数の姿勢トラッカーで同期記録して誤差を比べ、軌跡ノイズが実機の操作方策学習にどう影響するかを調べる。
+
+**主な貢献**
+
+相対姿勢と絶対姿勢のノイズを分けて評価し、クリーンな遠隔操作データを利用する二段階学習で劣化を緩和できるか検証する。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨とHTMLの評価構成を確認。記載の位置・角度の閾値は論文内のタスクと摂動設定での結果で、他の収集機器・操作の許容値ではない。arXiv掲載のプロジェクト先は取得できなかった。
+
+### Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware
+
+- ID: `VLA-0317`
+- Published: 2026-12-10
+- Authors: Liangzhi Shi; Yinghan Wang; Yitao Wang; Bingwen Wei; Hongzhi Zang; Jiakai Zhou; Yajun Gao; Xinlei Chen; Tongtong Cao; Chao Yu; Yu Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16584) · [PDF](https://arxiv.org/pdf/2612.16584)
+- Tags: sim-real, online-rl, ppo, policy-lag, residual-policy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実機一台がリセット等で停止しても、シミュレーションと実機のロールアウト収集・最適化を独立に続けるオンライン強化学習。
+
+**主な貢献**
+
+取得可能量に合わせて実機データ比を調整し、新しいロールアウトを優先。方策の版ずれを考慮するPPO更新を、直接方策と凍結π0.5の残差方策双方に適用する。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。§III–IV。評価は実機操作3タスク。基盤π0.5の公開重みと、本論文の残差方策の重み公開は別。
 
 ### MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
 

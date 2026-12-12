@@ -3,19 +3,21 @@
 
 [← データベース](../README.md)
 
-135 records · 正本: [papers.csv](../papers.csv)
+137 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 22 |
-| [code](code.md) | 30 |
+| [code](code.md) | 31 |
 | [skill](skill.md) | 24 |
 | [tool](tool.md) | 25 |
-| [memory](memory.md) | 16 |
+| [memory](memory.md) | 17 |
 | [replanning](replanning.md) | 18 |
 
 ## 論文
 
+- 2026-12-10 · [PhysHow: Grounding Procedural Knowledge into Physical Experience](code.md) · `AGENT-0237`
+- 2026-12-10 · [Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents](memory.md) · `AGENT-0236`
 - 2026-12-10 · [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](code.md) · `AGENT-0235`
 - 2026-12-10 · [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](tool.md) · `AGENT-0234`
 - 2026-12-10 · [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](skill.md) · `AGENT-0233`

@@ -3,17 +3,18 @@
 
 [← データベース](../README.md)
 
-119 records · 正本: [papers.csv](../papers.csv)
+120 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [vla-agent](vla-agent.md) | 58 |
 | [vla-wam](vla-wam.md) | 39 |
 | [wam-agent](wam-agent.md) | 13 |
-| [vla-wam-agent](vla-wam-agent.md) | 9 |
+| [vla-wam-agent](vla-wam-agent.md) | 10 |
 
 ## 論文
 
+- 2026-12-10 · [PhAIL: Real-Robot Policy Benchmarking from First Principles](vla-wam-agent.md) · `HYBRID-0217`
 - 2026-12-10 · [Real-Time VLAs with World Model Foresight](vla-wam.md) · `HYBRID-0216`
 - 2026-12-10 · [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](vla-agent.md) · `HYBRID-0215`
 - 2026-12-10 · [SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery](vla-agent.md) · `HYBRID-0214`

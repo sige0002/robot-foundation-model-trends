@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-109 records · Published date 降順（同日 ID 降順）
+110 records · Published date 降順（同日 ID 降順）
+
+### MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift
+
+- ID: `WAM-0270`
+- Published: 2026-12-10
+- Authors: Ali Younes; Vignesh Prasad; Davide Tateo; Georgia Chalvatzaki
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16936) · [PDF](https://arxiv.org/pdf/2612.16936) · [Code](https://github.com/Alonso94/MIRACLE)
+- Tags: imitation-from-observation, cross-embodiment, initial-state-shift, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+行動ラベルのない同一デモを、制御インターフェースの違う機体で学ぶ模倣評価。タスク・機体・初期配置のずれを分け、Frankaへの移行も調べた。
+
+**主な貢献**
+
+同じ方策を初期配置のずれの強さ別に評価し、実機リセットと行動をシミュレータに再生して接触タスクの転移失敗を切り分ける。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。§V・VII。実機600試行。比較は校正した点質量シミュレータからの転移であり、一般的な実機性能を示さない。MIRACLEの環境実装およびAlfa-dの学習実装は公開・MITを個別に確認: https://github.com/Alonso94/MIRACLE/blob/main/LICENSE および https://github.com/Alonso94/Alfa-d/blob/main/LICENSE 。学習済み重みは未確認。
 
 ### Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
 
@@ -915,7 +940,7 @@ RoboCasaの複合作業で現行方策を実行し、失敗に合わせた補助
 - Tags: dexterity, latent-futures, object-pose, bimanual
 - Model size: unknown / 未確認
 - Open-source: unknown
-- Code / weights / license: available / unknown / unknown
+- Code / weights / license: unknown / unknown / unknown
 
 **概要（日本語）**
 
@@ -927,8 +952,8 @@ RoboCasaの複合作業で現行方策を実行し、失敗に合わせた補助
 
 **確認記録**
 
-- Checked: 2026-12-02 · Review: verified
-- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。論文記載のリポジトリに学習実装あり。実装ライセンス未確認。論文の重みリンクは公開ファイル一覧を確認できず、unknown。
+- Checked: 2026-12-12 · Review: needs-review
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。論文記載のリポジトリに学習実装あり。実装ライセンス未確認。論文の重みリンクは公開ファイル一覧を確認できず、unknown。 12/12再確認: 論文掲載のGitHubは公開ページ・APIともに404、プロジェクトページ404、Hugging Face API 401。公開状態は確認不能。非公開化や削除の理由は未確認。
 
 ### Gravis: Embodied-Native Pretraining for Generalizable World Action Models
 

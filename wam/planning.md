@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-45 records · Published date 降順（同日 ID 降順）
+46 records · Published date 降順（同日 ID 降順）
+
+### When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models
+
+- ID: `WAM-0272`
+- Published: 2026-12-10
+- Authors: Dongquan Zheng; Haowen Shi; Tengfei Shao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16738) · [PDF](https://arxiv.org/pdf/2612.16738)
+- Tags: visual-world-model, geometry, candidate-ranking, receding-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚世界モデルが障害物を越える候補と越えない候補を表現上は区別していても、既存の評価関数が失敗候補を優先する場合を分析する。
+
+**主な貢献**
+
+同じ候補行動を再生して予測と順位付けを分離。凍結モデルの位置に敏感な部分空間と見えている開口部を利用し、短区間ずつ再計画する。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨・結果の比較構成を確認。1,152の対試行・9タスク×モデル条件はナビゲーションのシミュレーションで、操作や実機への一般化は未確認。
 
 ### ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models
 

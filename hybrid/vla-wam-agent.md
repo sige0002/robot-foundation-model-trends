@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-9 records · Published date 降順（同日 ID 降順）
+10 records · Published date 降順（同日 ID 降順）
+
+### PhAIL: Real-Robot Policy Benchmarking from First Principles
+
+- ID: `HYBRID-0217`
+- Published: 2026-12-10
+- Authors: Sergey Arkhangelskiy; Dmitry Matov; Vladimir Yakunin; Alexander Sobol
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16633) · [PDF](https://arxiv.org/pdf/2612.16633) · [Project](https://phail.ai/)
+- Tags: benchmark, real-robot, active-evaluation, calibrated-completion
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+共通の卓上セットアップを使って、VLA、動画／世界行動モデル、言語エージェントと遠隔操作を比較する実機ベンチマーク。
+
+**主な貢献**
+
+方策・タスク・実験セッションの効果を分けて成功率を推定し、実験時間あたりの期待情報量で次の方策・タスクの組合せを選ぶ。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。§2・4–6と公式リーダーボード。289 DROIDタスクで3,800試行を報告。不均等割付を補正した推定値で、全モデルが全タスクを同回数試した集計ではない。比較対象の重み公開と本ベンチマークの実装公開は別。
 
 ### Steer-S1: Scaling World-Action Models via Steerability Pretraining
 

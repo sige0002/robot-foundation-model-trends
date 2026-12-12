@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+32 records · Published date 降順（同日 ID 降順）
 
 ### AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models
 
@@ -29,6 +29,31 @@
 
 - Checked: 2026-12-10 · Review: verified
 - arXiv書誌・投稿履歴確認。v1の要旨・HTML手法。Atari100KおよびDeepMind Visual Controlによる支持的基礎研究。
+
+### Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control
+
+- ID: `WAM-0271`
+- Published: 2026-12-08
+- Authors: Dixuan Jiang; Weitao Zhang; Gangyang Li; Xueyang Feng; Yunsong Zhang; Yuanyuan Li; Yu Wang; Zhongyuan Wang; Shiwu Zhang; Wei Gao; Shaqi Luo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12764) · [PDF](https://arxiv.org/pdf/2612.12764)
+- Tags: supporting-foundation, contact-force, whole-body, humanoid, data-augmentation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+運動デモに欠けている両手の相互作用力を、対象物を個別にモデル化せず合成し、全身模倣制御の学習データを増やす。
+
+**主な貢献**
+
+運動量、足裏支持、腕のトルク制約から動作位相ごとの力の候補を求め、時系列に連続性を持たせてサンプリングする。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。手法・式8・表Iを確認。20/20はシミュレーション。表Iの分布比較は時間集約した両手の合力で、左右の力配分や接触時刻の一致とは別。130 kgは実機で押した対象の質量で可搬重量ではない。
 
 ### WorldTruth: Benchmarking Failure Fidelity in Robotic World Models
 

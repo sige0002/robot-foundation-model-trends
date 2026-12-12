@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-53 records · Published date 降順（同日 ID 降順）
+54 records · Published date 降順（同日 ID 降順）
+
+### GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models
+
+- ID: `VLA-0316`
+- Published: 2026-12-10
+- Authors: Haijier Chen; Shoujian Zhang; Xiaoquan Sun; Bo Chen; Ziyi Ding; Jiahui Chen; Jiarun Zhu; Huanzhang Hu; Dongchen Zheng; Mingqi Yuan; Jiayu Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16438) · [PDF](https://arxiv.org/pdf/2612.16438)
+- Tags: 3d-geometry, residual-action, frozen-backbone, contact-rich
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+基盤VLAが出した行動チャンクを、タスクに関連する幾何特徴に基づく残差で補正する。異なる基盤方策を対象にシミュレーションと実機を評価する。
+
+**主な貢献**
+
+言語・幾何・基盤行動を結合する下流補正器と、別の基盤へ移す際にアダプタを合わせる段階的学習。
+
+**確認記録**
+
+- Checked: 2026-12-12 · Review: verified
+- arXiv v1書誌・初稿日を確認。Method・Experiments。基盤方策を再学習しない設計だが、補正器と移植用アダプタの学習は必要。実装・重み・実装ライセンスは未確認。
 
 ### How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies
 

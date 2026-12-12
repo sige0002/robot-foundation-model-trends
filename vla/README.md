@@ -3,18 +3,22 @@
 
 [← データベース](../README.md)
 
-215 records · 正本: [papers.csv](../papers.csv)
+219 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 50 |
+| [perception-representation](perception-representation.md) | 51 |
 | [reasoning-system2](reasoning-system2.md) | 13 |
-| [action-system1](action-system1.md) | 53 |
+| [action-system1](action-system1.md) | 54 |
 | [memory-temporal](memory-temporal.md) | 23 |
-| [adaptation](adaptation.md) | 76 |
+| [adaptation](adaptation.md) | 78 |
 
 ## 論文
 
+- 2026-12-10 · [When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance](adaptation.md) · `VLA-0319`
+- 2026-12-10 · [What to Follow in In-Context Imitation Learning](perception-representation.md) · `VLA-0318`
+- 2026-12-10 · [Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware](adaptation.md) · `VLA-0317`
+- 2026-12-10 · [GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models](action-system1.md) · `VLA-0316`
 - 2026-12-10 · [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](adaptation.md) · `VLA-0315`
 - 2026-12-10 · [FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models](perception-representation.md) · `VLA-0314`
 - 2026-12-10 · [Visual State-Attention Stagnation for Detecting and Escaping VLA Failures](adaptation.md) · `VLA-0313`
