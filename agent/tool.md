@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+26 records · Published date 降順（同日 ID 降順）
+
+### FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources
+
+- ID: `AGENT-0240`
+- Published: 2026-12-10
+- Authors: Rabea Rogge; Ahmed Abdelgayed; Erik Liu; Markus Fossdal; Awa Tendeng; Karoline Barstein; Asgeir J. Sørensen; Martin Ludvigsen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16809) · [PDF](https://arxiv.org/pdf/2612.16809)
+- Tags: fleet, retrieval, operator-in-the-loop, mission-verification, temporal-logic
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+種類の違うロボット群から状態を集約し、オペレーターが言語で状況を把握してミッションを検討できるようにする。
+
+**主な貢献**
+
+共通の群状態を検索・対話層から参照し、計画候補を信号時相論理で検証する構成を、海洋ロボットの現場運用で検証する。
+
+**確認記録**
+
+- Checked: 2026-12-13 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨・評価と限界を確認。3種類6機体・2週間の現地キャンペーンで、監督者の状況把握を含む評価。完全自律や工場適用の実証ではない。引用先のOpenClawライセンスを本実装のライセンスとは扱わない。
 
 ### TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events
 

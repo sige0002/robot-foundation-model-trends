@@ -3,19 +3,22 @@
 
 [← データベース](../README.md)
 
-137 records · 正本: [papers.csv](../papers.csv)
+140 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 22 |
-| [code](code.md) | 31 |
+| [planning](planning.md) | 23 |
+| [code](code.md) | 32 |
 | [skill](skill.md) | 24 |
-| [tool](tool.md) | 25 |
+| [tool](tool.md) | 26 |
 | [memory](memory.md) | 17 |
 | [replanning](replanning.md) | 18 |
 
 ## 論文
 
+- 2026-12-10 · [FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources](tool.md) · `AGENT-0240`
+- 2026-12-10 · [REVEAL: Agentic In-Hand Manipulation for Visual Exploration](planning.md) · `AGENT-0239`
+- 2026-12-10 · [CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](code.md) · `AGENT-0238`
 - 2026-12-10 · [PhysHow: Grounding Procedural Knowledge into Physical Experience](code.md) · `AGENT-0237`
 - 2026-12-10 · [Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents](memory.md) · `AGENT-0236`
 - 2026-12-10 · [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](code.md) · `AGENT-0235`

@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-32 records · Published date 降順（同日 ID 降順）
+33 records · Published date 降順（同日 ID 降順）
+
+### AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning
+
+- ID: `WAM-0273`
+- Published: 2026-12-10
+- Authors: Zhifei Teng; Bo Feng; Zong Chen; Cheng Jiang; Yong Chen; Borui Zhang; Runchen Wei; Min Li; Zhouping Yin; Yiqun Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16464) · [PDF](https://arxiv.org/pdf/2612.16464)
+- Tags: contact-rich, tactile-observability, active-data-collection, privileged-world-model
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+接触操作のシミュレーションを、部品形状や内部機構、センサーの読み出し、試行内容を変えられるデータ収集実験として構成する。
+
+**主な貢献**
+
+接触の物理と観測の生成を分け、どの物理量が復元できるかを比較する。特権観測の世界モデルと学習側の誤差を使って次の試行を選ぶ。
+
+**確認記録**
+
+- Checked: 2026-12-13 · Review: verified
+- arXiv v1書誌・初稿日を確認。手法と等インタラクション予算の比較を確認。接触応答・状態予測および方策への効果は論文内のシミュレーションで、実機一般の触覚効果ではない。
 
 ### AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models
 

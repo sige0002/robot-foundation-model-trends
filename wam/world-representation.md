@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-59 records · Published date 降順（同日 ID 降順）
+60 records · Published date 降順（同日 ID 降順）
 
 ### Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction
 
@@ -79,6 +79,31 @@ RoboTwin外観変動で、単一V-JEPA 20.5%、同表現の補助予測31.1%、W
 
 - Checked: 2026-12-09 · Review: verified
 - arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実装・専用チェックポイントの公開は未確認。
+
+### OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling
+
+- ID: `WAM-0274`
+- Published: 2026-12-05
+- Authors: Jason Toskov; Oriol Barbany; Rishubh Singh; Jinya Sakurai; Efe Tarhan; Oğuzhan Fatih Kar; Roman Bachmann; Amir Zadeh; Jesse Allardice; Chuan Li; Carme Torras; Afshin Dehghan; Amir Zamir
+- Venue: NeurIPS 2026
+- Links: [Paper](https://arxiv.org/abs/2612.09231) · [PDF](https://arxiv.org/pdf/2612.09231) · [Code](https://github.com/EPFL-VILAB/omnidimm) · [Project](https://omnidimm.epfl.ch/)
+- Tags: supporting-foundation, multimodal, 3d-tokenization, multi-view, grasp-transfer
+- Model size: 1B
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+画像、テキスト、形状など異なる次元の表現を同じモデルで扱う基盤モデル。多視点画像からの把持予測や物体姿勢推定への転用も評価する。
+
+**主な貢献**
+
+3D表現を離散トークンにし、異種モダリティをマスク予測で共同学習する。把持では画像特徴を学習済みの拡散ヘッドに接続し、推論時の物理誘導の効果を比較した。
+
+**確認記録**
+
+- Checked: 2026-12-13 · Review: verified
+- arXiv v1書誌・初稿日を確認。本文§6と付録G.3表10。6方向擾乱への把持成功はIsaacGymで標準サンプリング3.6%、物理誘導83.3%。実機検証ではない。実装Apache-2.0: https://github.com/EPFL-VILAB/omnidimm/blob/main/LICENSE 。基盤重みファイルの公開を確認: https://huggingface.co/EPFL-VILAB/OmniDiMM-model/tree/main 。把持ヘッドは別、重み未実行。
 
 ### A Simple World Action Model
 

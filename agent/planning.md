@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-22 records · Published date 降順（同日 ID 降順）
+23 records · Published date 降順（同日 ID 降順）
+
+### REVEAL: Agentic In-Hand Manipulation for Visual Exploration
+
+- ID: `AGENT-0239`
+- Published: 2026-12-10
+- Authors: Jiaju Yin; Ke Zhang; Zhenhui Zhang; Lixin Xu; Heng Zhang; Jie Tan; Xiyue Dong; Menghao Yin; Renjing Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16866) · [PDF](https://arxiv.org/pdf/2612.16866) · [Project](https://reveal-inhand.github.io/)
+- Tags: active-perception, in-hand-manipulation, occlusion, reactive-policy, dexterous
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手の中の物体を回して、カメラから隠れた印を探し、指示された面を提示する。高レベルの判断中は、機体側の方策が物体の追跡と保持を続ける。
+
+**主な貢献**
+
+固定した観察手順ではなく、観測のたびに回転方向と継続時間を選ぶ。最初の画像を繰り返し与える対照で、新しい視点自体の寄与を調べた。
+
+**確認記録**
+
+- Checked: 2026-12-13 · Review: verified
+- arXiv v1書誌・初稿日を確認。手法・実機評価確認。実機はRevo3、4物体×各20試行／方式、落下なし・目標姿勢との誤差15度以内で87.5%対66.25%。物体を手外から拾う設定ではない。
 
 ### Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation
 

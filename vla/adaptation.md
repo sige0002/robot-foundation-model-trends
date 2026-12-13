@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-78 records · Published date 降順（同日 ID 降順）
+79 records · Published date 降順（同日 ID 降順）
+
+### Live Imitation: Robot Learning in Minutes
+
+- ID: `VLA-0320`
+- Published: 2026-12-10
+- Authors: Aneesh Muppidi; Lars Ankile; John Hua Yao; Ajay Sridhar; Brian Kim; Chelsea Finn
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16126) · [PDF](https://arxiv.org/pdf/2612.16126) · [Project](https://aneeshers.github.io/live-imitation/)
+- Tags: supporting-foundation, interactive-imitation, online-learning, human-intervention, wall-clock
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人間がロボットの誤動作を修正する間に方策を並行学習し、最新の重みをエピソード途中でも使う。オフラインデモや事前学習なしで始め、難しい場合は残差強化学習を追加する。
+
+**主な貢献**
+
+介入の収集と更新を交互に止めず、今の方策に対する修正を集める。サンプル数だけでなく起動からの実時間で比較した。
+
+**確認記録**
+
+- Checked: 2026-12-13 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨と学習手順確認。9つの実機両腕タスク、うち7タスクで17〜40分・88〜100%は任意の残差RLを含む結果。言語条件付きVLAそのものではなくロボット方策の適応手法。
 
 ### When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance
 

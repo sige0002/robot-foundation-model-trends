@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-58 records · Published date 降順（同日 ID 降順）
+59 records · Published date 降順（同日 ID 降順）
+
+### LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories
+
+- ID: `HYBRID-0218`
+- Published: 2026-12-10
+- Authors: Zhaohui Du; Huanbo Jin; Jiaming Gu; Quan Lu; Xiwen Cao; Qingwu Zeng; Dongzhan Zhou; Minting Pan; Qi Wang; Sixiang Liu; Zhaoan Jia; Hongmei Fei; Ruru Liu; Zhe Liu; Zhe Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16223) · [PDF](https://arxiv.org/pdf/2612.16223)
+- Tags: execution-monitor, rgb-d-localization, local-correction, completion-verifier
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+既存の操作方策にRGB-Dの対象位置推定と実行監視を重ね、ずれを検出した場合だけ補正してから元の方策へ制御を戻す。
+
+**主な貢献**
+
+監視器、補正器、完了検証器を分離し、操作の節目で基盤方策の再学習なしに補正と復帰を挟める枠組み。
+
+**確認記録**
+
+- Checked: 2026-12-13 · Review: verified
+- arXiv v1書誌・初稿日を確認。arXiv要旨と部分表示のHTML図1を確認。要旨の平均改善はPipetteとLabUtopiaのシミュレーション（計17タスク、5方策）で、図が言及する実機の改善値ではない。実装・重み未確認。
 
 ### Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning
 

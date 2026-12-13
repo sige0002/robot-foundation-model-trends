@@ -3,18 +3,19 @@
 
 [← データベース](../README.md)
 
-269 records · 正本: [papers.csv](../papers.csv)
+271 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 59 |
-| [dynamics](dynamics.md) | 32 |
+| [world-representation](world-representation.md) | 60 |
+| [dynamics](dynamics.md) | 33 |
 | [action-coupling](action-coupling.md) | 110 |
 | [planning](planning.md) | 46 |
 | [temporal-modeling](temporal-modeling.md) | 22 |
 
 ## 論文
 
+- 2026-12-10 · [AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning](dynamics.md) · `WAM-0273`
 - 2026-12-10 · [When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models](planning.md) · `WAM-0272`
 - 2026-12-10 · [MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift](action-coupling.md) · `WAM-0270`
 - 2026-12-10 · [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](action-coupling.md) · `WAM-0269`
@@ -47,6 +48,7 @@
 - 2026-12-06 · [SpikeWAM: Spike-Based World Action Model](action-coupling.md) · `WAM-0246`
 - 2026-12-06 · [TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models](action-coupling.md) · `WAM-0243`
 - 2026-12-06 · [Zero-Shot Control from Latent World Models via Compiled Transition Memory](planning.md) · `WAM-0242`
+- 2026-12-05 · [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](world-representation.md) · `WAM-0274`
 - 2026-12-05 · [EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation](action-coupling.md) · `WAM-0245`
 - 2026-12-05 · [RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding](action-coupling.md) · `WAM-0244`
 - 2026-12-04 · [JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control](action-coupling.md) · `WAM-0240`

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+32 records · Published date 降順（同日 ID 降順）
+
+### CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
+
+- ID: `AGENT-0238`
+- Published: 2026-12-10
+- Authors: Jinhe Tang; Yuhao Wei; Ruixiao Dai; Yanan Zhou; Weiming Zhi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.16912) · [PDF](https://arxiv.org/pdf/2612.16912) · [Code](https://github.com/123qwedsa123/CodeScaff) · [Project](https://123qwedsa123.github.io/CodeScaff/)
+- Tags: scaffold, code-generation, teacher-student, reinforcement-learning, bimanual
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+エージェントが書いた操作プログラムをそのまま実機に使わず、強化学習の初期の手本にして、外乱やずれに対応できる視覚運動方策へ移す。
+
+**主な貢献**
+
+成功軌道の途中から教師を学習し、価値推定で手本を使う行動を選ぶ。生徒には自分が訪れた状態で教師の修正も与える。
+
+**確認記録**
+
+- Checked: 2026-12-13 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨と手法・シミュレーション／実機評価を確認。95.9%対21.9%は10タスクのシミュレーション内の教師と元プログラムで、実機生徒の成功率ではない。実機転移は6タスク。Apache-2.0実装: https://github.com/123qwedsa123/CodeScaff/blob/main/LICENSE 。重みは未確認。
 
 ### PhysHow: Grounding Procedural Knowledge into Physical Experience
 
