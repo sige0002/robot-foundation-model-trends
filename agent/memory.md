@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-17 records · Published date 降順（同日 ID 降順）
+18 records · Published date 降順（同日 ID 降順）
+
+### VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory
+
+- ID: `AGENT-0244`
+- Published: 2026-12-11
+- Authors: Yeyi Guan; Jihong Wang; Jiawei Tian; Ran Chen; Cheng Zhang; Wei Fang; Xingyu Lou; Jun Wang; Guangping Fu; Xin Liao; Jiangtao Luo; Longhua Mai; Yalong Song; Malin Wang; Jia Wu; Dun Zeng; Chao Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18131) · [PDF](https://arxiv.org/pdf/2612.18131) · [Code](https://github.com/MadeAgents/VenomAgent)
+- Tags: VENOM, asynchronous-runtime, evidence-preserving-memory
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+常時知覚・対話・行動を並行処理する身体エージェントのランタイム。期限、実行中の状態、観測証拠を保持し、割込みや遅延した完了通知を扱う。
+
+**主な貢献**
+
+長期責務と短期の行動を分離し、古い実行結果で現在状態を上書きしない制御と、証拠を残す記憶を統合する。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装LICENSEはApache-2.0。 https://github.com/MadeAgents/VenomAgent/blob/main/LICENSE
 
 ### Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents
 

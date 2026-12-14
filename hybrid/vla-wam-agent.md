@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-10 records · Published date 降順（同日 ID 降順）
+12 records · Published date 降順（同日 ID 降順）
+
+### Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
+
+- ID: `HYBRID-0221`
+- Published: 2026-12-11
+- Authors: Thinker Team; Peng Gao; Jichao Jiao; Wenhao Li; Chen Liao; Daqin Luo; Baiyu Pan; Xiao Ren; Jiyuan Wang; Yiming Wang; Xiongwei Zhao; Yu Zheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18668) · [PDF](https://arxiv.org/pdf/2612.18668)
+- Tags: Thinker-RSI, robot-harness, policy-improvement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLA、WAM、幾何ベースの動作生成、逆運動学を、推論・技能・実時間制御の三層で組み合わせる。シミュレーションとUBTECH実機で評価した。
+
+**主な貢献**
+
+実行経験から上位ハーネスの戦略・リカバリを改善するループと、方策側を改善するループを分ける。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 本文のSenseNova-RoboRSIは先行・関連モデル。公開されている同モデルの実装と27B重みをThinker-RSI自体の公開とは扱わない。
+
+### Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
+
+- ID: `HYBRID-0220`
+- Published: 2026-12-11
+- Authors: Juncheng Mu; Chengyu Bai; Longfei Li; Chenxiao Zhang; Youliang Zhang; Shaoting Qiao; Heyuan Yao; Hao Luo; Zhilong Zhang; Guanghao Li; Shanghang Zhang; Boyi Li; Huazhe Xu; Qian Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.19032) · [PDF](https://arxiv.org/pdf/2612.19032) · [Project](https://visual-thought-action-model.github.io/)
+- Tags: visual-thought, inverse-dynamics, video-prior
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+エージェントが分割した操作を動画モデルで想像し、逆動力学モデルで低次元の記憶に変換して、VLAの閉ループ制御に渡す。RoboTwinと実機の未見タスクで評価した。
+
+**主な貢献**
+
+動画による長い意味的計画と高頻度の行動実行を、行動に接地した記憶でつなぐ。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
 
 ### PhAIL: Real-Robot Policy Benchmarking from First Principles
 

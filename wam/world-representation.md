@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-60 records · Published date 降順（同日 ID 降順）
+62 records · Published date 降順（同日 ID 降順）
+
+### WorldTriage: Typed Evidence Repair for Multimodal World Models
+
+- ID: `WAM-0281`
+- Published: 2026-12-11
+- Authors: Yupeng Tang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18338) · [PDF](https://arxiv.org/pdf/2612.18338)
+- Tags: supporting-foundation, multimodal-evidence, test-time-repair
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結したマルチモーダル世界モデルの入力に混じる局所ノイズと、信頼できる区間に続く意味的な矛盾を別々に補正する。主な評価は動画・音声データで、実機制御ではない。
+
+**主な貢献**
+
+障害タイプ別の補正器をルーティングし、アンカー不成立や低確信の場合は入力を変更しない。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+
+### Learning Stable Visual Tokens for Predictive Robot Control
+
+- ID: `WAM-0279`
+- Published: 2026-12-11
+- Authors: Heeseok Jung; Soo-Kyoung Sohn; Minjae Won; Kun Hoon Kim; Eun-Sol Kim
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18040) · [PDF](https://arxiv.org/pdf/2612.18040)
+- Tags: supporting-foundation, stable-visual-tokens, contrastive-tokenizer
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+フレーム再構成だけを目的に学んだ量子化表現では、時間的に近い観測でも視覚トークンが揺れることを調べた。予測制御を含む三つの評価で比較した。
+
+**主な貢献**
+
+復元損失に潜在モード間を分離する対照学習を加え、自己回帰動画予測に渡す量子化トークンを安定化する。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
 
 ### Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction
 

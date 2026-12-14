@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-110 records · Published date 降順（同日 ID 降順）
+112 records · Published date 降順（同日 ID 降順）
+
+### Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models
+
+- ID: `WAM-0277`
+- Published: 2026-12-11
+- Authors: Xiaoyang Liu; Xi Ye; Mengfei Xia; Jun Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18449) · [PDF](https://arxiv.org/pdf/2612.18449)
+- Tags: RAS-WAM, regional-supervision, Fast-WAM
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+タスクに関係する領域の動画予測損失を訓練時だけ重くする。LIBERO-PlusとRoboTwinの5タスクで、推論計算を増やさずに成功率が改善したと報告した。
+
+**主な貢献**
+
+領域内で正規化した動画速度損失の重みを変え、動画を生成しない推論でも行動表現に効くかを検証する。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+
+### Action-Conditioned Video World Model as a Generalist Robotic Data Platform
+
+- ID: `WAM-0275`
+- Published: 2026-12-11
+- Authors: Weiyang Jin; Haoyu Wu; Songchun Zhang; Jun-hao Zhuang; Yaowei Li; Zihan Su; Yuming Li; Haoran Li; Xinyu Lian; Xiaoxiao Ma; Sihan Xu; Shuai Liu; Haoyang Huang; Zeyue Xue; Nan Duan; Xihui Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18985) · [PDF](https://arxiv.org/pdf/2612.18985) · [Code](https://github.com/WayneJin0918/Echo-RoboWorld) · [Project](https://waynejin0918.github.io/echo-roboworld-page/)
+- Tags: Echo-RoboWorld, synthetic-demonstration, command-provenance
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / unknown / non-open-source
+
+**概要（日本語）**
+
+両腕の手先指令を視点ごとに投影し、ロボット頭部カメラの未来動画を生成する。生成動画には元の指令と来歴を添え、成功ラベルは付けない。
+
+**主な貢献**
+
+同じ初期画像から指令を保持・反転する反事実テストと、実際に指令列を保持するデータ化を組み合わせた。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装LICENSEは権利留保。プロジェクトの重みリンクは制限付きで取得可否未確認。 https://github.com/WayneJin0918/Echo-RoboWorld/blob/main/LICENSE
 
 ### MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift
 

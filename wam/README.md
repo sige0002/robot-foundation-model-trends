@@ -3,18 +3,25 @@
 
 [← データベース](../README.md)
 
-271 records · 正本: [papers.csv](../papers.csv)
+278 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 60 |
-| [dynamics](dynamics.md) | 33 |
-| [action-coupling](action-coupling.md) | 110 |
-| [planning](planning.md) | 46 |
-| [temporal-modeling](temporal-modeling.md) | 22 |
+| [world-representation](world-representation.md) | 62 |
+| [dynamics](dynamics.md) | 34 |
+| [action-coupling](action-coupling.md) | 112 |
+| [planning](planning.md) | 47 |
+| [temporal-modeling](temporal-modeling.md) | 23 |
 
 ## 論文
 
+- 2026-12-11 · [WorldTriage: Typed Evidence Repair for Multimodal World Models](world-representation.md) · `WAM-0281`
+- 2026-12-11 · [Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards](dynamics.md) · `WAM-0280`
+- 2026-12-11 · [Learning Stable Visual Tokens for Predictive Robot Control](world-representation.md) · `WAM-0279`
+- 2026-12-11 · [Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models](planning.md) · `WAM-0278`
+- 2026-12-11 · [Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](action-coupling.md) · `WAM-0277`
+- 2026-12-11 · [WorldMemory: Unifying Recall and Prediction in World Action Models](temporal-modeling.md) · `WAM-0276`
+- 2026-12-11 · [Action-Conditioned Video World Model as a Generalist Robotic Data Platform](action-coupling.md) · `WAM-0275`
 - 2026-12-10 · [AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning](dynamics.md) · `WAM-0273`
 - 2026-12-10 · [When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models](planning.md) · `WAM-0272`
 - 2026-12-10 · [MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift](action-coupling.md) · `WAM-0270`

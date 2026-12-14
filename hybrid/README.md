@@ -3,17 +3,20 @@
 
 [← データベース](../README.md)
 
-121 records · 正本: [papers.csv](../papers.csv)
+124 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 59 |
+| [vla-agent](vla-agent.md) | 60 |
 | [vla-wam](vla-wam.md) | 39 |
 | [wam-agent](wam-agent.md) | 13 |
-| [vla-wam-agent](vla-wam-agent.md) | 10 |
+| [vla-wam-agent](vla-wam-agent.md) | 12 |
 
 ## 論文
 
+- 2026-12-11 · [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](vla-wam-agent.md) · `HYBRID-0221`
+- 2026-12-11 · [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](vla-wam-agent.md) · `HYBRID-0220`
+- 2026-12-11 · [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](vla-agent.md) · `HYBRID-0219`
 - 2026-12-10 · [LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories](vla-agent.md) · `HYBRID-0218`
 - 2026-12-10 · [PhAIL: Real-Robot Policy Benchmarking from First Principles](vla-wam-agent.md) · `HYBRID-0217`
 - 2026-12-10 · [Real-Time VLAs with World Model Foresight](vla-wam.md) · `HYBRID-0216`

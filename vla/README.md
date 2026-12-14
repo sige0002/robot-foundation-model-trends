@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-220 records · 正本: [papers.csv](../papers.csv)
+226 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [perception-representation](perception-representation.md) | 51 |
 | [reasoning-system2](reasoning-system2.md) | 13 |
-| [action-system1](action-system1.md) | 54 |
+| [action-system1](action-system1.md) | 56 |
 | [memory-temporal](memory-temporal.md) | 23 |
-| [adaptation](adaptation.md) | 79 |
+| [adaptation](adaptation.md) | 83 |
 
 ## 論文
 
+- 2026-12-11 · [Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies](action-system1.md) · `VLA-0326`
+- 2026-12-11 · [BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework](adaptation.md) · `VLA-0325`
+- 2026-12-11 · [A Generalist via Latent Actions for Real-World Robot Manipulation](adaptation.md) · `VLA-0322`
+- 2026-12-11 · [Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](adaptation.md) · `VLA-0321`
+- 2026-12-10 · [NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation](action-system1.md) · `VLA-0324`
+- 2026-12-10 · [Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](adaptation.md) · `VLA-0323`
 - 2026-12-10 · [Live Imitation: Robot Learning in Minutes](adaptation.md) · `VLA-0320`
 - 2026-12-10 · [When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance](adaptation.md) · `VLA-0319`
 - 2026-12-10 · [What to Follow in In-Context Imitation Learning](perception-representation.md) · `VLA-0318`

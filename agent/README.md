@@ -3,19 +3,25 @@
 
 [← データベース](../README.md)
 
-140 records · 正本: [papers.csv](../papers.csv)
+146 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 23 |
-| [code](code.md) | 32 |
+| [planning](planning.md) | 24 |
+| [code](code.md) | 34 |
 | [skill](skill.md) | 24 |
-| [tool](tool.md) | 26 |
-| [memory](memory.md) | 17 |
+| [tool](tool.md) | 28 |
+| [memory](memory.md) | 18 |
 | [replanning](replanning.md) | 18 |
 
 ## 論文
 
+- 2026-12-11 · [Sim-to-Real Policy Repair using Weight-Space Programming](code.md) · `AGENT-0246`
+- 2026-12-11 · [VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](memory.md) · `AGENT-0244`
+- 2026-12-11 · [TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation](tool.md) · `AGENT-0243`
+- 2026-12-11 · [CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](code.md) · `AGENT-0242`
+- 2026-12-11 · [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](tool.md) · `AGENT-0241`
+- 2026-12-10 · [Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search](planning.md) · `AGENT-0245`
 - 2026-12-10 · [FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources](tool.md) · `AGENT-0240`
 - 2026-12-10 · [REVEAL: Agentic In-Hand Manipulation for Visual Exploration](planning.md) · `AGENT-0239`
 - 2026-12-10 · [CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](code.md) · `AGENT-0238`

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-23 records · Published date 降順（同日 ID 降順）
+24 records · Published date 降順（同日 ID 降順）
+
+### Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search
+
+- ID: `AGENT-0245`
+- Published: 2026-12-10
+- Authors: Itamar Mishani; Mukund Krishnakumar; Oren Salzman; Maxim Likhachev
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17692) · [PDF](https://arxiv.org/pdf/2612.17692) · [Project](https://skill-mosaic.github.io/)
+- Tags: Fast-MOSAIC, skill-composition, parallel-search
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+接続可能な技能を中間状態から生成し、物理モデルで評価して長期操作計画を組み立てる。実機では知覚更新に応じた再計画を示した。
+
+**主な貢献**
+
+技能評価を順序の逐次依存から切り離し、評価と候補計画の検証を非同期に進める。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
 
 ### REVEAL: Agentic In-Hand Manipulation for Visual Exploration
 

@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation
+
+- ID: `AGENT-0243`
+- Published: 2026-12-11
+- Authors: Yuhan Xiao; Kangjie Zhou; Chenghao Shi; Hui Zhang; Changxi Cheng; Zhaosheng Wang; Wei Shan; Maoqing Yao; Huimin Lu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18284) · [PDF](https://arxiv.org/pdf/2612.18284)
+- Tags: TERN, vision-language-navigation, geometric-executor
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+VLMが複数方向の画像から視覚目標を選び、幾何実行器が到達可能な移動に変換する。移動指示の未知シーン分割で評価した。
+
+**主な貢献**
+
+意味的な目的地選択と幾何的な移動実行を分担し、目標選択のための追加学習と反復ツール呼び出しを減らす。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+
+### Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces
+
+- ID: `AGENT-0241`
+- Published: 2026-12-11
+- Authors: Yixian Zhang; Yi Nie; Zuojun Li; Huanming Zhang; Jing Wei; Zhipeng Hu; Wenbo Li; Jiakai Zhou; Ke Cheng; Xu Fu; Zhijun Chen; Chunyang Zhu; Xin Xu; Jiaji Rao; Xi Luo; Lei Ke; Wenhao Tang; Qiuyi Gu; Xu Chen; Rui Ao; Kangyu Li; Minhang Huang; Chao Chen; Yuzhuo Miao; Jialin Zhang; Baodong Wu; Quanlu Zhang; Boxun Li; Wenbo Ding; Yu Wang; Feng Gao; Chao Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18627) · [PDF](https://arxiv.org/pdf/2612.18627) · [Code](https://github.com/RLinf/RUAInfer)
+- Tags: Lento, agent-robot-interface, closed-loop-SFT
+- Model size: 27B backbone
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+小さい構造化インターフェースを介してVLMが操作と観測を繰り返す。シミュレーションの閉ループ軌跡のみで学習し、複数の実機でも評価した。
+
+**主な貢献**
+
+インターフェースに必要な操作・フィードバックを残しながら余分なAPIを削り、表現力と学習の難しさの関係を比較した。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 RUAInfer推論ランタイムの実装LICENSEはApache-2.0。方策チェックポイントは別扱い。 https://github.com/RLinf/RUAInfer/blob/main/LICENSE
 
 ### FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources
 

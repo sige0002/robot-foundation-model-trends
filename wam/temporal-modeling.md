@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-22 records · Published date 降順（同日 ID 降順）
+23 records · Published date 降順（同日 ID 降順）
+
+### WorldMemory: Unifying Recall and Prediction in World Action Models
+
+- ID: `WAM-0276`
+- Published: 2026-12-11
+- Authors: Jiahao Liu; Yupeng Zheng; Chaoyue Li; Yuhang Zheng; Zhongpu Xia; Haoran Li; Dongbin Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18403) · [PDF](https://arxiv.org/pdf/2612.18403) · [Code](https://github.com/liujiahao2077/WorldMemory) · [Project](https://worldmemory-anonymous.github.io/)
+- Tags: WorldMemory, recurrent-memory, retrospective-supervision
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+世界モデルが観測ごとに固定個数の記憶トークンを更新する。未来の予測と過去の複数時点の動画再構成を同じ記憶から学び、記憶を要する操作で評価した。
+
+**主な貢献**
+
+過去の再構成を記憶更新への直接の教師信号にし、推論時の履歴入力を固定長にする。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装LICENSEはApache-2.0。重みは未確認。 https://github.com/liujiahao2077/WorldMemory/blob/main/LICENSE
 
 ### Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
 

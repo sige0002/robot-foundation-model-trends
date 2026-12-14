@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-46 records · Published date 降順（同日 ID 降順）
+47 records · Published date 降順（同日 ID 降順）
+
+### Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models
+
+- ID: `WAM-0278`
+- Published: 2026-12-11
+- Authors: Zichen Ai; Shaobo Yang; Yuhao Sun; Hongtong Li; Ziyang Ma; Jiatong Du; Shixian Wang; Bin Fang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18243) · [PDF](https://arxiv.org/pdf/2612.18243)
+- Tags: FCP, latent-world-model, receding-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+少数の遠い未来の潜在状態を先に予測し、その文脈で直近のサブゴールを生成する。凍結世界モデルで局所軌道を評価し、実行後の観測で再計画する。
+
+**主な貢献**
+
+遠い未来を一気に行動へ展開せず、疎な未来文脈と局所的に実行可能な目標を別々に解く。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 論文の実装リンクは404、重みリンクは認証が必要で公開可否未確認。
 
 ### When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models
 

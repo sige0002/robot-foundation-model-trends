@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-79 records · Published date 降順（同日 ID 降順）
+83 records · Published date 降順（同日 ID 降順）
+
+### BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework
+
+- ID: `VLA-0325`
+- Published: 2026-12-11
+- Authors: Meilin Suo; Huanxu Lin; Jun Xie; Xiaoguang Ma; Fuhai Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17981) · [PDF](https://arxiv.org/pdf/2612.17981) · [Code](https://github.com/box2ai-robotics/bocon)
+- Tags: supporting-foundation, teleoperation, game-controller
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+市販ゲームコントローラーを使い、複数種類のロボットアームから操作デモを収集する。操作入力と関節の対応付けを実機とシミュレーションで調べた。
+
+**主な貢献**
+
+安価な汎用入力と、関節角度の整合・速度近似を用いる制御を組み合わせたデモ収集基盤。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 公式リポジトリで実装ファイルを確認したがLICENSEファイルは空で、実装の許諾条件を未確認。
+
+### A Generalist via Latent Actions for Real-World Robot Manipulation
+
+- ID: `VLA-0322`
+- Published: 2026-12-11
+- Authors: Jung Min Lee; Kyuhwan Shim; Dowon Kim; Jisung Kim; Sihaeng Lee; Seung Hwan Kim; Jinhyung Kim; Jungwoo Lee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18079) · [PDF](https://arxiv.org/pdf/2612.18079)
+- Tags: GLA, MVP-LAM-v2, latent-action
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+約1.41万時間の異種動画から潜在行動を抽出し、ロボット行動と併せてVLAを事前学習する。未見タスク・シーンで実機評価を行った。
+
+**主な貢献**
+
+視点が異なっても一貫するタスク関連の潜在行動を学習し、行動ラベルのない動画をVLA事前学習に取り込む。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+
+### Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration
+
+- ID: `VLA-0321`
+- Published: 2026-12-11
+- Authors: Sheng Yin; Rui Li; Jiabao Tang; Yingzhu Wang; Hanfang Liang; Qingyao Xu; Zibo Zhou; Jiayue Du; Weixin Li; Yue Hu; Yunhong Wang; Siheng Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18396) · [PDF](https://arxiv.org/pdf/2612.18396) · [Project](https://shengyin1224.github.io/sigma0-humanoid/)
+- Tags: Sigma-0, achieved-geometry, cross-source-demonstrations
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ヒューマノイドの遠隔操作と人間のモーションキャプチャを、頭部・胴体基準・手首の姿勢および指先位置として統合する。Unitree G1の全身操作で評価した。
+
+**主な貢献**
+
+指令の共通化ではなく、実際に達成した幾何を学習ラベルにして、同一の全身制御器から実行する。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 公式GitHubにはサイト素材を確認。学習実装やモデル重みとは区別。
+
+### Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners
+
+- ID: `VLA-0323`
+- Published: 2026-12-10
+- Authors: Hyeongmin Lee; Seonghu Jeon; Sunghwan Hong; Jaeyoon Jung; Suhwan Choi; Jin Hyeon Kim; Seungryong Kim; Yunsung Lee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17541) · [PDF](https://arxiv.org/pdf/2612.17541) · [Code](https://github.com/worv-ai/collaparte) · [Project](https://worv-ai.github.io/collaparte/)
+- Tags: CollaParte, Fermata, temporal-shift, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+共同作業者の動きの時間差が、デモ学習したロボット方策に与える影響を検証する。待機中の教師チャンクに、合図の後に始めるべき動作が含まれることに着目した。
+
+**主な貢献**
+
+パートナーのタイミングをずらすベンチマークで、時系列の抜け道に頼る方策と、時間変化に頑健な学習法を比較した。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装LICENSEはApache-2.0。 https://github.com/worv-ai/collaparte/blob/main/LICENSE
 
 ### Live Imitation: Robot Learning in Minutes
 

@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-54 records · Published date 降順（同日 ID 降順）
+56 records · Published date 降順（同日 ID 降順）
+
+### Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies
+
+- ID: `VLA-0326`
+- Published: 2026-12-11
+- Authors: Deng Liang; Jiayin Deng; Gongxin Yao; Ji Ge; Yongsheng Zhao; Ziyi Yang; Han Gao; Lei Zhao; Baoping Cheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17870) · [PDF](https://arxiv.org/pdf/2612.17870)
+- Tags: Gesture-in-the-Loop, interactive-policy, asynchronous-chunks
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人のジェスチャーを視覚入力として受け、途中で変わる指示や動く手に応じてVLAが行動を切り替える。単発デモだけで調整し、実機で連続指示を評価した。
+
+**主な貢献**
+
+静的な成功率が同じでも途中の指示変更への追従は異なることを示し、非同期推論と行動チャンクのつなぎ方も比較した。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+
+### NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation
+
+- ID: `VLA-0324`
+- Published: 2026-12-10
+- Authors: Jiahe Cao; Qiang Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17748) · [PDF](https://arxiv.org/pdf/2612.17748)
+- Tags: NetVLA, multi-robot, shared-spatial-context
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数ロボットの観測をエッジ側の3Dシーンに統合し、共通の調整情報を配信する一方、各機体はローカルで行動チャンクを生成する。
+
+**主な貢献**
+
+共通の協調推論と個別の行動生成を分離し、協調フェーズを教師信号にしてRoboFactoryの2〜4台でシミュレーション評価した。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
 
 ### GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models
 

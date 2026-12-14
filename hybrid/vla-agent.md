@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-59 records · Published date 降順（同日 ID 降順）
+60 records · Published date 降順（同日 ID 降順）
+
+### PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+
+- ID: `HYBRID-0219`
+- Published: 2026-12-11
+- Authors: Sara Pieri; Paul Pacaud; Josef Sivic; Shizhe Chen; Cordelia Schmid
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.19034) · [PDF](https://arxiv.org/pdf/2612.19034) · [Code](https://github.com/sarapieri/plami) · [Project](https://www.di.ens.fr/willow/research/plami/)
+- Tags: PLAMI, execution-monitoring, failure-recovery
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / unknown / non-open-source
+
+**概要（日本語）**
+
+凍結VLAにサブタスクを任せ、エージェントが実行レポートと少数の観測画像から進捗を判断する。失敗時は再試行と直接操作による修正を使い分け、RoboCasa365、RoboVoLo、UR5で評価した。
+
+**主な貢献**
+
+特権的な成功フラグを使わず、構造化した実行証拠から高コストなエージェント介入を選択する。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装はCC BY-NC 4.0。 https://github.com/sarapieri/plami/blob/main/LICENSE
 
 ### LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories
 

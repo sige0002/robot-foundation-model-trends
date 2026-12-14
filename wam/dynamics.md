@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-33 records · Published date 降順（同日 ID 降順）
+34 records · Published date 降順（同日 ID 降順）
+
+### Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards
+
+- ID: `WAM-0280`
+- Published: 2026-12-11
+- Authors: Chenyu Wang; Yidi Li; Liang Qin; Yi Shi; Yanwen Guo; Dimitrios Kanoulas; Weiwei Wan; Kensuke Harada
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18391) · [PDF](https://arxiv.org/pdf/2612.18391)
+- Tags: supporting-foundation, contact-audio, placement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+衝撃音の大きさ、接触回数、余韻で物体の置き方を評価し、生成音を使うシミュレーション学習と実機マイクを使う適応をつなぐ。
+
+**主な貢献**
+
+初回衝撃と解放後の揺れを音響報酬で区別する。シミュレーションの成功基準は物理量、実機は音響量であり、成功率は直接比較しない。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
 
 ### AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning
 

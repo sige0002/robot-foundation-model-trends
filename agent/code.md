@@ -3,12 +3,62 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-32 records · Published date 降順（同日 ID 降順）
+34 records · Published date 降順（同日 ID 降順）
+
+### Sim-to-Real Policy Repair using Weight-Space Programming
+
+- ID: `AGENT-0246`
+- Published: 2026-12-11
+- Authors: Minahil Raza; Yunsen Xing; Muhammed Gohar Javed; Joni Pajarinen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.17806) · [PDF](https://arxiv.org/pdf/2612.17806) · [Project](https://jstranghoener.github.io/blog/robotic-weight-space-programming/)
+- Tags: weight-space-programming, sim-to-real, diagnosis
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+訓練時と展開先の少数の軌跡ログをLLMに渡し、勾配更新を使わずに方策の重みを編集する。操作のシミュレーションとSpotの実機で調べた。
+
+**主な貢献**
+
+観測や作用の系統的なずれをログから仮説化し、局所的な重み変更として検証する。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 論文の成果ログは学習済み重みまたは実装公開の証拠とみなさない。
+
+### CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
+
+- ID: `AGENT-0242`
+- Published: 2026-12-11
+- Authors: Kaichen He; Siyuan Cao; Zihao Wang; Yitao Liang; Zilong Zheng; Yiwu Zhong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.18192) · [PDF](https://arxiv.org/pdf/2612.18192) · [Code](https://github.com/PKU-VaLuE-Lab/CoGrow)
+- Tags: CoGrow, planner-controller-coevolution, bottleneck-learning
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+長期タスクを技能に分けるハーネスと、技能指示に従う方策を相互に更新する。Minecraft、Craftax、RoboCasaで評価した。
+
+**主な貢献**
+
+ボトルネックの技能をオンライン強化学習で改善し、停滞すればハーネス側の技能分割を変えて再学習する。
+
+**確認記録**
+
+- Checked: 2026-12-14 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装LICENSEはMIT。 https://github.com/PKU-VaLuE-Lab/CoGrow/blob/main/LICENSE
 
 ### CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
 
 - ID: `AGENT-0238`
-- Published: 2026-12-10
+- Published: 2026-12-10 · Updated: 2026-12-11
 - Authors: Jinhe Tang; Yuhao Wei; Ruixiao Dai; Yanan Zhou; Weiming Zhi
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.16912) · [PDF](https://arxiv.org/pdf/2612.16912) · [Code](https://github.com/123qwedsa123/CodeScaff) · [Project](https://123qwedsa123.github.io/CodeScaff/)
@@ -27,8 +77,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-13 · Review: verified
-- arXiv v1書誌・初稿日を確認。要旨と手法・シミュレーション／実機評価を確認。95.9%対21.9%は10タスクのシミュレーション内の教師と元プログラムで、実機生徒の成功率ではない。実機転移は6タスク。Apache-2.0実装: https://github.com/123qwedsa123/CodeScaff/blob/main/LICENSE 。重みは未確認。
+- Checked: 2026-12-14 · Review: verified
+- arXiv v1書誌・初稿日を確認。要旨と手法・シミュレーション／実機評価を確認。95.9%対21.9%は10タスクのシミュレーション内の教師と元プログラムで、実機生徒の成功率ではない。実機転移は6タスク。Apache-2.0実装: https://github.com/123qwedsa123/CodeScaff/blob/main/LICENSE 。重みは未確認。 12/14にarXiv v2の改訂日を確認。v1/v2でタイトル・著者・要旨に変更なし。比較した本文段落に差なし。
 
 ### PhysHow: Grounding Procedural Knowledge into Physical Experience
 
