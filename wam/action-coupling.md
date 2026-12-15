@@ -3,7 +3,182 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-112 records · Published date 降順（同日 ID 降順）
+119 records · Published date 降順（同日 ID 降順）
+
+### WindowWorld0: The Interface Between Video Prediction and Robot Control
+
+- ID: `WAM-0292`
+- Published: 2026-12-14
+- Authors: Bingye Chen; Hao Dong; Hongfei Niu; Houlong Xiong; Naiting Zhong; Peisen Jia; Qian Zhu; Ran Cheng; Travis Davies; Wenqun Wang; Xinyi Xie; Xiuxiu Zhang; Yiyu Ren; Youchao Zhang; Youzhang He; Zechen Wang; Zhenqi Qiu; Ziyang Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22650) · [PDF](https://arxiv.org/pdf/2612.22650)
+- Tags: WindowWorld0, video-action, measured-trajectory
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視点ごとの未来動画潜在と32ステップの行動チャンクを共同生成する。足りない視点はパディングせず、手先行動は実測軌跡から現在姿勢に対する相対値を作る。
+
+**主な貢献**
+
+動画の疎な時間窓と状態・行動の高頻度系列を分け、動画追加の効果とインターフェースの効果を実機で比較した。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models
+
+- ID: `WAM-0289`
+- Published: 2026-12-14
+- Authors: ZhiYuan Feng; Zhenhua Liu; Yu Deng; Jianfeng Xiang; Sicheng Xu; Qixiu Li; Sen Ye; Chengbo Yuan; Zelong Lv; Lin Luo; Jiaolong Yang; Baining Guo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.21728) · [PDF](https://arxiv.org/pdf/2612.21728)
+- Tags: AuxGeoWAM, geometric-supervision, training-only
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在と未来のXYZ点マップを復元する訓練用の補助枝を加える。シミュレーションでは深度真値を使い、推論では補助枝を取り除く。
+
+**主な貢献**
+
+幾何枝は視覚特徴を読むが方策へ幾何トークンを渡さない非対称注意により、勾配による幾何監督と実行時の入力依存を分けた。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation
+
+- ID: `WAM-0288`
+- Published: 2026-12-14
+- Authors: Shin-Fang Chng; Hanwen Yang; Zirui Wang; Huangying Zhan; Yi Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22905) · [PDF](https://arxiv.org/pdf/2612.22905) · [Project](https://gtk-lab-sw.github.io/SpotlightWAM/)
+- Tags: Spotlight-WAM, interaction-grounding, few-shot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指示とカメラから各段階の操作対象を推定・追跡し、その符号付き距離マップをWAMの入力と将来予測の教師に使う。
+
+**主な貢献**
+
+少数デモでどの対象にいつ作用するかを明示し、大規模事前学習と組み合わせて比較した。推論時も対象の推定を用いる。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### WAMU: Understanding How World Action Models Use Video Representations to Generalize
+
+- ID: `WAM-0287`
+- Published: 2026-12-14
+- Authors: Lishan Yang; Ruibiao Zhu; King Hang Wong; Chang Dong; Xiulin Cui; Lingqiao Liu; Feras Dayoub
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.21654) · [PDF](https://arxiv.org/pdf/2612.21654)
+- Tags: WAMU, video-action-coupling, OOD
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画・行動ストリームの結合方式や事前学習だけを変えた9種を比較し、動画表現から読み取れる情報と方策が実際に使う情報を分けて調べる。
+
+**主な貢献**
+
+同じ事後学習条件でも結合方式で分布外性能が変わることを確認。提案の注意分散指標は結合方式の各系列内での関連を示し、一般の性能保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy
+
+- ID: `WAM-0286`
+- Published: 2026-12-14
+- Authors: Jini Yang; Chenglin Cui; Seungryong Kim; Changjae Oh
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22942) · [PDF](https://arxiv.org/pdf/2612.22942) · [Project](https://cvlab-kaist.github.io/TAM)
+- Tags: Track-Action-Model, 3D-tracking, synthetic-to-real
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+RGB-D観測と言語指示から密な3D点軌跡を予測し、関連点の潜在表現から姿勢列とグリッパ指令を生成する。
+
+**主な貢献**
+
+事前学習済み動画拡散型点追跡器を操作に転用し、行動学習中も密な点軌跡の教師信号を維持する。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 リンク先GitHubはREADMEと素材のみ。実装・重み未確認。
+
+### ScaleMore: Scaling Object Motion Representations for Robotic Manipulation
+
+- ID: `WAM-0282`
+- Published: 2026-12-14
+- Authors: Shouwang Huang; Zihui Zhang; Jinxi Li; Hao Li; Yafei Yang; Peng Yun; Jianan Wang; Bo Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22658) · [PDF](https://arxiv.org/pdf/2612.22658) · [Project](https://vlar-group.github.io/ScaleMore.html)
+- Tags: ScaleMore, object-motion, video-pretraining
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+汎用3Dモデルで抽出した物体運動を多様な動画から事前学習し、動作と共同学習して操作方策に移す。
+
+**主な貢献**
+
+動画の画素をそのまま生成する代わりに、機体アラインメントを要しない物体中心の時空間運動表現を予測する。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 プロジェクトではコードは公開予定。
+
+### Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control
+
+- ID: `WAM-0285`
+- Published: 2026-12-12
+- Authors: Jonathan Gallagher
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.20225) · [PDF](https://arxiv.org/pdf/2612.20225)
+- Tags: Deletion-Tuning, RoboJEPA, adaptation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+事前学習済みRoboJEPAの重み値を更新せず、MLPの上向き射影に要素ごとの二値マスクを学習し、見え方の変化に適応する。
+
+**主な貢献**
+
+追加の低ランク重みではなく既存重みの選択的な無効化で適応する。4Bで報告された約97–99%は全調整による改善量に対する比率で、成功率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models
 

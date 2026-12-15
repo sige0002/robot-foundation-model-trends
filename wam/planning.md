@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-47 records · Published date 降順（同日 ID 降順）
+49 records · Published date 降順（同日 ID 降順）
+
+### Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning
+
+- ID: `WAM-0291`
+- Published: 2026-12-14
+- Authors: Menghao Yin; Jiaju Yin; Ke Zhang; Kangye Ji; Zhenhui Zhang; Taoguang Dai; Xiyue Dong; Renjing Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22331) · [PDF](https://arxiv.org/pdf/2612.22331)
+- Tags: Drift-JEPA, latent-rollout, recovery-training
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+長期ロールアウトで予測が自らのずれを次の入力にする問題を扱う。モデル固有のずれの蓄積例とリスク推定を用い、ずれた表現からの予測も学習する。
+
+**主な貢献**
+
+プランナーを変えず実行時モジュールも追加せず、自己条件付けの誤差を訓練側で取り込む。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models
+
+- ID: `WAM-0284`
+- Published: 2026-12-14
+- Authors: Zihan Jin; Shawn Li; Yuehan Qin; Defu Cao; Yue Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.21260) · [PDF](https://arxiv.org/pdf/2612.21260)
+- Tags: Preplay, JEPA, reachability, detour
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結JEPAの潜在空間で現在状態とゴールの両方を固定し、訓練軌跡をつないだ遷移グラフ上で迂回経路を探す。
+
+**主な貢献**
+
+逆動力学が提案した行動を凍結モデルで検証し、潜在距離の近さと実行可能な遷移を分ける。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models
 

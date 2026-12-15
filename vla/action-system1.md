@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-56 records · Published date 降順（同日 ID 降順）
+59 records · Published date 降順（同日 ID 降順）
+
+### GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies
+
+- ID: `VLA-0332`
+- Published: 2026-12-14
+- Authors: Iok Tong Lei; Ying Jie Yap; Zhidong Deng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.21757) · [PDF](https://arxiv.org/pdf/2612.21757) · [Project](https://999tom.github.io/get-vla/)
+- Tags: GET-VLA, execution-token, future-feature
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指示と現在観測を圧縮したトークンで行動を条件付けし、同じトークンをタスク識別と未来の空間特徴予測でも教師付けする。
+
+**主な貢献**
+
+実行の問い合わせごとにトークンを更新し、段階ラベルや実行時の補助予測枝なしで、目標と動作に応じた情報を保持する。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 リンク先GitHubはプロジェクトサイトのファイル。学習実装・重み未確認。
+
+### Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies
+
+- ID: `VLA-0328`
+- Published: 2026-12-12
+- Authors: Zerui Yang; Quan Xue; Weikang Guo; Haolin Ruan; Chaorui Zhang; Xiyuan Wang; Xueyan Niu; Guangcheng Song; Weixi Zhang; Wei Han; Bo Bai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.19947) · [PDF](https://arxiv.org/pdf/2612.19947)
+- Tags: internal-stopping, goal-retention, risk-calibration
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+シミュレータによる即時成功終了を外すと、達成後の動作で自ら結果を壊す場合がある。凍結VLAの内部状態から、停止して物理的に保持した後の成功を予測する。
+
+**主な貢献**
+
+瞬間の成功判定ではなく30ステップ保持後を教師にし、校正データで早すぎる停止のリスクを扱う。実機での安全保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies
 
@@ -229,6 +279,31 @@ VLA実行中の把持失敗や停滞を検出するため、行動チャンク�
 
 - Checked: 2026-12-07 · Review: verified
 - arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。Jetson計時はシミュレーション用チェックポイントのTensorRT構成。分類はVLAの実行層に関する周辺研究。実装・重みの公開状況は別確認。 公式リポジトリに学習・推論実装あり。事前学習バックボーンとデータの案内は専用方策重みと区別し、専用重みの配布は未確認。 コードライセンス: Apache-2.0 https://github.com/aitu-tech/LiteVA/blob/main/LICENSE。
+
+### Not Where You Think: Which Steps Matter to Robot Policies
+
+- ID: `VLA-0327`
+- Published: 2026-12-02
+- Authors: Haoyun Yang; Ziheng Huang; Ruixi Zhou; Junhao Wu; Xueyang Zhou; Yi Ding; Yongchao Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.03212) · [PDF](https://arxiv.org/pdf/2612.03212) · [Code](https://github.com/FlowerNeverFade/Not-Where-You-Think) · [Project](https://not-where-you-think.github.io/)
+- Tags: supporting-foundation, WAM, perturbation, failure-diagnosis
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+同じシミュレータ状態と方策乱数から分岐し、接近・把持などの段階を変えて短い横押しの影響を測る。別の実験では各段階で学習した補正方策の効果を調べた。
+
+**主な貢献**
+
+外乱で失う成功率と、補正で取り戻せる成功率を分けて測る。LIBERO-Longの約4 cm外乱では接近で34.1ポイント、把持で13.6ポイントの低下。実機試行では外乱の種類で結果が変わり、この差を直接再現していない。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 MIT: https://github.com/FlowerNeverFade/Not-Where-You-Think/blob/main/LICENSE 。 実機の公開CSVを再集計。接近・把持・搬送の失敗は16/96、4/96、10/96。グリッパ反転を除くと10/84、4/84、3/84、層別正確検定の両側pは0.00780から0.16602へ変化。横ずれだけでは36試行で失敗なし、実測1.4–2.4 cm。実機・モデルは再実行していない。
 
 ### AnyH: One Action-Chunking Policy for Any Execution Horizon
 

@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-60 records · Published date 降順（同日 ID 降順）
+62 records · Published date 降順（同日 ID 降順）
+
+### Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier
+
+- ID: `HYBRID-0223`
+- Published: 2026-12-14
+- Authors: Shengkai Sun; Baobin Zhang; Zonghao Guo; Wanting Li; Zhengtai Xie; Ziming Wang; Wanjin Feng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.21809) · [PDF](https://arxiv.org/pdf/2612.21809)
+- Tags: PCAT, agentic-teaching, iterative-imitation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+生徒方策の失敗を教師エージェントが調べ、修正できた場面を初期状態から再実行して学習用デモにする。生徒が更新されるたびに収集を見直す。
+
+**主な貢献**
+
+現在の生徒の能力境界に合わせて収集するデモを変え、RoboTwinの3つのシミュレーション課題で2ラウンドを比較した。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+
+- ID: `HYBRID-0222`
+- Published: 2026-12-14
+- Authors: Wenrui Bao; Anh Dao; Chetan Choudhary; Huanrui Yang; Di Wu; Yuzhang Shang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22959) · [PDF](https://arxiv.org/pdf/2612.22959) · [Code](https://github.com/BWR-hhh/AtomHarness) · [Project](https://bwr-hhh.github.io/AtomHarness/)
+- Tags: AtomHarness, atomic-action, failure-recovery
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+LLMで最初に作業全体を分割し、単一効果を確認できる短い動作ごとに解析的プリミティブか凍結VLAを選ぶ。実行中のLLM呼び出しは失敗からの回復に絞る。
+
+**主な貢献**
+
+動作ごとに検証可能な結果を置くことで、推論を各制御ステップから切り離す。LIBERO-PROとRoboTwin 2.0のシミュレーションで比較した。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 Apache-2.0: https://github.com/BWR-hhh/AtomHarness/blob/main/LICENSE 。 基盤VLAの公開チェックポイントは本手法独自の重みとは区別。
 
 ### PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
 

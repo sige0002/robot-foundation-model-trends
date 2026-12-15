@@ -3,19 +3,23 @@
 
 [← データベース](../README.md)
 
-146 records · 正本: [papers.csv](../papers.csv)
+150 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 24 |
-| [code](code.md) | 34 |
+| [code](code.md) | 37 |
 | [skill](skill.md) | 24 |
-| [tool](tool.md) | 28 |
+| [tool](tool.md) | 29 |
 | [memory](memory.md) | 18 |
 | [replanning](replanning.md) | 18 |
 
 ## 論文
 
+- 2026-12-14 · [Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](code.md) · `AGENT-0250`
+- 2026-12-14 · [Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](tool.md) · `AGENT-0248`
+- 2026-12-14 · [Agentic Controller Design from Quantitative and Natural-Language Feedback](code.md) · `AGENT-0247`
+- 2026-12-13 · [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](code.md) · `AGENT-0249`
 - 2026-12-11 · [Sim-to-Real Policy Repair using Weight-Space Programming](code.md) · `AGENT-0246`
 - 2026-12-11 · [VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](memory.md) · `AGENT-0244`
 - 2026-12-11 · [TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation](tool.md) · `AGENT-0243`

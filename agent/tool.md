@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+29 records · Published date 降順（同日 ID 降順）
+
+### Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents
+
+- ID: `AGENT-0248`
+- Published: 2026-12-14
+- Authors: Zhaolin Sun; Fengyu Yang; Sifan Zhou; Ziyao Zeng; Zhi Tao; Zequn Qin; Hanbin Zhao; Hui Qian; Alex Wong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22483) · [PDF](https://arxiv.org/pdf/2612.22483)
+- Tags: Uni-StereoX, metric-point-cloud, wrist-camera
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手首RGBカメラの視点変化からスケール付きの点群を構築し、エージェントの推論とロボットの幾何制御で共有する。
+
+**主な貢献**
+
+各点に計測精度と経過時間を持たせ、観測で矛盾した点を除去して未観測空間を推測で埋めない。RoboDojoの値は採点スコアで、実機成功率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation
 

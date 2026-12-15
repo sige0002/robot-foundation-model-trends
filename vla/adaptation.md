@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-83 records · Published date 降順（同日 ID 降順）
+85 records · Published date 降順（同日 ID 降順）
+
+### PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data
+
+- ID: `VLA-0331`
+- Published: 2026-12-12
+- Authors: Calvin Joyce; Vela Benedicto; Jake Honma; Thejo Tattala; Florian Richter; Tania Morimoto; Ananya Rao; Michael Yip
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.20216) · [PDF](https://arxiv.org/pdf/2612.20216)
+- Tags: supporting-foundation, PHABS, force-annotated-data
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+両手の把持力と手の間に働く内力を提示する手持ち型の遠隔操作装置。力の記録を伴うデモを、10人の操作者とシミュレーション上の従動機で評価した。
+
+**主な貢献**
+
+両手が互いを押す構造で机に固定せず内力を提示し、壊れやすい対象への過大な力を減らす。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics
+
+- ID: `VLA-0330`
+- Published: 2026-12-11
+- Authors: Sameer Shah
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.19325) · [PDF](https://arxiv.org/pdf/2612.19325) · [Code](https://github.com/sameershah21/physical-ai-observability)
+- Tags: supporting-foundation, ACT, offline-diagnostics
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+学習後のファイルから模倣学習のチェック項目を計算し、更新不足、入力への依存、学習時からのデータずれなどを順番に診断する。
+
+**主な貢献**
+
+実機での失敗の見た目だけでは分からない問題を、ACTの損失や入力への感度を使って切り分ける。推奨閾値の一般化は未確認。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 MIT: https://github.com/sameershah21/physical-ai-observability/blob/main/LICENSE 。 重み: https://huggingface.co/sameer-s1/act-ball-in-the-hole 。 実験で用いたACTの一例についてモデルファイル一覧を確認（モデルカード上Apache-2.0）。診断器の学習済み重みを意味しない。
 
 ### BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework
 

@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-34 records · Published date 降順（同日 ID 降順）
+35 records · Published date 降順（同日 ID 降順）
+
+### Contact-Aware Neural Reduced Dynamics for Robot Policy Learning
+
+- ID: `WAM-0283`
+- Published: 2026-12-14
+- Authors: Harry Zhang; Hongyu Wang; Kyle Arron Sha; Hanwen Wang; Yourong Zang; Dan Negrut
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.21354) · [PDF](https://arxiv.org/pdf/2612.21354) · [Code](https://github.com/uwsbel/sbel-reproducibility/tree/49945822b869b4ba43e7274b2c15622ba47f32ff/2026/Zhang-IEEEAccess-ContactNRD)
+- Tags: neural-reduced-dynamics, contact-model, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+剛体の自由運動、接触ペアの検出、接触による速度補正を別々のネットワークにし、元のシミュレータから学習する。
+
+**主な貢献**
+
+同程度のパラメータ数の対照で、接触前の見せかけの運動と方策学習への影響を比較した。歩行の開ループ誤差などで分離型が常に優れるわけではない。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 BSD-3-Clause: https://github.com/uwsbel/sbel-reproducibility/blob/master/LICENSE 。 再現・検査用コード。全文の実験一式や重みとは区別。
 
 ### Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards
 

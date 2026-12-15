@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-34 records · Published date 降順（同日 ID 降順）
+37 records · Published date 降順（同日 ID 降順）
+
+### Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation
+
+- ID: `AGENT-0250`
+- Published: 2026-12-14
+- Authors: Shouzhi Zhao; Haoqiang Fan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22108) · [PDF](https://arxiv.org/pdf/2612.22108) · [Code](https://github.com/dexmal/Auto-Insert)
+- Tags: Auto-Insert, calibrated-insertion, phase-diagnostics
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+コードエージェントによる挿入動作の開発に、事前校正した視覚・動作対応と段階ごとの検証を導入する。シミュレーションの対照比較と実機の例を報告した。
+
+**主な貢献**
+
+全工程の失敗から推測だけで制御を書き換える代わりに、校正済み信号と分離した工程で修正を検証する。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 MIT: https://github.com/dexmal/Auto-Insert/blob/main/LICENSE 。 実行枠組みのコードを確認。実機２例はシミュレーションの対照成功率と区別。
+
+### Agentic Controller Design from Quantitative and Natural-Language Feedback
+
+- ID: `AGENT-0247`
+- Published: 2026-12-14
+- Authors: Davide Risi; Cristian Brugnara; Manas Mejari; Marco Forgione; Loris Roveda; Dario Piga
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22550) · [PDF](https://arxiv.org/pdf/2612.22550) · [Code](https://github.com/my-rice/acta-agentic-control)
+- Tags: ACTA, controller-tuning, human-feedback
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+自然言語で示された好みや定量コストをもとに、コードエージェントが制御設定の候補を作り、閉ループ評価を繰り返す。
+
+**主な貢献**
+
+実験履歴と人の評価を次の変更に使い、定量比較では合成時のばらつきを踏まえた受入規則を別に置く。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実験コードの公開を確認。実装ライセンスは未確認。
+
+### AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control
+
+- ID: `AGENT-0249`
+- Published: 2026-12-13
+- Authors: Zixuan Liu; Mingkai Jia; Ziyue Zhu; Lizhi Bi; Rui Wang; Jinlin Wang; Qixin Zeng; Lin Shao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.20951) · [PDF](https://arxiv.org/pdf/2612.20951)
+- Tags: AGenCode, code-policy, held-out-evaluation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+エージェントが試行結果を読み、観測から行動を求める閉ループ方策コードを反復修正する。完成したコードを固定して未見の課題インスタンスで評価した。
+
+**主な貢献**
+
+開発時の探索と展開時の方策実行を分離し、ニューラル方策を新たに学習せず技能コードを得る。実機検証は対象タスクの一部。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Sim-to-Real Policy Repair using Weight-Space Programming
 

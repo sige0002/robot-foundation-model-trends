@@ -3,18 +3,23 @@
 
 [← データベース](../README.md)
 
-226 records · 正本: [papers.csv](../papers.csv)
+232 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 51 |
+| [perception-representation](perception-representation.md) | 52 |
 | [reasoning-system2](reasoning-system2.md) | 13 |
-| [action-system1](action-system1.md) | 56 |
+| [action-system1](action-system1.md) | 59 |
 | [memory-temporal](memory-temporal.md) | 23 |
-| [adaptation](adaptation.md) | 83 |
+| [adaptation](adaptation.md) | 85 |
 
 ## 論文
 
+- 2026-12-14 · [GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies](action-system1.md) · `VLA-0332`
+- 2026-12-14 · [Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs](perception-representation.md) · `VLA-0329`
+- 2026-12-12 · [PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data](adaptation.md) · `VLA-0331`
+- 2026-12-12 · [Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](action-system1.md) · `VLA-0328`
+- 2026-12-11 · [Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics](adaptation.md) · `VLA-0330`
 - 2026-12-11 · [Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies](action-system1.md) · `VLA-0326`
 - 2026-12-11 · [BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework](adaptation.md) · `VLA-0325`
 - 2026-12-11 · [A Generalist via Latent Actions for Real-World Robot Manipulation](adaptation.md) · `VLA-0322`
@@ -57,6 +62,7 @@
 - 2026-12-03 · [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](adaptation.md) · `VLA-0287`
 - 2026-12-03 · [Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](reasoning-system2.md) · `VLA-0286`
 - 2026-12-03 · [Introspective Features for Failure Prediction in Vision-Language-Action Models](memory-temporal.md) · `VLA-0285`
+- 2026-12-02 · [Not Where You Think: Which Steps Matter to Robot Policies](action-system1.md) · `VLA-0327`
 - 2026-12-02 · [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](adaptation.md) · `VLA-0284`
 - 2026-12-02 · [AnyH: One Action-Chunking Policy for Any Execution Horizon](action-system1.md) · `VLA-0283`
 - 2026-12-02 · [SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](memory-temporal.md) · `VLA-0282`

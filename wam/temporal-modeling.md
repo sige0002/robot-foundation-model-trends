@@ -3,12 +3,37 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-23 records · Published date 降順（同日 ID 降順）
+24 records · Published date 降順（同日 ID 降順）
+
+### DuplexWAM: Memory Deserves Its Own Expert in World Action Models
+
+- ID: `WAM-0290`
+- Published: 2026-12-13
+- Authors: Xinyu Wang; Yuzhuo Chen; Huafeng Shi; Yucheng Wang; Ruicheng Zhang; Zexuan Yan; Yinhan Zhang; Jiahang Tu; Yikun Miao; Songlin Tang; Yulong Xu; Teng Xi; Guoxin Zhang; Pengfei Wan; Yue Ma
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.20826) · [PDF](https://arxiv.org/pdf/2612.20826)
+- Tags: DuplexWAM, memory-expert, KV-cache
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+直近の動画を扱う枝とは別に、初期・直近の高解像度フレームと途中の圧縮キーフレーム・テキストを読む記憶枝を設ける。
+
+**主な貢献**
+
+記憶枝がノイズ付きトークンを参照しない設計で、再計画ごとに計算した記憶のキー・値を全デノイズ段で再利用する。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### WorldMemory: Unifying Recall and Prediction in World Action Models
 
 - ID: `WAM-0276`
-- Published: 2026-12-11
+- Published: 2026-12-11 · Updated: 2026-12-14
 - Authors: Jiahao Liu; Yupeng Zheng; Chaoyue Li; Yuhang Zheng; Zhongpu Xia; Haoran Li; Dongbin Zhao
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.18403) · [PDF](https://arxiv.org/pdf/2612.18403) · [Code](https://github.com/liujiahao2077/WorldMemory) · [Project](https://worldmemory-anonymous.github.io/)
@@ -27,8 +52,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-14 · Review: verified
-- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装LICENSEはApache-2.0。重みは未確認。 https://github.com/liujiahao2077/WorldMemory/blob/main/LICENSE
+- Checked: 2026-12-15 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 実装LICENSEはApache-2.0。重みは未確認。 https://github.com/liujiahao2077/WorldMemory/blob/main/LICENSE arXiv v2の改訂を確認。比較した本文では導入の説明が改稿され、主要手法と主要成功率に変更は見当たらない。公式実装の12/14更新は論文引用の追加。
 
 ### Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
 

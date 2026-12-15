@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-51 records · Published date 降順（同日 ID 降順）
+52 records · Published date 降順（同日 ID 降順）
+
+### Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs
+
+- ID: `VLA-0329`
+- Published: 2026-12-14
+- Authors: Xuyu Fan; Jiaqi Fan; Jiarui Zhang; Xu Li; Yili Fu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.21396) · [PDF](https://arxiv.org/pdf/2612.21396)
+- Tags: coupled-force-displacement, contact, active-probing
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+接触開始から手首の力・トルクと実測の手先変位を一緒に符号化する。曖昧な接触では短い試し動作を行い、その応答を記憶する。
+
+**主な貢献**
+
+似た力変化でも手先が動いた場合と詰まった場合を区別する。安全に離脱した率はシミュレーション、実機は収録軌跡上の変位予測。
+
+**確認記録**
+
+- Checked: 2026-12-15 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 公式GitHubにREADMEを確認。本文では実装・モデルは公開予定。
 
 ### What to Follow in In-Context Imitation Learning
 

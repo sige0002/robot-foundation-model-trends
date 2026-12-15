@@ -3,8 +3,8 @@
 
 ロボット基盤モデルとその周辺技術の研究データベース。CSV を唯一の正本として、分類別の Markdown を自動生成します。VLA / WAM / Agent / Hybrid の技術地図を継続的に育てるための公開リサーチ基盤です。
 
-- 正本: [papers.csv](papers.csv) · 774 records
-- Last updated: 2026-12-14（source_checked の最大値。ビルド日時には依存しません）
+- 正本: [papers.csv](papers.csv) · 797 records
+- Last updated: 2026-12-15（source_checked の最大値。ビルド日時には依存しません）
 - スキーマ: [schema.json](schema.json) · [フィールド定義](SCHEMA.md)
 - 更新手順: [AGENTS.md](AGENTS.md)
 - ソフトウェアのライセンスは未選定です。各論文・コード・PDF の権利は各権利者に帰属します
@@ -13,11 +13,11 @@
 
 | 分類 | 論文数 |
 | --- | ---: |
-| [VLA · Vision–Language–Action](vla/README.md) | 226 |
-| [WAM · World / Action Models](wam/README.md) | 278 |
-| [Agent](agent/README.md) | 146 |
-| [Hybrid](hybrid/README.md) | 124 |
-| **合計** | **774** |
+| [VLA · Vision–Language–Action](vla/README.md) | 232 |
+| [WAM · World / Action Models](wam/README.md) | 289 |
+| [Agent](agent/README.md) | 150 |
+| [Hybrid](hybrid/README.md) | 126 |
+| **合計** | **797** |
 
 件数は実際の CSV 行から計算されます。分類は主な研究貢献に基づく整理で、論文の公式分類や能力保証ではありません。複数分類にまたがる性質は tags と説明に残し、重複登録を避けます。
 
@@ -25,32 +25,32 @@
 
 ### [VLA · Vision–Language–Action](vla/README.md)
 
-- [perception-representation](vla/perception-representation.md) (51)
+- [perception-representation](vla/perception-representation.md) (52)
 - [reasoning-system2](vla/reasoning-system2.md) (13)
-- [action-system1](vla/action-system1.md) (56)
+- [action-system1](vla/action-system1.md) (59)
 - [memory-temporal](vla/memory-temporal.md) (23)
-- [adaptation](vla/adaptation.md) (83)
+- [adaptation](vla/adaptation.md) (85)
 
 ### [WAM · World / Action Models](wam/README.md)
 
 - [world-representation](wam/world-representation.md) (62)
-- [dynamics](wam/dynamics.md) (34)
-- [action-coupling](wam/action-coupling.md) (112)
-- [planning](wam/planning.md) (47)
-- [temporal-modeling](wam/temporal-modeling.md) (23)
+- [dynamics](wam/dynamics.md) (35)
+- [action-coupling](wam/action-coupling.md) (119)
+- [planning](wam/planning.md) (49)
+- [temporal-modeling](wam/temporal-modeling.md) (24)
 
 ### [Agent](agent/README.md)
 
 - [planning](agent/planning.md) (24)
-- [code](agent/code.md) (34)
+- [code](agent/code.md) (37)
 - [skill](agent/skill.md) (24)
-- [tool](agent/tool.md) (28)
+- [tool](agent/tool.md) (29)
 - [memory](agent/memory.md) (18)
 - [replanning](agent/replanning.md) (18)
 
 ### [Hybrid](hybrid/README.md)
 
-- [vla-agent](hybrid/vla-agent.md) (60)
+- [vla-agent](hybrid/vla-agent.md) (62)
 - [vla-wam](hybrid/vla-wam.md) (39)
 - [wam-agent](hybrid/wam-agent.md) (13)
 - [vla-wam-agent](hybrid/vla-wam-agent.md) (12)

@@ -3,18 +3,29 @@
 
 [← データベース](../README.md)
 
-278 records · 正本: [papers.csv](../papers.csv)
+289 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 62 |
-| [dynamics](dynamics.md) | 34 |
-| [action-coupling](action-coupling.md) | 112 |
-| [planning](planning.md) | 47 |
-| [temporal-modeling](temporal-modeling.md) | 23 |
+| [dynamics](dynamics.md) | 35 |
+| [action-coupling](action-coupling.md) | 119 |
+| [planning](planning.md) | 49 |
+| [temporal-modeling](temporal-modeling.md) | 24 |
 
 ## 論文
 
+- 2026-12-14 · [WindowWorld0: The Interface Between Video Prediction and Robot Control](action-coupling.md) · `WAM-0292`
+- 2026-12-14 · [Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](planning.md) · `WAM-0291`
+- 2026-12-14 · [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](action-coupling.md) · `WAM-0289`
+- 2026-12-14 · [Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation](action-coupling.md) · `WAM-0288`
+- 2026-12-14 · [WAMU: Understanding How World Action Models Use Video Representations to Generalize](action-coupling.md) · `WAM-0287`
+- 2026-12-14 · [Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy](action-coupling.md) · `WAM-0286`
+- 2026-12-14 · [Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models](planning.md) · `WAM-0284`
+- 2026-12-14 · [Contact-Aware Neural Reduced Dynamics for Robot Policy Learning](dynamics.md) · `WAM-0283`
+- 2026-12-14 · [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](action-coupling.md) · `WAM-0282`
+- 2026-12-13 · [DuplexWAM: Memory Deserves Its Own Expert in World Action Models](temporal-modeling.md) · `WAM-0290`
+- 2026-12-12 · [Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control](action-coupling.md) · `WAM-0285`
 - 2026-12-11 · [WorldTriage: Typed Evidence Repair for Multimodal World Models](world-representation.md) · `WAM-0281`
 - 2026-12-11 · [Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards](dynamics.md) · `WAM-0280`
 - 2026-12-11 · [Learning Stable Visual Tokens for Predictive Robot Control](world-representation.md) · `WAM-0279`

@@ -3,17 +3,19 @@
 
 [← データベース](../README.md)
 
-124 records · 正本: [papers.csv](../papers.csv)
+126 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 60 |
+| [vla-agent](vla-agent.md) | 62 |
 | [vla-wam](vla-wam.md) | 39 |
 | [wam-agent](wam-agent.md) | 13 |
 | [vla-wam-agent](vla-wam-agent.md) | 12 |
 
 ## 論文
 
+- 2026-12-14 · [Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier](vla-agent.md) · `HYBRID-0223`
+- 2026-12-14 · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](vla-agent.md) · `HYBRID-0222`
 - 2026-12-11 · [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](vla-wam-agent.md) · `HYBRID-0221`
 - 2026-12-11 · [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](vla-wam-agent.md) · `HYBRID-0220`
 - 2026-12-11 · [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](vla-agent.md) · `HYBRID-0219`
