@@ -3,20 +3,32 @@
 
 [← データベース](../README.md)
 
-232 records · 正本: [papers.csv](../papers.csv)
+244 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 52 |
+| [perception-representation](perception-representation.md) | 54 |
 | [reasoning-system2](reasoning-system2.md) | 13 |
-| [action-system1](action-system1.md) | 59 |
-| [memory-temporal](memory-temporal.md) | 23 |
-| [adaptation](adaptation.md) | 85 |
+| [action-system1](action-system1.md) | 62 |
+| [memory-temporal](memory-temporal.md) | 24 |
+| [adaptation](adaptation.md) | 91 |
 
 ## 論文
 
+- 2026-12-15 · [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](adaptation.md) · `VLA-0342`
+- 2026-12-15 · [SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference](action-system1.md) · `VLA-0341`
+- 2026-12-15 · [UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation](perception-representation.md) · `VLA-0340`
+- 2026-12-15 · [From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation](perception-representation.md) · `VLA-0339`
+- 2026-12-15 · [Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies](adaptation.md) · `VLA-0338`
+- 2026-12-15 · [PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation](memory-temporal.md) · `VLA-0337`
+- 2026-12-15 · [Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning](adaptation.md) · `VLA-0336`
+- 2026-12-15 · [WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?](adaptation.md) · `VLA-0335`
+- 2026-12-15 · [Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning](adaptation.md) · `VLA-0334`
+- 2026-12-15 · [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](adaptation.md) · `VLA-0333`
+- 2026-12-14 · [BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End](action-system1.md) · `VLA-0343`
 - 2026-12-14 · [GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies](action-system1.md) · `VLA-0332`
 - 2026-12-14 · [Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs](perception-representation.md) · `VLA-0329`
+- 2026-12-12 · [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](action-system1.md) · `VLA-0344`
 - 2026-12-12 · [PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data](adaptation.md) · `VLA-0331`
 - 2026-12-12 · [Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](action-system1.md) · `VLA-0328`
 - 2026-12-11 · [Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics](adaptation.md) · `VLA-0330`

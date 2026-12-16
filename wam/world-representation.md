@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-62 records · Published date 降順（同日 ID 降順）
+63 records · Published date 降順（同日 ID 降順）
+
+### Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
+
+- ID: `WAM-0299`
+- Published: 2026-12-15
+- Authors: Carmen Wang; Xin Gao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24874) · [PDF](https://arxiv.org/pdf/2612.24874)
+- Tags: AP-JEPA, PairSIGReg, LeWM, latent-identifiability, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+JEPAの密な予測器と等方的な正則化では潜在の回転が区別できないことに着目し、各座標を別々に予測する対角予測器と連続表現を正則化するPairSIGRegを提案する。
+
+**主な貢献**
+
+白色化・可逆等の仮定の下で部分空間の選択と座標間の混合抑制を分ける。LeWMでは予測器を置換せず学習に補助項を加え、目標画像計画のTwo-Roomで85%から100%、Cubeで72.7%から78.0%（表5、順に2・3学習シード）と報告。実機や既存の次元崩壊への効果は未確認。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴とPDFの関連箇所を確認。コード・重みは実行していない。 arXiv PDF §3・§5.3・表5と関連付録を確認（HTML未提供）。目標画像評価は各シード50エピソード。実装・重み・ライセンス未確認。
 
 ### WorldTriage: Typed Evidence Repair for Multimodal World Models
 

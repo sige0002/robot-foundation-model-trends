@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-37 records · Published date 降順（同日 ID 降順）
+39 records · Published date 降順（同日 ID 降順）
+
+### SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies
+
+- ID: `AGENT-0255`
+- Published: 2026-12-15
+- Authors: Yihua Ren; Zhuoyuan Yu; Jinghan Tan; Yuhang Zhang; Jianfei Yang; Lejia Sun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23648) · [PDF](https://arxiv.org/pdf/2612.23648) · [Code](https://github.com/Reyihua/SCALPEL)
+- Tags: code-policy, localized-patching, regression-testing, self-improvement
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+失敗した動作関数だけを書き換え、パッチの適用条件を物理状態で限定するコード方策改善法。変更動作の出力が次の動作の入口条件を満たすか確認し、既成功例の一部をリスクに応じて再検査する。
+
+**主な貢献**
+
+方策の重みを固定したまま修正と検証の範囲を揃える。LIBERO・LIBERO-PRO・RoboDojoのシミュレーション9条件で反復時間が12.0〜58.1%短縮、成功率は8条件で増え、1条件で0.3ポイント低下した。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 MIT: https://github.com/Reyihua/SCALPEL/blob/main/LICENSE 。 実装loop・examples・smoke\_test.pyを公式リポジトリ目録で確認。別途学習済み重みは未確認。
+
+### AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing
+
+- ID: `AGENT-0257`
+- Published: 2026-12-14
+- Authors: Uksang Yoo; Anton Kourakin; Alvin Zhu; Kaiyuan Chen; Shuangyu Xie; Cael Magner; Ken Goldberg
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23116) · [PDF](https://arxiv.org/pdf/2612.23116) · [Project](https://agentic-design.github.io/)
+- Tags: hardware-codesign, gripper, causal-failure-tracing, simulation, physical-prototype
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+課題仕様・物体／環境モデル・成功条件から、単一アクチュエータの平行グリッパ向け機構と閉ループ制御コードをエージェントが共同設計する。シミュレーションの失敗を機構・制御に切り分けて修正する。
+
+**主な貢献**
+
+28種のパラメトリック機構・CAD部品・物理解析を使い、グリッパ指の動きや接触を同じ設計仕様に結びつける。予備的シミュレーションで6課題を達成、実機では水中からの物体取り出し機構を製作・実演した。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 公式プロジェクトに設計例と動作映像あり。サイトのソースと設計ハーネスの実装・重み・ライセンスは別。
 
 ### Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation
 

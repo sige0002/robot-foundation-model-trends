@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-13 records · Published date 降順（同日 ID 降順）
+14 records · Published date 降順（同日 ID 降順）
+
+### Mind the Cache: Agentic KV Memory Control for World Action Models
+
+- ID: `HYBRID-0226`
+- Published: 2026-12-15
+- Authors: Junyan Wang; Zheyuan Liu; Bo Miao; Kangyi Ji; Qi Chen; Yang Bai; Bingzhang Hu; Xinyu Zhang; Feng Zheng; Anton van den Hengel; Dong Gong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24836) · [PDF](https://arxiv.org/pdf/2612.24836) · [Project](https://artificer-ai-lab.github.io/AMiND/)
+- Tags: AMiND, agentic-memory, KV-cache, keyframe-recall, memory-dependent-manipulation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚言語エージェントが作業の進捗をテキストで保持し、長期操作で再利用する過去画像と現フレームの注目領域を決める。
+
+**主な貢献**
+
+エージェントの出力を言語指示だけにせず、進捗・過去フレーム・領域情報をWAMのネイティブKVに直接組み込む。論文ではRMBench 95.8%、RoboTwin-MeM 92.1%のシミュレーション平均成功率を報告。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴とPDFの関連箇所を確認。コード・重みは実行していない。 arXiv PDF §3–4・表1–2と付録Bおよび公式プロジェクトを確認（HTML未提供）。比較には既報値を含む。公式Codeは公開予告のみ、重み・ライセンス未確認。
 
 ### DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding
 

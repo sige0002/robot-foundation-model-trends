@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-119 records · Published date 降順（同日 ID 降順）
+122 records · Published date 降順（同日 ID 降順）
+
+### HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling
+
+- ID: `WAM-0297`
+- Published: 2026-12-15
+- Authors: Xinjiang Wang; Xia Chen; Zhihao Sun; Taojun Ding; Wenhao Hu; Tingyang Xiao; Wei Feng; Yuhan Guo; Haoyi Jiang; Yu Zhong; Wenkang Hu; Jiawei Li; Yiwei Jin; Sicheng Yu; Mengao Zhao; Ziang Li; Chaodong Huang; Hongyu Xie; Xinjie Wang; Sen Wang; Mengchen Ma; Zihao Chen; Zhengmao Sun; Kun Wu; Haoran Wang; Jinchuan Zhang; Wei Xu; Ruigang Yang; Liu Liu; Zhizhong Su
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24933) · [PDF](https://arxiv.org/pdf/2612.24933) · [Project](https://horizonrobotics.github.io/HWM/)
+- Tags: HWM-0, Horizon-Robotics, unified-world-model, heterogeneous-data, shared-task-space
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / available / unknown
+
+**概要（日本語）**
+
+人間の一人称映像、実機実演、シミュレーションを合わせた10万時間超から、身体的理解、視覚的未来と行動を学習する統合世界モデル。
+
+**主な貢献**
+
+共通タスク空間の運動と機体固有制御を扱い、未観測の教師信号にはマスクを用いる。5ベンチマークの個別後学習なしの共通重み評価と、適応を含む別の評価を区別する。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 重み: https://huggingface.co/collections/HorizonRobotics/hwm-6abd232fac57efd5e0b9b348 。 公式GitHub（https://github.com/HorizonRobotics/HWM）はREADMEと素材のみ確認、実装・実装ライセンス不明。公式HFでRoboTwin等の用途別公開重みファイルを確認。論文の共通チェックポイントや重みライセンスの公開は未確認。
+
+### Grounding Dexterous World Action Models in Physical Representations
+
+- ID: `WAM-0296`
+- Published: 2026-12-15
+- Authors: Chaojian Shi; Xulan Qiu; Hangxu Liu; Kaipeng Fang; Xuekun Jiang; Jinghao Yan; Jiafei Cao; Zhaoyang Lyu; Jiarong Xu; Yunsong Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24998) · [PDF](https://arxiv.org/pdf/2612.24998)
+- Tags: Sage-DexMan, dexterous-hand, 3D-point-flow, kinematics, physical-consistency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+多指ハンドによる操作で、将来映像と行動の間に手・物体の3D点フローと手の運動学的構造を持たせ、4種類の出力を共同予測する。
+
+**主な貢献**
+
+カメラ投影、局所3D運動、順運動学で隣り合う出力を結び、映像と関節指令の整合性を学習する。論文の22シミュレーション課題で53.2%、実機6課題各20試行で平均62.5%と報告。各最強比較法との差は+5.6、+16.7ポイント。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 手法§3・実験§4（実機表2）を確認。論文掲載のプロジェクトURLは確認時404、Codeリンクはプロジェクト親ページ。実装・重み・ライセンス未確認。
+
+### Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation
+
+- ID: `WAM-0293`
+- Published: 2026-12-15
+- Authors: Yajie Li; Bozhou Zhang; Chun Gu; Xiaofei Wei; Nan Song; Xiatian Zhu; Li Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23828) · [PDF](https://arxiv.org/pdf/2612.23828) · [Project](https://logosintelligencelab.github.io/DAWN/)
+- Tags: DAWN, distillation, training-only-world-model, video-dynamics
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画世界モデルを学習時だけ教師に使い、配備時は現在の観測と指示から動作を直接出す。
+
+**主な貢献**
+
+動作側と外観を受け持つ補助生成枝が教師特徴を共同再構成し、配備では教師も補助枝も除く。RTX 4090で常時世界モデルを動かす変種の148.5 msに対し79.6 ms。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 公式プロジェクトと実機動画を確認。実装・重み・実装ライセンスは未確認。
 
 ### WindowWorld0: The Interface Between Video Prediction and Robot Control
 

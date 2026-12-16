@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-24 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
+
+- ID: `AGENT-0254`
+- Published: 2026-12-15
+- Authors: Weiye Hu; Baijun Chen; Zhangzheng Tu; Chen Jing; Zeming Yang; Zihuan Peng; Zanxin Chen; Yuhao Wang; Shengfang Zhai; Zihan Yang; Jiaheng Zhang; Mingyu Ding; Weinan Zhang; Xiaokang Yang; Yao Mu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25122) · [PDF](https://arxiv.org/pdf/2612.25122) · [Project](https://scalelab-evolve.github.io/roborsibench.github.io)
+- Tags: recursive-self-improvement, skill-transfer, benchmark, physical-verification
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+3環境の30操作課題を三段階の依存グラフにまとめ、エージェントが練習時に蓄積したコード・スキル・メモリの転移を測るシミュレーションベンチマーク。
+
+**主な貢献**
+
+6,000制御ステップの練習後に状態を固定し、未見シードの一発試験で直接練習と前提スキルだけの練習を分離。Table 9では未見15課題で2方式ともゼロショットに対し前提練習で平均成功率が5.3ポイント増えたが、課題別には悪化もあった。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 公式プロジェクトの課題・スコア紹介ページを確認。公開されているサイトのコードはベンチマーク実装や重みではない。
 
 ### From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
 

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-24 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
+
+- ID: `AGENT-0256`
+- Published: 2026-12-15
+- Authors: Jixin Yan; Simon Sinong Zhan; Yiyan Peng; Feishi Wang; Changhe Chen; Xiangyu Shi; Philip Wang; Ruohan Zhang; Manling Li; Qi Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24939) · [PDF](https://arxiv.org/pdf/2612.24939) · [Project](https://rehearsebot.github.io/)
+- Tags: physical-rehearsal, formal-task-specification, scene-reconstruction, closed-loop
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測した場面を物理シミュレータに再構成し、ロボットコードを本番前に試すマルチエージェント方式。形式化したタスク仕様から再構成に必要な情報を選び、試行時の安全条件と実行後の進捗を検査する。
+
+**主な貢献**
+
+同じ仕様を再構成・事前検証・進捗判定に利用。RoboDojo/RoboLabの8シミュレーション課題で75%成功、最良比較手法40%。ManiGuardでも評価したが、実機での安全保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 同じarXiv IDを案内するプロジェクトを確認。サイトのソースと、評価ハーネス・手法の実装は別。
 
 ### Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search
 

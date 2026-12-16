@@ -3,7 +3,82 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-62 records · Published date 降順（同日 ID 降順）
+66 records · Published date 降順（同日 ID 降順）
+
+### Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
+
+- ID: `HYBRID-0228`
+- Published: 2026-12-15
+- Authors: Guiyi Wu; Zhuzi Cheng; Siyuan Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24820) · [PDF](https://arxiv.org/pdf/2612.24820)
+- Tags: sequential-monitoring, failure-detection, action-chunk, agent-takeover
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLAの行動チャンク列から異常の持続を推定し、一時的な外れ値では証拠をリセットする監視器ReSET。エピソード単位の成否だけで学習し、必要時に上位エージェントへ制御を渡す。
+
+**主な貢献**
+
+LIBERO-10で既に警報が出た同一シミュレーション状態から、継続と一度の介入を比較。DeepSeek条件66組で成功率21.2%→39.4%だが、電子レンジ課題では38.9%→5.6%に低下し、全試行での改善を示す値ではない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 arXiv本文とGitHub検索で公式実装・重みに到達せず、公開状況は未確認。
+
+### ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree
+
+- ID: `HYBRID-0227`
+- Published: 2026-12-15
+- Authors: Mu Huang; Yubin Hu; Liangjun Xing; Kerui Ren; Tao Lu; Bo Dai; Yinghao Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24235) · [PDF](https://arxiv.org/pdf/2612.24235)
+- Tags: pre-execution-rehearsal, skill-tree, recursive-self-improvement, trajectory-revision
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結したロボット方策が出す手先軌道を、VLMが画像と必要時の3D点問い合わせで実行前に審査・修正する。工程ごとの確認と修正手順をスキル木に持ち、失敗ログから段階ごとに更新する。
+
+**主な貢献**
+
+失敗を動作段階に帰属させ、共通の修正手順を再利用。3回のスキル木更新後にRoboTwin 2.0 Hardの凍結π0.5で94.2%（+17.4ポイント）。実機2課題の各5試行は同じVLMが生成する軌道の審査あり対なしであり、凍結VLAの実機比較ではない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 関連する同名GitHubは確認時点で資料とREADMEのみ。手法の実装・重み・実装ライセンスは未確認。
+
+### What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models
+
+- ID: `HYBRID-0225`
+- Published: 2026-12-14
+- Authors: Shuai Liu; Jiawei Gu; Li Siyao; Lingdong Kong; Jingkang Yang; Ziwei Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23105) · [PDF](https://arxiv.org/pdf/2612.23105) · [Code](https://github.com/choiszt/context-for-vla) · [Project](https://choiszt.github.io/context-for-vla/)
+- Tags: context-conditioning, planner-interface, subgoals, ablations
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+上位の視覚言語プランナがVLAに渡す文脈を、知覚・知識・記憶・予測に分け、各情報の内容や形式を一つずつ変えて比較する。
+
+**主な貢献**
+
+目で見える冗長な情報でも学習後に依存が生じ得る。RoboMMEの7課題では、プランナの出力に合わせて学習した条件が指示のみより15〜35ポイント改善。言語形式だけを増やす効果とは別。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴を確認。コード・重みは実行していない。 実装 Apache-2.0: https://github.com/choiszt/context-for-vla/blob/main/LICENSE 。 arXiv要旨と著者の公式プロジェクトに掲載の実験・表を確認（arXiv HTML取得不可）。
 
 ### Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier
 
@@ -54,6 +129,31 @@ LLMで最初に作業全体を分割し、単一効果を確認できる短い�
 
 - Checked: 2026-12-15 · Review: verified
 - arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 Apache-2.0: https://github.com/BWR-hhh/AtomHarness/blob/main/LICENSE 。 基盤VLAの公開チェックポイントは本手法独自の重みとは区別。
+
+### APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution
+
+- ID: `HYBRID-0224`
+- Published: 2026-12-13
+- Authors: Jinhao Li; Xiaotian Qiu; Shan Huang; Jinchen Han; Chenxi He; Chao Yu; Shulin Zeng; Yu Wang; Guohao Dai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.20788) · [PDF](https://arxiv.org/pdf/2612.20788) · [Code](https://github.com/RLinf/APXinf-robo)
+- Tags: APXInf-RACE, cloud-edge, tool-interface, shared-serving
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+ロボット用エージェントで計画・定期呼出・ツールエラー回復を区別し、ローカルモデルとクラウド推論の振り分けを探索する。
+
+**主な貢献**
+
+探索ワーカーが常駐VLAをキューで共有し、ツールの繰り返し属性を実行側で補う。FrankaとJetson Thorで比較した二条件の全体遅延低下は18.3%と49.1%で、すべてのネットワーク条件を保証しない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 Apache-2.0: https://github.com/RLinf/APXinf-robo/blob/main/LICENSE 。 公式リポジトリにapxinf-rua/apxinf\_raceあり。依存する基盤モデルの公開と、この手法固有の重みは区別。
 
 ### PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
 

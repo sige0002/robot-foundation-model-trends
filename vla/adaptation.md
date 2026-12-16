@@ -3,7 +3,157 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-85 records · Published date 降順（同日 ID 降順）
+91 records · Published date 降順（同日 ID 降順）
+
+### A Few Minutes of Robot Motion Make Location Words Usable for a VLA
+
+- ID: `VLA-0342`
+- Published: 2026-12-15
+- Authors: Zhengcheng Shen; Florian Fleckner; Volodymyr Shcherbyna; Jiaming Wang; Jens Lambrecht; Linh Kästner
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23524) · [PDF](https://arxiv.org/pdf/2612.23524)
+- Tags: spatial-language, shortcut-learning, contact-free-data, intervention
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+固定に近い物体位置を覚えた方策に、手先基準の方向語と画像クロップ、ロボットが自動収録した非接触動作を加える。
+
+**主な貢献**
+
+シミュレーションの位置交換評価で、SimVLAは動作データ単独0.4%、位置入力のみ12.0%、併用67.8%。方向決定には開始時の操作者マークを使い、自律対象選択とは区別。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies
+
+- ID: `VLA-0338`
+- Published: 2026-12-15
+- Authors: Lei Zhao; Yongsheng Zhao; Ji Ge; Han Gao; Gongxin Yao; Deng Liang; Huimin Chen; Jiayin Deng; Ze'an Liu; Jingyao Tang; Xuanzhang Wen; Baoping Cheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24176) · [PDF](https://arxiv.org/pdf/2612.24176)
+- Tags: counterfactual-augmentation, invariance, saliency, robustness
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動作損失の画像勾配が小さい領域を他の訓練シーンの内容で置き換え、照明も変えて、元の動作を保つように方策を学習する。
+
+**主な貢献**
+
+物体分割や推論時の追加処理を使わず、学習時に方策依存の反実仮想介入を行う。RoboTwin 2.0のランダム化50課題でπ0.5は48.1%から64.0%。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning
+
+- ID: `VLA-0336`
+- Published: 2026-12-15
+- Authors: Zhaolong Shen; Chenyu Su; Shijie Lian; Bin Yu; Xiaopeng Lin; Haipeng Cao; Weiwei Shang; Zhirui Zhang; Cong Huang; Kai Chen; Quan Quan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24602) · [PDF](https://arxiv.org/pdf/2612.24602)
+- Tags: reward-shaping, proxy-reliability, completion, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+学習した進捗報酬の重みを変え、報酬改善が実際の作業完了と一致する範囲を実機操作3タスクで調べる。
+
+**主な貢献**
+
+報酬強度を変えるオンライン実験と、状態情報を使う診断用報酬との対照で不一致を切り分ける。固定データでの事前選別は事後検証で、実機検証の代替とはしていない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?
+
+- ID: `VLA-0335`
+- Published: 2026-12-15
+- Authors: Guodong Du; Wanyu Lin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24678) · [PDF](https://arxiv.org/pdf/2612.24678)
+- Tags: WeaveVLA, hypernetwork, LoRA, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指示・画像・機体状態を融合した文脈から、凍結VLAの視覚言語部と動作部に挿すLoRAを二つのハイパーネットが生成する。
+
+**主な貢献**
+
+各動作チャンクの問い合わせ時に重みを更新し、チャンク内のサンプリングでは再利用する。BEHAVIOR-1Kの50活動のシミュレーションでQwenPI\_v3は全課題達成34.5%、共有LoRA比4.7ポイント増。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning
+
+- ID: `VLA-0334`
+- Published: 2026-12-15
+- Authors: Zhaolong Shen; Chenyu Su; Xiaopeng Lin; Shijie Lian; Bin Yu; Haipeng Cao; Zishen Zhuang; Cong Huang; Kai Hu; Zhirui Zhang; Kai Chen; Quan Quan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24804) · [PDF](https://arxiv.org/pdf/2612.24804)
+- Tags: INSIDE, system-identification, cross-embodiment, motion-grounded
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+共通の実測運動を基準に、指令から運動への関係と運動から画像への関係を別々の文脈に符号化し、複数機体で共有する方策を条件付けする。
+
+**主な貢献**
+
+統一動作表現に加え、機体ごとの観測・動力学を履歴から識別する。実機双腕3機種の同一デモによる比較で、プール学習42.6%に対し平均60.7%。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+
+### Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors
+
+- ID: `VLA-0333`
+- Published: 2026-12-15
+- Authors: Wenrui Xie; Ziyu Wan; Jialong Li; Davide Tateo; Maj Stenmark; Lin Zhao; Volker Krueger
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24864) · [PDF](https://arxiv.org/pdf/2612.24864)
+- Tags: ExTra, contact-rich, proprioception, torque-estimation, residual-policy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+柔軟なアームの指令位置と実到達位置の差を接触動作に利用し、VLAが実到達軌道、軽量な残差器が接触時の位置オフセットを予測する。
+
+**主な貢献**
+
+モータ努力量と関節運動から推定した外力トルクを残差器に入力し、専用力センサーを追加せずに学習。著者の実機4課題でπ0.5の成功率は40%から85%。画像だけで接触力を推定する手法ではない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data
 

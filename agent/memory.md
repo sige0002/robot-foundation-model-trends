@@ -3,7 +3,7 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-18 records · Published date 降順（同日 ID 降順）
+19 records · Published date 降順（同日 ID 降順）
 
 ### VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory
 
@@ -79,6 +79,31 @@
 
 - Checked: 2026-12-10 · Review: verified
 - arXiv書誌・投稿履歴確認。v1の要旨・HTML。MITのベンチマーク実装を確認。比較対象の基盤モデルは本論文で学習・公開した重みではない。
+
+### How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation
+
+- ID: `AGENT-0251`
+- Published: 2026-12-04
+- Authors: Wenhan Jiang; Jiabao Wu; Linrui Xu; Lizheng Zu; Yue Zeng; Yanshan Li; Pan Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.06975) · [PDF](https://arxiv.org/pdf/2612.06975)
+- Tags: OpKV, visual-KV-cache, navigation, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚言語ナビゲーションのKVキャッシュに対し、注意スコアで残す項目を選び、既取得queryでの出力再構成誤差を使って保存精度を割り当てる。
+
+**主な貢献**
+
+削除耐性と量子化耐性を分離。Table 16のStreamVLN R2R-CEでは視覚KV 101.25→5.59 MiBでも予測0.271→1.317秒、ピーク17.56→16.24 GiB。閉ループシミュレーションで、実機エッジ測定ではない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 論文の§3、4と付録C。使用した既存モデルのチェックポイントはOpKV独自の重みではない。実装・重み・実装ライセンスは未確認。
 
 ### Robots Should Not Start Over
 

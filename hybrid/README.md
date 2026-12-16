@@ -3,19 +3,24 @@
 
 [← データベース](../README.md)
 
-126 records · 正本: [papers.csv](../papers.csv)
+131 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 62 |
+| [vla-agent](vla-agent.md) | 66 |
 | [vla-wam](vla-wam.md) | 39 |
-| [wam-agent](wam-agent.md) | 13 |
+| [wam-agent](wam-agent.md) | 14 |
 | [vla-wam-agent](vla-wam-agent.md) | 12 |
 
 ## 論文
 
+- 2026-12-15 · [Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention](vla-agent.md) · `HYBRID-0228`
+- 2026-12-15 · [ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](vla-agent.md) · `HYBRID-0227`
+- 2026-12-15 · [Mind the Cache: Agentic KV Memory Control for World Action Models](wam-agent.md) · `HYBRID-0226`
+- 2026-12-14 · [What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](vla-agent.md) · `HYBRID-0225`
 - 2026-12-14 · [Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier](vla-agent.md) · `HYBRID-0223`
 - 2026-12-14 · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](vla-agent.md) · `HYBRID-0222`
+- 2026-12-13 · [APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](vla-agent.md) · `HYBRID-0224`
 - 2026-12-11 · [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](vla-wam-agent.md) · `HYBRID-0221`
 - 2026-12-11 · [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](vla-wam-agent.md) · `HYBRID-0220`
 - 2026-12-11 · [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](vla-agent.md) · `HYBRID-0219`

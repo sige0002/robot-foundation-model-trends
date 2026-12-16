@@ -3,18 +3,25 @@
 
 [← データベース](../README.md)
 
-289 records · 正本: [papers.csv](../papers.csv)
+296 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 62 |
-| [dynamics](dynamics.md) | 35 |
-| [action-coupling](action-coupling.md) | 119 |
-| [planning](planning.md) | 49 |
-| [temporal-modeling](temporal-modeling.md) | 24 |
+| [world-representation](world-representation.md) | 63 |
+| [dynamics](dynamics.md) | 36 |
+| [action-coupling](action-coupling.md) | 122 |
+| [planning](planning.md) | 50 |
+| [temporal-modeling](temporal-modeling.md) | 25 |
 
 ## 論文
 
+- 2026-12-15 · [Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](world-representation.md) · `WAM-0299`
+- 2026-12-15 · [When to Observe Again: Adaptive Execution Horizons for World Action Models](temporal-modeling.md) · `WAM-0298`
+- 2026-12-15 · [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](action-coupling.md) · `WAM-0297`
+- 2026-12-15 · [Grounding Dexterous World Action Models in Physical Representations](action-coupling.md) · `WAM-0296`
+- 2026-12-15 · [CoFa-Plan: Compact Factorized World Models for Generative Visual Planning](planning.md) · `WAM-0295`
+- 2026-12-15 · [Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation](action-coupling.md) · `WAM-0293`
+- 2026-12-14 · [RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation](dynamics.md) · `WAM-0294`
 - 2026-12-14 · [WindowWorld0: The Interface Between Video Prediction and Robot Control](action-coupling.md) · `WAM-0292`
 - 2026-12-14 · [Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](planning.md) · `WAM-0291`
 - 2026-12-14 · [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](action-coupling.md) · `WAM-0289`

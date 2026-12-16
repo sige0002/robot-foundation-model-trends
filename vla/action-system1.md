@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-59 records · Published date 降順（同日 ID 降順）
+62 records · Published date 降順（同日 ID 降順）
+
+### SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference
+
+- ID: `VLA-0341`
+- Published: 2026-12-15
+- Authors: Woo-Jin Wang; Eun-Sol Park; Seong-Jun Kim; Su-Min Kim; Yong-Goo Shin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23894) · [PDF](https://arxiv.org/pdf/2612.23894) · [Code](https://github.com/KU-AIVS/SIFT-VLA)
+- Tags: SIFT-VLA, token-pruning, FlashAttention, inference
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+画像と言語の隠れ状態の類似性と残す集合内の特徴の多様性で視覚トークンを選ぶ、学習不要の推論軽量化手法。
+
+**主な貢献**
+
+注意行列を取り出さず、選択途中の集合に応じて関連度と多様性の寄与を調節する。FlashAttentionと併用した評価では選別・生成ループの時間も計測。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 公式リポジトリでトークン選別実装を確認。ルートの実装ライセンスは未確認（同梱バックボーンのLICENSEとは別）。追加重みも未確認。
+
+### BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End
+
+- ID: `VLA-0343`
+- Published: 2026-12-14
+- Authors: Sangram Rout
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23092) · [PDF](https://arxiv.org/pdf/2612.23092)
+- Tags: FPGA, BitVLA, ternary-weights, edge-inference
+- Model size: 2.82B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+2.82Bの三値重みBitVLAをAMD Kria KV260に載せ、行列演算のストリーミングと整数注意で端から端まで動かした報告。
+
+**主な貢献**
+
+実機ボードの1チャンク8動作の計測は15.24秒・96 J。LIBERO-Spatialの488/500はボードを使った実機成功率ではなく、配備算術を再現するエミュレーション。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 論文のBitNet-KV260参照実装は出発点であり、このVLA全体の版・FPGAビットストリーム・重みの公開は未確認。
 
 ### GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies
 
@@ -29,6 +79,31 @@
 
 - Checked: 2026-12-15 · Review: verified
 - arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 リンク先GitHubはプロジェクトサイトのファイル。学習実装・重み未確認。
+
+### EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity
+
+- ID: `VLA-0344`
+- Published: 2026-12-12
+- Authors: Xingyu Liu; Xinqi Chen; Yipu Zhang; Jiawei Liang; Zhaohui Chen; Jiang Xu; Wei Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.19715) · [PDF](https://arxiv.org/pdf/2612.19715)
+- Tags: EASE, mixed-precision, quantization, execution-sensitivity
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+低精度化で変わる行動指令をロボットの状態に応じた軌道誤差へ変換し、混合精度で優先的に精度を維持する動作生成層を選ぶ。
+
+**主な貢献**
+
+層の数値誤差だけでなく、将来区間の実行影響を感度指標にする。シミュレーションの外部比較で最強の評価済み基準との差は平均成功率0.44〜8.06ポイント。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies
 

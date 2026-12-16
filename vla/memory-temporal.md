@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-23 records · Published date 降順（同日 ID 降順）
+24 records · Published date 降順（同日 ID 降順）
+
+### PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation
+
+- ID: `VLA-0337`
+- Published: 2026-12-15
+- Authors: Zhiwei Yang; Qingda Hu; Wanruo Zhang; Bingqian Wu; Shanshuai Yuan; Hanwen Huang; Bobin Niu; Zihan Li; Moyang Liu; Ziwei He; Jieru Zhao; Wenchao Ding
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24579) · [PDF](https://arxiv.org/pdf/2612.24579) · [Project](https://phase-policy.github.io/)
+- Tags: PHASE, visual-memory, perception-modulation, in-context-imitation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結した補助エンコーダが履歴を小さなキャッシュに書き、現フレームから履歴を参照して方策の画像トークンを変調する。
+
+**主な貢献**
+
+同じ見た目でも作業段階が違う状況に対し、履歴を追加の指示ではなく知覚の文脈として使う。著者の実機xArm7の記憶依存4課題でX-VLAは20.0%から72.5%。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 公式GitHubはREADMEと素材のみで実装準備中。重みと実装ライセンスは未確認。
 
 ### Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation
 

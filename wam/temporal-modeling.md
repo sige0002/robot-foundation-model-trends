@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-24 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### When to Observe Again: Adaptive Execution Horizons for World Action Models
+
+- ID: `WAM-0298`
+- Published: 2026-12-15
+- Authors: Xinyu Shao; Xiu Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24268) · [PDF](https://arxiv.org/pdf/2612.24268)
+- Tags: WM-Horizon, adaptive-execution-horizon, action-chunking, attention, reobservation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動チャンク内で現在の観測トークンと未来予測トークンへの注意の比を使い、再観測までに何ステップ実行するかを既存WAMの再学習なしに調節する。
+
+**主な貢献**
+
+固定16ステップに対して、MotusのRoboTwin代表15課題では80.53%から89.22%（全50課題では+1.20ポイント）、実機3課題計60試行では37成功から51成功。Cosmos-PolicyのRoboCasaは67.50%から75.25%で、方策呼出回数29.5%減と論文が報告。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 手法§4・実験§5（実機表6）を確認。引用した基盤方策の公開とWM-Horizon実装の公開は別。実装・重み・ライセンス未確認。
 
 ### DuplexWAM: Memory Deserves Its Own Expert in World Action Models
 

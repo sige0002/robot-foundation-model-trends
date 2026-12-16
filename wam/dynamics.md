@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-35 records · Published date 降順（同日 ID 降順）
+36 records · Published date 降順（同日 ID 降順）
+
+### RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation
+
+- ID: `WAM-0294`
+- Published: 2026-12-14
+- Authors: Penglin Li; Weihang Li; Wanli Ma; Qizhen Ying; Yuan Feng; Brian Sheil; Guangming Wang; Benjamin Busam
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23210) · [PDF](https://arxiv.org/pdf/2612.23210) · [Project](https://cnlintum.github.io/RoboWorld4D/)
+- Tags: RoboWorld4D, goal-flow, rigid-motion, metric-3d
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+シーン符号化と軌道復号を分け、任意の照会点のメートル単位3D軌道を一度の順伝播で予測する。
+
+**主な貢献**
+
+点間の共動確率から剛体運動を推定し、整合する軌道を閉ループ方策の目標フローに利用。Frankaでの10 Hzガイダンス報告と、シミュレーション成績を区別。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 公式プロジェクトを確認。実装・重み・実装ライセンスは未確認。
 
 ### Contact-Aware Neural Reduced Dynamics for Robot Policy Learning
 

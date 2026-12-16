@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-29 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents
+
+- ID: `AGENT-0253`
+- Published: 2026-12-15
+- Authors: Xudong Li; Wenqi Guo; Yingxiang Xu; Xueyuan Wei; Kaiwen Song; Xijie Yang; Junting Dong; Haoyu Guo; Chunhua Shen; Mulin Yu; Tao Lu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24607) · [PDF](https://arxiv.org/pdf/2612.24607) · [Code](https://github.com/Jackie-Li-0228/Glancer) · [Project](https://jackie-li-0228.github.io/glancer-page/)
+- Tags: execution-monitoring, subtask-completion, failure-detection, streaming-vlm
+- Model size: 4B
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+下位方策と独立に映像を監視し、ロボットのサブタスク完了と異常を確率として返す4BモデルGlancer。完了質問と時間ラベル付き障害例で学習し、ストリーミング推論を用いる。
+
+**主な貢献**
+
+完了・異常判定を高速な共通インターフェースにまとめ、フロンティアVLMによる計画と分離。1 GPUで1チェック29.0 ms、RobosuiteのCaP-X Stackでは監視なし75/100からGlancer付き86/100。実機の異常検出とシミュレーションでの再計画成績は別評価。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 MIT: https://github.com/Jackie-Li-0228/Glancer/blob/main/LICENSE 。 重み: https://huggingface.co/AlexLi0228/Glancer-4B 。 HF APIの公開・非gatedモデルに3分割safetensorsを確認。重みのモデルカードはresearch-only-upstream-inheritedで、コードのMITとは別。
+
+### Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks
+
+- ID: `AGENT-0252`
+- Published: 2026-12-14
+- Authors: Sai Sandeep Damera; Ryan Matheu; John S. Baras; Calin Belta
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22822) · [PDF](https://arxiv.org/pdf/2612.22822)
+- Tags: runtime-monitoring, temporal-logic, formal-verification, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+時間論理仕様の実行時判定器として、学習した再帰三値回路を厳密なオンライン監視器と比較する。
+
+**主な貢献**
+
+観測済み接頭辞から厳密器が確定した判定との頑健性符号のしきい値誤差をモデル検査し、確定時は厳密器が優先する。Spotデモの動作安全全体を証明するものではない。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents
 

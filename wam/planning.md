@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-49 records · Published date 降順（同日 ID 降順）
+50 records · Published date 降順（同日 ID 降順）
+
+### CoFa-Plan: Compact Factorized World Models for Generative Visual Planning
+
+- ID: `WAM-0295`
+- Published: 2026-12-15
+- Authors: Yilun Wu; Yunjian Zhang; Aobo Li; Mu-Jiang-Shan Wang; Mikael Gidlund; Hong-Yu An
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24422) · [PDF](https://arxiv.org/pdf/2612.24422)
+- Tags: CoFa-Plan, factorized-state, correction-writeback, visual-planning
+- Model size: 約6.6M（compact）
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+配置・関係・動力学を分けた世界状態を補正し、その補正を次の再帰状態に保持する視覚目標ベースの計画器。
+
+**主な貢献**
+
+各動作チャンクを直前チャンクの予測到達状態から復号。共有Reacher経路の比較で選択候補の成功70%から96%。約6.6Mはコンパクト構成で、Large設定の遅延とは別。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning
 

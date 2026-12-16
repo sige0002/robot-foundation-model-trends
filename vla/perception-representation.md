@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-52 records · Published date 降順（同日 ID 降順）
+54 records · Published date 降順（同日 ID 降順）
+
+### UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation
+
+- ID: `VLA-0340`
+- Published: 2026-12-15
+- Authors: Zihao Wang; Xinlei Xu; Shutong Liu; Ruizhe Liu; Ruoqu Chen; Yifan Chen; Wang Haolun; Liu Cao; Mengdi Xu; Yanchao Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.23979) · [PDF](https://arxiv.org/pdf/2612.23979) · [Project](https://ggkiller-air.github.io/UViP-Page/)
+- Tags: UViP, visuotactile, sensor-utility, imitation-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+専門家デモでセンサーを隠したときの凍結教師の行動損失の変化を、観測窓ごとの符号付き有用度ラベルにする。
+
+**主な貢献**
+
+予測した有用度で特徴量と注意を調整。ManiFeelでは有用度を対応する観測窓に割り当てると、同一タスク内のシャッフル対照比で平均成功率7ポイント増。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実機比較も掲載する公式プロジェクトを確認。実装・重み・実装ライセンスは未確認。
+
+### From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation
+
+- ID: `VLA-0339`
+- Published: 2026-12-15
+- Authors: Zijian Song; Jinyang Xiao; Dianmo Sheng; Jiaze Li; Zhenlong Yuan; Liang Lin; Guangrun Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.24082) · [PDF](https://arxiv.org/pdf/2612.24082)
+- Tags: DINOv3, PE-Spatial, visual-first, continuous-actions
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+対応に強いDINOv3と空間特徴を持つPE-Spatialを視覚主体の方策に組み込み、言語でタスクを条件付けして連続動作を出す。
+
+**主な貢献**
+
+二つの視覚バックボーンを深さ方向に接続し、階層的に動作を読み出す。RoboTwin先頭12課題の単一タスク学習ではクリーン69.25%、ランダム化26.75%で、両者を区別。
+
+**確認記録**
+
+- Checked: 2026-12-16 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
 ### Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs
 

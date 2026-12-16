@@ -3,19 +3,25 @@
 
 [← データベース](../README.md)
 
-150 records · 正本: [papers.csv](../papers.csv)
+157 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 24 |
-| [code](code.md) | 37 |
-| [skill](skill.md) | 24 |
-| [tool](tool.md) | 29 |
-| [memory](memory.md) | 18 |
+| [planning](planning.md) | 25 |
+| [code](code.md) | 39 |
+| [skill](skill.md) | 25 |
+| [tool](tool.md) | 31 |
+| [memory](memory.md) | 19 |
 | [replanning](replanning.md) | 18 |
 
 ## 論文
 
+- 2026-12-15 · [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](planning.md) · `AGENT-0256`
+- 2026-12-15 · [SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies](code.md) · `AGENT-0255`
+- 2026-12-15 · [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](skill.md) · `AGENT-0254`
+- 2026-12-15 · [Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](tool.md) · `AGENT-0253`
+- 2026-12-14 · [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](code.md) · `AGENT-0257`
+- 2026-12-14 · [Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks](tool.md) · `AGENT-0252`
 - 2026-12-14 · [Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](code.md) · `AGENT-0250`
 - 2026-12-14 · [Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](tool.md) · `AGENT-0248`
 - 2026-12-14 · [Agentic Controller Design from Quantitative and Natural-Language Feedback](code.md) · `AGENT-0247`
@@ -50,6 +56,7 @@
 - 2026-12-07 · [ToaSt: Touch as a State for Agentic Robot Manipulation](code.md) · `AGENT-0219`
 - 2026-12-07 · [R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](code.md) · `AGENT-0218`
 - 2026-12-07 · [RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design](tool.md) · `AGENT-0217`
+- 2026-12-04 · [How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation](memory.md) · `AGENT-0251`
 - 2026-12-04 · [BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](code.md) · `AGENT-0214`
 - 2026-12-04 · [Cléo: From Robot-Use To Robot-Dev Agents](code.md) · `AGENT-0213`
 - 2026-12-03 · [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](replanning.md) · `AGENT-0216`
