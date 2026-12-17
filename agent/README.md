@@ -3,19 +3,23 @@
 
 [← データベース](../README.md)
 
-157 records · 正本: [papers.csv](../papers.csv)
+162 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 25 |
-| [code](code.md) | 39 |
+| [planning](planning.md) | 26 |
+| [code](code.md) | 40 |
 | [skill](skill.md) | 25 |
-| [tool](tool.md) | 31 |
+| [tool](tool.md) | 32 |
 | [memory](memory.md) | 19 |
-| [replanning](replanning.md) | 18 |
+| [replanning](replanning.md) | 20 |
 
 ## 論文
 
+- 2026-12-16 · [StreamRUA: Full-Duplex Streaming Robot-Use Agents](replanning.md) · `AGENT-0262`
+- 2026-12-16 · [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](code.md) · `AGENT-0261`
+- 2026-12-16 · [Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO](replanning.md) · `AGENT-0260`
+- 2026-12-15 · [RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](tool.md) · `AGENT-0259`
 - 2026-12-15 · [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](planning.md) · `AGENT-0256`
 - 2026-12-15 · [SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies](code.md) · `AGENT-0255`
 - 2026-12-15 · [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](skill.md) · `AGENT-0254`
@@ -47,6 +51,7 @@
 - 2026-12-09 · [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](memory.md) · `AGENT-0227`
 - 2026-12-09 · [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](skill.md) · `AGENT-0226`
 - 2026-12-09 · [SpecRUA: Speculative Robot-Use Agents](tool.md) · `AGENT-0225`
+- 2026-12-08 · [State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning](planning.md) · `AGENT-0258`
 - 2026-12-08 · [Agentic Progress Estimation for Robotic Tasks](replanning.md) · `AGENT-0230`
 - 2026-12-08 · [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](code.md) · `AGENT-0224`
 - 2026-12-08 · [Kinex: One Self-Improving Agent for Every Robot](skill.md) · `AGENT-0223`
@@ -82,7 +87,7 @@
 - 2026-11-25 · [CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution](skill.md) · `AGENT-0190`
 - 2026-11-25 · [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](skill.md) · `AGENT-0189`
 - 2026-11-25 · [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](code.md) · `AGENT-0188`
-- 2026-11-25 · [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](memory.md) · `AGENT-0187`
+- 2026-11-25 · [SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents](memory.md) · `AGENT-0187`
 - 2026-11-24 · [PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](code.md) · `AGENT-0195`
 - 2026-11-24 · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](skill.md) · `AGENT-0192`
 - 2026-11-23 · [RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments](code.md) · `AGENT-0194`

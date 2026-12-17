@@ -3,13 +3,88 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-54 records · Published date 降順（同日 ID 降順）
+57 records · Published date 降順（同日 ID 降順）
+
+### Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control
+
+- ID: `VLA-0353`
+- Published: 2026-12-16
+- Authors: Qihang Chen; Tengjie Li; Hongwei Lu; Shikui Tu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26909) · [PDF](https://arxiv.org/pdf/2612.26909)
+- Tags: auxiliary-supervision, linear-probe, closed-loop-evaluation, initial-state-shift
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚幾何の補助教師で方策の内部状態が読み取りやすくなっても、未知の初期配置からの閉ループ制御が改善するとは限らないことを、π0.5の比較で検証する。
+
+**主な貢献**
+
+LoRAで密なVGGT監督を加えた対比較では、腕状態プローブのR²は0.698から0.727に上がる一方、LIBERO-Plusの初期状態摂動372例の成功率は72.04%から62.37%に低下した。プローブの評価分布と実行分布を分ける必要を示す。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1本文の設定、図2・表I、著者報告のシミュレーション結果を確認。密な監督はグリッパーの線形読み出しも低下させた。新規実装・重み・実装ライセンスは未確認。
+
+### EffectVLA: Grounding Action Representations through Effect Prediction
+
+- ID: `VLA-0350`
+- Published: 2026-12-16
+- Authors: Menglin Zou; Zhirui Sun; Qin Wan; Xuetao Xing; Huaxia Xia
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25986) · [PDF](https://arxiv.org/pdf/2612.25986)
+- Tags: action-effect, latent-visual-prediction, training-only, bimanual, dexterity
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動エキスパートの内部表現から、ロボットの動作前後で視覚潜在表現がどう変わるかを学習する補助目的をVLAに加える。両手の器用な操作向けには行動表現も構造化する。
+
+**主な貢献**
+
+未来観測全体ではなく行動による潜在変化を予測する補助分岐を用い、推論時は分岐を外す。LIBEROでは2,000試行を集計した中間層の設定で97.8%を報告。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1本文およびLIBERO評価付録を確認。GR00Tのリンクは先行モデルであり本手法の公開重みではない。実装・重み・ライセンスは未確認。
+
+### Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos
+
+- ID: `VLA-0346`
+- Published: 2026-12-16
+- Authors: Feng Jiang; YuAn Wang; Yuntian Wang; Yue Zhang; Shawn Xie; Yu Sun; Yifan Xie; Qian Li; Ruijun Zhang; Siyuan Ma; Xueyu Song; Yunpeng Mei; Yuanqi Yao; Jasper Lu; Zhenhao Shen; Haocheng Wang; Jinzhong Gu; Jiaqi Liang; Ruihai Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25745) · [PDF](https://arxiv.org/pdf/2612.25745) · [Project](https://fffstrong.github.io/Web-VLA/)
+- Tags: internet-video, action-pretraining, pseudo-label, cross-embodiment, mixture-search
+- Model size: 3.17B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+第三者視点の多いインターネット動画から操作区間を抽出し、推定3D手軌跡による教師信号を作る。原動画150万時間から8.5万時間を選別し、ロボット・人・シミュレーションデータの中間学習を経て適応する。
+
+**主な貢献**
+
+同じ訓練トークン予算のRSIなし比較で、第一人称のみから第三者視点も含めるとRoboTwin 2.0のC2R成功率が57.06%から65.02%へ改善した。76.22%はデータ混合探索を含む最終設定。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1本文の図6・表2および公式プロジェクトを確認。動画から得るのは推定手運動で、実機関節指令ではない。公式コードリンクはAPI 404、実装・重み・ライセンス未確認。
 
 ### UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation
 
 - ID: `VLA-0340`
-- Published: 2026-12-15
-- Authors: Zihao Wang; Xinlei Xu; Shutong Liu; Ruizhe Liu; Ruoqu Chen; Yifan Chen; Wang Haolun; Liu Cao; Mengdi Xu; Yanchao Yang
+- Published: 2026-12-15 · Updated: 2026-12-16
+- Authors: Zihao Wang; Xinlei Xu; Shutong Liu; Ruizhe Liu; Ruoqu Chen; Yifan Chen; Haolun Wang; Liu Cao; Mengdi Xu; Yanchao Yang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.23979) · [PDF](https://arxiv.org/pdf/2612.23979) · [Project](https://ggkiller-air.github.io/UViP-Page/)
 - Tags: UViP, visuotactile, sensor-utility, imitation-learning
@@ -27,8 +102,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-16 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実機比較も掲載する公式プロジェクトを確認。実装・重み・実装ライセンスは未確認。
+- Checked: 2026-12-17 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実機比較も掲載する公式プロジェクトを確認。実装・重み・実装ライセンスは未確認。 arXiv v2の著者表記を反映。要旨に評価数値の変更なし。
 
 ### From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation
 

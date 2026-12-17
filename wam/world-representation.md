@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-63 records · Published date 降順（同日 ID 降順）
+64 records · Published date 降順（同日 ID 降順）
+
+### Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning
+
+- ID: `WAM-0309`
+- Published: 2026-12-16
+- Authors: Tianhao Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26987) · [PDF](https://arxiv.org/pdf/2612.26987) · [Code](https://github.com/jsmy-CTH/why-jepa-can-fail)
+- Tags: JEPA, LeJEPA, SIGReg, counterexample, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+自己予測損失の最小化と、下流に必要な情報が潜在表現に残ることを区別した理論研究。
+
+**主な貢献**
+
+定常な合成過程で、入力から99%で予測できる対象を、対象とする損失の大域最適表現からは1%でしか予測できない反例を構成。LeWorldModel型の行動条件付き損失にも有限反例を示す。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の要旨・理論の該当箇所と著者GitHubのLean証明・数値チェックを確認。実機・LaWAMの崩壊を実証した結果ではない。実装LICENSEは確認できず、証明は実行していない。
 
 ### Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
 

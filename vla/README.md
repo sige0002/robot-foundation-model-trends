@@ -3,18 +3,27 @@
 
 [← データベース](../README.md)
 
-244 records · 正本: [papers.csv](../papers.csv)
+254 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 54 |
-| [reasoning-system2](reasoning-system2.md) | 13 |
-| [action-system1](action-system1.md) | 62 |
-| [memory-temporal](memory-temporal.md) | 24 |
-| [adaptation](adaptation.md) | 91 |
+| [perception-representation](perception-representation.md) | 57 |
+| [reasoning-system2](reasoning-system2.md) | 14 |
+| [action-system1](action-system1.md) | 63 |
+| [memory-temporal](memory-temporal.md) | 25 |
+| [adaptation](adaptation.md) | 95 |
 
 ## 論文
 
+- 2026-12-16 · [π1: Action-native pre-training for long-horizon reasoning and dexterous control](reasoning-system2.md) · `VLA-0354`
+- 2026-12-16 · [Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control](perception-representation.md) · `VLA-0353`
+- 2026-12-16 · [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](adaptation.md) · `VLA-0352`
+- 2026-12-16 · [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](action-system1.md) · `VLA-0351`
+- 2026-12-16 · [EffectVLA: Grounding Action Representations through Effect Prediction](perception-representation.md) · `VLA-0350`
+- 2026-12-16 · [Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing](adaptation.md) · `VLA-0349`
+- 2026-12-16 · [LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving](memory-temporal.md) · `VLA-0348`
+- 2026-12-16 · [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](adaptation.md) · `VLA-0347`
+- 2026-12-16 · [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](perception-representation.md) · `VLA-0346`
 - 2026-12-15 · [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](adaptation.md) · `VLA-0342`
 - 2026-12-15 · [SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference](action-system1.md) · `VLA-0341`
 - 2026-12-15 · [UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation](perception-representation.md) · `VLA-0340`
@@ -234,6 +243,7 @@
 - 2026-08-08 · [Auditing Instruction-Trajectory Mismatches in Multimodal Robot Demonstrations](adaptation.md) · `VLA-0208`
 - 2026-07-31 · [Action Chunk Scheduling for Batched Robot Policy Serving](action-system1.md) · `VLA-0244`
 - 2026-07-07 · [SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models](adaptation.md) · `VLA-0207`
+- 2026-06-22 · [Improving Robotic Imitation Learning via Trajectory Standardization](adaptation.md) · `VLA-0345`
 - 2026-06-08 · [YUBI: Yielding Universal Bidigital Interface for Bimanual Dexterous Manipulation at Scale](perception-representation.md) · `VLA-0254`
 - 2025-08-26 · [MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation](memory-temporal.md) · `VLA-0116`
 - 2025-06-02 · [SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics](action-system1.md) · `VLA-0108`

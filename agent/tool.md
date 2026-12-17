@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+32 records · Published date 降順（同日 ID 降順）
+
+### RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
+
+- ID: `AGENT-0259`
+- Published: 2026-12-15
+- Authors: RUABench Team; Yixian Zhang; Peihong Wang; Shengbang Liu; Shengjie Ye; Xingyu Liu; Huanming Zhang; Yuzhuo Miao; Mingjie Wei; Le Yu; Chang Ge; Haoyang Yu; Weiwen Zhu; Zhiyi He; Zhengye Du; Tianlin Li; Yufan Chen; Bencheng Zhou; Lingkun Long; Yihan Xiao; Tianyi Wang; Zhenyuan Zhou; Maocheng Zuo; Yutong Zhu; Wenhao Tang; Xudong Huang; Qixin Zeng; Quanlu Zhang; Ao Zhou; Kaifeng Zhang; Xiaoxiao Long; Lijun Yue; Weinan Zhang; Guanbin Li; Yufeng Yue; Yaodong Yang; Lun Li; Hongyang Li; Yang Ye; Jianfei Yang; Lin Shao; Liang Lin; Jianlei Yang; Boxun Li; Yu Wang; Wenbo Ding; Feng Gao; Chao Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25287) · [PDF](https://arxiv.org/pdf/2612.25287) · [Code](https://github.com/RLinf/RUABench) · [Project](https://ruabench.github.io/)
+- Tags: benchmark, dynamic-manipulation, real-time-simulation, latency, non-blocking-interface
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+家庭・物流・研究室に対応する73の動的課題設定を、単腕・双腕とグリッパー・多指ハンドの4構成で評価する。推論中も環境を進める条件では、時間を止める評価に比べて成績が悪化し、深い推論の利点も小さくなった。
+
+**主な貢献**
+
+物理シミュレーションの進行と現実の推論待ち時間を結び付ける4種類の時間条件を用意し、判断時間を成功条件に含める。非ブロッキングな共通インターフェースでエージェントと直接方策を比較。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.25287v1）。本文§3–5と公式サイトを確認。実装Apache-2.0 https://github.com/RLinf/RUABench/blob/main/LICENSE 。HF https://huggingface.co/datasets/RLinf/RUABench はタスクのUSDアセットであり重みではない。外部評価モデルと本手法固有の重みを区別。
 
 ### Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents
 
@@ -83,10 +108,10 @@
 ### TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation
 
 - ID: `AGENT-0243`
-- Published: 2026-12-11
+- Published: 2026-12-11 · Updated: 2026-12-16
 - Authors: Yuhan Xiao; Kangjie Zhou; Chenghao Shi; Hui Zhang; Changxi Cheng; Zhaosheng Wang; Wei Shan; Maoqing Yao; Huimin Lu
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.18284) · [PDF](https://arxiv.org/pdf/2612.18284)
+- Links: [Paper](https://arxiv.org/abs/2612.18284) · [PDF](https://arxiv.org/pdf/2612.18284) · [Project](https://genie-universal-algorithm.github.io/TERN/)
 - Tags: TERN, vision-language-navigation, geometric-executor
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -102,20 +127,20 @@ VLMが複数方向の画像から視覚目標を選び、幾何実行器が到�
 
 **確認記録**
 
-- Checked: 2026-12-14 · Review: verified
-- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+- Checked: 2026-12-17 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 arXiv v2と著者プロジェクトページの到達を確認。要旨に評価数値の変更なし。
 
 ### Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces
 
 - ID: `AGENT-0241`
-- Published: 2026-12-11
+- Published: 2026-12-11 · Updated: 2026-12-16
 - Authors: Yixian Zhang; Yi Nie; Zuojun Li; Huanming Zhang; Jing Wei; Zhipeng Hu; Wenbo Li; Jiakai Zhou; Ke Cheng; Xu Fu; Zhijun Chen; Chunyang Zhu; Xin Xu; Jiaji Rao; Xi Luo; Lei Ke; Wenhao Tang; Qiuyi Gu; Xu Chen; Rui Ao; Kangyu Li; Minhang Huang; Chao Chen; Yuzhuo Miao; Jialin Zhang; Baodong Wu; Quanlu Zhang; Boxun Li; Wenbo Ding; Yu Wang; Feng Gao; Chao Yu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.18627) · [PDF](https://arxiv.org/pdf/2612.18627) · [Code](https://github.com/RLinf/RUAInfer)
 - Tags: Lento, agent-robot-interface, closed-loop-SFT
 - Model size: 27B backbone
 - Open-source: true
-- Code / weights / license: available / unknown / open-source
+- Code / weights / license: available / available / open-source
 
 **概要（日本語）**
 
@@ -127,8 +152,8 @@ VLMが複数方向の画像から視覚目標を選び、幾何実行器が到�
 
 **確認記録**
 
-- Checked: 2026-12-14 · Review: verified
-- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 RUAInfer推論ランタイムの実装LICENSEはApache-2.0。方策チェックポイントは別扱い。 https://github.com/RLinf/RUAInfer/blob/main/LICENSE
+- Checked: 2026-12-17 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 RUAInfer推論ランタイムの実装LICENSEはApache-2.0。方策チェックポイントは別扱い。 https://github.com/RLinf/RUAInfer/blob/main/LICENSE v2の表1および本文ではシミュレーション10分割の平均がv1の52.44%から56.71%の記載へ変わり、GPT-6 Astra対照は54.40%。この変更は公開報告値で、独立再現ではない。別途、公式 https://huggingface.co/RLinf/Lento-1.0 に非ゲートの18分割safetensorsとApache-2.0表記を確認（取得・実行なし）。
 
 ### FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources
 

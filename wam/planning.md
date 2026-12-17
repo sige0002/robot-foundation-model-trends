@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-50 records · Published date 降順（同日 ID 降順）
+52 records · Published date 降順（同日 ID 降順）
+
+### Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
+
+- ID: `WAM-0306`
+- Published: 2026-12-16
+- Authors: Andrei-Carlo Papuc; Diego Martinez-Baselga; Javier Alonso-Mora
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26579) · [PDF](https://arxiv.org/pdf/2612.26579)
+- Tags: WM-MPPI, model-predictive-control, latent-dynamics, mobile-manipulation, contact
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+移動マニピュレータと箱の観測状態・行動履歴から潜在ダイナミクスを学び、予測した物理状態でサンプル型MPCのコストを評価する。到達の学習ログには偶発的な箱との接触が含まれる。
+
+**主な貢献**
+
+世界モデルを再学習せず、計画時の目標コストだけで到達・台車の離隔・箱押しを切り替えた。シミュレーションの各タスク100共通seedでIQLとTD3+BCを比較。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。§V/図3を確認。入力は計測された機体構成・物体姿勢であり、RGBのみや実機は検証していない。公式実装・重み・実装ライセンス未確認。
+
+### LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation
+
+- ID: `WAM-0302`
+- Published: 2026-12-16
+- Authors: Zonghui Hua; Hao Su; Yuehao Huang; Jingke Wang; Xiaoman Wang; Yong Liu; Jiajun Lv
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26008) · [PDF](https://arxiv.org/pdf/2612.26008) · [Project](https://laronav.github.io/)
+- Tags: LARO, image-goal-navigation, latent-rollout, inverse-dynamics, quadruped, Jetson
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単一の潜在世界モデルを画像ゴールから候補軌道を作る段階と、ゴールを入力せず各候補の結果を予測する段階で使い分ける。予測結果はゴール画像と特徴空間で比較する。
+
+**主な貢献**
+
+画像を再生成せず候補をまとめて前方評価。実機四足の6シナリオ各10試行で52/60成功、NoMaD 41/60、GNM 19/60。同一低レベル制御で比較。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文の四足閉ループ評価（Table IV）と公式ページを確認。10 HzはJetson Orin NX Super・TensorRT FP16でのデプロイ報告。公式コードはComing soon表示、重み・実装ライセンス未確認。
 
 ### CoFa-Plan: Compact Factorized World Models for Generative Visual Planning
 

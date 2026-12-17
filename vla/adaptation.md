@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-91 records · Published date 降順（同日 ID 降順）
+95 records · Published date 降順（同日 ID 降順）
+
+### Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation
+
+- ID: `VLA-0352`
+- Published: 2026-12-16
+- Authors: Zhonghao Yan; Hao Chen; Nuowei Han; Di Wu; Xuheng Zhang; Odin Zhang; Peng Jia; Pheng-Ann Heng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26675) · [PDF](https://arxiv.org/pdf/2612.26675) · [Code](https://github.com/zzzyzh/ReOPD) · [Project](https://zzzyzh.github.io/reopd.github.io/)
+- Tags: on-policy-distillation, reinforcement-learning, sparse-reward, human-correction
+- Model size: 1B student / 4B teacher
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+VLAの学習で、教師モデルによる密な指導と環境報酬のどちらを優先するかを変えながら、離散行動と連続行動の両方で小型方策を改善する。
+
+**主な貢献**
+
+主となる更新と同じ向きの副信号のみ残すReOPDを提案。LIBERO・RoboTwin 2.0の評価で1B生徒が対応する4B教師を上回り、実機版では自律ロールアウトに人の修正区間を組み込む。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1本文・実験と公式プロジェクトを確認。公式GitHubには学習スクリプトとMIT LICENSEあり。公式HFに教師・warmupの公開safetensorsを確認したが、最終学習済み生徒と重みライセンスは未確認（https://huggingface.co/collections/zzzyzh/reopd）。
+
+### Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing
+
+- ID: `VLA-0349`
+- Published: 2026-12-16
+- Authors: Donghyun Shin; Jimin Ryu; Byeonghwi Kim; Yejun Kim; Seongwon Cho; Jonghyun Choi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25949) · [PDF](https://arxiv.org/pdf/2612.25949) · [Project](https://donghyun1228.github.io/projects/probe/)
+- Tags: inverse-dynamics, deployment-shift, action-expert, task-agnostic-probing
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+カメラや行動座標系が変わったとき、新環境で作業の模範を撮り直さず、物体を扱わない短い試運転からVLAを適応する。
+
+**主な貢献**
+
+試運転の観測ペアから行動を逆推定する課題を既存の行動エキスパートに課し、層別の正則化で元の作業技能を保持する。視点変更と30度の行動座標回転を組み合わせたUR10eの評価で、約10分の対象側試運転を用い54.2%から92.4%へ改善。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1実験・付録、公式プロジェクトを確認。対象の実演なしであり対象環境のデータ不要ではない。公式ページはコード公開予定；新規コード・重み・ライセンスは未確認。
+
+### Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs
+
+- ID: `VLA-0347`
+- Published: 2026-12-16
+- Authors: Yusei Koen; Taiki Miyanishi; Yuta Oshima; Shu Morikuni; Daichi Azuma; Masahiro Suzuki; Yutaka Matsuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25825) · [PDF](https://arxiv.org/pdf/2612.25825)
+- Tags: viewpoint-shift, homography, wrist-camera, geometric-augmentation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外部カメラの訓練画像だけを2次元ホモグラフィで変形し、対応する手首画像と行動ラベルは変えずにVLAを微調整する。
+
+**主な貢献**
+
+高コストな新規視点合成を使わず、同データの無拡張学習よりRLBenchで11.8、LIBEROで16.4ポイント改善した。実機3タスクの外部カメラ2変更視点では平均12.2ポイント改善を報告した。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1要旨および実験・付録を確認。実機の追加学習比較は単一シードで、手首画像がある条件。新規コード・重み・実装ライセンスは未確認。
 
 ### A Few Minutes of Robot Motion Make Location Words Usable for a VLA
 
@@ -2154,6 +2229,31 @@ VLA模倣学習の実演を再利用可能な動作プリミティブ列と遷�
 
 - Checked: 2026-10-13 · Review: verified
 - Historical gap-fill. https://arxiv.org/abs/2607.06442 records v1 only, 2026-07-07 (first/latest), complete authors. https://arxiv.org/html/2607.06442v1 method and Experiments/Table1 support construction and evaluation scope. Actual implementation inspected: https://github.com/ChangtiWu/SIEVE/blob/main/scripts/select.py (greedy allocation and medoid selection) and scripts/cluster.py. Root tree/README contains no verified implementation-license evidence; open\_source and license\_status remain unknown. No paper-specific policy/checkpoint files verified; weights\_status unknown. Qwen3-VL-4B is an evaluated backbone, not a claimed standalone SIEVE parameter count.
+
+### Improving Robotic Imitation Learning via Trajectory Standardization
+
+- ID: `VLA-0345`
+- Published: 2026-06-22
+- Authors: Licheng Yang; Lingfeng Qian; Fei Zheng; Yonghao He; Wei Sui; Shuangshuang Li; Hu Su
+- Venue: IROS 2026
+- Links: [Paper](https://arxiv.org/abs/2606.22907) · [PDF](https://arxiv.org/pdf/2606.22907) · [Code](https://github.com/D-Robotics-AI-Lab/ISR) · [Project](https://d-robotics-ai-lab.github.io/isr.page/)
+- Tags: ISR, trajectory-resampling, demonstration-curation, imitation-learning, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+遠隔操作デモの手先軌跡を、変位や加速度の変化に沿って間引き、模倣学習に使う。
+
+**主な貢献**
+
+実機Piperの3課題でπ0.5の平均成功率47.8%から71.8%を報告。比較は一様3倍間引きで、保持率は厳密には同一でない。著者の学習手順では行動目標を状態値に置換する一方、公開の間引きコマンド自体はその置換をしない。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1 §IV/表I、著者README §4とbatch CLIを確認。実装Apache-2.0 https://github.com/D-Robotics-AI-Lab/ISR/blob/main/LICENSE 。学習済み重み未確認。過去文献のデータ選別枠補完。
 
 ### SCIZOR: A Self-Supervised Approach to Data Curation for Large-Scale Imitation Learning
 

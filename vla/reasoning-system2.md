@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-13 records · Published date 降順（同日 ID 降順）
+14 records · Published date 降順（同日 ID 降順）
+
+### π1: Action-native pre-training for long-horizon reasoning and dexterous control
+
+- ID: `VLA-0354`
+- Published: 2026-12-16
+- Authors: Physical Intelligence; Ali Amin; Jon Anderson; Raichelle Aniceto; et al.
+- Venue: Physical Intelligence technical report
+- Links: [Paper](https://www.pi.website/download/pi1.pdf) · [PDF](https://www.pi.website/download/pi1.pdf) · [Project](https://www.pi.website/blog/pi1)
+- Tags: pi1, action-native, asynchronous-reasoning, video-auxiliary, value-conditioning
+- Model size: 8B language backbone (not total)
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+言語モデルに視覚と行動を早期から共同学習させ、推論を低速のタスク判断と高速の動作判断に分けるロボット方策。
+
+**主な貢献**
+
+動画潜在の予測は学習時の補助信号で、制御時に未来動画を行動へ入力しない。価値モデルを使った行動条件付けも組み込む。論文の物理タスク地平はπ0.7の39秒に対し413秒で、人間の遠隔操作時間を基準とした指標であり、実行時間や完全成功率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- 2026-12-16公開の公式ブログと技術報告§3–4・図7。個人著者は抜粋。公式はパートナーAPIとベータを案内しており、公開実装・重み・実装ライセンスは未確認。
 
 ### Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back
 

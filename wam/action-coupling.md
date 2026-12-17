@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-122 records · Published date 降順（同日 ID 降順）
+126 records · Published date 降順（同日 ID 降順）
+
+### Cardea: Learning How Much Robot Policies Should Rely on Imagination
+
+- ID: `WAM-0311`
+- Published: 2026-12-16
+- Authors: Xiuyu Yang; Haoyu Zhen; Yuncong Yang; Junyi Cao; Xueyang Yu; Chuang Gan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27229) · [PDF](https://arxiv.org/pdf/2612.27229) · [Project](https://orangesodahub.github.io/Cardea/)
+- Tags: Cardea, imagination-gate, adaptive-attention, RoboTwin, real-robot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動トークンが予測未来を参照する度合いを制御し、状態に応じて使い分ける。基盤の動画・行動モデルを凍結し、軽量なゲート方策をタスク成功で学ぶ。
+
+**主な貢献**
+
+予測未来自体は変えず、未来への注意だけを連続的に調節する。RoboTwin 2.0の難7タスクで63.8%、良い方の固定端点59.7%、3候補からタスク別に選ぶ固定ゲート61.3%。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。Table 2の難7タスクはclean-to-clean・評価100場面/タスク、3 seed。公式GitHubはMIT表記の紹介用リポジトリ（https://github.com/UMass-Embodied-AGI/Cardea、ツリーに実装なし、公開リリースなし）。実装・重み・そのライセンスは未確認。
+
+### You Only Denoise Once: L₁ Fine-Tuning for One-Step Action Prediction in World Action Models
+
+- ID: `WAM-0310`
+- Published: 2026-12-16
+- Authors: Haodong Li; Shaoteng Liu; Wei Huang; Tianyu Wang; Chongjian Ge; Shuai Yang; Chenzhi Liu; Zanyi Wang; Xi Chen; Xiaojuan Qi; Yukang Chen; Zhe Lin; Manmohan Chandraker
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27170) · [PDF](https://arxiv.org/pdf/2612.27170) · [Code](https://github.com/adobe-research/ASimpleWAM/tree/main/L1FT) · [Project](https://haodong2000.github.io/L1FT)
+- Tags: L1FT, one-step-denoising, flow-matching, FastWAM, RoboTwin, LIBERO
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / available / non-open-source
+
+**概要（日本語）**
+
+反復してノイズを除く事前学習済みWAMを、実演行動チャンクに対する単段L1損失で再調整する。教師モデルからの蒸留は使わず、構造と既存の非行動損失を維持する。
+
+**主な貢献**
+
+FastWAM・ImageWAM・FasterWAMで比較し、RoboTwin 2.0の素の1段推論に比べ成功率を順に22.2・57.4・24.6ポイント改善。元の多段方策に対する速度比は同比較で約3.3〜4.3倍。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文のLIBERO/RoboTwin評価・実機動的把持節を確認。公式L1FT実装のルートLICENSEはAdobe Research License（非商用研究限定）：https://github.com/adobe-research/ASimpleWAM/blob/main/LICENSE 。別途HF https://huggingface.co/haodongli/L1FT に2ベンチ各3種類のmodel.pt、カードにApache-2.0表記（取得・実行未検証）。
+
+### WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models
+
+- ID: `WAM-0307`
+- Published: 2026-12-16
+- Authors: Xuan Lv; Yuhang Huang; Junyan Xu; Yijie Tang; Zhiyuan Yu; Zhinan Yu; Shilong Zou; Jiazhao Zhang; Xinwang Liu; Wei Chen; Renjiao Yi; Chenyang Zhu; Ruizhen Hu; Kai Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26898) · [PDF](https://arxiv.org/pdf/2612.26898)
+- Tags: WAIM, action-image, cross-embodiment, video-diffusion, RoboTwin, real-robot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手先姿勢とグリッパー状態を機体間で共通の画像列に描画し、先のRGB観測とあわせて予測する。機体ごとの小さな行動デコーダが共有特徴から数値指令を生成する。
+
+**主な貢献**
+
+対象機体の行動付きデータ量を固定して他機体のデモを増やす比較と、対象機体にないタスクの転移評価を実施。実機2機種×3タスクで機体別学習のπ0.5を平均10.84ポイント上回った。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。§4/Table 5：FrankaとAgiBot G2で各組20試行。約7,000時間はシミュレーションと実機の混合集合で、転移実験も対象機体の他タスク学習あり。本文リンクのAgiBotデータは本モデル重みではない。公式実装・重み・実装ライセンス未確認。
+
+### CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models
+
+- ID: `WAM-0305`
+- Published: 2026-12-16
+- Authors: Zhinan Yu; Yuhang Huang; Yijie Tang; Xuan Lv; Zhiyuan Yu; Junyan Xu; Zheng Qin; Jiazhao Zhang; Yongjun Wang; Renjiao Yi; Chenyang Zhu; Ruizhen Hu; Kai Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26488) · [PDF](https://arxiv.org/pdf/2612.26488)
+- Tags: CoLa-WAM, compact-latent, DINOv3, Depth-Anything-3, one-step-denoising, LIBERO-Plus
+- Model size: 0.5B (0.3B trainable + 0.2B frozen)
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+DINOv3とDepth Anything 3の特徴を言語・ロボット状態で絞り込み、履歴も含めた潜在表現を作る。未来の特徴残差と行動を共同学習するが、実行時は未来残差の生成を省き、視覚コンテキストから行動チャンクを出す。
+
+**主な貢献**
+
+0.5B版はLIBERO 98.8%、追加学習なしのLIBERO-Plus 87.4%。RTX 4090 Dで事前コンパイル・言語埋め込みキャッシュ・1段デノイズの条件では平均16.5 ms/チャンク。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文のDeployment・Tables 1,2,9確認。16.5 msはウォームアップ後・バッチ1・入出力CPUメモリ、ロボットの制御周波数ではない。公式実装・重み・実装ライセンス未確認。
 
 ### HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling
 
@@ -33,14 +133,14 @@
 ### Grounding Dexterous World Action Models in Physical Representations
 
 - ID: `WAM-0296`
-- Published: 2026-12-15
+- Published: 2026-12-15 · Updated: 2026-12-16
 - Authors: Chaojian Shi; Xulan Qiu; Hangxu Liu; Kaipeng Fang; Xuekun Jiang; Jinghao Yan; Jiafei Cao; Zhaoyang Lyu; Jiarong Xu; Yunsong Zhou
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.24998) · [PDF](https://arxiv.org/pdf/2612.24998)
+- Links: [Paper](https://arxiv.org/abs/2612.24998) · [PDF](https://arxiv.org/pdf/2612.24998) · [Project](https://sage-physicalai.github.io/sage-dexman.github.io/)
 - Tags: Sage-DexMan, dexterous-hand, 3D-point-flow, kinematics, physical-consistency
 - Model size: unknown / 未確認
 - Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Code / weights / license: unavailable / unavailable / unknown
 
 **概要（日本語）**
 
@@ -52,8 +152,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-16 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 手法§3・実験§4（実機表2）を確認。論文掲載のプロジェクトURLは確認時404、Codeリンクはプロジェクト親ページ。実装・重み・ライセンス未確認。
+- Checked: 2026-12-17 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 手法§3・実験§4（実機表2）を確認。論文掲載のプロジェクトURLは確認時404、Codeリンクはプロジェクト親ページ。実装・重み・ライセンス未確認。 v2がプロジェクト・コードのリンクを訂正（科学的内容に変更なし）。訂正後は両ページに到達。公式 https://github.com/Sage-PhysicalAI/Sage-DexMan の公開計画では実装と学習済みチェックポイントは未公開、実装ライセンス未確認。
 
 ### Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation
 

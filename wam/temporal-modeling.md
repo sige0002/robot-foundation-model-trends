@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+27 records · Published date 降順（同日 ID 降順）
+
+### EtherWM: Large Video Models for Minute-Long Robot World Modeling
+
+- ID: `WAM-0308`
+- Published: 2026-12-16
+- Authors: Shiqin Nie; Junyu Wu; Youyi Kou; Xiang Liu; Brian Qiu; Yinchen Tian; Baohua Yin; Jiajun Liu; Jingheng Ma; Shiji Zhou; Guocai Yao; Zhiwei Yu; Pengwei Wang; Zeyu Zhang; Zhaoxin Fan; Mengdi Xu; Miao Liu; TieLin Shi; Sen Cui; Changshui Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26939) · [PDF](https://arxiv.org/pdf/2612.26939) · [Project](https://etherwm.github.io/)
+- Tags: EtherWM, long-horizon, action-conditioned-video, video-diffusion, trajectory-reranking
+- Model size: 33B (MiniMax-H3 backbone)
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結したMiniMax-H3をロボットの実行軌道に条件付け、視覚履歴と行動から予測した潜在遷移で動画生成の流れを補正する。短期参照と長期アーカイブを自己回帰チャンク間で共有する。
+
+**主な貢献**
+
+Motion Towerの遷移予測と動画モデルの推定が食い違うときに補正を適用。DROID/AgiBotの保持データ200エピソードの90〜110秒区間でPSNR 20.2 dB、MiniWorldは17.6 dB。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文のモデル構成・ロングホライズン評価を確認。33BはMiniMax-H3バックボーンの規模。公式ページのコード・チェックポイント欄はTODO、公開実体・実装ライセンス未確認。
+
+### Characterizing Responsiveness in Interactive World Model Serving
+
+- ID: `WAM-0301`
+- Published: 2026-12-16
+- Authors: Jimin Lee; Sanghyeon Lee; Hongbeen Kim; Jaehyuk Huh
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25931) · [PDF](https://arxiv.org/pdf/2612.25931)
+- Tags: interactive-world-model, action-to-frame-latency, chunking, serving, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+対話的な動画世界モデルで、フレーム生成速度と入力が映像に反映されるまでの待ち時間を分けて測る。
+
+**主な貢献**
+
+H100上の4モデルでチャンク境界待ち・生成・デコードを切り分け、チャンク短縮とGPU分担のトレードオフを整理。実機の制御周期は測っていない。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1書誌・要旨。対象は動画世界モデルの配信計測であり、ロボット方策の成功率比較ではない。計測実装・重み・実装ライセンスは未確認。
 
 ### When to Observe Again: Adaptive Execution Horizons for World Action Models
 

@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-62 records · Published date 降順（同日 ID 降順）
+63 records · Published date 降順（同日 ID 降順）
+
+### Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies
+
+- ID: `VLA-0351`
+- Published: 2026-12-16
+- Authors: Haoyuan Guan; Yue Cao; Haojia Gao; Guanqiu Guo; Bokui Chen; Zhuo Zou; Xueqian Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26459) · [PDF](https://arxiv.org/pdf/2612.26459)
+- Tags: visual-token-compression, optimal-transport, training-free, inference-latency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+前回採用された行動チャンクの時間整合したクエリを用い、新しい画像から手先や対象に関係する情報を残しながら、凍結済みVLAの視覚トークンを圧縮する。
+
+**主な貢献**
+
+視覚類似度とクエリ応答でアンカーを選び、最適輸送で統合する。LIBEROの87.5%削減時、RTX 4090で予測がOpenVLA-OFTで1.62倍、π0.5で1.20倍となったが、成功率は非圧縮よりそれぞれ0.45、1.15ポイント低い。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1要旨・本文の評価条件を確認。速度はモデル予測で、実機全体の応答時間ではない。論文中に実装・重み・ライセンスの公開先を確認できず、未確認。
 
 ### SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference
 

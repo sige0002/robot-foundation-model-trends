@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-18 records · Published date 降順（同日 ID 降順）
+20 records · Published date 降順（同日 ID 降順）
+
+### StreamRUA: Full-Duplex Streaming Robot-Use Agents
+
+- ID: `AGENT-0262`
+- Published: 2026-12-16
+- Authors: Lin Yao; Jian Ma; Junbiao Zhang; Yuanzhe Lan; Nuo Sun; Rui Wang; Xiaohan Yi; Shizhao Sun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26902) · [PDF](https://arxiv.org/pdf/2612.26902) · [Code](https://github.com/synsis/StreamRUA)
+- Tags: streaming-agent, asynchronous-execution, commit-validation, override, simulation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+VLMが操作コードを行単位で生成し、ロボット側が生成と並行して実行する。実行待ちの行を新しい観測で確認し、位置の小さなずれを補正、大きな変化や指示割り込みでは再計画する。
+
+**主な貢献**
+
+生成済みの指令を実行直前に再検証する仕組み。20 Hz実時間進行シミュレーションの割り込み比較では応答が8.09秒から0.41秒。290.9 msの初動は初期スキャン後・推論モードなしの条件。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26902v1）。著者のシミュレーション評価であり実機遅延ではない。本文の公式GitHubの実装とMITライセンス https://github.com/synsis/StreamRUA/blob/main/LICENSE を確認。依存基盤モデルに対するライセンス・重みと区別し、本手法固有の重みはunknown。
+
+### Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO
+
+- ID: `AGENT-0260`
+- Published: 2026-12-16
+- Authors: Chen Chen; Jiawei An; Jun Ma; Jinming Ma; Haiyi Liu; Shiyi Chen; Haiyan Mao; Chun Zhang; Minglei Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26338) · [PDF](https://arxiv.org/pdf/2612.26338)
+- Tags: code-as-policies, phase-aware-monitoring, GRPO, recovery, simulation
+- Model size: 9B（主なオフライン監視器）／27B（閉ループ事例）
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コード型ロボット方策を常時上位モデルで検査せず、異常の疑いがあるときだけ停止して再検討する監視器を学習する。20回のシミュレーションから切り出した607動画窓のオフライン評価で、9Bモデルの介入再現率は19.82%から96.40%に上がり、偽陽性率は3.77%から0.26%に低下。
+
+**主な貢献**
+
+工程ごとの監視条件を与え、学習中の判定・形式エラーを再評価して訓練窓の抽出を変えるGRPO。別の27B監視器ではASPIRE内で誤配置を指摘し、初期化せずコードを書き換える事例を示す。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26338v1）。本文の動画窓採点と閉ループ事例を確認。9Bのオフライン結果は実機・閉ループの成功率ではない。著者実装・学習済み監視器の重み・実装ライセンス未確認。
 
 ### Agentic Progress Estimation for Robotic Tasks
 

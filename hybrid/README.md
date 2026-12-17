@@ -3,17 +3,22 @@
 
 [← データベース](../README.md)
 
-131 records · 正本: [papers.csv](../papers.csv)
+136 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 66 |
+| [vla-agent](vla-agent.md) | 69 |
 | [vla-wam](vla-wam.md) | 39 |
-| [wam-agent](wam-agent.md) | 14 |
+| [wam-agent](wam-agent.md) | 16 |
 | [vla-wam-agent](vla-wam-agent.md) | 12 |
 
 ## 論文
 
+- 2026-12-16 · [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](wam-agent.md) · `HYBRID-0233`
+- 2026-12-16 · [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](wam-agent.md) · `HYBRID-0232`
+- 2026-12-16 · [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](vla-agent.md) · `HYBRID-0231`
+- 2026-12-16 · [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](vla-agent.md) · `HYBRID-0230`
+- 2026-12-16 · [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](vla-agent.md) · `HYBRID-0229`
 - 2026-12-15 · [Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention](vla-agent.md) · `HYBRID-0228`
 - 2026-12-15 · [ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](vla-agent.md) · `HYBRID-0227`
 - 2026-12-15 · [Mind the Cache: Agentic KV Memory Control for World Action Models](wam-agent.md) · `HYBRID-0226`

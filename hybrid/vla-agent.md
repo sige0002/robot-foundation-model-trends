@@ -3,7 +3,82 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-66 records · Published date 降順（同日 ID 降順）
+69 records · Published date 降順（同日 ID 降順）
+
+### GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation
+
+- ID: `HYBRID-0231`
+- Published: 2026-12-16
+- Authors: GigaBrain Team; Angen Ye; Guan Huang; Hengyu Zhong; Kai Liu; Lv Feng; Pengfei Yi; Weijie Ke; Xiaofeng Wang; Xinze Chen; Yang Wang; Yifei Nie; Yun Ye; Zheng Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26856) · [PDF](https://arxiv.org/pdf/2612.26856) · [Project](https://gigaai.cc/blog/gigabrain-r0)
+- Tags: online-reinforcement-learning, recursive-self-improvement, human-in-the-loop, precise-manipulation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+精密操作向けに、進捗推定を伴うオフライン事前学習と現場のオンラインRLを組み合わせ、人または固定の外部エージェントに評価・リセット・例外対応を担わせる。
+
+**主な貢献**
+
+オンライン段階でVLAと進捗推定器を凍結し、軽量なactor–criticのみ更新する。実機5タスクの著者報告では直近10回が連続成功する最初の時点は27〜49エピソードで、長期無介入の保証とは異なる。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1要旨・本文を確認。論文が明記した訓練コードは公開予定で、公式GitHubリンクは2026-12-17時点でAPI 404。コード・重み・ライセンスは未確認。
+
+### Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation
+
+- ID: `HYBRID-0230`
+- Published: 2026-12-16
+- Authors: Xingping Chen; Zihao Mo; Yimin Chen; Yu Lu; Zhanghui Kuang; Guanbin Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26742) · [PDF](https://arxiv.org/pdf/2612.26742) · [Code](https://github.com/bingaochen/Astra-on-RoboMME) · [Project](https://bingaochen.github.io/Astra-on-RoboMME/)
+- Tags: RoboMME, GroundSG, execution-budget, monitoring, experience-memory, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+既存VLAのGroundSGを凍結し、上位エージェントが観測履歴から部分目標を決めて監督する記憶依存操作。RoboMMEの全16課題、各50エピソードのシミュレーションで97.1%成功し、制御ステップの54.9%は上位の追加確認なしだった。
+
+**主な貢献**
+
+次回レビューまでの制御ステップ上限と早期割り込み監視を課題・進捗に応じて指定し、前回の監督経験を見直すことでVLAの重みを変えずに実行と復旧を調整する。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26742v1）。論文の比較実験と著者ページ・実装を確認。実装Apache-2.0 https://github.com/bingaochen/Astra-on-RoboMME/blob/main/LICENSE 。Hugging Face https://huggingface.co/bingaochen/Astra-on-RoboMME-Monitor に監視器のApache-2.0表記の非ゲートLoRAファイルを確認（上位モデルやVLAの重み公開とは別）。
+
+### XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
+
+- ID: `HYBRID-0229`
+- Published: 2026-12-16
+- Authors: Heiro Lin; Vincent Chen; Haolin Zhuang; Alan Song; Niko Huang; Ebbo Xue; Tim Ma; Leon Pan; Adam Lee; Banghong Liang; Cris Wu; Hea; Ruiyang Xu; Harrison Huang; Lumen Zhang; Lily Li; Howard Chen; Sloan Han; Kevin Cheung; Aden Zhou; Alex Li; Regis Cheng; Ryan Yu; Pushi Zhang; Wynton Wang; Enzo Yu; Porter Pan; Ingrid Yu; Howard Lu; Lian Ruan; Cloud Yan; Lane Jin; Shalfun Li; Roy Gan; Hao Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26417) · [PDF](https://arxiv.org/pdf/2612.26417) · [Code](https://github.com/X-Square-Robot/xr-harness) · [Project](https://x2robot.com/pages/xr-harness)
+- Tags: Robot-Agent-Protocol, embodiment-discovery, asynchronous-execution, provenance, RoboDojo
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+上位の視覚言語エージェントと下位の操作方策を、ロボットの観測、実行能力、制御権を表す共通のインターフェースで接続する。RoboDojoと異なるシミュレータ・実機構成で統合を検証した。
+
+**主な貢献**
+
+Robot Agent Protocolが実機構成を実行時に解決し、計測された状態と指令の進行状態を分離する。異なる周期の推論、連続制御、結果確認、人による介入を非同期に扱い、来歴付きの実行記録にまとめる。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26417v1）。本文§2–4・公式実装とREADMEを確認。XR Brain内の上流MIT表記は実装全体に適用できない。GitHubルートの統一ライセンスと固有重みの公開は未確認。
 
 ### Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
 

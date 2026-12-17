@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-14 records · Published date 降順（同日 ID 降順）
+16 records · Published date 降順（同日 ID 降順）
+
+### MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+
+- ID: `HYBRID-0233`
+- Published: 2026-12-16
+- Authors: Tingyi Yang; Yinghua Zhou; Hao Gu; Hao Dong; Maulik Bhatt; Thang Vu; Charles Ochoa; Rowan McAllister; Igor Vasiljevic; Vitor Guizilini; Junjie Ye; Yue Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27226) · [PDF](https://arxiv.org/pdf/2612.27226) · [Project](https://yty101.github.io/mosaic/)
+- Tags: late-bound-manipulation, retrieval, visual-memory, ReWAM, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unavailable / unknown
+
+**概要（日本語）**
+
+ロボットが先に複数イベントを観測し、後で与えられた指示に応じて必要な過去だけを参照する操作課題を扱う。7種類のシミュレーション課題で、全履歴を与える方式と選択的検索方式を比較した。
+
+**主な貢献**
+
+履歴と実行開始状態を同一に保ったまま指示を分岐させ、関連イベントを注釈する設計。ReWAMは少数の履歴区間を取り出し、検索できない失敗と取り出した情報を使えない失敗を介入実験で分離する。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.27226v1）。公式ページ・公開リポジトリ https://github.com/YTY101/MOSAIC-Code を確認。READMEは実装・ベンチマーク・チェックポイントを準備中と明記。Apache-2.0表記は現時点の案内リポジトリであり、未公開実装のライセンスはunknown。
+
+### TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
+
+- ID: `HYBRID-0232`
+- Published: 2026-12-16
+- Authors: Zeyi Liu; Kexian Li; Yicong Ye; Yudong Lin; Haoyuan Deng; Hongye Cao; Chunhua Yang; Weihua Gui; Keke Huang; Ziwei Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26920) · [PDF](https://arxiv.org/pdf/2612.26920) · [Project](https://liuzeyi25.github.io/TrustIntervene-website/)
+- Tags: human-in-the-loop-RL, real-robot, intervention, action-conditioned-world-model, task-role
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実機強化学習の人手介入を減らすため、階層エージェントが修正動作を提案し、実行前にRoleWorldでその結果を予測する。実機6課題で、UniIntervene比の平均成功率は89.6%から93.8%、人手介入率は22.6%から13.6%。
+
+**主な貢献**
+
+行動条件付きの役割マスク・距離深度・進捗予測を使い、進捗と物体間関係の両方が悪化する候補を棄却し、デモに基づく復帰経路を確保する。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26920v1）。本文の介入判定と表1を確認。数値は著者の実機評価。certificationは予測に基づく選別であり、実機安全の数学的保証とは区別。公式ページに実装・重み・実装ライセンスを確認できず。
 
 ### Mind the Cache: Agentic KV Memory Control for World Action Models
 

@@ -3,7 +3,7 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+26 records · Published date 降順（同日 ID 降順）
 
 ### RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
 
@@ -79,6 +79,31 @@
 
 - Checked: 2026-12-13 · Review: verified
 - arXiv v1書誌・初稿日を確認。手法・実機評価確認。実機はRevo3、4物体×各20試行／方式、落下なし・目標姿勢との誤差15度以内で87.5%対66.25%。物体を手外から拾う設定ではない。
+
+### State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning
+
+- ID: `AGENT-0258`
+- Published: 2026-12-08
+- Authors: Barry Menglong Yao; Zaishuo Xia; Dechen Gao; Gang Cheng; Lifu Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.12715) · [PDF](https://arxiv.org/pdf/2612.12715)
+- Tags: adaptive-task-synthesis, goal-oriented-planning, privileged-training-state, CALVIN, STAMP
+- Model size: 9B／27B（計画器）
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在の計画器が解けそうな難度の課題と、世界状態の理解不足で難しい課題を優先して合成する。計画器と課題提案器を交互に更新し、視覚パズル、動画計画、シミュレーションロボット操作で評価した。
+
+**主な貢献**
+
+難度報酬と状態依存報酬で課題分布を更新し、思考・行動・状態遷移の形式で計画器を学習する。状態情報は学習課題生成で使い、実行時入力に特権状態を足す手法ではない。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.12715v1）。本文§2.3・§3.3・表5を確認。CALVIN 27Bで非適応生成→適応生成は4段階の指示精度4.8%→15.7%だが連続成功は3.17→3.11。改善を実機や全指標へ一般化しない。公式実装・固有重み・実装ライセンス未確認。
 
 ### Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation
 

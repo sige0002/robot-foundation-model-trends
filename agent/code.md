@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-39 records · Published date 降順（同日 ID 降順）
+40 records · Published date 降順（同日 ID 降順）
+
+### Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments
+
+- ID: `AGENT-0261`
+- Published: 2026-12-16
+- Authors: Jianfei Guo; Yufeng Jin; Weiran Liao; Qian Wang; Anrui Wang; Xiaogang Jia
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26639) · [PDF](https://arxiv.org/pdf/2612.26639)
+- Tags: code-as-policies, statechart, real2sim2real, closed-loop, recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+オフラインでコーディングエージェントが実機に合わせたデジタルツイン上で制御コードを調整し、現場では状態チャートとして実行する。実機の棚ピック＆プレースで15秒/サイクル相当、ツインでは19下位工程の配膳を例示。
+
+**主な貢献**
+
+原子的な動作スキルの局所補正と外側の視覚監視を分け、ズレの検出時は状態チャートの復旧分岐へ移る。実行・動作計画時に追加のLLM推論を要しない構成。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26639v1）。論文の実機棚評価・ツイン評価を区別。240回/時は1回15秒相当であり、連続生産シフトの稼働率を示すものではない。実装・重み・実装ライセンス未確認。
 
 ### SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies
 

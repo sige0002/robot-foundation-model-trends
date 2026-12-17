@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-24 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving
+
+- ID: `VLA-0348`
+- Published: 2026-12-16
+- Authors: Jinhyung Kim; Dowon Kim; Jung Min Lee; Gunhee Lee; Hyunmin Lee; Jisung Kim; Sihaeng Lee; Seung Hwan Kim
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25945) · [PDF](https://arxiv.org/pdf/2612.25945)
+- Tags: conveyor-belt, inference-latency, asynchronous-control, temporal-input, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+移動する物体や容器を扱う速度課題と、同じ作業を繰り返す課題をLIBEROに追加し、実測した推論遅延をシミュレーション時間へ反映してVLAを比較する。
+
+**主な貢献**
+
+差分画像と配信最適化を組み込んだπΔは、シミュレーション10設定の平均で最良のVLAベースラインである2フレーム版π0.5を13.7ポイント上回った。実機コンベヤの2タスクでも各34/54、33/54で最高だが、1フレーム版との差はプールした検定で有意ではない。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1本文・表2・実機節を確認。速度と反復回数が学習範囲を外れると性能は低下。新規ベンチマークのコード・重み・実装ライセンスは未確認。
 
 ### PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation
 

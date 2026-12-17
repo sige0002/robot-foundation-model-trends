@@ -3,18 +3,30 @@
 
 [← データベース](../README.md)
 
-296 records · 正本: [papers.csv](../papers.csv)
+308 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 63 |
-| [dynamics](dynamics.md) | 36 |
-| [action-coupling](action-coupling.md) | 122 |
-| [planning](planning.md) | 50 |
-| [temporal-modeling](temporal-modeling.md) | 25 |
+| [world-representation](world-representation.md) | 64 |
+| [dynamics](dynamics.md) | 39 |
+| [action-coupling](action-coupling.md) | 126 |
+| [planning](planning.md) | 52 |
+| [temporal-modeling](temporal-modeling.md) | 27 |
 
 ## 論文
 
+- 2026-12-16 · [Cardea: Learning How Much Robot Policies Should Rely on Imagination](action-coupling.md) · `WAM-0311`
+- 2026-12-16 · [You Only Denoise Once: L₁ Fine-Tuning for One-Step Action Prediction in World Action Models](action-coupling.md) · `WAM-0310`
+- 2026-12-16 · [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](world-representation.md) · `WAM-0309`
+- 2026-12-16 · [EtherWM: Large Video Models for Minute-Long Robot World Modeling](temporal-modeling.md) · `WAM-0308`
+- 2026-12-16 · [WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models](action-coupling.md) · `WAM-0307`
+- 2026-12-16 · [Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning](planning.md) · `WAM-0306`
+- 2026-12-16 · [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](action-coupling.md) · `WAM-0305`
+- 2026-12-16 · [Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals](dynamics.md) · `WAM-0304`
+- 2026-12-16 · [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](dynamics.md) · `WAM-0303`
+- 2026-12-16 · [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](planning.md) · `WAM-0302`
+- 2026-12-16 · [Characterizing Responsiveness in Interactive World Model Serving](temporal-modeling.md) · `WAM-0301`
+- 2026-12-16 · [World-Model-Based System Identification and Adaptive Humanoid Control](dynamics.md) · `WAM-0300`
 - 2026-12-15 · [Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](world-representation.md) · `WAM-0299`
 - 2026-12-15 · [When to Observe Again: Adaptive Execution Horizons for World Action Models](temporal-modeling.md) · `WAM-0298`
 - 2026-12-15 · [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](action-coupling.md) · `WAM-0297`

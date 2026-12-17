@@ -205,10 +205,10 @@ SnowBallは過去の成功・失敗の記録を整理し、重みを更新しな
 - Checked: 2026-11-30 · Review: verified
 - 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
 
-### SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
+### SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents
 
 - ID: `AGENT-0187`
-- Published: 2026-11-25
+- Published: 2026-11-25 · Updated: 2026-12-16
 - Authors: Guan, Zeyang; Zhao, Qihao; Gong, Rui; Haitian, Zhang; Dai, Yalun; Huang, Yangyu; Xiao, Lingao; Du, Haozhe; Yu, Xuehui; Lu, Ye; Gao, Jianjun; Wang, Ruoyu; Bai, Haowen; Li, Hao; Li, Scarlett; Yap, Kim-Hui
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2611.33915) · [PDF](https://arxiv.org/pdf/2611.33915) · [Code](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation) · [Project](https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/)
@@ -227,8 +227,8 @@ SnowBallは過去の成功・失敗の記録を整理し、重みを更新しな
 
 **確認記録**
 
-- Checked: 2026-11-26 · Review: verified
-- arXiv v1 手法・RoboDojo評価。著者リポジトリのruntime・evaluation・MIT LICENSEを確認。特定の新規学習重みは未確認。 実装ライセンス: MIT (https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation/blob/HEAD/LICENSE)。
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1 手法・RoboDojo評価。著者リポジトリのruntime・evaluation・MIT LICENSEを確認。特定の新規学習重みは未確認。 実装ライセンス: MIT (https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation/blob/HEAD/LICENSE)。 arXiv v2（2026-12-16）の改題と要旨を確認。RoboDojoのGPT-6.2 Astra比較は42課題の5回試行後で平均タスクスコア80.8対52.3、モデル呼出し76.4%減。v1の34課題比較と区別。
 
 ### Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation
 

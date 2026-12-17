@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-36 records · Published date 降順（同日 ID 降順）
+39 records · Published date 降順（同日 ID 降順）
+
+### Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals
+
+- ID: `WAM-0304`
+- Published: 2026-12-16
+- Authors: Tianchi Xu; Yuanxin Zhong; Wenbo Zhao; Zhecheng Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26477) · [PDF](https://arxiv.org/pdf/2612.26477)
+- Tags: Inertial-JEPA, object-centric, inertial-residual, interaction, Push-T
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物体の特徴を過去から慣性的に外挿し、実観測との差を相互作用の手掛かりとする世界モデル。
+
+**主な貢献**
+
+残差を物体間で注意機構により混合し、運動が変化する標本を優先して学ぶ。CLEVRER・MOVi-CのほかPush-T計画を評価。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1書誌・要旨を確認。実機評価やコード・重み・実装ライセンスは未確認。
+
+### Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators
+
+- ID: `WAM-0303`
+- Published: 2026-12-16
+- Authors: Qin Zhao; Haobo Li; Yanhong Zeng; Xinyang Wang; Zeyu Lou; Yujun Shen; Bo Dai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.26425) · [PDF](https://arxiv.org/pdf/2612.26425)
+- Tags: TwinTrial, Ego-100k, robot-policy-evaluation, paired-evaluation, DROID
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+Franka DROID構成で3方策の419実機試行を集め、同じ初期観測から実行行動を再生する場合とモデル内で閉ループ実行する場合を、実映像で較正した共通判定器で照合する。
+
+**主な貢献**
+
+Ego-100kは実測行動による再生で3方策の順位が一致しても、試行ごとの約46%を誤判定し成功率を43ポイント過小評価。方策の順位を当てることと、個別成否の妥当性を区別する評価法を提示。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文のTwinTrial設計、開・閉ループ評価を確認。閉ループの一致率48〜52%、再試行した実機同士は71%と報告。対象モデルと機体の結果であり、一般のWAM全てに外挿しない。公式実装・重み・実装ライセンス未確認。
+
+### World-Model-Based System Identification and Adaptive Humanoid Control
+
+- ID: `WAM-0300`
+- Published: 2026-12-16
+- Authors: Wenxi Chen; Vittorio Pastore; Alessandro Roncone; Mac Schwager
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.25700) · [PDF](https://arxiv.org/pdf/2612.25700) · [Project](https://wenxichen2746.github.io/WMsysID/)
+- Tags: WMsysID, system-identification, domain-randomization, humanoid, payload-adaptation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実機行動の多ステップ予測と観測との差から、微分可能な世界モデルの物理パラメータ入力を最適化する。学習済み重みは変えず、損失曲率で同定の不確実性も見積もる。
+
+**主な貢献**
+
+推定した積載重量を条件付き歩行方策へオンラインで渡し、実機の積載時に停止後も足が出た割合を32.2%から19.0%へ低減した。別条件の実機→シミュレータ調整では意図しない踏み出し24.9%→5.9%。
+
+**確認記録**
+
+- Checked: 2026-12-17 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文の実機評価・Fig.10/Table IIIと公式ページ確認。多数の物理パラメータの同定精度は主としてシミュレーション。公開プロジェクトには依存ソフトの参照があるが本研究実装・重み・ライセンスは未確認。
 
 ### RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation
 
