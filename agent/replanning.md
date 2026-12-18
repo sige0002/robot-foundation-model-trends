@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-20 records · Published date 降順（同日 ID 降順）
+21 records · Published date 降順（同日 ID 降順）
+
+### HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
+
+- ID: `AGENT-0273`
+- Published: 2026-12-17
+- Authors: Baorui Ma; Qihao Sun; Jiahui Yang; Zhiqiang Wang; Zheyuan Jiang; Chen Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29099) · [PDF](https://arxiv.org/pdf/2612.29099)
+- Tags: WorldRUA, geometry-state, pre-execution-validation, grasp-feedback, calibrated-RGB
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLMの計画器と、機体形状・シーン・把持物を明示状態として扱う実行層を分離。動かす前に候補軌道を検査し、手首画像の指開度と接触反応で実行中の状態を更新する。
+
+**主な貢献**
+
+RoboDojoでヒントなし71.74%、ヒントあり74.44%、別機体のRoboVoLo 126タスクで89.7%を報告。試行前の幾何検査と、指令値の反映ではない開度観測を組み合わせた。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文Tables 1–3を確認。シミュレーション評価。論文参照のQ0-Previewは比較用先行アダプタ、参照PR \#189はHWM-0-Previewで別実装。WorldRUA自体は公開予定の記載のみで、コード・重み・実装ライセンス未確認。
 
 ### StreamRUA: Full-Duplex Streaming Robot-Use Agents
 

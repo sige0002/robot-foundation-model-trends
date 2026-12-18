@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-57 records · Published date 降順（同日 ID 降順）
+59 records · Published date 降順（同日 ID 降順）
+
+### ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation
+
+- ID: `VLA-0363`
+- Published: 2026-12-17
+- Authors: Linqi Han; Yifu Yuan; Yaoting Huang; Shuoheng Zhang; Xianze Yao; Jiarui He; Chengwen Li; Pengyi Li; Hongyao Tang; Yan Zheng; Jianye Hao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28978) · [PDF](https://arxiv.org/pdf/2612.28978) · [Code](https://github.com/Linqi-Han/ForceLab)
+- Tags: ForceLab, force-torque, contact-rich, benchmark, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+接触を伴う8シミュレーション課題で、力・トルク、画像、行動表現、デモと評価条件を揃えた力覚統合ベンチマークを設ける。保持・接触探索・組立・摺動を比較対象とする。
+
+**主な貢献**
+
+同一構成で力履歴を単時刻から複数時刻にすると8課題成功率が11.50ポイント向上。力覚なしと比べDiffusion Policyは+24.38、GR00T N1.7は+23.50ポイントと報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §III–IVを確認。力融合方式の比較は代表4課題、力履歴比較は8課題。実機のセンサ校正や接触頑健性は未検証。論文に引用されたGR00T重みはForceLab学習済み重みと別。 公式GitHubでtask\_force等と独自部分のApache-2.0を確認。第三者コード・素材には別条項あり。評価済みForceLab重みは未確認。
+
+### Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics
+
+- ID: `VLA-0357`
+- Published: 2026-12-17
+- Authors: Daehwa Kim; Yolanda X. Zhu; Shuangyu Xie; Uksang Yoo; Justin Kerr; Kaiyuan Chen; Ken Goldberg
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28126) · [PDF](https://arxiv.org/pdf/2612.28126) · [Project](https://daehwakim.com/av-robot)
+- Tags: acoustic-video, beamforming, occluded-contact, ACT, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+マイクアレイで音の方向を推定し、RGB画像平面に揃えた時系列の音の分布を作る。映像だけでは見えにくい摩擦や接触を含む模倣方策に、音の空間情報や履歴を加える。
+
+**主な貢献**
+
+空間整合した音響動画の注意融合・履歴融合をencoder-only ACTで比較。実機5課題で各手法20回/課題を評価し、視覚のみや単チャンネル音の比較より改善を報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 手法・Fig. 4と著者動画ページを確認。評価合計400試行。音をほとんど出さない接触や稼働環境の外乱音まで一般化する根拠ではない。 著者ページのコードリンクは公開予定と明記。
 
 ### Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control
 

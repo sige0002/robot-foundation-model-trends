@@ -3,12 +3,62 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-27 records · Published date 降順（同日 ID 降順）
+29 records · Published date 降順（同日 ID 降順）
+
+### SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+
+- ID: `WAM-0322`
+- Published: 2026-12-17
+- Authors: Hao Chen; Guodong Lv; Kewei Zhang; Wenbo Huang; Yintianrun Zhang; Daquan Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29342) · [PDF](https://arxiv.org/pdf/2612.29342) · [Code](https://github.com/DAGroup-PKU/SwiftWAM) · [Project](https://dagroup-pku.github.io/SwiftWAM/)
+- Tags: SwiftWAM, rolling-denoising, multi-horizon, IDM, RoboTwin, real-robot
+- Model size: 0.63B deployed Async; 0.85B LIBERO variant
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+凍結した小型視覚特徴上で近い未来は密に、遠い未来は疎に予測するロボット世界モデル。近未来だけを言語入力のない逆動力学モデルに渡す。
+
+**主な貢献**
+
+ローリング予測で意思決定ごとに世界モデルを1回評価する。RoboTwin 2.0 C2Rで平均78.73%。実機双腕では0.63Bの非同期版をRTX 4090で閉ループ15〜30 Hzと報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–5、表1・5。実機の周波数は著者構成で、シミュレーション成功率と別。公式GitHubのコードとLICENSE、およびモデルカードMIT・非ゲートのLIBERO/RoboTwin .ptファイルを確認: https://huggingface.co/Laplx/SwiftWAM 。重み未ダウンロード。 実装ライセンス: MIT, https://github.com/DAGroup-PKU/SwiftWAM/blob/main/LICENSE。
+
+### RoboForcing: Streaming Action-Conditioned World Models across Embodiments
+
+- ID: `WAM-0318`
+- Published: 2026-12-17
+- Authors: Runjia Qian; Yunhan Zhou; Fan Wu; Jiaxing Li; Fan Xie; Zile Wang; Guanjie Chen; Kai Zou; Yaokun Li; Zidong Wang; Jihai Zhang; Yunyi Li; Xingyu Lai; Bolun Wang; Zexiang Liu; Yuzhong Wu; Fei Kang; Mengyin An; Hua Xue; Boyi Jiang; Yaohui Wang; Yang Liu; Yangguang Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28590) · [PDF](https://arxiv.org/pdf/2612.28590) · [Code](https://github.com/UNIA0735/roboforcing-code) · [Project](https://unia0735.github.io/roboforcing/)
+- Tags: RoboForcing, action-conditioned-video, cross-embodiment, streaming, MoE
+- Model size: 30B total; 2.9B active/token
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+人手とロボット把持部のキーポイントを画像上の軌跡に揃え、統一した入力で将来映像を逐次生成する。
+
+**主な貢献**
+
+ブロック因果の動画モデルを一貫性蒸留と自己ロールアウトで4ステップ化。人とロボットを含む99の保持例で40ステップ教師比PSNR中央値+0.45 dB。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4、公式プロジェクト、GitHub推論コード、非ゲートの6 safetensorsシャードとインデックスを確認: https://huggingface.co/rickchains/RoboForcing 。重みライセンスはコードと別で未確認。映像予測の比較で、実ロボットの制御成功を直接測定していない。 実装ライセンス: Apache-2.0, https://github.com/UNIA0735/roboforcing-code/blob/main/LICENSE。
 
 ### EtherWM: Large Video Models for Minute-Long Robot World Modeling
 
 - ID: `WAM-0308`
-- Published: 2026-12-16
+- Published: 2026-12-16 · Updated: 2026-12-17
 - Authors: Shiqin Nie; Junyu Wu; Youyi Kou; Xiang Liu; Brian Qiu; Yinchen Tian; Baohua Yin; Jiajun Liu; Jingheng Ma; Shiji Zhou; Guocai Yao; Zhiwei Yu; Pengwei Wang; Zeyu Zhang; Zhaoxin Fan; Mengdi Xu; Miao Liu; TieLin Shi; Sen Cui; Changshui Zhang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.26939) · [PDF](https://arxiv.org/pdf/2612.26939) · [Project](https://etherwm.github.io/)
@@ -27,8 +77,8 @@ Motion Towerの遷移予測と動画モデルの推定が食い違うときに�
 
 **確認記録**
 
-- Checked: 2026-12-17 · Review: verified
-- arXiv v1の初稿・書誌と本文を確認。本文のモデル構成・ロングホライズン評価を確認。33BはMiniMax-H3バックボーンの規模。公式ページのコード・チェックポイント欄はTODO、公開実体・実装ライセンス未確認。
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文のモデル構成・ロングホライズン評価を確認。33BはMiniMax-H3バックボーンの規模。公式ページのコード・チェックポイント欄はTODO、公開実体・実装ライセンス未確認。 arXiv v2の要旨と評価節・図8でAgiBot G2の単視点WorldOracle-Core 81.79と、全エピソードを対象とするLong 74.40（比較先Pelican-Sim 2.0は78.73と69.74）を確認。動画予測スコアで実機のタスク成功率とは異なる。公式サイトのコード・重みは引き続きTODO。
 
 ### Characterizing Responsiveness in Interactive World Model Serving
 

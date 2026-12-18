@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-39 records · Published date 降順（同日 ID 降順）
+41 records · Published date 降順（同日 ID 降順）
+
+### Imitative Autonomous Play for Robotic World Model Data Collection
+
+- ID: `WAM-0321`
+- Published: 2026-12-17
+- Authors: Albert J. Zhai; Huang Huang; Yide Shentu; Philipp Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29261) · [PDF](https://arxiv.org/pdf/2612.29261) · [Code](https://github.com/ajzhai/imitative-auto-play) · [Project](https://ajzhai.github.io/imitative-auto-play/)
+- Tags: IAP, autonomous-play, imitation-learning, world-model-data, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+少量の人の探索操作を模倣する方策で、自律的に遊びデータを追加収集する。自律収集データを学習に混ぜた世界モデルの予測と計画を比較する。
+
+**主な貢献**
+
+人操作と模倣自律操作の収集コストを分け、未見の自己探索・タスク実行での予測と目標距離の減少で評価する。人の操作ゼロで収集できるという主張ではない。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4、表1–5、公式プロジェクトとGitHubを確認。Hugging Faceの非ゲートのスナップショットに方策・世界モデルの .pt とMITカードあり: https://huggingface.co/ajzhai/imitative-auto-play-checkpoints 。データも別公開。重みは未ダウンロード。 実装ライセンス: MIT, https://github.com/ajzhai/imitative-auto-play/blob/main/LICENSE。
+
+### A²-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models
+
+- ID: `WAM-0317`
+- Published: 2026-12-17
+- Authors: Jin Li; Yijun Shen; Mingxi Huang; Boyao Yang; Jingheng Ma; Zhiwei Yu; Sen Cui; Changshui Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28528) · [PDF](https://arxiv.org/pdf/2612.28528)
+- Tags: A2-JEPA, action-excitation, inverse-dynamics, action-conditioning, Meta-World
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+模倣データで状態と行動が強く相関し、同じ状態で別の行動を取った結果を学びにくい問題を扱う。収集時に行動を変化させ、学習時には逆動力学で実行行動を予測させる。
+
+**主な貢献**
+
+同一データ予算のMeta-World 7課題で、デモ軌道外の目標成功率は専門家デモ23.9%、行動摂動45.4%、逆動力学併用71.9%。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4、表2。実機、LaWAM潜在の崩壊解消を立証する実験ではない。公式実装、重み、実装ライセンスは未確認。
 
 ### Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals
 

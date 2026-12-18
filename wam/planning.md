@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-52 records · Published date 降順（同日 ID 降順）
+56 records · Published date 降順（同日 ID 降順）
+
+### MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
+
+- ID: `WAM-0324`
+- Published: 2026-12-17
+- Authors: Yiwei Lyu; Stefano Ambrogio; Ziyun Li; Anxhelo Diko; Honglak Lee; Todd C. Hollon; Chiao Liu; Barbara De Salvo; Jieyu Lin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29441) · [PDF](https://arxiv.org/pdf/2612.29441)
+- Tags: MEO-WM, multi-view, V-JEPA-AC, dynamic-view-weighting, real-robot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数カメラの未来特徴を共同予測し、その潜在誤差で目標画像への行動を選ぶ。視点ごとの寄与を動的に変えて、回り込む経路も計画する。
+
+**主な貢献**
+
+予測器のFLOPsを素朴な3視点V-JEPA-AC拡張の約6分の1に抑える。シミュレーションと実機で評価し、動的視点重み付けでは明示的な中間目標を与えずにU字型経路を扱う。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–5、表1–3。計算削減は予測器部分に限り、システム全体の6倍高速を意味しない。本文の外部評価リポジトリは本手法の公開実装と区別。公式実装、重み、実装ライセンスは未確認。
+
+### SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning
+
+- ID: `WAM-0319`
+- Published: 2026-12-17
+- Authors: Zinan Liu; Zhaolin Men; Chengbo Yan; Qiutian Li; Yawei Li; Cheston Tan; Lin Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28804) · [PDF](https://arxiv.org/pdf/2612.28804) · [Project](https://empactlab.github.io/SpikeWAM/)
+- Tags: SpikeWAM, spiking-network, goal-conditioned, latent-rollout, modeled-energy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+スパイキング逆モデルで行動列を提案し、再帰型の順モデルで各候補を潜在ロールアウトする。視覚エンコーダは観測間の変化を増分処理する。
+
+**主な貢献**
+
+候補を作り直す代わりに、未実行部分を固定予算の発火ベース探索で調整する。LeWMの4シミュレーション課題で95.8〜100%、想像遷移43.9分の1を報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–5、図1。581倍の省エネルギーは推計で、実ロボットやニューロモルフィック機器での実測ではない。公式リンクのGitHubはプロジェクトサイト用ファイルのみ確認し、学習・推論コード、重み、実装ライセンスは未確認。
+
+### CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model
+
+- ID: `WAM-0316`
+- Published: 2026-12-17
+- Authors: Xin Wen; Jiahua Ma; Wangxin Liu; Ruimao Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28519) · [PDF](https://arxiv.org/pdf/2612.28519)
+- Tags: CoWM, budget-adaptive, JEPA, flow-matching, parallel-proposals
+- Model size: 10.65M reported model
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同一DiT内で行動候補生成と、その行動を条件とする未来潜在予測を学ぶ。端末の計算予算に応じて直接出力、候補選択、勾配改善の三段階を使い分ける。
+
+**主な貢献**
+
+学習し直さず推論の計算量を調整。標準ベンチマークの候補選択で平均98.25%を報告し、4計算機でLeFlow比2.87〜9.23倍の意思決定速度。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4。速度は著者の視覚制御ベンチマークの意思決定遅延で、実ロボットのエンドツーエンド周期ではない。コード・重み・実装ライセンスは未確認。
+
+### Multiple Shooting for Gradient-Based Planning with World Models
+
+- ID: `WAM-0312`
+- Published: 2026-12-17
+- Authors: Oumayma Bounou; Yann LeCun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27954) · [PDF](https://arxiv.org/pdf/2612.27954)
+- Tags: PALM, multiple-shooting, augmented-Lagrangian, latent-planning, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+学習済み潜在世界モデルで、行動だけでなく中間潜在状態も変数にする軌道最適化。拡張ラグランジュ法で予測ダイナミクスとの整合を回復させる。
+
+**主な貢献**
+
+長いWall横断では82%、他の勾配ベース比較は最大31%。CEMは最終成功率で上回る場合があり、PushTでは各手法が近い。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4、表1。最適化手法の基礎研究で、実機成功や無条件の高速化ではない。専用実装・重み・実装ライセンスは未確認。
 
 ### Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
 

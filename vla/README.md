@@ -3,18 +3,29 @@
 
 [← データベース](../README.md)
 
-254 records · 正本: [papers.csv](../papers.csv)
+266 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 57 |
-| [reasoning-system2](reasoning-system2.md) | 14 |
-| [action-system1](action-system1.md) | 63 |
-| [memory-temporal](memory-temporal.md) | 25 |
-| [adaptation](adaptation.md) | 95 |
+| [perception-representation](perception-representation.md) | 59 |
+| [reasoning-system2](reasoning-system2.md) | 15 |
+| [action-system1](action-system1.md) | 67 |
+| [memory-temporal](memory-temporal.md) | 26 |
+| [adaptation](adaptation.md) | 99 |
 
 ## 論文
 
+- 2026-12-17 · [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](adaptation.md) · `VLA-0366`
+- 2026-12-17 · [DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training](adaptation.md) · `VLA-0365`
+- 2026-12-17 · [DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](action-system1.md) · `VLA-0364`
+- 2026-12-17 · [ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation](perception-representation.md) · `VLA-0363`
+- 2026-12-17 · [SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation](action-system1.md) · `VLA-0362`
+- 2026-12-17 · [Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](reasoning-system2.md) · `VLA-0361`
+- 2026-12-17 · [Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation](action-system1.md) · `VLA-0360`
+- 2026-12-17 · [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](adaptation.md) · `VLA-0359`
+- 2026-12-17 · [ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation](memory-temporal.md) · `VLA-0358`
+- 2026-12-17 · [Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics](perception-representation.md) · `VLA-0357`
+- 2026-12-17 · [Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies](action-system1.md) · `VLA-0356`
 - 2026-12-16 · [π1: Action-native pre-training for long-horizon reasoning and dexterous control](reasoning-system2.md) · `VLA-0354`
 - 2026-12-16 · [Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control](perception-representation.md) · `VLA-0353`
 - 2026-12-16 · [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](adaptation.md) · `VLA-0352`
@@ -65,6 +76,7 @@
 - 2026-12-08 · [Structured Experience Distillation for VLA Self-Improvement](adaptation.md) · `VLA-0305`
 - 2026-12-08 · [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](action-system1.md) · `VLA-0304`
 - 2026-12-08 · [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](action-system1.md) · `VLA-0303`
+- 2026-12-07 · [The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies](adaptation.md) · `VLA-0355`
 - 2026-12-07 · [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](reasoning-system2.md) · `VLA-0301`
 - 2026-12-05 · [System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes](adaptation.md) · `VLA-0302`
 - 2026-12-04 · [TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](action-system1.md) · `VLA-0300`

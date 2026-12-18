@@ -3,19 +3,28 @@
 
 [← データベース](../README.md)
 
-162 records · 正本: [papers.csv](../papers.csv)
+173 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 26 |
-| [code](code.md) | 40 |
-| [skill](skill.md) | 25 |
-| [tool](tool.md) | 32 |
-| [memory](memory.md) | 19 |
-| [replanning](replanning.md) | 20 |
+| [planning](planning.md) | 28 |
+| [code](code.md) | 41 |
+| [skill](skill.md) | 26 |
+| [tool](tool.md) | 36 |
+| [memory](memory.md) | 21 |
+| [replanning](replanning.md) | 21 |
 
 ## 論文
 
+- 2026-12-17 · [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](replanning.md) · `AGENT-0273`
+- 2026-12-17 · [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](code.md) · `AGENT-0272`
+- 2026-12-17 · [SuperServo: How Can Precise System 0 Empower System 2 for Robotics?](tool.md) · `AGENT-0271`
+- 2026-12-17 · [Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation](memory.md) · `AGENT-0270`
+- 2026-12-17 · [Language-Guided Manipulation Planning with Implicit and Explicit Specifications](planning.md) · `AGENT-0269`
+- 2026-12-17 · [ATHENA: A Task-agnostic Harness for Embodied Navigation Agents](tool.md) · `AGENT-0268`
+- 2026-12-17 · [Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](memory.md) · `AGENT-0267`
+- 2026-12-17 · [Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting](tool.md) · `AGENT-0266`
+- 2026-12-16 · [Scaling Unattended Evolution of Robot-Use Agents in the Real World](skill.md) · `AGENT-0265`
 - 2026-12-16 · [StreamRUA: Full-Duplex Streaming Robot-Use Agents](replanning.md) · `AGENT-0262`
 - 2026-12-16 · [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](code.md) · `AGENT-0261`
 - 2026-12-16 · [Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO](replanning.md) · `AGENT-0260`
@@ -24,12 +33,14 @@
 - 2026-12-15 · [SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies](code.md) · `AGENT-0255`
 - 2026-12-15 · [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](skill.md) · `AGENT-0254`
 - 2026-12-15 · [Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](tool.md) · `AGENT-0253`
+- 2026-12-14 · [FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices](planning.md) · `AGENT-0264`
 - 2026-12-14 · [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](code.md) · `AGENT-0257`
 - 2026-12-14 · [Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks](tool.md) · `AGENT-0252`
 - 2026-12-14 · [Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](code.md) · `AGENT-0250`
-- 2026-12-14 · [Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](tool.md) · `AGENT-0248`
+- 2026-12-14 · [Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents](tool.md) · `AGENT-0248`
 - 2026-12-14 · [Agentic Controller Design from Quantitative and Natural-Language Feedback](code.md) · `AGENT-0247`
 - 2026-12-13 · [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](code.md) · `AGENT-0249`
+- 2026-12-12 · [Understanding Active Perception in MLLM-Based Robot Policies](tool.md) · `AGENT-0263`
 - 2026-12-11 · [Sim-to-Real Policy Repair using Weight-Space Programming](code.md) · `AGENT-0246`
 - 2026-12-11 · [VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](memory.md) · `AGENT-0244`
 - 2026-12-11 · [TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation](tool.md) · `AGENT-0243`

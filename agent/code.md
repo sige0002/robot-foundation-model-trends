@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-40 records · Published date 降順（同日 ID 降順）
+41 records · Published date 降順（同日 ID 降順）
+
+### GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?
+
+- ID: `AGENT-0272`
+- Published: 2026-12-17
+- Authors: Wenhui Huang; Tianyu Li; Yuman Gao; Daoyuan Zhu; Jianfei Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28344) · [PDF](https://arxiv.org/pdf/2612.28344) · [Project](https://oscarhuangwind.github.io/GrimoDex/)
+- Tags: GrimoDex, code-as-policy, embodiment, tactile, dexterous-manipulation, Bench2Dex
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+機体・手の物理知識と触覚フィードバックでコード方策を探索・改善し、物体中心の把持や再利用できるスキルを蓄積する。評価時には生成済みプログラムのみを実行。
+
+**主な貢献**
+
+Bench2Dexの接触を含む双腕26タスク・12構成で平均成功率80.3%、総合スコア86.4を報告。ベンチマーク評価時にLLMを呼ばないが、開発時のコード探索は行う。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文Table 1と公式プロジェクトを確認。公開実機評価とは区別したシミュレーション結果。コード・重み・実装ライセンス未確認。
 
 ### Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments
 

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### Language-Guided Manipulation Planning with Implicit and Explicit Specifications
+
+- ID: `AGENT-0269`
+- Published: 2026-12-17
+- Authors: Nayesha Gandotra; Eyal Weiss; Sandip Aine; Oren Salzman; Maxim Likhachev
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27959) · [PDF](https://arxiv.org/pdf/2612.27959)
+- Tags: LEXIS, MCTS, explicit-constraints, implicit-preferences, semantic-evaluation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作計画の明示条件は実行可能性を判定する検査器で扱い、暗黙の選好は別の意味評価器で採点する。言語モデル由来の計画骨子を事前分布として探索に利用。
+
+**主な貢献**
+
+実行可能性を検査しながらMCTSで候補を探し、戻り探索などの要所に限って高価な選好評価を問い合わせる。食料品詰めとブロック組立のシミュレーションで比較。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文の問題設定、計画アルゴリズム、シミュレーション評価を確認。明示条件の保証は定義した検査器の範囲。コード・重み・実装ライセンス未確認。
 
 ### RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
 
@@ -29,6 +54,31 @@
 
 - Checked: 2026-12-16 · Review: verified
 - arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 同じarXiv IDを案内するプロジェクトを確認。サイトのソースと、評価ハーネス・手法の実装は別。
+
+### FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices
+
+- ID: `AGENT-0264`
+- Published: 2026-12-14
+- Authors: Yaxuan Wang; Zeming Li; Ruizi Yu; Yaoming Li; Yangyujia Wang; BoWen Ye; Ruiqi Ma; Wenming Zhou; Tong Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.22655) · [PDF](https://arxiv.org/pdf/2612.22655)
+- Tags: FRAME, multi-robot, edge-vlm, shared-memory, resource-arbitration
+- Model size: 4B (Qwen3-VL evaluation backbone)
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+各ロボットが小型VLMで次の行動を提案し、共有メモリを見た調停部がタスクの依存関係や資源の衝突を管理する。観測と実行結果で共有状態を更新し、各個体には判断に必要な情報を絞って渡す。
+
+**主な貢献**
+
+局所推論と複数ロボットの実行調停を分離。Qwen3-VL-4Bで4種類のシミュレータを評価し、実機の協調探索では対象5件中5件、ReActでは3件を発見した。この探索例は工場での一般的な運用性能を示すものではない。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1書誌・投稿履歴・要旨、HTMLの調停設計と実験を確認。著者の匿名実装案内 https://anonymous.4open.science/r/tdw-mat-04E5 は到達したが公開ソースファイル・ライセンスの実体は確認できず、手法独自の重みも未確認。
 
 ### Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search
 

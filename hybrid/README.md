@@ -3,17 +3,18 @@
 
 [← データベース](../README.md)
 
-136 records · 正本: [papers.csv](../papers.csv)
+137 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 69 |
+| [vla-agent](vla-agent.md) | 70 |
 | [vla-wam](vla-wam.md) | 39 |
 | [wam-agent](wam-agent.md) | 16 |
 | [vla-wam-agent](vla-wam-agent.md) | 12 |
 
 ## 論文
 
+- 2026-12-17 · [Native-RUA: Learning to Use Robots Beyond Action Policies](vla-agent.md) · `HYBRID-0234`
 - 2026-12-16 · [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](wam-agent.md) · `HYBRID-0233`
 - 2026-12-16 · [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](wam-agent.md) · `HYBRID-0232`
 - 2026-12-16 · [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](vla-agent.md) · `HYBRID-0231`

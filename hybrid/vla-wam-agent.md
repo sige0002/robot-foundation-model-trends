@@ -33,8 +33,8 @@ VLA、WAM、幾何ベースの動作生成、逆運動学を、推論・技能�
 ### Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
 
 - ID: `HYBRID-0220`
-- Published: 2026-12-11
-- Authors: Juncheng Mu; Chengyu Bai; Longfei Li; Chenxiao Zhang; Youliang Zhang; Shaoting Qiao; Heyuan Yao; Hao Luo; Zhilong Zhang; Guanghao Li; Shanghang Zhang; Boyi Li; Huazhe Xu; Qian Wang
+- Published: 2026-12-11 · Updated: 2026-12-17
+- Authors: Juncheng Mu; Chengyu Bai; Longfei Li; Chenxiao Zhang; Youliang Zhang; Shaoting Qiao; Heyuan Yao; Hao Luo; Yucheng Wang; Zhilong Zhang; Guanghao Li; Shanghang Zhang; Boyi Li; Huazhe Xu; Qian Wang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.19032) · [PDF](https://arxiv.org/pdf/2612.19032) · [Project](https://visual-thought-action-model.github.io/)
 - Tags: visual-thought, inverse-dynamics, video-prior
@@ -52,8 +52,8 @@ VLA、WAM、幾何ベースの動作生成、逆運動学を、推論・技能�
 
 **確認記録**
 
-- Checked: 2026-12-14 · Review: verified
-- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+- Checked: 2026-12-18 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 arXiv v2の著者一覧にYucheng Wangを追加。要旨と本文の比較箇所に主要な評価値の差なし。公式プロジェクト掲載を再確認し、専用コード・重み・実装ライセンスは未確認。
 
 ### PhAIL: Real-Robot Policy Benchmarking from First Principles
 

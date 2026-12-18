@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-19 records · Published date 降順（同日 ID 降順）
+21 records · Published date 降順（同日 ID 降順）
+
+### Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation
+
+- ID: `AGENT-0270`
+- Published: 2026-12-17
+- Authors: Yuanfeng Hu; Zeyi Liu; Zixuan Chen; Jing Zhou; Keke Huang; Chunhua Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28129) · [PDF](https://arxiv.org/pdf/2612.28129)
+- Tags: LoopNav, lifelong-object-navigation, spatial-memory, decision-oscillation, real-robot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測を意味・外観・幾何の整合性で選別し、物体と未探索領域を全体地図に統合する。VLMには直近の移動履歴も与え、同じ場所を往復する判断を抑える。
+
+**主な貢献**
+
+3つのナビゲーション評価で強い比較対象より最大13.5ポイントの成功率改善。実環境試行ではカテゴリ目標24/25、参照画像21/25、文章記述18/25で、計63/75。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文のTables 1–4および実環境評価を確認。13.5ポイントは特定ベンチの最大差で、63/75は著者の限定した設定。コード・重み・実装ライセンス未確認。
+
+### Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents
+
+- ID: `AGENT-0267`
+- Published: 2026-12-17
+- Authors: Yuen Fui Lau; Nga Teng Chan; Yichen Luo; Mohamed Sobhy Morsi; Zile Kang; Qifeng Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27860) · [PDF](https://arxiv.org/pdf/2612.27860)
+- Tags: experience-consolidation, video-demonstrations, conditional-strategies, RoboDojo, frozen-VLM
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLMの操作履歴とデモ動画を、適用条件・確認点・復旧・制約付きの文章戦略に要約して記憶する。後続タスクの評価時は獲得知識を固定する。
+
+**主な貢献**
+
+RoboDojoでPyRUA-Leanより加重タスク得点が5.8点高い。動画併用は5回目の知識獲得パスで相互作用のみの55.25点に対して65.40点。得点であって成功率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文の評価設計、Table 1および逐次学習結果を確認。評価はシミュレーション、コード・重み・実装ライセンス未確認。
 
 ### VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory
 

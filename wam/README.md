@@ -3,18 +3,31 @@
 
 [← データベース](../README.md)
 
-308 records · 正本: [papers.csv](../papers.csv)
+321 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 64 |
-| [dynamics](dynamics.md) | 39 |
-| [action-coupling](action-coupling.md) | 126 |
-| [planning](planning.md) | 52 |
-| [temporal-modeling](temporal-modeling.md) | 27 |
+| [dynamics](dynamics.md) | 41 |
+| [action-coupling](action-coupling.md) | 131 |
+| [planning](planning.md) | 56 |
+| [temporal-modeling](temporal-modeling.md) | 29 |
 
 ## 論文
 
+- 2026-12-17 · [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](planning.md) · `WAM-0324`
+- 2026-12-17 · [WAMology: What Matters in World Action Modeling](action-coupling.md) · `WAM-0323`
+- 2026-12-17 · [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](temporal-modeling.md) · `WAM-0322`
+- 2026-12-17 · [Imitative Autonomous Play for Robotic World Model Data Collection](dynamics.md) · `WAM-0321`
+- 2026-12-17 · [Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](action-coupling.md) · `WAM-0320`
+- 2026-12-17 · [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](planning.md) · `WAM-0319`
+- 2026-12-17 · [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](temporal-modeling.md) · `WAM-0318`
+- 2026-12-17 · [A²-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](dynamics.md) · `WAM-0317`
+- 2026-12-17 · [CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model](planning.md) · `WAM-0316`
+- 2026-12-17 · [GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models](action-coupling.md) · `WAM-0315`
+- 2026-12-17 · [Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects](action-coupling.md) · `WAM-0314`
+- 2026-12-17 · [GoWAM: World Action Models with Subgoal Imagination](action-coupling.md) · `WAM-0313`
+- 2026-12-17 · [Multiple Shooting for Gradient-Based Planning with World Models](planning.md) · `WAM-0312`
 - 2026-12-16 · [Cardea: Learning How Much Robot Policies Should Rely on Imagination](action-coupling.md) · `WAM-0311`
 - 2026-12-16 · [You Only Denoise Once: L₁ Fine-Tuning for One-Step Action Prediction in World Action Models](action-coupling.md) · `WAM-0310`
 - 2026-12-16 · [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](world-representation.md) · `WAM-0309`

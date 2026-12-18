@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+26 records · Published date 降順（同日 ID 降順）
+
+### ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation
+
+- ID: `VLA-0358`
+- Published: 2026-12-17
+- Authors: Yiding Tian; Yixiang Chen; Shixiong Xu; Changyuan Wen; Hongyuan Yu; Yan Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28200) · [PDF](https://arxiv.org/pdf/2612.28200)
+- Tags: ST-ICL, in-context-imitation, optical-flow, demonstration-alignment, RoboCasa
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+一つのデモを実行時の文脈に利用し、現在の操作段階に対応する時間区間と、オプティカルフローに基づく動作領域を抽出する。新規課題への適用時に課題固有の追加学習を行わない。
+
+**主な貢献**
+
+デモと現在の実行の時間対応を取り、運動領域を強調して行動を生成。RoboCasa-ICLの未見課題平均成功28.9%、Franka FR3の未見課題65.0%対π0.5 42.5%。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 本文手法・評価を確認。未見課題はベンチマーク定義に依存し、初期学習用データが不要という主張ではない。 本文の明示リンクから当該実装、学習済み重み、ライセンスを確認できず。
 
 ### LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving
 

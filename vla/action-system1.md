@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-63 records · Published date 降順（同日 ID 降順）
+67 records · Published date 降順（同日 ID 降順）
+
+### DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
+
+- ID: `VLA-0364`
+- Published: 2026-12-17
+- Authors: Yuanhao Guo; Junhao Tan; Hejun Zhang; Boxuan Dong; Bin Xiao; Junyi Hu; Zhenxiong Tan; Weihao Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29037) · [PDF](https://arxiv.org/pdf/2612.29037) · [Code](https://github.com/iPPLab/DirectAct)
+- Tags: DirectAct, action-chunk, direct-regression, Fast-WAM, inference-efficiency
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+行動専門部の入力にある行動内容埋め込みをゼロ化し、チャンクを教師ありで直接回帰する。同じ形のバックボーンと行動専門部で、ノイズ初期化や反復積分を省く。
+
+**主な貢献**
+
+Fast-WAMのRoboTwinで1回推論91.03%対10ステップ91.26%；π0.5系LIBEROで94.15%。10ステップ比の速度向上は行動専門部7.74–9.47倍、方策全体1.19–1.98倍。観測が同じで複数経路が混在すると決定論的回帰は不利になり得る。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §4–6、Tables 1/2/4を確認。Fast-WAMの補助動画目的は維持。Franka4課題は各方式50回/課題、RTX 5090で同期推論。速度の倍率は全制御ループや他機材への保証ではない。 公式GitHubの実装と自作コードMIT、別途第三者条項を確認。著者が案内するHugging Face ipplab/DirectActの公開・非ゲートファイル（Orbaxパラメータ）を一覧で確認。重みの別条項はRoboTwin/FrankaがApache-2.0、LIBEROがGemma Terms、未取得・未実行。
+
+### SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation
+
+- ID: `VLA-0362`
+- Published: 2026-12-17
+- Authors: Nilay Kushawaha; Carlo Alessi; Satvik Sharma; Lorenzo Natale; Egidio Falotico; Fares Abu Dakka
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28667) · [PDF](https://arxiv.org/pdf/2612.28667) · [Code](https://github.com/nilay121/Soft-VLA) · [Project](https://soft-vla.github.io/)
+- Tags: SOFT-VLA, soft-robot, pneumatic, proprioception-free, continual-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unspecified
+
+**概要（日本語）**
+
+空気圧で駆動するソフトアームを、画像、目標、過去の圧力指令から制御する。ロボット内部の姿勢センサによるフィードバックを使わず、目標画像の軌道追従と言語指示による継続ピック・アンド・プレースを調べる。
+
+**主な貢献**
+
+視覚入力と過去の圧力指令から次の圧力変化列を予測し、デモ再利用で既習物体を維持する。未学習6形状の軌道追従平均誤差1.60 mm、3物体の操作精度83.3%をMuJoCo内で報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 本文の手法・実験を確認。AM I-Supportアームを模したシミュレーションであり、実機での圧力・応答誤差は未検証。 公式プロジェクトからリンクされたGitHubにVLA\_controlとsimulatorを確認。ルートに実装のライセンス表記を確認できず、学習済み重みも未確認。
+
+### Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation
+
+- ID: `VLA-0360`
+- Published: 2026-12-17
+- Authors: Weiyuan Liu; Zhexi Wen; Zhi Hou; Bing Han; Zelin Nie; Zhibin Zhao; Xuefeng Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28315) · [PDF](https://arxiv.org/pdf/2612.28315) · [Project](https://xiaolanliu.github.io/Discovery-of-Action-Abstraction/)
+- Tags: skill-discovery, kinematic-regularization, segmentation, action-experts
+- Model size: 65M per action expert
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+未分割デモから、動作モデルで再現しやすく、局所運動の型が整う可変長区間を同時に発見する。区間ラベルを専門方策の学習と、現在の観測から選ぶ因果ルータに使う。
+
+**主な貢献**
+
+行動再構成と共通の運動テンプレートを結合して区間と割当を推定。RoboTwinでは4種類の専門方策で平均90.7%、実機4課題平均79.5%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 本文手法・実験を確認。RoboTwinはClean/Randomizedで各課題100ロールアウト/条件の平均。65Mは各専門MLPでありシステム総規模ではない。 公式GitHubは静的サイトとデモのみで、学習・推論実装とチェックポイントは含まないと明記。
+
+### Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies
+
+- ID: `VLA-0356`
+- Published: 2026-12-17
+- Authors: Zesen Wang; Ruixiao Zhu; Wei Chen; Ruihao Xiao; Xinhai Sun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27871) · [PDF](https://arxiv.org/pdf/2612.27871)
+- Tags: PVD, flow-matching, policy-distillation, on-policy, teacher-velocity
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+フローマッチング方策の蒸留で教師の最終行動チャンクを模倣する代わりに、生徒自身のソルバーの中間状態を教師へ渡し、その点での速度場を回帰する。
+
+**主な貢献**
+
+同じ教師・生徒と学習露出を使ったDAgger行動ラベル比で、ManiSkillの4・8ステップ推論で+9.9/+10.1ポイント、Meta-Worldで+12.0ポイント、CALVINで+0.180サブタスク/列。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4・Tables 1–3を確認。ManiSkill/CALVINは3シード、Meta-Worldは2。2ステップで学習・推論すると手法は失敗；実機検証ではない。 本文の明示リンクから当該実装、学習済み重み、ライセンスを確認できず。
 
 ### Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies
 
@@ -308,7 +408,7 @@ VLA特有の行数の少ない行列積と注意演算を最適化する。約65
 ### VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms
 
 - ID: `VLA-0303`
-- Published: 2026-12-08
+- Published: 2026-12-08 · Updated: 2026-12-17
 - Authors: Wu, Chen; Nourian, Amirhossein; Wei, Yubai; Haghbayan, Hashem
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.13613) · [PDF](https://arxiv.org/pdf/2612.13613)
@@ -327,8 +427,8 @@ VLA特有の行数の少ない行列積と注意演算を最適化する。約65
 
 **確認記録**
 
-- Checked: 2026-12-09 · Review: verified
-- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 論文の匿名実装リンクを確認したが、参照時にアクセスできず、実装・ライセンス・専用重みは未確認。
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 論文の匿名実装リンクを確認したが、参照時にアクセスできず、実装・ライセンス・専用重みは未確認。 arXiv v2の書誌とHTMLを確認。v1にあった匿名実装へのリンクがv2 HTMLでは見当たらず、実装・重み・ライセンスは引き続き未確認。比較した評価表の数値差は見つからず。
 
 ### TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection
 

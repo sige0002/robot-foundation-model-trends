@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-69 records · Published date 降順（同日 ID 降順）
+70 records · Published date 降順（同日 ID 降順）
+
+### Native-RUA: Learning to Use Robots Beyond Action Policies
+
+- ID: `HYBRID-0234`
+- Published: 2026-12-17
+- Authors: Zidong Wang; Bolun Wang; Zile Wang; Runjia Qian; Guanjie Chen; Fan Xie; Xiaoyang Tang; Yaokun Li; Yuhan Zhou; Xingyu Lai; Zeyu Lu; Xiangyuan Xue; Fan Wu; Yunyi Li; Zexiang Liu; Fei Kang; Mengyin An; Yaohui Wang; Wanli Ouyang; Yang Liu; Yangguang Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28879) · [PDF](https://arxiv.org/pdf/2612.28879) · [Code](https://github.com/WZDTHU/NativeRUA)
+- Tags: Native-RUA, calibrated-RGB, 3D-grounding, code-as-action, execution-receipts, state-versioned-memory
+- Model size: 9B
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+RGBとロボット状態から、校正付き3Dアンカーを使うPythonサブゴールを生成するVLMを学習する。接触などで制御を打ち切る実行層、観測を更新する実行結果、版管理付き空間記憶を組み合わせる。
+
+**主な貢献**
+
+9B版はシミュレーションのRoboDojoで51.3%、cleanのみで学習したRoboTwin 2.0のrandomizedで55.6%、LIBERO系列3ベンチ平均84.4%。校正済み双腕実機は4件の定性デモ。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文のTables 2–4/実機節と公式GitHubの実装・Apache-2.0 LICENSEを確認: https://github.com/WZDTHU/NativeRUA/blob/main/LICENSE。論文リンク先のHFコレクション https://huggingface.co/collections/Good-Fellow/nativerua 内でLibero・RoboTwin・RoboDojoの非ゲートsafetensorsファイル一覧とApache-2.0カードを個別確認、未取得。分類は学習済み視覚言語行動モデルと実行・再計画機構の一体化。
 
 ### GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation
 

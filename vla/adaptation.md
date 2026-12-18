@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-95 records · Published date 降順（同日 ID 降順）
+99 records · Published date 降順（同日 ID 降順）
+
+### What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+
+- ID: `VLA-0366`
+- Published: 2026-12-17
+- Authors: Tian Gao; Zhengxu Yan; Anubha Mahajan; Rohan Tan Bhowmik; Joey Hejna; Dorsa Sadigh; Chelsea Finn
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29411) · [PDF](https://arxiv.org/pdf/2612.29411) · [Project](https://focus-observability.github.io/)
+- Tags: FOCUS, demonstration-curation, observability, conditional-mutual-information, view-history
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+方策の観測だけからデモ行動を説明できるかを調べ、現在の観測に補助視点や過去画像を加えると行動分布が大きく変わるエピソードを選別する。補助映像は採点時だけで、実行時の入力には加えない。
+
+**主な貢献**
+
+観測の有無での条件付き行動分布のKL差を用いてデモを順位付け。60%を残したπ0.5学習は、シミュレーション2・実機4課題平均で全データ学習より追加視点版+17.2ポイント、履歴版+23.8ポイント。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §4–5、Fig. 4、Appendix A.1を確認。各条件1学習方策、評価は各シミュレーション課題100・各実機課題20回。QoQとの比較はシミュレーション2課題のみ。両入力が接触を捉えない場合に低KLは観測可能性を保証しない。 公式プロジェクトのコードボタンはComing soonで無効。重みと実装ライセンスは未確認。
+
+### DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training
+
+- ID: `VLA-0365`
+- Published: 2026-12-17
+- Authors: Long Yang; Xiaohang Shi; Xianchi Deng; Chao Wang; Siyu Zhang; Biao Wang; Zhiyu Duan; Ze Yu; Botao Liu; Kangjun Guo; Jie Zhao; Kai Liu; Bin Xie; Tiancai Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29272) · [PDF](https://arxiv.org/pdf/2612.29272) · [Project](https://dexmal.github.io/dexloop/)
+- Tags: DexLoop, robot-post-training, edge-cloud, human-intervention, asynchronous-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実機上の推論・介入とクラウド側の収集・学習を分離し、データとチェックポイントを非同期に更新する事後学習基盤。要求行動、安全上限適用後の指令、実測状態をログ上で分ける。
+
+**主な貢献**
+
+Dexmal Mirrorで16課題の自律試行平均93.1%。同一初期重み・ハードの3課題比較では、反復オフラインSFT＋HG-DAgger比で事後学習の総所要時間3.9–8.3倍短縮、操作者の収集時間を半減。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 Tables 1/3/4を確認。自律評価は各課題20回、ワークフロー比較は各課題・条件1ラン。1–16台の基盤評価と単一課題成功率は別条件。 公式プロジェクトでシステム説明と動画を確認。対象の実装・学習済み重み・ライセンスは未確認。
+
+### Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra
+
+- ID: `VLA-0359`
+- Published: 2026-12-17
+- Authors: Jianli Sun; Yonglin Tian
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28251) · [PDF](https://arxiv.org/pdf/2612.28251) · [Code](https://github.com/spencerjlsun/ego2robot-sim) · [Project](https://spencerjlsun.github.io/ego2robot-sim/)
+- Tags: Ego2Robot, egocentric-video, simulation-replay, object-centric, retargeting
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unspecified
+
+**概要（日本語）**
+
+単眼の人間作業映像から、手の姿勢を直接写さず、物体の移動目標・支持面・接触制約を推定する。動く物体とロボットを選択的にシミュレートし、固定背景は登録済み映像として残す。
+
+**主な貢献**
+
+64軌道の可視ペア3,005件で物体中心誤差の中央値を画像対角比11.11%から4.98%に減らしたと報告。異種アーム・グリッパへの再計画と模倣学習をMuJoCoで検証。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 Tables 1–4・制限節を確認。人間映像は実世界だが、ロボット再生と閉ループ評価はシミュレーション；実機グリップの成績ではない。 公式GitHubでego2robot実装を確認。ルートに実装ライセンスを確認できず、公開軌道資料は学習済み重みと別。
 
 ### Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation
 
@@ -308,14 +383,14 @@ VLAの学習で、教師モデルによる密な指導と環境報酬のどち�
 ### A Generalist via Latent Actions for Real-World Robot Manipulation
 
 - ID: `VLA-0322`
-- Published: 2026-12-11
+- Published: 2026-12-11 · Updated: 2026-12-17
 - Authors: Jung Min Lee; Kyuhwan Shim; Dowon Kim; Jisung Kim; Sihaeng Lee; Seung Hwan Kim; Jinhyung Kim; Jungwoo Lee
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.18079) · [PDF](https://arxiv.org/pdf/2612.18079)
+- Links: [Paper](https://arxiv.org/abs/2612.18079) · [PDF](https://arxiv.org/pdf/2612.18079) · [Project](https://lgai-research.github.io/GLA/)
 - Tags: GLA, MVP-LAM-v2, latent-action
 - Model size: unknown / 未確認
 - Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Code / weights / license: unavailable / unknown / unknown
 
 **概要（日本語）**
 
@@ -327,8 +402,8 @@ VLAの学習で、教師モデルによる密な指導と環境報酬のどち�
 
 **確認記録**
 
-- Checked: 2026-12-14 · Review: verified
-- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。
+- Checked: 2026-12-18 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 arXiv v2の表1・本文・詳細表を確認。タスク別微調整後のシミュレーションRoboCasa-GR1 Tabletop平均成功率の記載が58.0%から60.8%に改訂された。実機の結果とは別で、独立再現ではない。公式プロジェクトのCodeはComing soon、重み・実装ライセンスは未確認。
 
 ### Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration
 
@@ -579,6 +654,31 @@ VLAの学習で、教師モデルによる密な指導と環境報酬のどち�
 
 - Checked: 2026-12-09 · Review: verified
 - arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公式GitHubに設定・訓練コードを確認。リポジトリ全体の実装ライセンスと公開済み学習チェックポイントは未確認。
+
+### The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies
+
+- ID: `VLA-0355`
+- Published: 2026-12-07
+- Authors: Hanyun Cui; Lingwei Cao; Kangye Ji; Yuan Meng; Zhi Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.10781) · [PDF](https://arxiv.org/pdf/2612.10781)
+- Tags: demonstration-curation, execution-prefix, pause-trimming, viewpoint-augmentation, closed-loop
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+完遂済みデモでも、実行チャンクと同程度以上の連続停止や撮影視点での対象の欠落により、学習後の閉ループ方策が停止・失敗し得ると分析する。停止区間の短縮、対象が見える視点での再描画、推論時の複数候補を組み合わせる。
+
+**主な貢献**
+
+同じ2倍の時間伸長でも、LIBERO-Goalのπ0.5は滑らかな低速化で成功46.2%／停止0.3%、連続停止挿入で4.4%／74.1%。停止短縮のみで成功57.8%；Franka FR3の2実機課題を合計すると7/40から16/40。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §III–V、Tables I/IIIを確認。実機結果はGR00T N1.7の停止短縮のみで、視点再描画を含む全系の検証ではない。正常な接触・制御待ちの無条件削除までは検証していない。論文はコード公開予定と記載。 実装ライセンスおよび学習済み重みは未確認。
 
 ### System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes
 

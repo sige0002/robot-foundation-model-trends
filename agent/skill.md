@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+26 records · Published date 降順（同日 ID 降順）
+
+### Scaling Unattended Evolution of Robot-Use Agents in the Real World
+
+- ID: `AGENT-0265`
+- Published: 2026-12-16
+- Authors: Ting Mao; Bin Qiu; Kai Cheng; Hao Shi; Yiming Meng; Yanming Shao; Yao Mu; Ping Luo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27471) · [PDF](https://arxiv.org/pdf/2612.27471) · [Code](https://github.com/PhysicalRSI/COHERE) · [Project](https://hydrofoooil.github.io/COHERE/)
+- Tags: COHERE, unattended, real-robot, autonomous-reset, asynchronous-reflection, skill-library
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+実機タスクを行うExecutorと次の初期配置を作るResetterを別々の上位プランナにし、下位実行エージェントを共有する。別系統のWriterとReviewerが完了ログからスキルとツールを整理する。
+
+**主な貢献**
+
+実機5台の3展開で延べ200.6ロボット時間・311エピソードの無介入運転を報告。異なる機体で進化済みスキル51件中44件が参照され、ツール33件中29件が実行された。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文の実機フリート評価と公式プロジェクトを確認。既知タスク群・著者環境での実測であり、展開境界にはセッション再起動がある。公式実装のcoevolve/とMIT LICENSEを確認: https://github.com/PhysicalRSI/COHERE/blob/main/LICENSE。外部基盤モデルの重み公開は別。
 
 ### RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
 

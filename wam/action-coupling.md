@@ -3,7 +3,132 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-126 records · Published date 降順（同日 ID 降順）
+131 records · Published date 降順（同日 ID 降順）
+
+### WAMology: What Matters in World Action Modeling
+
+- ID: `WAM-0323`
+- Published: 2026-12-17
+- Authors: Elie Aljalbout; Moritz Reuss; Alperen Degirmenci; Jenai Xuning Yang; Yashraj Narang; Fabio Ramos
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29375) · [PDF](https://arxiv.org/pdf/2612.29375)
+- Tags: WAMology, ablation, video-supervision, DROID, observation-history
+- Model size: 1.3B video backbone; separate frozen VLM
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画モデルの事前学習、予測損失、予測した未来を行動条件に使うことを切り分け、多数の比較実験で効果を調べる。
+
+**主な貢献**
+
+動画損失の除去はLIBEROでは影響が小さいが、DROIDで学習したRoboLab評価では38%から3%に低下。疎な観測履歴と凍結VLMを併用した構成はRoboLab-120で49.9%、MolmoSpacesで53.6%。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §4–6、表2・4・14。RoboLabとMolmoSpacesはシミュレーション。実機評価は別。本文はコードと学習済み重みの公開予定を記すが、入手先・実装ライセンスは未確認。
+
+### Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference
+
+- ID: `WAM-0320`
+- Published: 2026-12-17
+- Authors: Siyuan Yang; Ping He; Soheil Kolouri; Zhengzhong Tu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29141) · [PDF](https://arxiv.org/pdf/2612.29141)
+- Tags: Spec-WAM, speculative-inference, feedback-latency, flow-matching, Franka
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在の動作中に次の映像・行動を仮生成し、実観測が来た時点で検証する既存WAM向け再学習不要の推論方式。棄却時は並行実行した回復経路を使う。
+
+**主な貢献**
+
+意思決定内でも将来のデノイズ状態を一括検証する。RoboTwin 2.0の未見指示でNext Forcingは146.68 ms・93.23%、比較のFaster-WAMは290.82 ms・92.52%。実機FR3でOpenWAMの平均遅延を従来の約1/1.78と報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–5と表2・5。主比較は回復用の2台目GPUを使用し、単一GPUの表は別条件。既存WAMの配布物と本手法の実装を区別し、公開実装・重み・実装ライセンスは未確認。
+
+### GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models
+
+- ID: `WAM-0315`
+- Published: 2026-12-17
+- Authors: Ying Chai; Chenghong Li; Yu Li; Rong Zhang; Yushuo Chen; Kaida Shi; Wei Min; Yebin Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28387) · [PDF](https://arxiv.org/pdf/2612.28387) · [Project](https://chaiying1.github.io/projects/GAF-WAM/)
+- Tags: GAF-WAM, VGGT, geometry-conditioning, cross-attention, RoboTwin
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在の画像から凍結VGGTで抽出した幾何特徴と、予測動画特徴から変換した未来の幾何特徴を、行動生成に直接使う。
+
+**主な貢献**
+
+映像側の補助損失だけに頼らず、現在と未来の幾何を別々の交差注意で行動エキスパートへ渡す。LIBERO 99.15%、RoboTwin 2.0 92.37%を報告し、実機双腕でも別途評価。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4と付録§11、公式サイト。リンク先GitHubは本確認時点でREADMEのみで、参照するコードは未確認。VGGT等の外部基盤重みは本手法の学習済み重みと別。実装ライセンスも未確認。
+
+### Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects
+
+- ID: `WAM-0314`
+- Published: 2026-12-17
+- Authors: Zhirui Sun; Qin Wan; Xulong Bai; Chubin Zhang; Jianan Wang; Yansong Tang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28177) · [PDF](https://arxiv.org/pdf/2612.28177) · [Code](https://github.com/Sunzr25/gae_wam) · [Project](https://sunzr25.github.io/GaeWAM/)
+- Tags: Gae-WAM, geometric-effects, cross-branch-consistency, viewpoint-perturbation, Astribot
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+映像予測と行動予測が、対象の画像内投影の変化と推定した世界座標系の変位という共通の幾何効果を学ぶ。
+
+**主な貢献**
+
+両枝に幾何参照と整合性損失を課す。Astribot S1の4実機課題各30回でImageWAMの62/120に対して68/120。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4、表4、公式プロジェクトと著者GitHub。比較の改善は全条件一様ではない。公式コードアーカイブには重みが含まれないと明記。別配布先未確認。第三者コードは各ライセンスに従う。 実装ライセンス: MIT（著者追加部分）, https://github.com/Sunzr25/gae\_wam/blob/main/LICENSE。
+
+### GoWAM: World Action Models with Subgoal Imagination
+
+- ID: `WAM-0313`
+- Published: 2026-12-17
+- Authors: Jindi Lv; Junyi Bao; Chenxi Cheng; Peng Li; Guangqiang Wang; Yang Wang; Yun Ye; Xiaofeng Wang; Yuhao Zhou; Hongjie Wu; Chunlin Zhou; Jiancheng Lv; Guan Huang; Zheng Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28160) · [PDF](https://arxiv.org/pdf/2612.28160) · [Code](https://github.com/Go-WAM/GoWAM) · [Project](https://go-wam.github.io/)
+- Tags: GoWAM, subgoal-imagination, self-distillation, video-supervision, RoboDojo
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+短期の観測未来だけでなくサブタスク終了時の映像も予測し、履歴を参照する教師から現在観測だけを使う生徒に蒸留する。
+
+**主な貢献**
+
+学習時のみサブゴールと履歴を使い、推論時は動画生成なしで行動を出す。RoboDojo平均スコア10.64・成功率7.25%、著者の別の実機3課題で全体90%を報告。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4、表2・3・11。公式リポジトリと非ゲートのLIBERO-Plus/RoboDojo .ptを確認: https://huggingface.co/WhitemainJoey/GoWAM 。実機用チェックポイントと重みライセンスは未確認。 実装ライセンス: MIT（第三者部分を除く）, https://github.com/Go-WAM/GoWAM/blob/main/LICENSE。
 
 ### Cardea: Learning How Much Robot Policies Should Rely on Imagination
 

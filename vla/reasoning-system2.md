@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-14 records · Published date 降順（同日 ID 降順）
+15 records · Published date 降順（同日 ID 降順）
+
+### Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals
+
+- ID: `VLA-0361`
+- Published: 2026-12-17
+- Authors: Shuai Shao; Yao Li; Chenxi Li; Yuxuan Xiao; WeiKai Shi; Wuyang Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28606) · [PDF](https://arxiv.org/pdf/2612.28606)
+- Tags: Graph2Act-VLA, object-state-graph, subgoal, waypoints, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+サブゴール画像全体の代わりに、物体の目標座標と関係をグラフとして表現し、その中間トークンを使って粗い3D経由点から細かな動作チャンクを生成する。
+
+**主な貢献**
+
+7シミュレーション課題で平均完遂62.4%、Franka/AgileXの4実機長期課題で73.5%と報告。実機にはブロックに加え、遮断器・ベアリング・管の順次コンベヤ投入を含む。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1 §3–4・Tables 1/2・付録Gを確認。実機は各課題50試行；成功は課題全体の規定段階と最終構成で判定。工場運用での品質保証ではない。 本文の明示リンクから当該実装、学習済み重み、ライセンスを確認できず。
 
 ### π1: Action-native pre-training for long-horizon reasoning and dexterous control
 

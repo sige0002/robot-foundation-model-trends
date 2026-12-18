@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-32 records · Published date 降順（同日 ID 降順）
+36 records · Published date 降順（同日 ID 降順）
+
+### SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
+
+- ID: `AGENT-0271`
+- Published: 2026-12-17
+- Authors: Jindou Jia; Tuo An; Kuangji Zuo; Zhuoyuan Yu; Jingliang Li; Bofan Lyu; Jiaqi Bai; Jiahua Dong; Jianfei Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.28275) · [PDF](https://arxiv.org/pdf/2612.28275) · [Code](https://github.com/JIAjindou/SuperServo)
+- Tags: SuperServo, System-0, System-2, trajectory-tracking, minimum-jerk, disturbance-rejection
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+視覚基盤モデルの時刻付き3Dウェイポイントを平滑な軌道に変換し、低層制御器が500 Hzで追従と外乱補償を行う。独立した学習済みSystem 1を使わない。
+
+**主な貢献**
+
+MuJoCoのソケット配置で指令から完了まで19.85秒、方向指令の平均78.58秒と比較。同一軌道に10 Nの横力を加えた比較では、RMS追従誤差2.054→0.129 mm。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文の評価節と公式GitHubを確認、実機結果ではない。公開アーカイブにはPanda/X5資産および検証コードがある。コードのApache-2.0を確認: https://github.com/JIAjindou/SuperServo/blob/main/LICENSE。独立した学習重み未確認。
+
+### ATHENA: A Task-agnostic Harness for Embodied Navigation Agents
+
+- ID: `AGENT-0268`
+- Published: 2026-12-17
+- Authors: Zeyuan Yang; Jacob Krantz; Zhiheng Li; Zhenghao Peng; Shibo Zhao; Chuang Gan; Chen Feng; Yunsheng Tian
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27944) · [PDF](https://arxiv.org/pdf/2612.27944) · [Project](https://miicheyang.github.io/athena-nav/)
+- Tags: ATHENA, navigation, task-agnostic-harness, perception-tool, movement-tool
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+知覚と移動のツールおよびプリミティブ操作を同じVLMに与え、経路指示・物体探索などを共通ハーネスで実行する。小型・大規模VLMを切り替えて評価。
+
+**主な貢献**
+
+R2R-CEの特定構成で成功率86.0%。HM3D v2では同じベースラインの設定切替だけで12ポイント差が生じ、実装比較における観測条件の統一を検討した。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文のTables 2–7と実機節・公式デモページを確認。Unitree G1は別モデルでの定性例で、86.0%は実機値ではない。比較対象のGitHubと本実装を区別し、コード・重み・実装ライセンス未確認。
+
+### Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting
+
+- ID: `AGENT-0266`
+- Published: 2026-12-17
+- Authors: Prathap Selvakumar
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.27750) · [PDF](https://arxiv.org/pdf/2612.27750)
+- Tags: active-sensing, occluded-contents, physical-verification, selective-automation, abstention
+- Model size: Qwen3-VL-8B (claims model)
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外観から中身が見えない容器について、VLMの説明を前提とせず、物理測定を追加しながら推定を更新する。確信不足時には人に引き渡す選択を設ける。
+
+**主な貢献**
+
+MuJoCoの同じ400シーンで、引き渡しを許す比較では危険終了3.5%から1.25%に減少する一方、確認条件の77.25%は人に引き渡された。安全と自動化率を分けて比較。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文Tables 2–5を確認。観測モデルとシミュレータが同じ測定式を使用しており、実機走行・安全認証の結果ではない。コード・重み・実装ライセンス未確認。
 
 ### RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
 
@@ -80,14 +155,14 @@
 - Checked: 2026-12-16 · Review: verified
 - arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
-### Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents
+### Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents
 
 - ID: `AGENT-0248`
-- Published: 2026-12-14
+- Published: 2026-12-14 · Updated: 2026-12-15
 - Authors: Zhaolin Sun; Fengyu Yang; Sifan Zhou; Ziyao Zeng; Zhi Tao; Zequn Qin; Hanbin Zhao; Hui Qian; Alex Wong
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.22483) · [PDF](https://arxiv.org/pdf/2612.22483)
-- Tags: Uni-StereoX, metric-point-cloud, wrist-camera
+- Tags: Uni-MapX, Uni-StereoX, metric-point-cloud, wrist-camera
 - Model size: unknown / 未確認
 - Open-source: unknown
 - Code / weights / license: unknown / unknown / unknown
@@ -102,8 +177,33 @@
 
 **確認記録**
 
-- Checked: 2026-12-15 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+- Checked: 2026-12-18 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 arXiv v2でUni-StereoXからUni-MapXへ改題。HTMLの該当箇所・表を版間で比較し、91.02の総合採点スコアなど主要な報告値に変更なし。
+
+### Understanding Active Perception in MLLM-Based Robot Policies
+
+- ID: `AGENT-0263`
+- Published: 2026-12-12
+- Authors: Sohyun An; Tong Xie; Cho-Jui Hsieh
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.20083) · [PDF](https://arxiv.org/pdf/2612.20083) · [Project](https://cownowan.github.io/mllm-active-perception/)
+- Tags: active-perception, RGB-D-reprojection, viewpoint-selection, failure-recovery, RoboLab
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結したマルチモーダルLLMが、操作の途中で必要な観測と視点を指定する。固定カメラのみ、既存RGB-Dからの再投影、シミュレータの完全状態からの描画を分けて比較。
+
+**主な貢献**
+
+RoboLabの17タスク×5試行では、固定22.4%、再投影49.4%、完全状態56.5%。再投影に映らない開口の例では、完全状態4/5に対し0/5で、追加画像と追加観測を区別できる。
+
+**確認記録**
+
+- Checked: 2026-12-18 · Review: verified
+- arXiv v1の書誌・初稿日および本文のTable 1/6およびFig. S4を確認。Lookはシミュレータ時間を止めて描画する機能であり、実カメラの移動・実機評価ではない。公式デモページは確認、コード・重み・実装ライセンス未確認。
 
 ### TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation
 
