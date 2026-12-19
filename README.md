@@ -3,8 +3,8 @@
 
 ロボット基盤モデルとその周辺技術の研究データベース。CSV を唯一の正本として、分類別の Markdown を自動生成します。VLA / WAM / Agent / Hybrid の技術地図を継続的に育てるための公開リサーチ基盤です。
 
-- 正本: [papers.csv](papers.csv) · 897 records
-- Last updated: 2026-12-18（source_checked の最大値。ビルド日時には依存しません）
+- 正本: [papers.csv](papers.csv) · 898 records
+- Last updated: 2026-12-19（source_checked の最大値。ビルド日時には依存しません）
 - スキーマ: [schema.json](schema.json) · [フィールド定義](SCHEMA.md)
 - 更新手順: [AGENTS.md](AGENTS.md)
 - ソフトウェアのライセンスは未選定です。各論文・コード・PDF の権利は各権利者に帰属します
@@ -16,8 +16,8 @@
 | [VLA · Vision–Language–Action](vla/README.md) | 266 |
 | [WAM · World / Action Models](wam/README.md) | 321 |
 | [Agent](agent/README.md) | 173 |
-| [Hybrid](hybrid/README.md) | 137 |
-| **合計** | **897** |
+| [Hybrid](hybrid/README.md) | 138 |
+| **合計** | **898** |
 
 件数は実際の CSV 行から計算されます。分類は主な研究貢献に基づく整理で、論文の公式分類や能力保証ではありません。複数分類にまたがる性質は tags と説明に残し、重複登録を避けます。
 
@@ -53,7 +53,7 @@
 - [vla-agent](hybrid/vla-agent.md) (70)
 - [vla-wam](hybrid/vla-wam.md) (39)
 - [wam-agent](hybrid/wam-agent.md) (16)
-- [vla-wam-agent](hybrid/vla-wam-agent.md) (12)
+- [vla-wam-agent](hybrid/vla-wam-agent.md) (13)
 
 WAM の world-representation には、ロボットで使われる表現学習や動画基盤モデルなどの支援的研究も含められます。その場合は supporting-foundation などのタグと概要で位置づけを明記し、ロボット方策を直接学習した論文と混同しません。
 

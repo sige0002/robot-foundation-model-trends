@@ -3,7 +3,7 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-12 records · Published date 降順（同日 ID 降順）
+13 records · Published date 降順（同日 ID 降順）
 
 ### Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
 
@@ -154,6 +154,31 @@ VLA、WAM、幾何ベースの動作生成、逆運動学を、推論・技能�
 
 - Checked: 2026-12-05 · Review: verified
 - arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。HTML本文の介入規則・修正選別を確認。データは論文で公開予定と記載。 公開実装・重み・実装ライセンスは未確認。
+
+### InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning
+
+- ID: `HYBRID-0235`
+- Published: 2026-12-01
+- Authors: Junwei Yu; Tsung-Han Wu; Zirui Wang; Fangzhou Zhao; Guanyou Li; Joseph E. Gonzalez; Adam Yala; David M. Chan; XuDong Wang; Trevor Darrell
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.04415) · [PDF](https://arxiv.org/pdf/2612.04415) · [Code](https://github.com/InSync-robotics/InSync) · [Project](https://insync-robotics.github.io/)
+- Tags: hierarchical-control, reinforcement-learning, turn-level-credit, world-state-verifier, replanning, simulation
+- Model size: Qwen3.5-4B planner (RoboLab)
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+視覚言語プランナーと固定した低レベル方策を組み合わせ、処理後の観測から次の指示を選ぶ。学習時はシミュレータの状態と指示を照合し、空のグリッパーで置こうとするなど、実行結果と食い違う指示に報酬上のペナルティを与える。
+
+**主な貢献**
+
+タスク全体の結果に加え、状態と矛盾したターンを個別に評価してプランナーを強化学習。RoboLab-120の未学習97タスクで、固定π0.5上の成功率は同じプランナーのGRPO 23.0%に対し27.1%。固定Cosmos3-Nano-Policy上では全120タスクで34.2%に対し40.8%（別学習）。いずれもシミュレーション。
+
+**確認記録**
+
+- Checked: 2026-12-19 · Review: verified
+- arXiv v1の書誌、§2–3・表2・付録C.1/C.2を確認。状態検証器は学習時にシミュレータ情報を利用し、実機での独立した成功判定は実証していない。公式GitHubの実装LICENSEはApache-2.0。作者の公開・非ゲートのRoboLab用π0.5接続プランナーにmodel.safetensorsがあり、モデルカードはApache-2.0表記: https://huggingface.co/insync-robotics/robolab-qwen35-insync-planner-pi05 。下位方策や全実験の重み一式の確認ではない。
 
 ### AWAM-0: Agentic World Action Model for Embodied Intelligence
 
