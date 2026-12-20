@@ -3,13 +3,13 @@
 
 [← データベース](../README.md)
 
-321 records · 正本: [papers.csv](../papers.csv)
+323 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 64 |
 | [dynamics](dynamics.md) | 41 |
-| [action-coupling](action-coupling.md) | 131 |
+| [action-coupling](action-coupling.md) | 133 |
 | [planning](planning.md) | 56 |
 | [temporal-modeling](temporal-modeling.md) | 29 |
 
@@ -281,6 +281,8 @@
 - 2026-09-25 · [InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](action-coupling.md) · `WAM-0062`
 - 2026-09-25 · [I Act Therefore I Am: When Is JEPA's Action-Conditioning Enough to Learn Causal Mechanisms?](action-coupling.md) · `WAM-0011`
 - 2026-09-22 · [An Action Is Worth One Patch: Unified World-Action Modeling with PatchWAM](action-coupling.md) · `WAM-0064`
+- 2026-09-14 · [Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling](action-coupling.md) · `WAM-0325`
+- 2026-08-07 · [Dueling World Models: Advantage-Style Action Channels for Common-Mode Distractor Rejection](action-coupling.md) · `WAM-0326`
 - 2026-08-06 · [LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models](dynamics.md) · `WAM-0036`
 - 2026-08-01 · [Round-Trip Consistency: Bidirectional Diffusion Models Can Predict Their Own Rollout Errors](temporal-modeling.md) · `WAM-0045`
 - 2026-07-27 · [FeelWorld: Visuo-Tactile World Model for Hierarchical Contact Prediction and Planning](dynamics.md) · `WAM-0038`

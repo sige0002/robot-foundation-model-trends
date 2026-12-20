@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-131 records · Published date 降順（同日 ID 降順）
+133 records · Published date 降順（同日 ID 降順）
 
 ### WAMology: What Matters in World Action Modeling
 
@@ -3104,6 +3104,56 @@ RGB-Dと固有感覚から関節・物体中心・接触点の疎な3D骨格を�
 
 - Checked: 2026-10-03 · Review: verified
 - arXiv v1初稿・著者・arXiv DOIを確認。HTML https://arxiv.org/html/2609.25961v1 の3.1–3.2節、4.2節と6–7節を確認。20step推論の時間は二専門家対照の1.87倍、評価用10stepは未計時。未来予測が行動選択を改善する因果機序や全ての専用head不要は未実証。主結果のデータ増強とmatched comparisonを混ぜない。専用実装・重み・実装ライセンスは本文リンク/題名検索で未確認、基礎FLUXやImageWAMの提供状態を転用しない。PDF未取得。
+
+### Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling
+
+- ID: `WAM-0325`
+- Published: 2026-09-14
+- Authors: Dingjie Fu; Dianxing Shi; Yangyang Xu; Jun Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2609.15189) · [PDF](https://arxiv.org/pdf/2609.15189) · [Code](https://github.com/DingjieFu/ACT-LAM)
+- Tags: ACT-LAM, latent-action, inverse-dynamics, forward-dynamics, visual-planning, VP2
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+連続する画像から潜在行動を抽出する逆動力学モデルと、それを使って将来の状態を予測する順動力学モデルを設計。映像をうまく再構成できるかと、予測に行動情報が使われるかを別々に評価した。
+
+**主な貢献**
+
+行動クエリによる抽出と行動トークンによる予測を組み合わせ、逆モデル固定下で潜在行動列を定数に置換して予測の依存度を測る。下流適応後のVP²シミュレーション6課題で、シミュレータ基準の正規化集約値はDiLA 41.44対49.04（4シード）。6課題中1課題は低下。
+
+**確認記録**
+
+- Checked: 2026-12-20 · Review: verified
+- arXiv v1の書誌、§3–4・表5・付録B.8を確認。定数置換は潜在変数への依存度を測るが、物理動作と外乱の識別を単独では証明しない。公式GitHubの12/20公開コミット4e8be93に学習・評価実装を確認。リポジトリの実装ライセンスはApache-2.0。学習済み重みの公開確認・コード実行・実機評価は行っていない。
+
+### Dueling World Models: Advantage-Style Action Channels for Common-Mode Distractor Rejection
+
+- ID: `WAM-0326`
+- Published: 2026-08-07
+- Authors: Jiazhuo Li; Yiming Fei; Zhiruo Zhou; Heikichi Hayashi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2608.06706) · [PDF](https://arxiv.org/pdf/2608.06706)
+- Tags: supporting-foundation, latent-dynamics, action-mean-centering, common-mode-distractors, simulation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同じ状態から複数の行動を取った場合の潜在状態変化を予測し、各予測から行動候補全体の平均を引く。どの行動にも共通する加法成分を除き、行動を変えると何が変わるかを調べる世界モデルの基礎研究。
+
+**主な貢献**
+
+学習済みの順動力学モデルにも予測出力の中心化だけを適用できる。合成データ・FourRooms・模擬連続制御・Atariで表現を評価したが、行動に連動する外乱は分離できない。制御上の改善の報告は格子世界の分解方式に限られ、中心化単独の効果ではない。
+
+**確認記録**
+
+- Checked: 2026-12-20 · Review: verified
+- arXiv v1の書誌・§3–5を確認。相殺の条件は状態を固定した候補行動間で共有される加法成分。学習済み予測器に存在しない行動情報を復元できるという保証ではない。実ロボットでの実証や公式実装・重み・実装ライセンスは確認できず。
 
 ### On the Identifiability of Controlled World Models
 
