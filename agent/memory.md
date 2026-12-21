@@ -3,7 +3,107 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+
+- ID: `AGENT-0282`
+- Published: 2026-12-18
+- Authors: Chenxin Ma; Xin Liu; Hao Jing; Zhihao Zhang; Zeyu Zhang; Ziyuan Jiao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31068) · [PDF](https://arxiv.org/pdf/2612.31068)
+- Tags: persistent-runtime, mobile-manipulation, async-execution
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+移動操作エージェントが依頼ごとに切り離されないよう、世界状態と根拠付き記憶を実行間で維持する。
+
+**主な貢献**
+
+実行器・モデルを変更せず、共有空間と先回りの協調を追加。3シーンの連続課題では完了率91.7→99.2%、応答回数と移動量も別に集計した。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §§3–4、本文Table 1確認。91.7→99.2%は同表の比較で、同じ91.7%の記憶なし条件との比較もある。引用されたPyRUA基盤は当該システムの公開実装とは区別。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
+
+- ID: `AGENT-0279`
+- Published: 2026-12-18
+- Authors: Yuxuan Yan; Shiqi Jiang; Siru Chen; Ruichun Ma; Yifan Yang; Xin Ding; Ting Cao; Qianqian Yang; Zhiguo Shi; Yuanchao Shu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30218) · [PDF](https://arxiv.org/pdf/2612.30218)
+- Tags: embodied-navigation, experience-reuse, verification
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボットが過去に通った軌跡、映像、完了結果を保存し、別の軌跡の断片を意味領域で接続する。
+
+**主な貢献**
+
+上位VLMと局所VLNを分担し、既存モデルの追加学習なしで記憶の更新と複数段の検証を組み込む。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 要旨の公開実装リンクは掲載されているが、確認時にGitHubの公開ツリーを取得できず、配布はunknown。リンクのMMI-Navはデータセットで重みではない。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation
+
+- ID: `AGENT-0277`
+- Published: 2026-12-18
+- Authors: Shuyao Shi; Kang G. Shin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30051) · [PDF](https://arxiv.org/pdf/2612.30051)
+- Tags: embodied-navigation, visual-cache, KV-reuse
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+連続する物体探索で、以前の観測特徴を場所と視線方向にひも付けて再利用する。
+
+**主な貢献**
+
+目標に関連する記憶のみを選び直し、視覚再エンコードとKVプレフィックスの再計算を減らす。HM3D系およびGOAT-Benchで評価。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation
+
+- ID: `AGENT-0275`
+- Published: 2026-12-18
+- Authors: Hansheng Liang; Junyuan Liang; Yakun Fang; Xinting Jiang; Xueli Jiang; Song Peng; Ruifang Zhai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29957) · [PDF](https://arxiv.org/pdf/2612.29957) · [Code](https://github.com/Haidarshow/Canvas-VLN)
+- Tags: VLN, execution-trace, visual-memory
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+言語誘導ナビゲーションで画像上の経路を予測し、短い先頭部分を実行する。
+
+**主な貢献**
+
+予定した軌跡ではなく、実際に通った点を過去の画像へ逆投影して保存し、次の計画に使う。評価はR2R-CE/RxR-CEの未見分割。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 著者GitHubにsrc/configsとMITのLICENSEを確認。
 
 ### Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation
 

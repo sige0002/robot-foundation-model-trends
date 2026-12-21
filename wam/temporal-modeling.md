@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-29 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction
+
+- ID: `WAM-0342`
+- Published: 2026-12-18
+- Authors: Yunxuan Fang; Zeshan Ma; Yangyang Zuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30937) · [PDF](https://arxiv.org/pdf/2612.30937)
+- Tags: roll-in-training, error-propagation, latent-dynamics
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+世界モデルの反復予測で、新たに生じる誤差と既存誤差の伝播を区別する。
+
+**主な貢献**
+
+凍結参照モデルの予測状態をロールイン入力に追加する。HalfCheetah 8対では伝播MSEが7シードで低下したが、50ステップNRMSEの区間はゼロを含む。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### Solis: Streaming Unified World Models for Robotic Interaction
+
+- ID: `WAM-0339`
+- Published: 2026-12-18
+- Authors: Chenming Zhang; Wenzhao Zheng; Ruiqi Song; Ruilin Wang; Long Chen; Nanning Zheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30630) · [PDF](https://arxiv.org/pdf/2612.30630) · [Code](https://github.com/solis-robotics/Solis) · [Project](https://solis-robotics.github.io/)
+- Tags: rolling-diffusion, streaming, value-prediction
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unspecified
+
+**概要（日本語）**
+
+観測、行動、進捗由来の価値を単一の動画拡散モデルで学習し、計画や評価にも使う。
+
+**主な貢献**
+
+先頭チャンクだけを実行可能にし、後続チャンクは部分的なノイズを残して新観測反映後も再利用。LIBERO平均98.4%はベンチマーク別事後学習後。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 12月21日作成の著者GitHubにモデル・ローリングサンプラ実装を確認。READMEのWan/DiffSynth上流ライセンスはSolis本体と区別。本体の適用条件や学習済み重み未確認。
 
 ### SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
 
@@ -258,8 +308,8 @@ COCOCHAOSと圧縮手掛かりを除いたAoT評価を使って、映像の意�
 ### LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models
 
 - ID: `WAM-0248`
-- Published: 2026-12-08
-- Authors: Peng, Daojie; Liu, Pei; Zheng, Nan; Li, Zheng; Zhang, Lang; Feng, Mingyue; Wang, Yaonong; Ma, Jun
+- Published: 2026-12-08 · Updated: 2026-12-18
+- Authors: Daojie Peng; Pei Liu; Nan Zheng; Zheng Li; Lang Zhang; Mingyue Feng; Yaonong Wang; Jun Ma
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.13438) · [PDF](https://arxiv.org/pdf/2612.13438) · [Code](https://github.com/LeapWM/leapbot-ce) · [Project](https://daojiepeng.github.io/LeapBot-CE)
 - Tags: cloud-edge, asynchronous, planning-token, stale-conditioning, latency
@@ -277,8 +327,8 @@ LIBERO評価で動的プラン伝送量36.1 MB→0.34 MB。40ステップ遅延�
 
 **確認記録**
 
-- Checked: 2026-12-09 · Review: verified
-- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/LeapWM/leapbot-ce/blob/main/LICENSE）。 公式の https://huggingface.co/DaojiePENG/leapbot-ce-libero と https://huggingface.co/DaojiePENG/leapbot-ce-robotwin2 にそれぞれ学習済みパラメータの .pt とMITのモデルカード表示を確認。READMEの記載では全バックボーンの単体重みではない。
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 公開実装はMIT（https://github.com/LeapWM/leapbot-ce/blob/main/LICENSE）。 公式の https://huggingface.co/DaojiePENG/leapbot-ce-libero と https://huggingface.co/DaojiePENG/leapbot-ce-robotwin2 にそれぞれ学習済みパラメータの .pt とMITのモデルカード表示を確認。READMEの記載では全バックボーンの単体重みではない。 v2の履歴と本文差分を確認。要旨と主要成績は同じで本文の重複したハードウェア記述等を整理。
 
 ### MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision
 
@@ -608,14 +658,14 @@ SVD空間と特異値の時間構造を利用するcacheを設計し、HunyuanWo
 ### SplineWAM: Adaptive Action Horizons for World Action Models via B-Spline Representations
 
 - ID: `WAM-0160`
-- Published: 2026-09-30
+- Published: 2026-09-30 · Updated: 2026-12-18
 - Authors: Jun Guo; Xiaoshen Han; Qiwei Li; Nan Sun; Peiyan Li; Heyun Wang; Hang Lai; Weinan Zhang; Xinghang Li; Huaping Liu
-- Venue: arXiv preprint
-- Links: [Paper](https://arxiv.org/abs/2609.39873) · [PDF](https://arxiv.org/pdf/2609.39873) · [Project](https://splinewam.github.io/)
+- Venue: ICLR 2027 (arXiv comment)
+- Links: [Paper](https://arxiv.org/abs/2609.39873) · [PDF](https://arxiv.org/pdf/2609.39873) · [Code](https://github.com/splinewam/splinewam) · [Project](https://splinewam.github.io/)
 - Tags: B-spline, adaptive-horizon, action-chunking, asynchronous-control, policy-serving
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / available / open-source
 
 **概要（日本語）**
 
@@ -627,8 +677,8 @@ SVD空間と特異値の時間構造を利用するcacheを設計し、HunyuanWo
 
 **確認記録**
 
-- Checked: 2026-11-23 · Review: verified
-- arXiv v1と公式プロジェクトを確認。可変ホライズンの関連研究としてバックフィル。プロジェクトに実装公開予定の表示があるが、稼働リポジトリと重みは未確認。
+- Checked: 2026-12-21 · Review: verified
+- arXiv v2の履歴・要旨・本文評価と公式プロジェクト確認。v2は3双腕実機課題を基準法と同程度の成功率、呼出し当たり制御ステップ1.2–1.6倍と記載。公開実装の本体はMIT（https://github.com/splinewam/splinewam/blob/main/LICENSE）、第三者部分は個別条件。LIBERO/RoboCasaの公開 .ptとモデルカードApache-2.0を別に確認: https://huggingface.co/sharinka0715/splinewam 。
 
 ### Linear Recurrent Memory Suffices to Distil a World-Model Policy for Robot Air Hockey
 

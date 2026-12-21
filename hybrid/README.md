@@ -3,17 +3,21 @@
 
 [← データベース](../README.md)
 
-138 records · 正本: [papers.csv](../papers.csv)
+142 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [vla-agent](vla-agent.md) | 70 |
-| [vla-wam](vla-wam.md) | 39 |
-| [wam-agent](wam-agent.md) | 16 |
+| [vla-wam](vla-wam.md) | 41 |
+| [wam-agent](wam-agent.md) | 18 |
 | [vla-wam-agent](vla-wam-agent.md) | 13 |
 
 ## 論文
 
+- 2026-12-18 · [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](wam-agent.md) · `HYBRID-0239`
+- 2026-12-18 · [NaviWAM: Coupled World-Action Prediction for Embodied Navigation](vla-wam.md) · `HYBRID-0238`
+- 2026-12-18 · [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](wam-agent.md) · `HYBRID-0237`
+- 2026-12-18 · [DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs](vla-wam.md) · `HYBRID-0236`
 - 2026-12-17 · [Native-RUA: Learning to Use Robots Beyond Action Policies](vla-agent.md) · `HYBRID-0234`
 - 2026-12-16 · [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](wam-agent.md) · `HYBRID-0233`
 - 2026-12-16 · [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](wam-agent.md) · `HYBRID-0232`

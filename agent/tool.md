@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-36 records · Published date 降順（同日 ID 降順）
+38 records · Published date 降順（同日 ID 降順）
+
+### Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation
+
+- ID: `AGENT-0280`
+- Published: 2026-12-18
+- Authors: Kevin Yang; Kanpat Vesessook; Aaron Zhang
+- Venue: ICLR 2027 (arXiv comment)
+- Links: [Paper](https://arxiv.org/abs/2612.30279) · [PDF](https://arxiv.org/pdf/2612.30279) · [Code](https://github.com/Keviny2007/nearmiss)
+- Tags: success-verifier, near-miss, reward-model, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+ロボット操作の画像判定器が、明らかな失敗と成功ぎりぎりの失敗を区別できるかを比較する。
+
+**主な貢献**
+
+LIBEROの成功判定境界を求め、近傍と遠方の失敗を切り分けて判定器を採点。13判定器を試し、機能したものでは一貫して近傍の識別が悪化した。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §§3–5、著者公開実装とLICENSE確認。近傍での成功・失敗の識別と物体移動の大きさへの反応を区別。実機の監視保証ではない。 MIT実装と評価スクリプトを確認。
+
+### WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents
+
+- ID: `AGENT-0278`
+- Published: 2026-12-18
+- Authors: Yang Zhou; Zixuan Huang; Sunzhu Li; Guiyong Zheng; Zhimin Yang; Zhengyang Cai; Yongqiang He; Shunyu Liu; Peiliang Li; Kaixuan Wang; Xiaozhi Chen; Yuxiang Cai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30215) · [PDF](https://arxiv.org/pdf/2612.30215)
+- Tags: robot-use-agent, navigation, closed-loop-RL
+- Model size: 122B and 35B variants
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コードを扱う汎用エージェントへ物理環境の移動手段を与え、ナビゲーションを下位タスクとして扱う。
+
+**主な貢献**
+
+画像とテキストを交互に含む軌跡で教師あり学習し、閉ループRLと小型モデルへの蒸留を行う。平均83.4%は4ナビゲーションベンチマークでの結果。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
 
@@ -33,7 +83,7 @@ MuJoCoのソケット配置で指令から完了まで19.85秒、方向指令の
 ### ATHENA: A Task-agnostic Harness for Embodied Navigation Agents
 
 - ID: `AGENT-0268`
-- Published: 2026-12-17
+- Published: 2026-12-17 · Updated: 2026-12-18
 - Authors: Zeyuan Yang; Jacob Krantz; Zhiheng Li; Zhenghao Peng; Shibo Zhao; Chuang Gan; Chen Feng; Yunsheng Tian
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.27944) · [PDF](https://arxiv.org/pdf/2612.27944) · [Project](https://miicheyang.github.io/athena-nav/)
@@ -52,8 +102,8 @@ R2R-CEの特定構成で成功率86.0%。HM3D v2では同じベースライン�
 
 **確認記録**
 
-- Checked: 2026-12-18 · Review: verified
-- arXiv v1の書誌・初稿日および本文のTables 2–7と実機節・公式デモページを確認。Unitree G1は別モデルでの定性例で、86.0%は実機値ではない。比較対象のGitHubと本実装を区別し、コード・重み・実装ライセンス未確認。
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日および本文のTables 2–7と実機節・公式デモページを確認。Unitree G1は別モデルでの定性例で、86.0%は実機値ではない。比較対象のGitHubと本実装を区別し、コード・重み・実装ライセンス未確認。 v2本文の比較では所属記述を補足し、要旨と主要成績は同じ。
 
 ### Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting
 

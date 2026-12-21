@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+18 records · Published date 降順（同日 ID 降順）
+
+### ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
+
+- ID: `HYBRID-0239`
+- Published: 2026-12-18
+- Authors: Zikai Wang; Zhilu Zhang; Zhixiong Ma; Hongzhi Zhang; Hui Li; Wangmeng Zuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31059) · [PDF](https://arxiv.org/pdf/2612.31059) · [Project](https://execworld.github.io/)
+- Tags: world-reconstruction, code-synthesis, execution-feedback
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作動画からエージェントがシミュレーション環境を構築し、デモの再現と探索課題を実行して修正する。
+
+**主な貢献**
+
+映像一致・物理の妥当性・課題条件を別々に測り、世界表現と方策の修正箇所を絞る。Video2WorldのV2WScoreは実機成功率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式プロジェクト確認。著者GitHubはREADMEと素材のみで実装ファイルを確認できず、コードはunknown。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model
+
+- ID: `HYBRID-0237`
+- Published: 2026-12-18
+- Authors: Haoyu Zhao; Xudong Wang; Feibo Duan; Weiguang Zhao; Chen Gao; Jianshu Zhou; Shuicheng Yan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30130) · [PDF](https://arxiv.org/pdf/2612.30130) · [Project](https://gulucaptain.github.io/DexSkydive/)
+- Tags: computer-use, dexterous-hand, curve-dynamics
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画面操作エージェントに、多関節の手の姿勢を一つの曲線として操作させる。
+
+**主な貢献**
+
+曲線の先を予測するモデルと凍結残差方策を分担。実機Allegroはジェスチャーで、ペン回し20試行はMuJoCo。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### MOSAIC: Benchmarking Late-Bound Robotic Manipulation
 

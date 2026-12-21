@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-67 records · Published date 降順（同日 ID 降順）
+69 records · Published date 降順（同日 ID 降順）
+
+### Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
+
+- ID: `VLA-0372`
+- Published: 2026-12-18
+- Authors: Bofang Jia; Kai Tang; Yingqi Zheng; Wei Xiao; Haichao Liu; Zhenyu Wu; Xinyang Song; Yuquan Xue; Ziwei Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30686) · [PDF](https://arxiv.org/pdf/2612.30686)
+- Tags: flow-matching, conditioned-source, action-head
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測に応じた初期分布から行動へのフローを学習するVLAの行動ヘッド。
+
+**主な貢献**
+
+学習時のみ初期値候補の最終行動誤差を相対比較して分布中心を更新し、推論は一本の決定的経路にする。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### RoLT: Robot Learning with Text
+
+- ID: `VLA-0367`
+- Published: 2026-12-18
+- Authors: Zhipeng Cai; Shugao Ma; Xitong Yang; Beibei Liu; Sizhe An; Robert Wang; Jakob Julian Engel
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30082) · [PDF](https://arxiv.org/pdf/2612.30082)
+- Tags: text-actions, trajectory-compression, plan-while-execute
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボットの行動を文字列として予測し、二時点の画像を標準VLM学習の入力にする。
+
+**主な貢献**
+
+Ramer–Douglas–Peuckerで軌道の要点だけを言語化し、次の軌道計画を実行と重ねる。15–20 Hzは評価された制御条件。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
 

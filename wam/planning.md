@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-56 records · Published date 降順（同日 ID 降順）
+58 records · Published date 降順（同日 ID 降順）
+
+### JEPath: a world model for first-person navigation
+
+- ID: `WAM-0330`
+- Published: 2026-12-17
+- Authors: Lounes Meddahi; Elias Ramzi; Yuan Yin; Olivier Sigaud; Nicolas Thome
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29746) · [PDF](https://arxiv.org/pdf/2612.29746) · [Code](https://github.com/LounesMD/JEPath)
+- Tags: JEPA, egocentric-navigation, ego-motion, partial-observability
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / available / non-open-source
+
+**概要（日本語）**
+
+一人称映像と入力行動から将来の視覚特徴と自己移動を予測するナビゲーション用モデル。
+
+**主な貢献**
+
+見た目が似た別地点を区別するため、絶対座標ではなく予測した相対移動を積分し、目標までの距離で候補経路を評価。PADoom、DMLab、ProcTHORはいずれも仮想評価。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公開実装の主要部MITだが、CEM/計画コストの一部はCC BY-NC 4.0に従うとREADMEが明記。配布全体をOSIライセンスとは扱わない。GitHub Releases v1.0にJEPathの .ptを確認: https://github.com/LounesMD/JEPath/releases/tag/v1.0 （重み条件未確認）。
+
+### Post-training World Models for Control
+
+- ID: `WAM-0327`
+- Published: 2026-12-17
+- Authors: Francesco Capuano; Tanish Baranwal; James Harvey; Alex Goldie; Uljad Berdica; Lucas Maes; Bidipta Sarkar; Mattie Fellows; Ingmar Posner; Joao F Henriques; Jakob N Foerster
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29520) · [PDF](https://arxiv.org/pdf/2612.29520)
+- Tags: JEPA, post-training, zeroth-order-optimization
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+オフラインデータで学習したJEPAの潜在力学を、下流の計画成功を目標として追加調整する。
+
+**主な貢献**
+
+予測精度を改善する設計と、計画器での成功を直接最適化する設計を分けた。4シミュレーション環境で平均67→88%、計画予算を30分の1にした条件で28→55%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
 

@@ -3,19 +3,30 @@
 
 [← データベース](../README.md)
 
-173 records · 正本: [papers.csv](../papers.csv)
+184 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 28 |
-| [code](code.md) | 41 |
+| [code](code.md) | 44 |
 | [skill](skill.md) | 26 |
-| [tool](tool.md) | 36 |
-| [memory](memory.md) | 21 |
-| [replanning](replanning.md) | 21 |
+| [tool](tool.md) | 38 |
+| [memory](memory.md) | 25 |
+| [replanning](replanning.md) | 23 |
 
 ## 論文
 
+- 2026-12-18 · [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](code.md) · `AGENT-0284`
+- 2026-12-18 · [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](replanning.md) · `AGENT-0283`
+- 2026-12-18 · [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](memory.md) · `AGENT-0282`
+- 2026-12-18 · [ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing](code.md) · `AGENT-0281`
+- 2026-12-18 · [Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation](tool.md) · `AGENT-0280`
+- 2026-12-18 · [Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness](memory.md) · `AGENT-0279`
+- 2026-12-18 · [WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](tool.md) · `AGENT-0278`
+- 2026-12-18 · [LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation](memory.md) · `AGENT-0277`
+- 2026-12-18 · [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](code.md) · `AGENT-0276`
+- 2026-12-18 · [Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation](memory.md) · `AGENT-0275`
+- 2026-12-17 · [Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation](replanning.md) · `AGENT-0274`
 - 2026-12-17 · [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](replanning.md) · `AGENT-0273`
 - 2026-12-17 · [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](code.md) · `AGENT-0272`
 - 2026-12-17 · [SuperServo: How Can Precise System 0 Empower System 2 for Robotics?](tool.md) · `AGENT-0271`

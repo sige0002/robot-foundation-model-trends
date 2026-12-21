@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-39 records · Published date 降順（同日 ID 降順）
+41 records · Published date 降順（同日 ID 降順）
+
+### NaviWAM: Coupled World-Action Prediction for Embodied Navigation
+
+- ID: `HYBRID-0238`
+- Published: 2026-12-18
+- Authors: Lu Yue; Jiahang Liu; Siyuan Li; Pengju Tian; Qi Su; Zirui Zhou; Tianyu Xu; Minghan Li; Wenbo Cui; Zhiyong Wang; Ruochen Xu; Feitian Zhang; Zhizheng Zhang; He Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30565) · [PDF](https://arxiv.org/pdf/2612.30565)
+- Tags: navigation, next-frame-features, unlabeled-video
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+長い画像履歴と言語を使う移動軌道モデルを、次フレーム特徴予測と共同学習する。
+
+**主な貢献**
+
+軌道ラベルのない動画からも学習し、推論時には動画を生成しない。RxR-CEのSR/SPL 63.6/52.5は動画追加後の条件。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs
+
+- ID: `HYBRID-0236`
+- Published: 2026-12-18
+- Authors: Zhibo Zhang; Dongming Han; Changhong He; Jiahao Xie; Si Liu; Huaxia Xia; Xuetao Xing
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29869) · [PDF](https://arxiv.org/pdf/2612.29869)
+- Tags: dexterity, V-JEPA-2, privileged-distillation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+デモの将来特徴・物体状態を教師信号に使い、OpenPI π0.5を多指操作に適応させる。
+
+**主な貢献**
+
+未来を見た場合のフロー速度差を残差アダプタへ蒸留。実行時には未来特徴・予測器・特権状態が不要。DexJoCo 11課題の物体ランダム化で52.0→62.6%はシミュレーション。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### Real-Time VLAs with World Model Foresight
 

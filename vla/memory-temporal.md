@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+27 records · Published date 降順（同日 ID 降順）
+
+### CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models
+
+- ID: `VLA-0368`
+- Published: 2026-12-18
+- Authors: Wei Chai; Jiahao Zhu; Hongqing Liu; Di Wu; Xuetao Xing; Huaxia Xia
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30283) · [PDF](https://arxiv.org/pdf/2612.30283)
+- Tags: event-memory, keyframes, progress-prediction
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+長い操作で過去の画像の断片と、実行工程・状態の履歴を組み合わせて行動を出す。
+
+**主な貢献**
+
+工程推定で画像記憶を検索し、その画像で再び工程を判別する双方向の仕組み。実機3課題の平均70.7%は論文の双腕条件。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation
 

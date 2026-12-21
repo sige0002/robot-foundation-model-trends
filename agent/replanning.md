@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+23 records · Published date 降順（同日 ID 降順）
+
+### AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+
+- ID: `AGENT-0283`
+- Published: 2026-12-18
+- Authors: Rui Li; Zexin He; Chengkai Jin; Zhi Hou; Xingang Pan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31345) · [PDF](https://arxiv.org/pdf/2612.31345) · [Project](https://auro-rua.github.io/)
+- Tags: robot-use-agent, harness, reflective-fine-tuning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作エージェントの失敗履歴を調べ、原因となったターンから再探索した回復の軌跡を学習する。
+
+**主な貢献**
+
+監査エージェントの振り返りと、代替の知覚・操作ツールを活用。80.9%はLIBERO-PROの成績で、未見AgileX実機の検証とは別。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式プロジェクト確認。題名のOpen-Source表現だけで公開実装・重み・ライセンスの状態を判断しない。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation
+
+- ID: `AGENT-0274`
+- Published: 2026-12-17
+- Authors: Xiaoshuai Chen; Wei Chen; Dongmyoung Lee; Rui Zong; Jingqi Jiang; Nicolas Rojas; Petar Kormushev
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29549) · [PDF](https://arxiv.org/pdf/2612.29549)
+- Tags: imitation, pre-execution-verification, contact-phase, object-binding
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単一実演を別の配置へ移す前に、接触工程の切り分け、座標変換、対象物の対応を別々に検査する。
+
+**主な貢献**
+
+三つの受理余裕を統合し、拒否時はどの処理を再試行するか決める。7実機タスク451試行を使用。4.5%は受理した試行の失敗率で、全試行の失敗率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §III–IV、§VII、Tables VII–VIII確認。82.3%のカバー率・4.0%の受理内リスクは再対応付け後（5分割平均）。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
 

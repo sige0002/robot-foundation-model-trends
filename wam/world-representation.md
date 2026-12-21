@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-64 records · Published date 降順（同日 ID 降順）
+66 records · Published date 降順（同日 ID 降順）
+
+### UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation
+
+- ID: `WAM-0335`
+- Published: 2026-12-18
+- Authors: Zixun Jiao; Tianqi Shen; Fuqing Duan; Ning An
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30212) · [PDF](https://arxiv.org/pdf/2612.30212)
+- Tags: contact-evolution, cross-morphology, dexterous-retargeting
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人の手の物体操作を、形状の異なるロボットハンドの関節軌道に移す。
+
+**主な貢献**
+
+物体運動と接触の時間推移を共通潜在表現に置き、手の形状ごとに関節動作へ復号。6形状を学習し7番目への適応を検証。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation
+
+- ID: `WAM-0333`
+- Published: 2026-12-18
+- Authors: Hongxiao Yu; Tianyi Yan; Zhenxin Zhu; Bing Wang; Guang Chen; Hangjun Ye; Lue Fan; Zhaoxiang Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29886) · [PDF](https://arxiv.org/pdf/2612.29886)
+- Tags: metric-depth, cross-view, geometry
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画基盤モデルの主な将来教師をRGBからメートル尺度の深度へ替え、操作方策を学習する。
+
+**主な貢献**
+
+視点別の深度正規化、視点間での対比学習、深度を先に学ぶカリキュラムを組み合わせた。LIBERO-Plusの改善はシミュレーション。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning
 
@@ -333,14 +383,14 @@ WAMの視覚潜在表現を方策・未来予測と同時学習する。全体�
 ### GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction
 
 - ID: `WAM-0200`
-- Published: 2026-11-30
+- Published: 2026-11-30 · Updated: 2026-12-18
 - Authors: Adriano Donninelli; Emanuele Panizon
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2611.41536) · [PDF](https://arxiv.org/pdf/2611.41536)
+- Links: [Paper](https://arxiv.org/abs/2611.41536) · [PDF](https://arxiv.org/pdf/2611.41536) · [Code](https://github.com/JunkyByte/GOLeWM)
 - Tags: jepa, slot-attention, sigreg, object-centric-planning
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / available / open-source
 
 **概要（日本語）**
 
@@ -352,8 +402,8 @@ WAMの視覚潜在表現を方策・未来予測と同時学習する。全体�
 
 **確認記録**
 
-- Checked: 2026-12-01 · Review: verified
-- arXiv書誌・投稿履歴・要旨を確認。HTML §3–4確認。公開実装・重み未確認。
+- Checked: 2026-12-21 · Review: verified
+- arXiv v2要旨に4視覚制御環境平均93.2%と更新。著者GitHubに学習・評価実装とMITのLICENSE（https://github.com/JunkyByte/GOLeWM/blob/main/LICENSE ）、公式Hugging Faceにタスク・シード別の公開 .ptとモデルカードMITを確認: https://huggingface.co/JunkyByte/GOLeWM 。
 
 ### LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control
 
@@ -383,10 +433,10 @@ WAMの視覚潜在表現を方策・未来予測と同時学習する。全体�
 ### M-WAM: Motion-Centric World Action Model
 
 - ID: `WAM-0191`
-- Published: 2026-11-27
+- Published: 2026-11-27 · Updated: 2026-12-17
 - Authors: Guangyang Wu; Dingyi Zhao; Xiaohong Liu; Xiufeng Song; Qi Li; Qiuhong Shen; Guangzhao Li; Yueming Lyu; Guangtao Zhai; Xinchao Wang
-- Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2611.37674) · [PDF](https://arxiv.org/pdf/2611.37674) · [Code](https://github.com/WHUZhaoDingyi/M-WAM) · [Project](https://whuzhaodingyi.github.io/M-WAM/)
+- Venue: ICLR 2027 (arXiv comment)
+- Links: [Paper](https://arxiv.org/abs/2611.37674) · [PDF](https://arxiv.org/pdf/2611.37674) · [Code](https://github.com/WURO-AI/M-WAM) · [Project](https://wuro-ai.github.io/M-WAM/)
 - Tags: M-WAM, 3D-motion, dense-supervision, no-future-decode
 - Model size: unknown / 未確認
 - Open-source: true
@@ -402,8 +452,8 @@ WAMの視覚潜在表現を方策・未来予測と同時学習する。全体�
 
 **確認記録**
 
-- Checked: 2026-11-30 · Review: verified
-- 一次資料arXiv v1の書誌・日時とHTMLの方法・評価節を確認。 論文は公開予定と記すが、公式サイトがリンクする公開ツリーにsrcと学習スクリプトを確認。方策重みは別途未確認。 実装コードはMIT: https://github.com/WHUZhaoDingyi/M-WAM/blob/main/LICENSE 。
+- Checked: 2026-12-21 · Review: verified
+- arXiv v4の公式プロジェクトがリンクするWURO-AI版にmwam・学習スクリプト、Apache-2.0のLICENSEを確認: https://github.com/WURO-AI/M-WAM/blob/main/LICENSE 。旧登録先のMITと混同しない。公式Hugging Faceのモデル欄は確認時READMEとリプレイ動画のみ。別掲のLIBERO/RoboTwinはデータで、学習済み方策重みは未確認。
 
 ### Can Visual World Models See Force?
 

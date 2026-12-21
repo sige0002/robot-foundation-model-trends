@@ -3,7 +3,132 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-133 records · Published date 降順（同日 ID 降順）
+138 records · Published date 降順（同日 ID 降順）
+
+### Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs
+
+- ID: `WAM-0340`
+- Published: 2026-12-18
+- Authors: Hua Hu; Zikang Zhou; Chengtai Cao; Peiliang Li; Xiaozhi Chen; Jianping Wang
+- Venue: ICLR 2027 (arXiv comment)
+- Links: [Paper](https://arxiv.org/abs/2612.30683) · [PDF](https://arxiv.org/pdf/2612.30683) · [Code](https://github.com/ZYT-AIM/PSF)
+- Tags: sparse-attention, visual-routing, action-DiT
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+拡散型WAMの行動トークンが参照する視覚トークンを、層に応じて絞り込む。
+
+**主な貢献**
+
+層が進むにつれ候補を減らすスケジュールと学習ルータを組み合わせ、少ないデノイズ段数の操作と運転計画を評価。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §§2–4、本文リンク先の実装・LICENSEを確認。 公式GitHubに操作・運転の実装とMITのLICENSEを確認。
+
+### Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation
+
+- ID: `WAM-0337`
+- Published: 2026-12-18
+- Authors: Yanzhe Chen; Zechen Bai; Zhijun Cao; Yiqi Lin; Guoqiang Liang; Kevin Yuchen Ma; Mike Zheng Shou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30370) · [PDF](https://arxiv.org/pdf/2612.30370) · [Project](https://showlab.github.io/CALM/)
+- Tags: failure-data, last-mile-contact, contrastive-guidance
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+精密操作で成功軌道と途中まで同じ動きをする失敗を、破棄せずWAMの学習に使う。
+
+**主な貢献**
+
+軌跡末尾の成否対比を誘導に利用。6実機タスク平均で+12.8ポイントを報告する一方、途中から大きく外れた失敗が増える条件では改善が消えた。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §§3–5、Table 1、公式プロジェクト確認。+12.8ポイントは64.4→77.2%、95%区間\[3.4,21.9\]。ハードウェア全般の保証ではない。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### Dexterous In-Hand Reorientation via Proprioceptive World Action Model
+
+- ID: `WAM-0334`
+- Published: 2026-12-18
+- Authors: Zitong Feng; Jiayi Chen; Jiangran Lyu; Li Yi; He Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30207) · [PDF](https://arxiv.org/pdf/2612.30207)
+- Tags: proprioception, object-rotation, dexterity
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手の固有感覚だけを入力に、多指手の運動と物体姿勢変化を予測しながら物体を回転させる。
+
+**主な貢献**
+
+外部カメラ・触覚を使わず、単一の目標条件付き方策で三つの回転軸に対応。22自由度Sharpa handでシミュレーションと実機を評価。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models
+
+- ID: `WAM-0332`
+- Published: 2026-12-18
+- Authors: Juil Koo; Jia-Wei Liu; Fu-Jen Chu; Shengyi Qian; Minhyuk Sung; Zhaoen Su
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29867) · [PDF](https://arxiv.org/pdf/2612.29867) · [Project](https://63days.github.io/drift-wam)
+- Tags: one-step, future-alignment, drifting, inference-speed
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単一パスの動画特徴を真の未来の特徴に合わせ、行動は多峰性を扱うdrifting損失で一段生成する。
+
+**主な貢献**
+
+多段教師を蒸留せず動画側と行動側に別の損失を設計。RoboTwin 2.0で92.6%、45.5 ms/チャンクは論文の測定条件下。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §§4–5、Table 1、公式プロジェクト確認。92.6%はClean93.5/Random91.8の平均、45.5 msは論文の推論測定で通信や実機制御周期ではない。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models
+
+- ID: `WAM-0328`
+- Published: 2026-12-17
+- Authors: Youssef Ghallab; Asif Hanif; Shreya Shukla; Liang Ma; Xiaodan Liang; Fakhri Karray; Ivan Laptev
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29539) · [PDF](https://arxiv.org/pdf/2612.29539) · [Code](https://github.com/Youssef-Ghallab/STAGE-WAM) · [Project](https://youssef-ghallab.github.io/STAGE-WAM)
+- Tags: generative-replay, continual-learning, skill-stages
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / available / unknown
+
+**概要（日本語）**
+
+過去の操作を全軌跡として生成する代わりに、言語で指定した工程の途中から短い観測・動作列を再生する。
+
+**主な貢献**
+
+凍結モデルに対して行動が変化した工程を優先して再学習する。LIBERO-Longの既習課題の成功率8.9→70.4%は同予算の全軌跡リプレイ比較。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 学習・評価コードのツリーを確認。実装ライセンス未確認。公開LIBERO-Longのbase/CL1〜4 .pt: https://huggingface.co/YoussefGhallab/libero-long （モデル利用条件未確認）。
 
 ### WAMology: What Matters in World Action Modeling
 
@@ -983,14 +1108,14 @@ Fast-WAMとのaction-only比較で、デコーダへ渡す世界条件の要素�
 ### Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation
 
 - ID: `WAM-0236`
-- Published: 2026-12-04
-- Authors: Xie, Shuaiyang; Zhang, Jingyi; Wang, Yuxi; Guan, He; Xia, Xiuze; Jia, Mingren; Dong, Junyu
+- Published: 2026-12-04 · Updated: 2026-12-18
+- Authors: Shuaiyang Xie; Jingyi Zhang; Yuxi Wang; He Guan; Xiuze Xia; Mingren Jia; Junyu Dong
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.06836) · [PDF](https://arxiv.org/pdf/2612.06836)
+- Links: [Paper](https://arxiv.org/abs/2612.06836) · [PDF](https://arxiv.org/pdf/2612.06836) · [Code](https://github.com/xieshuaiyang02/Phi-WAM) · [Project](https://phi-wam.netlify.app/)
 - Tags: Phi-WAM, latent-transition, control-relevant-futures, residual-gating
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / available / open-source
 
 **概要（日本語）**
 
@@ -1002,8 +1127,8 @@ VLMから得た遷移仕様で未来表現を条件付け、現在観測との�
 
 **確認記録**
 
-- Checked: 2026-12-07 · Review: verified
-- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1/v2のHTML本文と履歴を比較。v2は本文に公式プロジェクトを追記、要旨は同一。公式GitHubにApache-2.0の学習・推論実装。公開 https://huggingface.co/shuaiyangX/Phi-WAM-LIBERO-Long に4つのsafetensors分割とaction decoderを確認。重みはLlama 2 Community Licenseで、論文のゼロショットLIBERO-Plus Long用とは異なる。
 
 ### MaD-WAM: Unified Masked Discrete World-Action Modeling
 

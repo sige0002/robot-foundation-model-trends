@@ -3,18 +3,34 @@
 
 [← データベース](../README.md)
 
-323 records · 正本: [papers.csv](../papers.csv)
+339 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 64 |
-| [dynamics](dynamics.md) | 41 |
-| [action-coupling](action-coupling.md) | 133 |
-| [planning](planning.md) | 56 |
-| [temporal-modeling](temporal-modeling.md) | 29 |
+| [world-representation](world-representation.md) | 66 |
+| [dynamics](dynamics.md) | 46 |
+| [action-coupling](action-coupling.md) | 138 |
+| [planning](planning.md) | 58 |
+| [temporal-modeling](temporal-modeling.md) | 31 |
 
 ## 論文
 
+- 2026-12-18 · [Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](temporal-modeling.md) · `WAM-0342`
+- 2026-12-18 · [Res-JEPA: Residual Prediction for Latent World Modeling](dynamics.md) · `WAM-0341`
+- 2026-12-18 · [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](action-coupling.md) · `WAM-0340`
+- 2026-12-18 · [Solis: Streaming Unified World Models for Robotic Interaction](temporal-modeling.md) · `WAM-0339`
+- 2026-12-18 · [TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control](dynamics.md) · `WAM-0338`
+- 2026-12-18 · [Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation](action-coupling.md) · `WAM-0337`
+- 2026-12-18 · [STANCE: Contact-Routed World Models for Differentiable Humanoid Control](dynamics.md) · `WAM-0336`
+- 2026-12-18 · [UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation](world-representation.md) · `WAM-0335`
+- 2026-12-18 · [Dexterous In-Hand Reorientation via Proprioceptive World Action Model](action-coupling.md) · `WAM-0334`
+- 2026-12-18 · [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](world-representation.md) · `WAM-0333`
+- 2026-12-18 · [Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](action-coupling.md) · `WAM-0332`
+- 2026-12-17 · [DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling](dynamics.md) · `WAM-0331`
+- 2026-12-17 · [JEPath: a world model for first-person navigation](planning.md) · `WAM-0330`
+- 2026-12-17 · [Action-coordinate world models for precise control from offline data](dynamics.md) · `WAM-0329`
+- 2026-12-17 · [STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models](action-coupling.md) · `WAM-0328`
+- 2026-12-17 · [Post-training World Models for Control](planning.md) · `WAM-0327`
 - 2026-12-17 · [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](planning.md) · `WAM-0324`
 - 2026-12-17 · [WAMology: What Matters in World Action Modeling](action-coupling.md) · `WAM-0323`
 - 2026-12-17 · [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](temporal-modeling.md) · `WAM-0322`

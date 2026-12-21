@@ -3,7 +3,132 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-41 records · Published date 降順（同日 ID 降順）
+46 records · Published date 降順（同日 ID 降順）
+
+### Res-JEPA: Residual Prediction for Latent World Modeling
+
+- ID: `WAM-0341`
+- Published: 2026-12-18
+- Authors: Dongao Cai; Bohan Hou; Jiahua Dong; Jiuning Gu; Xianjing Han; Na Zheng; Jianfei Yang; Xuemeng Song
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30832) · [PDF](https://arxiv.org/pdf/2612.30832)
+- Tags: JEPA, residual-dynamics, action-grounding, visual-planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在の潜在状態を残し、行動で生じる潜在差分を予測して画像目標への計画に使う。
+
+**主な貢献**
+
+観測差分と予測差分の両方から行動を復元させ、画像から得た物理状態・変化も教師にする。OGBench-Cubeの95.40%はシミュレーションで、LaWAMの実験ではない。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §3–4、補足の同一500 start–goal条件比較を確認。計画は候補行動を潜在予測で評価する。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control
+
+- ID: `WAM-0338`
+- Published: 2026-12-18
+- Authors: Zhaoyang Liu; Shutong Ding; Panxin Tao; Yimiao Zhou; Jingya Wang; Ye Shi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30622) · [PDF](https://arxiv.org/pdf/2612.30622)
+- Tags: tactile-training, differentiable-world-model, contact-jacobian
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指・掌の接触力を訓練中だけ使い、物体と手指の運動をモデル化する。
+
+**主な貢献**
+
+ロールアウト中は予測接触力を次段へ渡し、方策を最適化。実機のペン回し23回連続は触覚なしのWuji Hand 2の例。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+
+- ID: `WAM-0336`
+- Published: 2026-12-18
+- Authors: Xiaolei Chu; Guanren Zhou; Ziqi Wang; Khalid Mosalam
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30257) · [PDF](https://arxiv.org/pdf/2612.30257)
+- Tags: differentiable-dynamics, humanoid, contact-forces, simulator
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+浮遊基部のダイナミクスを学習する際、残差トルクを駆動関節に制限し、外力は接地点だけに作用させる。
+
+**主な貢献**
+
+支持脚を介さない架空の力を使って最適化される問題を抑える。MuJoCo/Drakeとオフライン実機ログを使い、実機の閉ループ運転とは区別する。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling
+
+- ID: `WAM-0331`
+- Published: 2026-12-17
+- Authors: Imran Adham; Hang Wang; Boqi Zhao; Shatadal Mishra; Ahmadreza Moradipari; Nejib Ammar; Junshan Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29789) · [PDF](https://arxiv.org/pdf/2612.29789)
+- Tags: offline-to-online-RL, diffusion-policy, model-adaptation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+世界モデルをオフライン学習し、その後の方策が訪れる状態に合わせてダイナミクスを更新する。
+
+**主な貢献**
+
+コンテキスト表現を通常は固定し、オンポリシー収集によるアダプタ更新と、より低頻度の表現更新を分ける。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### Action-coordinate world models for precise control from offline data
+
+- ID: `WAM-0329`
+- Published: 2026-12-17
+- Authors: Tobias Schmähling; Edgar Wolf; Tobias Windisch
+- Venue: ICLR 2027 (arXiv comment)
+- Links: [Paper](https://arxiv.org/abs/2612.29612) · [PDF](https://arxiv.org/pdf/2612.29612) · [Code](https://github.com/hs-kempten/ac_world_model)
+- Tags: action-coordinates, offline-control, latent-dynamics
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+行動による変化が線形で、目標が原点となる潜在座標を学習し、微小な位置合わせに使う。
+
+**主な貢献**
+
+座標が存在し観測から学べる条件を整理し、条件の下で閉形式の方策を導出する。任意の接触環境に対する保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1本文の定理・実験および著者コード参照を確認。 公式実装の学習・評価コード、MITのLICENSEを確認。
 
 ### Imitative Autonomous Play for Robotic World Model Data Collection
 

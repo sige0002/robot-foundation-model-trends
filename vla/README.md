@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-266 records · 正本: [papers.csv](../papers.csv)
+272 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 59 |
-| [reasoning-system2](reasoning-system2.md) | 15 |
-| [action-system1](action-system1.md) | 67 |
-| [memory-temporal](memory-temporal.md) | 26 |
-| [adaptation](adaptation.md) | 99 |
+| [perception-representation](perception-representation.md) | 60 |
+| [reasoning-system2](reasoning-system2.md) | 16 |
+| [action-system1](action-system1.md) | 69 |
+| [memory-temporal](memory-temporal.md) | 27 |
+| [adaptation](adaptation.md) | 100 |
 
 ## 論文
 
+- 2026-12-18 · [Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models](action-system1.md) · `VLA-0372`
+- 2026-12-18 · [ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning](adaptation.md) · `VLA-0371`
+- 2026-12-18 · [Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models](reasoning-system2.md) · `VLA-0370`
+- 2026-12-18 · [The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models](perception-representation.md) · `VLA-0369`
+- 2026-12-18 · [CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models](memory-temporal.md) · `VLA-0368`
+- 2026-12-18 · [RoLT: Robot Learning with Text](action-system1.md) · `VLA-0367`
 - 2026-12-17 · [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](adaptation.md) · `VLA-0366`
 - 2026-12-17 · [DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training](adaptation.md) · `VLA-0365`
 - 2026-12-17 · [DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](action-system1.md) · `VLA-0364`

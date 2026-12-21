@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-59 records · Published date 降順（同日 ID 降順）
+60 records · Published date 降順（同日 ID 降順）
+
+### The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models
+
+- ID: `VLA-0369`
+- Published: 2026-12-18
+- Authors: Yongkang Deng; Weijie Tu; Zhirui Fang; Samith Va; Pengxu Wei; Xiu Li; Jianbin Jiao; Weijian Deng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30320) · [PDF](https://arxiv.org/pdf/2612.30320)
+- Tags: self-evaluation, action-confidence, chunk-consistency, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動トークンの確信度や連続チャンクの一致度から、実行失敗を検知できるか調べる。
+
+**主な貢献**
+
+同じ実行記録上でスコアの正規化、比較タイミング、時間集約を切り分け、追加検出器なしで使える評価値を構成する。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation
 

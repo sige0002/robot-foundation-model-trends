@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-41 records · Published date 降順（同日 ID 降順）
+44 records · Published date 降順（同日 ID 降順）
+
+### Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+
+- ID: `AGENT-0284`
+- Published: 2026-12-18
+- Authors: Yifan Lin; Bowen Li; Ziyong Ma; Patrick Yin; Wenshan Wang; Sebastian Scherer
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31359) · [PDF](https://arxiv.org/pdf/2612.31359)
+- Tags: agentic-reset, humanoid, controller-state, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+中間の接触状態から全身方策を学習するため、コードエージェントがシミュレーション内のリセットを合成する。
+
+**主な貢献**
+
+姿勢だけでなくアクチュエータ目標と制御器の履歴を復元し、荷重支持状態から探索を始める。物理機への移行評価と合成リセットを区別する。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+
+### ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing
+
+- ID: `AGENT-0281`
+- Published: 2026-12-18
+- Authors: Guangqi Jiang; Guanxing Qu; Ningyue Wang; Mengyu Chen; Jia Jia; Huazhe Xu; Xueyan Zou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30834) · [PDF](https://arxiv.org/pdf/2612.30834) · [Code](https://github.com/ManiCycle/manicycle) · [Project](https://manicycle.github.io/)
+- Tags: policy-repair, weight-editing, rollout-verification, reset
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+タスクと作業台の設定後、コードエージェントがデモ収集・初期学習・リセット・評価を反復する。
+
+**主な貢献**
+
+失敗から狙ったデモの追加学習か重み編集かを選び、閉ループで候補を比較。LIBERO 17課題と実機のコイン挿入等を評価し、初期設定も無人とはしていない。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 v1 §§III–V、公式プロジェクトと公開実装確認。READMEは実演・学習済み重み・作業台固有校正を含まないと明記。 Apache-2.0の公開コア実装とハード・シミュレーション例を確認。
+
+### InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+
+- ID: `AGENT-0276`
+- Published: 2026-12-18
+- Authors: Yufei Zhu; Runyi Yu; Yinhuai Wang; Xingyu Chen; Tao Huang; Mengyang Li; Yushi Du; Qifeng Chen; Ping Tan; Ruoli Dai; Yuexin Ma; Lei Han
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.29980) · [PDF](https://arxiv.org/pdf/2612.29980)
+- Tags: humanoid, data-synthesis, simulation, executable-checks
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コーディングエージェントがシミュレーション上でヒューマノイドの移動・接触を伴うデータを合成する。
+
+**主な貢献**
+
+把持や全身追従を再利用可能なスキルとし、映像レビューを次の実行チェックに変換。70時間超はG1用の合成データで実機の無人運転時間ではない。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?
 
@@ -383,14 +458,14 @@ G1向けSONIC・SuperMimicの既存重みを、勾配による再訓練なしに
 ### R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
 
 - ID: `AGENT-0218`
-- Published: 2026-12-07
-- Authors: Zhang, Honglin; Liu, Xvyuan; Wang, Zhaolu; Jiang, Wentao; Zheng, Zhiheng; Du, Yuwei; Zhu, Chunjia; Zhang, Zinuo; Wen, Changxi; Wang, Shengyuan; Qi, Xiaoqian; Jin, Xin; Yue, Zhaokun; Su, Haisheng; Wu, Wei; Xu, Fengli; Gao, Chen; Li, Yong
+- Published: 2026-12-07 · Updated: 2026-12-18
+- Authors: Honglin Zhang; Xvyuan Liu; Zhaolu Wang; Wentao Jiang; Zhiheng Zheng; Yuwei Du; Chunjia Zhu; Zinuo Zhang; Changxi Wen; Shengyuan Wang; Xiaoqian Qi; Xin Jin; Zhaokun Yue; Haisheng Su; Wei Wu; Fengli Xu; Chen Gao; Yong Li
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.11024) · [PDF](https://arxiv.org/pdf/2612.11024)
+- Links: [Paper](https://arxiv.org/abs/2612.11024) · [PDF](https://arxiv.org/pdf/2612.11024) · [Code](https://github.com/OpenSenseNova/SenseNova-RoboRSI)
 - Tags: recursive-improvement, tool-revision, execution-traces, held-out-tasks
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
 
 **概要（日本語）**
 
@@ -398,12 +473,12 @@ G1向けSONIC・SuperMimicの既存重みを、勾配による再訓練なしに
 
 **主な貢献**
 
-獲得した修正を単一タスクのやり直しに閉じず、共有ハーネスに残す。未使用8タスクで60%成功と報告し、タスク別の退行も記載。
+修正を共有ハーネスに残し、開発外の8課題で60%成功を報告。v2のRoboCasa365への移行結果は同じFranka Pandaインターフェースに合わせた10タスクで62→72%。
 
 **確認記録**
 
-- Checked: 2026-12-08 · Review: verified
-- arXiv v1の書誌・投稿履歴・要旨とHTML本文の手法・評価箇所を確認。 実行可能な学習済み重みは未確認。
+- Checked: 2026-12-21 · Review: verified
+- arXiv v2 §3–4とTable 4を確認。RoboCasa365 62→72%は同じFranka Pandaインターフェースに適応し、実演検索・方策呼出しを無効にした10課題でのシミュレーション。著者リンクのGitHubでApache-2.0実装とagents/robotsを確認。呼び出す外部方策重みと本ハーネスを区別。
 
 ### BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
 

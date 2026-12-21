@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-99 records · Published date 降順（同日 ID 降順）
+100 records · Published date 降順（同日 ID 降順）
+
+### ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning
+
+- ID: `VLA-0371`
+- Published: 2026-12-18
+- Authors: Xinyuan Yuan; Yangbo Feng; Wandong Zhang; Kailun Yang; Zhao Chen; Yukun Zuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.30528) · [PDF](https://arxiv.org/pdf/2612.30528)
+- Tags: continual-learning, adapters, skill-reuse
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+過去の実演を保存せずに新しいVLAスキルを学び、既習スキルも維持する。
+
+**主な貢献**
+
+過去・現在のアダプタから隠れユニットを固定予算で選択し、統合時に検証損失が悪化すれば蒸留で補う。LIBEROのAUCを評価。
+
+**確認記録**
+
+- Checked: 2026-12-21 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
 
 ### What Your Policy Cannot See: Robot Data Curation via Observability Estimation
 
