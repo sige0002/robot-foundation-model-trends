@@ -3,7 +3,182 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-60 records · Published date 降順（同日 ID 降順）
+67 records · Published date 降順（同日 ID 降順）
+
+### PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction
+
+- ID: `VLA-0388`
+- Published: 2026-12-22
+- Authors: Wenjiang Xu; Yanan Hao; Pengfei Yi; Yingjie Ma; Wanting Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37531) · [PDF](https://arxiv.org/pdf/2612.37531) · [Project](https://hea1or.github.io/PER/)
+- Tags: PER, active-perception, bimanual, viewpoint
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+片腕で操作中は他腕の手首カメラを対象の観測に使い、両腕が必要な局面では双方を操作に割り当てるVLA。
+
+**主な貢献**
+
+各chunk内の腕の役割と相対カメラ位置・視線方向を明示予測し、両腕動作生成を条件付ける。実機およびシミュレーション比較。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公式projectの到達を確認。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification
+
+- ID: `VLA-0387`
+- Published: 2026-12-22
+- Authors: Wei Yao; Jing Xia; Ziwei Wang; Chuyao Wang; Shiyan Hu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37219) · [PDF](https://arxiv.org/pdf/2612.37219)
+- Tags: InfoGainVLA, multi-view, token-pruning, action-guided
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数カメラの視覚トークンを行動予測への寄与で共通予算内に選別し、凍結VLAを利用する。
+
+**主な貢献**
+
+学習可能な選別器0.725M。LIBEROで87.5%削減時95.9%・1.89倍高速化、Franka FR3上Jetson Thor推論1.87倍と報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### ReCASE: Cross-Embodiment Evaluation of Robot Execution Quality
+
+- ID: `VLA-0385`
+- Published: 2026-12-22
+- Authors: Weiling Chen; Siyu Liao; Yinhua Wu; Liuxiang Qiu; Tiesong Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36861) · [PDF](https://arxiv.org/pdf/2612.36861)
+- Tags: supporting-foundation, ReCASE, execution-quality, reference-video
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単一の参照動画を基準に、手と物体の相互作用表現・段階整合・人間ロボット共通潜在で動作の類似度を推定する。
+
+**主な貢献**
+
+RH20Tの104タスク3形態で操作者評価とのPLCC0.6890・SRCC0.7092、0–9尺度MAE1.926。物理的な製品品質の保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者は査読後コード公開予定と記載。
+
+### PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations
+
+- ID: `VLA-0383`
+- Published: 2026-12-22
+- Authors: Anda He; Haojian Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36440) · [PDF](https://arxiv.org/pdf/2612.36440) · [Project](https://anda-he.github.io/PIVOT-Web/)
+- Tags: PIVOT, progress-estimation, frozen-VLA, reference-calibration
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+成功デモ1本と凍結VLA表現を用い、ステージ位置と参照全体への一致度を統合して作業進捗を推定する。
+
+**主な貢献**
+
+LIBERO局所進捗・Open X実機デモの時間順序評価に加え、短い行動候補選択と報酬重み付き模倣への活用を報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公式projectの到達を確認。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ
+
+- ID: `VLA-0382`
+- Published: 2026-12-22
+- Authors: Yichen Wang; Yusei Shuto; Danilo Vasconcellos Vargas
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36421) · [PDF](https://arxiv.org/pdf/2612.36421)
+- Tags: SLOVA, visual-action-alignment, contrastive-learning, multi-task
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚的に似ているが必要な動作が異なる観測を、行動autoencoder潜在との対照学習で識別する。
+
+**主な貢献**
+
+補助損失は訓練時のみ。LIBERO130タスク平均96.2%、LIBERO-90で損失除去−6.35ポイント、低価格実機アーム8タスク160試行82.5%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models
+
+- ID: `VLA-0378`
+- Published: 2026-12-21
+- Authors: Xutao Wen; Qianyu Ye; Jingxi Lin; Kai Zhang; Weihao Zhao; Kunyang Lin; Ping Luo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35168) · [PDF](https://arxiv.org/pdf/2612.35168)
+- Tags: visual-projection, failure-detection, training-free
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動問い合わせ位置の視覚トークン更新の強度と全注意更新への方向整合を測って失敗兆候を推定する。
+
+**主な貢献**
+
+成功参照に対する標準化不足量を時系列で集約する訓練不要の診断。複数VLA・ベンチマークで検証。安全保証とは別。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery
+
+- ID: `VLA-0376`
+- Published: 2026-12-21
+- Authors: Junyu Long; Weiyu Guo; Ziyang Rao; Yiren Zhao; Guoying Sun; Chenyang Jiang; Jianyu Chen; Yandong Guo; Jingyong Su
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.34207) · [PDF](https://arxiv.org/pdf/2612.34207)
+- Tags: UGVS, active-perception, uncertainty
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+カメラ視点変化に弱い凍結VLAに対し、flow denoising軌跡の加速度を手掛かりに可動カメラの探索方策を学習する。
+
+**主な貢献**
+
+視点摂動ベンチで改善し、実機4課題で平均20→35%。個々の視点での不確実性はノイズを含み、単純局所探索はランダムに劣る場合がある。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models
 

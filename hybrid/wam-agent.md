@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-18 records · Published date 降順（同日 ID 降順）
+19 records · Published date 降順（同日 ID 降順）
+
+### FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents
+
+- ID: `HYBRID-0243`
+- Published: 2026-12-21
+- Authors: Jiachen Zhang; Kexin Chen; Wei Cheng; Junlin Wu; Binbin Chen; Yongxiang Tang; Jingyuan Zhang; Yuyang Du; Shentao Qin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.34891) · [PDF](https://arxiv.org/pdf/2612.34891)
+- Tags: FoCo-WAM, force, counterfactual, contact
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+提案動作と静止の差として力の変化と接触結果を予測し、LLM計画器が実行前に候補を修正する。
+
+**主な貢献**
+
+RoboDojo5双腕接触課題の進捗20.8→42.2（反応力覚24.1）、実機双腕成功30→70%を報告。コード・重み・人データは公開予定の記述。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者はコード・重み・データを公開予定と記述。
 
 ### ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
 

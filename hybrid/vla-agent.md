@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-70 records · Published date 降順（同日 ID 降順）
+72 records · Published date 降順（同日 ID 降順）
+
+### PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation
+
+- ID: `HYBRID-0242`
+- Published: 2026-12-21
+- Authors: Tongqing Chen; Hang Wu; Jiasen Wang; Guozhao Huang; Jia Li; Xiaopeng Xie; Xiaotao Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.34830) · [PDF](https://arxiv.org/pdf/2612.34830)
+- Tags: PARIS, recursive-improvement, teacher, phase-switch
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+精密局面を分類するモデルでVLAと軽量RL Token方策を切り替え、学習中の難しい状態だけ教師エージェントを呼び出す。
+
+**主な貢献**
+
+実行された修正と行動を記録して局所方策を更新し、展開時は教師なし。実機4系統とシミュレーションの合計250試行で247成功（98.8%）と報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies
+
+- ID: `HYBRID-0240`
+- Published: 2026-12-19
+- Authors: Matthew Lisondra; Beno Benhabib; Goldie Nejat
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32655) · [PDF](https://arxiv.org/pdf/2612.32655) · [Project](https://a2vla.github.io/)
+- Tags: A2-VLA, ambiguity, target-grounding
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLAの前段にVLMで指示と候補物体の照合を行う仕組みを置き、競合する物体画像領域を補完置換する。
+
+**主な貢献**
+
+複数物体では完了確認後に次の対象を再評価して逐次操作。単腕シミュレーションと双腕実機で評価したが真に不足する意図情報を常に解消できるわけではない。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 公式サイトへの到達を確認。
 
 ### Native-RUA: Learning to Use Robots Beyond Action Policies
 
@@ -83,8 +133,8 @@ RGBとロボット状態から、校正付き3Dアンカーを使うPythonサブ
 ### XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
 
 - ID: `HYBRID-0229`
-- Published: 2026-12-16
-- Authors: Heiro Lin; Vincent Chen; Haolin Zhuang; Alan Song; Niko Huang; Ebbo Xue; Tim Ma; Leon Pan; Adam Lee; Banghong Liang; Cris Wu; Hea; Ruiyang Xu; Harrison Huang; Lumen Zhang; Lily Li; Howard Chen; Sloan Han; Kevin Cheung; Aden Zhou; Alex Li; Regis Cheng; Ryan Yu; Pushi Zhang; Wynton Wang; Enzo Yu; Porter Pan; Ingrid Yu; Howard Lu; Lian Ruan; Cloud Yan; Lane Jin; Shalfun Li; Roy Gan; Hao Wang
+- Published: 2026-12-16 · Updated: 2026-12-19
+- Authors: Heiro Lin; Vincent Chen; Haolin Zhuang; Alan Song; Niko Huang; Ebbo Xue; Tim Ma; Leon Pan; Adam Lee; Banghong Liang; Cris Wu; Ruiyang Xu; Harrison Huang; Lumen Zhang; Lily Li; Howard Chen; Sloan Han; Kevin Cheung; Aden Zhou; Alex Li; Regis Cheng; Ryan Yu; Pushi Zhang; Wynton Wang; Enzo Yu; Porter Pan; Ingrid Yu; Howard Lu; Lian Ruan; Cloud Yan; Lane Jin; Shalfun Li; Roy Gan; Hao Wang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.26417) · [PDF](https://arxiv.org/pdf/2612.26417) · [Code](https://github.com/X-Square-Robot/xr-harness) · [Project](https://x2robot.com/pages/xr-harness)
 - Tags: Robot-Agent-Protocol, embodiment-discovery, asynchronous-execution, provenance, RoboDojo
@@ -102,14 +152,14 @@ Robot Agent Protocolが実機構成を実行時に解決し、計測された状
 
 **確認記録**
 
-- Checked: 2026-12-17 · Review: verified
-- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26417v1）。本文§2–4・公式実装とREADMEを確認。XR Brain内の上流MIT表記は実装全体に適用できない。GitHubルートの統一ライセンスと固有重みの公開は未確認。
+- Checked: 2026-12-22 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26417v1）。本文§2–4・公式実装とREADMEを確認。XR Brain内の上流MIT表記は実装全体に適用できない。GitHubルートの統一ライセンスと固有重みの公開は未確認。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 v2はRoboDojoの追加バックボーン結果とレイアウト変更。公式リポジトリの統一ライセンスは依然未確認。
 
 ### Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
 
 - ID: `HYBRID-0228`
-- Published: 2026-12-15
-- Authors: Guiyi Wu; Zhuzi Cheng; Siyuan Xu
+- Published: 2026-12-15 · Updated: 2026-12-22
+- Authors: Guiyi Wu; Zicheng Zhu; Siyuan Xu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.24820) · [PDF](https://arxiv.org/pdf/2612.24820)
 - Tags: sequential-monitoring, failure-detection, action-chunk, agent-takeover
@@ -123,12 +173,12 @@ Robot Agent Protocolが実機構成を実行時に解決し、計測された状
 
 **主な貢献**
 
-LIBERO-10で既に警報が出た同一シミュレーション状態から、継続と一度の介入を比較。DeepSeek条件66組で成功率21.2%→39.4%だが、電子レンジ課題では38.9%→5.6%に低下し、全試行での改善を示す値ではない。
+v3本文表3のLIBERO-10全10タスク200対・520ステップ共通予算（DeepSeek reasoning-50）でnative77.5%、ReSET-RUA82.5%、介入率18.5%、救済12・悪化2件。旧警報済み状態だけの評価とは異なる。
 
 **確認記録**
 
-- Checked: 2026-12-16 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 arXiv本文とGitHub検索で公式実装・重みに到達せず、公開状況は未確認。
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 arXiv本文とGitHub検索で公式実装・重みに到達せず、公開状況は未確認。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 改訂箇所の全差分は未確認。 v3本文表3・16の全試行比較を確認し貢献欄を更新。全てシミュレーション。
 
 ### ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree
 
@@ -205,10 +255,10 @@ LIBERO-10で既に警報が出た同一シミュレーション状態から、�
 - Checked: 2026-12-15 · Review: verified
 - arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
 
-### AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+### AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents
 
 - ID: `HYBRID-0222`
-- Published: 2026-12-14
+- Published: 2026-12-14 · Updated: 2026-12-21
 - Authors: Wenrui Bao; Anh Dao; Chetan Choudhary; Huanrui Yang; Di Wu; Yuzhang Shang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.22959) · [PDF](https://arxiv.org/pdf/2612.22959) · [Code](https://github.com/BWR-hhh/AtomHarness) · [Project](https://bwr-hhh.github.io/AtomHarness/)
@@ -227,8 +277,8 @@ LLMで最初に作業全体を分割し、単一効果を確認できる短い�
 
 **確認記録**
 
-- Checked: 2026-12-15 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 Apache-2.0: https://github.com/BWR-hhh/AtomHarness/blob/main/LICENSE 。 基盤VLAの公開チェックポイントは本手法独自の重みとは区別。
+- Checked: 2026-12-22 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 実装 Apache-2.0: https://github.com/BWR-hhh/AtomHarness/blob/main/LICENSE 。 基盤VLAの公開チェックポイントは本手法独自の重みとは区別。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 タイトルの Agentic Robots → Robot-Use Agents を反映。
 
 ### APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution
 

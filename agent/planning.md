@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+29 records · Published date 降順（同日 ID 降順）
+
+### Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding
+
+- ID: `AGENT-0286`
+- Published: 2026-12-20
+- Authors: Yansong Lin; Zheng Zhou; Jielei Wang; Guoming Lu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32974) · [PDF](https://arxiv.org/pdf/2612.32974)
+- Tags: Free-RUA, 3D-grounding, training-free
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLMが操作・対象・幾何クラスを推定し、表面深度や観察結果に応じ3D経由点を算出する。
+
+**主な貢献**
+
+LIBEROで強い事後学習型比較先と同等の成功・平均時間31.7%短縮。LIBERO-PRO Objectでは2バックボーンで80%以上と報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### Language-Guided Manipulation Planning with Implicit and Explicit Specifications
 

@@ -3,19 +3,29 @@
 
 [← データベース](../README.md)
 
-184 records · 正本: [papers.csv](../papers.csv)
+194 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 28 |
-| [code](code.md) | 44 |
-| [skill](skill.md) | 26 |
-| [tool](tool.md) | 38 |
-| [memory](memory.md) | 25 |
-| [replanning](replanning.md) | 23 |
+| [planning](planning.md) | 29 |
+| [code](code.md) | 47 |
+| [skill](skill.md) | 28 |
+| [tool](tool.md) | 39 |
+| [memory](memory.md) | 26 |
+| [replanning](replanning.md) | 25 |
 
 ## 論文
 
+- 2026-12-22 · [RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](skill.md) · `AGENT-0294`
+- 2026-12-22 · [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](replanning.md) · `AGENT-0293`
+- 2026-12-22 · [VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation](code.md) · `AGENT-0292`
+- 2026-12-22 · [ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting](replanning.md) · `AGENT-0291`
+- 2026-12-22 · [HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own](memory.md) · `AGENT-0290`
+- 2026-12-22 · [LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents](code.md) · `AGENT-0289`
+- 2026-12-21 · [Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration](skill.md) · `AGENT-0288`
+- 2026-12-21 · [Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](tool.md) · `AGENT-0287`
+- 2026-12-20 · [Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding](planning.md) · `AGENT-0286`
+- 2026-12-19 · [Hidden Solver Dependencies in LLM-Generated Manipulation Controllers](code.md) · `AGENT-0285`
 - 2026-12-18 · [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](code.md) · `AGENT-0284`
 - 2026-12-18 · [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](replanning.md) · `AGENT-0283`
 - 2026-12-18 · [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](memory.md) · `AGENT-0282`

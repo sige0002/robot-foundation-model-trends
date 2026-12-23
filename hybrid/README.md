@@ -3,17 +3,24 @@
 
 [← データベース](../README.md)
 
-142 records · 正本: [papers.csv](../papers.csv)
+149 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 70 |
-| [vla-wam](vla-wam.md) | 41 |
-| [wam-agent](wam-agent.md) | 18 |
-| [vla-wam-agent](vla-wam-agent.md) | 13 |
+| [vla-agent](vla-agent.md) | 72 |
+| [vla-wam](vla-wam.md) | 44 |
+| [wam-agent](wam-agent.md) | 19 |
+| [vla-wam-agent](vla-wam-agent.md) | 14 |
 
 ## 論文
 
+- 2026-12-22 · [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](vla-wam.md) · `HYBRID-0246`
+- 2026-12-21 · [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](vla-wam.md) · `HYBRID-0245`
+- 2026-12-21 · [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](vla-wam-agent.md) · `HYBRID-0244`
+- 2026-12-21 · [FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents](wam-agent.md) · `HYBRID-0243`
+- 2026-12-21 · [PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation](vla-agent.md) · `HYBRID-0242`
+- 2026-12-21 · [Boosting Compositional Generalization in VLAs with World Understanding from JEPA](vla-wam.md) · `HYBRID-0241`
+- 2026-12-19 · [A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0240`
 - 2026-12-18 · [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](wam-agent.md) · `HYBRID-0239`
 - 2026-12-18 · [NaviWAM: Coupled World-Action Prediction for Embodied Navigation](vla-wam.md) · `HYBRID-0238`
 - 2026-12-18 · [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](wam-agent.md) · `HYBRID-0237`
@@ -29,7 +36,7 @@
 - 2026-12-15 · [Mind the Cache: Agentic KV Memory Control for World Action Models](wam-agent.md) · `HYBRID-0226`
 - 2026-12-14 · [What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](vla-agent.md) · `HYBRID-0225`
 - 2026-12-14 · [Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier](vla-agent.md) · `HYBRID-0223`
-- 2026-12-14 · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](vla-agent.md) · `HYBRID-0222`
+- 2026-12-14 · [AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents](vla-agent.md) · `HYBRID-0222`
 - 2026-12-13 · [APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](vla-agent.md) · `HYBRID-0224`
 - 2026-12-11 · [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](vla-wam-agent.md) · `HYBRID-0221`
 - 2026-12-11 · [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](vla-wam-agent.md) · `HYBRID-0220`

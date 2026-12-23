@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-100 records · Published date 降順（同日 ID 降順）
+104 records · Published date 降順（同日 ID 降順）
+
+### ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning
+
+- ID: `VLA-0386`
+- Published: 2026-12-22
+- Authors: Yuxuan Xiao; Changtong Chen; Yao Li; Shuai Shao; Weikai Shi; Zhimeng Zhao; Meng Wang; Ruoyu Pang; Jianmin Ji; Yanyong Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37085) · [PDF](https://arxiv.org/pdf/2612.37085)
+- Tags: ForceSteer, force-guided-RL, noise-steering, compliance
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚・身体状態・力トルク履歴から事前学習VLAの行動ノイズを変更し、高頻度力制御によるコンプライアンスを組み合わせる。
+
+**主な貢献**
+
+潜在ノイズを低次元ブロックに分解し、過大力・力変動・急動作を罰する報酬を用いる。実機接触課題で成功率と組立時ピーク力を評価。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
+
+- ID: `VLA-0384`
+- Published: 2026-12-22
+- Authors: Jie Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36489) · [PDF](https://arxiv.org/pdf/2612.36489)
+- Tags: supporting-foundation, demonstration-curation, physics-robustness, repair
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測上成功したデモでも質量・摩擦変化で失敗するものを、記録目標の閉ループ再生で抽出しロボット間のデータ系譜を利用して置換する。
+
+**主な貢献**
+
+挿入2タスク4アームのデモを調査し、flagされた905件中677件に頑健な代替を確認。Square-IIWAで380/1000件を修復し物理摂動下BC58.0→80.3%（シミュレーション）。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation
+
+- ID: `VLA-0375`
+- Published: 2026-12-21
+- Authors: Kaneyoshi Hiratsuka; Satoshi Yamamori; Jun Morimoto
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.34118) · [PDF](https://arxiv.org/pdf/2612.34118)
+- Tags: HATSUNE, residual-policy, autonomous-retry
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLAの把持局面に限定して残差方策を更新し、逆再生で短区間を反復する。
+
+**主な貢献**
+
+LIBERO-Plus6課題で4回の人リセット以内に成功率を改善し、5課題でDSRLとEXPO-FTより14〜63ポイント上回ると報告。実機検証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Scaling Embodiments for Robot Manipulation
+
+- ID: `VLA-0373`
+- Published: 2026-12-18
+- Authors: Bo Ai; Shresth Grover; Darin Djapri; Etienne Casanova; Marcel Torne; Yixuan Huang; Jiankai Sun; Tom Silver; Anirudha Majumdar; Dhruv Shah; Chelsea Finn
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31577) · [PDF](https://arxiv.org/pdf/2612.31577)
+- Tags: CORES, embodiment-token, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+多数の形態をシミュレーションで生成し、機体情報を明示トークンとして政策を条件付けする。
+
+**主な貢献**
+
+86,000の生成形態・140万デモを公開ロボットデータと併用し、未学習の実機TidyBotとYAMへの転移を報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning
 
@@ -33,7 +133,7 @@
 ### What Your Policy Cannot See: Robot Data Curation via Observability Estimation
 
 - ID: `VLA-0366`
-- Published: 2026-12-17
+- Published: 2026-12-17 · Updated: 2026-12-22
 - Authors: Tian Gao; Zhengxu Yan; Anubha Mahajan; Rohan Tan Bhowmik; Joey Hejna; Dorsa Sadigh; Chelsea Finn
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.29411) · [PDF](https://arxiv.org/pdf/2612.29411) · [Project](https://focus-observability.github.io/)
@@ -52,8 +152,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-18 · Review: verified
-- arXiv v1 §4–5、Fig. 4、Appendix A.1を確認。各条件1学習方策、評価は各シミュレーション課題100・各実機課題20回。QoQとの比較はシミュレーション2課題のみ。両入力が接触を捉えない場合に低KLは観測可能性を保証しない。 公式プロジェクトのコードボタンはComing soonで無効。重みと実装ライセンスは未確認。
+- Checked: 2026-12-23 · Review: verified
+- arXiv v1 §4–5、Fig. 4、Appendix A.1を確認。各条件1学習方策、評価は各シミュレーション課題100・各実機課題20回。QoQとの比較はシミュレーション2課題のみ。両入力が接触を捉えない場合に低KLは観測可能性を保証しない。 公式プロジェクトのコードボタンはComing soonで無効。重みと実装ライセンスは未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 改訂要旨は6課題で平均20.5ポイント向上（60%デモ保持）と記載。旧版の視点・履歴別値は旧本文の条件であり最新版の詳細未再検証。 v2本文Fig.4・結論で追加視点+17.2・履歴+23.8ポイントの2方式平均が20.5ポイントであることを確認。
 
 ### DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training
 
@@ -858,14 +958,14 @@ VLAの学習で、教師モデルによる密な指導と環境報酬のどち�
 ### Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations
 
 - ID: `VLA-0279`
-- Published: 2026-12-01
-- Authors: Gu, Weiwei; Rath, Prabin Kumar; Adireddi, Prabhath; Pangaonkar, Kartikay Milind; Gupta, Anmol; Sah, Anant; Gottapu, Anudeep Sai; Gopalan, Nakul
+- Published: 2026-12-01 · Updated: 2026-12-21
+- Authors: Weiwei Gu; Prabin Kumar Rath; Prabhath Adireddi; Kartikay Milind Pangaonkar; Anmol Gupta; Anant Sah; Anudeep Sai Gottapu; Nakul Gopalan
 - Venue: HRI 2027
-- Links: [Paper](https://arxiv.org/abs/2612.02385) · [PDF](https://arxiv.org/pdf/2612.02385)
+- Links: [Paper](https://arxiv.org/abs/2612.02385) · [PDF](https://arxiv.org/pdf/2612.02385) · [Code](https://github.com/prabinrath/lerobot/tree/vla_hri) · [Project](https://prabinrath.github.io/vla-user-study-webpage/)
 - Tags: human-study, data-collection, teleoperation, accessibility
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
 
 **概要（日本語）**
 
@@ -877,8 +977,8 @@ VLAの学習で、教師モデルによる密な指導と環境報酬のどち�
 
 **確認記録**
 
-- Checked: 2026-12-02 · Review: verified
-- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。HRI 2027の会議名はarXivコメント。
+- Checked: 2026-12-23 · Review: verified
+- arXiv v1の書誌・投稿履歴・要旨とHTMLの方法・評価の関連箇所を確認。HRI 2027の会議名はarXivコメント。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 公式project到達を確認。HRI 2027の会議表記も確認。 公式projectがリンクするLeRobotのvla\_hriブランチの公開ツリーとApache-2.0 LICENSE（https://github.com/prabinrath/lerobot/blob/vla\_hri/LICENSE）を確認。全実験環境の再現は未検証。
 
 ### CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation
 
@@ -2005,13 +2105,13 @@ OpenVLA-OFTをFAIRINO FR3の固定製造セルへ適応させるデータ変換�
 - Checked: 2026-10-02 · Review: verified
 - arXivのv1初稿・著者・arXiv DOIを確認。HTML https://arxiv.org/html/2610.01856v1 のIV節、V節の実機・照明評価を読んだ。固定セルの赤/青ブロック移送は汎用製造能力の実証と区別。実装・専用重み・実装ライセンスの公式提供先は本文リンクとタイトル検索で未確認。PDF未取得、正確なPDF href未抽出のためpdf\_urlは空欄。
 
-### Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model
+### Efficient Adaptation of Vision-Language-Action Models via Explicit Skill Memory
 
 - ID: `VLA-0191`
-- Published: 2026-09-30
+- Published: 2026-09-30 · Updated: 2026-12-21
 - Authors: Zaijing Li; Rui Shao; Bing Hu; Haoyu Zhang; Dongmei Jiang; Liqiang Nie
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2609.39794)
+- Links: [Paper](https://arxiv.org/abs/2609.39794) · [Project](https://cybertronagent.github.io/OptimusR.github.io/)
 - Tags: Optimus-R, inline-memory, query-skill-memory, skill-retrieval, continual-learning, data-efficient-adaptation, pi0.5
 - Model size: 約3.6B total\|7M added\|約0.3B trainable（Table3・丸め値）
 - Open-source: unknown
@@ -2019,16 +2119,16 @@ OpenVLA-OFTをFAIRINO FR3の固定製造セルへ適応させるデータ変換�
 
 **概要（日本語）**
 
-VLAのprefixへ学習memory tokenを挿入し、controlに結び付いたqueryとskillの表現を作るOptimus-R。query prototypeとskill valueを分けたmemory bankでskillを再利用し、軽量bridgeとprototypeの残差更新によって新しいtask/domainの少量demonstrationへ適応する。
+明示的なquery-skill memory bankでVLAを適応するOptimus-R。queryとskillを分けて動作をプロトタイプ化し、別ドメインのqueryを整合して制御を補正する。
 
 **主な貢献**
 
-繰返しのglobal weight更新に頼る適応を、明示的なquery-skill memory更新へ移す。LIBEROの30%data設定でpi0.5より平均成功率16.5pp向上。RoboTwin2.0からGALAXEA R1 Liteの実機9課題へ各20demonstrationで33.3%成功、比較pi0.5の19.4%を上回る。対象benchmarks内でsample効率と忘却を検証。
+既存スキルの検索・補正・追加と潜在記録の再生で全体重み更新を減らす。改訂要旨は実機20課題、sim-to-real平均成功率の相対20.2%改善、実機継続学習の最終成功率相対16.2%改善を報告。
 
 **確認記録**
 
-- Checked: 2026-10-10 · Review: verified
-- abs history v1 2026-09-30、改訂なし。https://arxiv.org/html/2609.39794v1 の§3、§4.1–4.5、Tables2–3を選択確認。初期backboneはpi0.5、LIBERO/CALVIN/RoboTwin2.0と実機9課題のscopeを区別。memoryはquery-skill適応用であるためvla/adaptationを推奨。確認した論文に公式code/weights/project linkなし、各status unknown。model\_sizeは論文表の丸め値。PDF未取得。
+- Checked: 2026-12-22 · Review: verified
+- abs history v1 2026-09-30、改訂なし。https://arxiv.org/html/2609.39794v1 の§3、§4.1–4.5、Tables2–3を選択確認。初期backboneはpi0.5、LIBERO/CALVIN/RoboTwin2.0と実機9課題のscopeを区別。memoryはquery-skill適応用であるためvla/adaptationを推奨。確認した論文に公式code/weights/project linkなし、各status unknown。model\_sizeは論文表の丸め値。PDF未取得。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 題名変更と公式プロジェクトを確認。新要旨の評価記載に更新したが新本文全表は未再検証。
 
 ### Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models
 

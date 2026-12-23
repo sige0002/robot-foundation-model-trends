@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-38 records · Published date 降順（同日 ID 降順）
+39 records · Published date 降順（同日 ID 降順）
+
+### Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
+
+- ID: `AGENT-0287`
+- Published: 2026-12-21
+- Authors: Runyang Xia; Ziyi Zhang; Zihan Zhang; Linan Yue; Huirui Xu; Can Xie; Yizhi Wang; Yichen Xiao; Weibo Gao; Qisheng Su; Dongnan Gui; Zubin Zheng; Chenlong Yin; Shijie Lian; Bin Yu; Yao Zhang; Haishan Liu; Junli Ren; Shuo Tao; Yun Lin; Qiuzhi Liu; Kai Hu; Zhirui Zhang; Shimin Di; Lei Feng; Dengbao Wang; Jingdong Wang; Kai Chen; Yichao Du; Shuo Ren; Jiajun Zhang; Min-Ling Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.33998) · [PDF](https://arxiv.org/pdf/2612.33998)
+- Tags: embodied-harness, survey, runtime, verification
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実世界基盤モデルの周囲の実行系を独立した研究対象として、接地・連続実行・経験再利用の三つのギャップに整理する。
+
+**主な貢献**
+
+モデル能力とハーネス効果を分離する評価枠組み、複数時間尺度の実行、失敗回復、経験循環の設計論を体系化した調査。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation
 
@@ -58,7 +83,7 @@ LIBEROの成功判定境界を求め、近傍と遠方の失敗を切り分け�
 ### SuperServo: How Can Precise System 0 Empower System 2 for Robotics?
 
 - ID: `AGENT-0271`
-- Published: 2026-12-17
+- Published: 2026-12-17 · Updated: 2026-12-21
 - Authors: Jindou Jia; Tuo An; Kuangji Zuo; Zhuoyuan Yu; Jingliang Li; Bofan Lyu; Jiaqi Bai; Jiahua Dong; Jianfei Yang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.28275) · [PDF](https://arxiv.org/pdf/2612.28275) · [Code](https://github.com/JIAjindou/SuperServo)
@@ -77,8 +102,8 @@ MuJoCoのソケット配置で指令から完了まで19.85秒、方向指令の
 
 **確認記録**
 
-- Checked: 2026-12-18 · Review: verified
-- arXiv v1の書誌・初稿日および本文の評価節と公式GitHubを確認、実機結果ではない。公開アーカイブにはPanda/X5資産および検証コードがある。コードのApache-2.0を確認: https://github.com/JIAjindou/SuperServo/blob/main/LICENSE。独立した学習重み未確認。
+- Checked: 2026-12-22 · Review: verified
+- arXiv v1の書誌・初稿日および本文の評価節と公式GitHubを確認、実機結果ではない。公開アーカイブにはPanda/X5資産および検証コードがある。コードのApache-2.0を確認: https://github.com/JIAjindou/SuperServo/blob/main/LICENSE。独立した学習重み未確認。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。
 
 ### ATHENA: A Task-agnostic Harness for Embodied Navigation Agents
 
@@ -133,8 +158,8 @@ MuJoCoの同じ400シーンで、引き渡しを許す比較では危険終了3.
 ### RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
 
 - ID: `AGENT-0259`
-- Published: 2026-12-15
-- Authors: RUABench Team; Yixian Zhang; Peihong Wang; Shengbang Liu; Shengjie Ye; Xingyu Liu; Huanming Zhang; Yuzhuo Miao; Mingjie Wei; Le Yu; Chang Ge; Haoyang Yu; Weiwen Zhu; Zhiyi He; Zhengye Du; Tianlin Li; Yufan Chen; Bencheng Zhou; Lingkun Long; Yihan Xiao; Tianyi Wang; Zhenyuan Zhou; Maocheng Zuo; Yutong Zhu; Wenhao Tang; Xudong Huang; Qixin Zeng; Quanlu Zhang; Ao Zhou; Kaifeng Zhang; Xiaoxiao Long; Lijun Yue; Weinan Zhang; Guanbin Li; Yufeng Yue; Yaodong Yang; Lun Li; Hongyang Li; Yang Ye; Jianfei Yang; Lin Shao; Liang Lin; Jianlei Yang; Boxun Li; Yu Wang; Wenbo Ding; Feng Gao; Chao Yu
+- Published: 2026-12-15 · Updated: 2026-12-20
+- Authors: RUABench Team; Yixian Zhang; Peihong Wang; Shengbang Liu; Shengjie Ye; Xingyu Liu; Huanming Zhang; Yuzhuo Miao; Mingjie Wei; Le Yu; Chang Ge; Haoyang Yu; Weiwen Zhu; Zhiyi He; Zhengye Du; Tianlin Li; Yufan Chen; Bencheng Zhou; Lingkun Long; Yihan Xiao; Tianyi Wang; Zhenyuan Zhou; Maocheng Zuo; Yutong Zhu; Wenhao Tang; Xudong Huang; Qixin Zeng; Quanlu Zhang; Ao Zhou; Yang Ye; Xiao-Xiao Long; Lijun Yue; Weinan Zhang; Guanbin Li; Yufeng Yue; Yaodong Yang; Lun Li; Hongyang Li; Kaifeng Zhang; Jianfei Yang; Lin Shao; Liang Lin; Jianlei Yang; Boxun Li; Yu Wang; Wenbo Ding; Feng Gao; Chao Yu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.25287) · [PDF](https://arxiv.org/pdf/2612.25287) · [Code](https://github.com/RLinf/RUABench) · [Project](https://ruabench.github.io/)
 - Tags: benchmark, dynamic-manipulation, real-time-simulation, latency, non-blocking-interface
@@ -152,8 +177,8 @@ MuJoCoの同じ400シーンで、引き渡しを許す比較では危険終了3.
 
 **確認記録**
 
-- Checked: 2026-12-17 · Review: verified
-- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.25287v1）。本文§3–5と公式サイトを確認。実装Apache-2.0 https://github.com/RLinf/RUABench/blob/main/LICENSE 。HF https://huggingface.co/datasets/RLinf/RUABench はタスクのUSDアセットであり重みではない。外部評価モデルと本手法固有の重みを区別。
+- Checked: 2026-12-22 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.25287v1）。本文§3–5と公式サイトを確認。実装Apache-2.0 https://github.com/RLinf/RUABench/blob/main/LICENSE 。HF https://huggingface.co/datasets/RLinf/RUABench はタスクのUSDアセットであり重みではない。外部評価モデルと本手法固有の重みを区別。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 v2は別評価バックボーン追加・図表・分析・著者情報の改訂と明記。新規比較値は未転記。
 
 ### Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents
 

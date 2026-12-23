@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-46 records · Published date 降順（同日 ID 降順）
+49 records · Published date 降順（同日 ID 降順）
+
+### DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision
+
+- ID: `WAM-0355`
+- Published: 2026-12-21
+- Authors: Yonghao Wang; Yunpeng Zhang; Dalong Du; Shuai Shen; Yang Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35193) · [PDF](https://arxiv.org/pdf/2612.35193)
+- Tags: DR-JEPA, dead-reckoning, belief-state, inverse-dynamics
+- Model size: 30M
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+順・逆ダイナミクスの共有潜在を学習し、言語サブゴールと実行行動で更新した推定状態から次の行動を出す。
+
+**主な貢献**
+
+単眼のシミュレーション評価で50ステップごとの画像でもLIBERO平均75.7%、古い画像条件58.9%。実機未検証で推定状態に不確実性は持たない。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 論文に匿名コードURL https://anonymous.4open.science/r/DR-JEPA の記載があるが到達・配布内容は未確認。結論の実機未評価と点推定beliefの限界を確認。
+
+### Tactile World Models for Robotic Grasping and Manipulation
+
+- ID: `WAM-0348`
+- Published: 2026-12-19
+- Authors: Mohsen Kaboli
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32297) · [PDF](https://arxiv.org/pdf/2612.32297)
+- Tags: tactile-world-model, review, contact, observability
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+触覚世界モデルの予測と機械的観測可能性・接触推定・フィードバック制御を結び付けたレビュー。
+
+**主な貢献**
+
+27報告36比較群を整理。予測の具体的経路・地平・目的を調べた実機8比較は個別の利点を示すが、資源を揃えた最適化済み触覚フィードバックへの優越は確立されていない。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation
+
+- ID: `WAM-0345`
+- Published: 2026-12-19
+- Authors: Shivani Kamtikar; Ninad Khargonkar; Joao Marcos Correia Marques; Aditya Mehrotra; Mudit Agrawal; Harpreet Sawhney
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31969) · [PDF](https://arxiv.org/pdf/2612.31969)
+- Tags: BDM, force-torque, contact, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+接触前RGB-D・セグメント・掃引計画から、軌道と力トルク時系列および接触後視覚特徴を共同生成する。
+
+**主な貢献**
+
+実機の箱内掃引で軌道CRPS 0.036→0.009、RMSE 0.034→0.025m（各指標の最強比較先は異なる）。閉ループ方策成功とは別の予測評価。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### Res-JEPA: Residual Prediction for Latent World Modeling
 
@@ -358,9 +433,9 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 ### AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models
 
 - ID: `WAM-0259`
-- Published: 2026-12-09
+- Published: 2026-12-09 · Updated: 2026-12-22
 - Authors: Le-Tuan Nguyen; Minh-Duong Nguyen; Dung D. Le
-- Venue: arXiv
+- Venue: AAAI 2027 (accepted; arXiv)
 - Links: [Paper](https://arxiv.org/abs/2612.15008) · [PDF](https://arxiv.org/pdf/2612.15008)
 - Tags: residual-motion, visual-world-model, action-sensitivity, supporting-foundation
 - Model size: unknown / 未確認
@@ -377,8 +452,8 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 
 **確認記録**
 
-- Checked: 2026-12-10 · Review: verified
-- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法。Atari100KおよびDeepMind Visual Controlによる支持的基礎研究。
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・投稿履歴確認。v1の要旨・HTML手法。Atari100KおよびDeepMind Visual Controlによる支持的基礎研究。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 arXivコメントのAAAI採択記載を反映。
 
 ### Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control
 
@@ -533,10 +608,10 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 ### Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 
 - ID: `WAM-0227`
-- Published: 2026-12-03
-- Authors: Tianhao Zang; Pengfei Zhou; Hanyu Zhou; Haidong Huang; Shixuan Chen; Wei Zhang
+- Published: 2026-12-03 · Updated: 2026-12-22
+- Authors: Tianhao Zang; Pengfei Zhou; Hanyu Zhou; Haidong Huang; Heng Zhang; Haoyuan Chen; Hexin Wang; Shixuan Chen; Chengtai Li; Ding Zhao; Wei Zhang
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.06199) · [PDF](https://arxiv.org/pdf/2612.06199)
+- Links: [Paper](https://arxiv.org/abs/2612.06199) · [PDF](https://arxiv.org/pdf/2612.06199) · [Project](https://toccata-dex.github.io/)
 - Tags: Toccata, differentiable-dynamics, dexterous-tracking, contact-wrench
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -544,16 +619,16 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 
 **概要（日本語）**
 
-人の手と物体の動きをロボットハンドで追従するため、物体に働く接触レンチに基づく学習済み世界モデルを利用する。
+人の手と物体の動きをロボットハンドで追従するため、学習済み世界モデルまたは微分可能シミュレータの物理勾配を用いる。
 
 **主な貢献**
 
-接触前は符号付き距離で勾配を補い、接触後は予測レンチで物体運動を伝える。フェーズごとの勾配診断とランダム化動力学で評価。
+参照軌跡上の状態から開始し、接触レンチモデルの平滑化勾配またはクリップした正確勾配で学習。1944軌跡のランダム化シミュレーションを評価し、実機では10軌跡を計算済み動作の開ループ再生で確認。閉ループ実機は未評価。
 
 **確認記録**
 
-- Checked: 2026-12-05 · Review: verified
-- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。
+- Checked: 2026-12-23 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 公式project到達を確認。改訂要旨ではToccata-WMとToccata-Simを明示。数値の詳細な条件は未再検証。 v2本文評価条件・実機節・結論を追加確認。
 
 ### Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
 

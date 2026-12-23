@@ -3,18 +3,34 @@
 
 [← データベース](../README.md)
 
-272 records · 正本: [papers.csv](../papers.csv)
+288 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 60 |
+| [perception-representation](perception-representation.md) | 67 |
 | [reasoning-system2](reasoning-system2.md) | 16 |
-| [action-system1](action-system1.md) | 69 |
-| [memory-temporal](memory-temporal.md) | 27 |
-| [adaptation](adaptation.md) | 100 |
+| [action-system1](action-system1.md) | 72 |
+| [memory-temporal](memory-temporal.md) | 29 |
+| [adaptation](adaptation.md) | 104 |
 
 ## 論文
 
+- 2026-12-22 · [PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](perception-representation.md) · `VLA-0388`
+- 2026-12-22 · [InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification](perception-representation.md) · `VLA-0387`
+- 2026-12-22 · [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](adaptation.md) · `VLA-0386`
+- 2026-12-22 · [ReCASE: Cross-Embodiment Evaluation of Robot Execution Quality](perception-representation.md) · `VLA-0385`
+- 2026-12-22 · [Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations](adaptation.md) · `VLA-0384`
+- 2026-12-22 · [PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations](perception-representation.md) · `VLA-0383`
+- 2026-12-22 · [SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ](perception-representation.md) · `VLA-0382`
+- 2026-12-22 · [PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models](action-system1.md) · `VLA-0381`
+- 2026-12-22 · [MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs](memory-temporal.md) · `VLA-0380`
+- 2026-12-21 · [Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial](action-system1.md) · `VLA-0379`
+- 2026-12-21 · [When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models](perception-representation.md) · `VLA-0378`
+- 2026-12-21 · [Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies](memory-temporal.md) · `VLA-0377`
+- 2026-12-21 · [Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery](perception-representation.md) · `VLA-0376`
+- 2026-12-21 · [HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation](adaptation.md) · `VLA-0375`
+- 2026-12-18 · [Understanding Learnable Structure in Robot Learning with Epiplexity](action-system1.md) · `VLA-0374`
+- 2026-12-18 · [Scaling Embodiments for Robot Manipulation](adaptation.md) · `VLA-0373`
 - 2026-12-18 · [Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models](action-system1.md) · `VLA-0372`
 - 2026-12-18 · [ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning](adaptation.md) · `VLA-0371`
 - 2026-12-18 · [Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models](reasoning-system2.md) · `VLA-0370`
@@ -225,7 +241,7 @@
 - 2026-10-01 · [WBAG: A Whole-Body and Attached-Geometry Safety Framework for Vision-Language-Action Manipulation](action-system1.md) · `VLA-0134`
 - 2026-09-30 · [ChunkTrust: Adapting Execution Horizons for Robot Policies with Action-Expert Evidence](action-system1.md) · `VLA-0199`
 - 2026-09-30 · [MIKASA-Robo-VLA: Benchmarking Memory in VLA Models for Long-Horizon Manipulation](memory-temporal.md) · `VLA-0192`
-- 2026-09-30 · [Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model](adaptation.md) · `VLA-0191`
+- 2026-09-30 · [Efficient Adaptation of Vision-Language-Action Models via Explicit Skill Memory](adaptation.md) · `VLA-0191`
 - 2026-09-30 · [Exploiting Vulnerabilities: Universal Adversarial Attacks on Vision-Language-Action Models in Robotics](perception-representation.md) · `VLA-0163`
 - 2026-09-30 · [Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models](adaptation.md) · `VLA-0138`
 - 2026-09-30 · [Spike-driven Vision-Language-Action Model](action-system1.md) · `VLA-0126`

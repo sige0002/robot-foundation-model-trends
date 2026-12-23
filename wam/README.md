@@ -3,18 +3,42 @@
 
 [← データベース](../README.md)
 
-339 records · 正本: [papers.csv](../papers.csv)
+363 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 66 |
-| [dynamics](dynamics.md) | 46 |
-| [action-coupling](action-coupling.md) | 138 |
-| [planning](planning.md) | 58 |
-| [temporal-modeling](temporal-modeling.md) | 31 |
+| [world-representation](world-representation.md) | 69 |
+| [dynamics](dynamics.md) | 49 |
+| [action-coupling](action-coupling.md) | 148 |
+| [planning](planning.md) | 62 |
+| [temporal-modeling](temporal-modeling.md) | 35 |
 
 ## 論文
 
+- 2026-12-22 · [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](planning.md) · `WAM-0366`
+- 2026-12-22 · [Roll-JEPA: Compressing the World Without Losing Control](action-coupling.md) · `WAM-0365`
+- 2026-12-22 · [When World Models Stall: Execution-Conditioned Planning in Latent Space](planning.md) · `WAM-0364`
+- 2026-12-22 · [JEPA Dots 2: Toward General Physical Intelligence](action-coupling.md) · `WAM-0363`
+- 2026-12-22 · [CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models](action-coupling.md) · `WAM-0362`
+- 2026-12-22 · [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](world-representation.md) · `WAM-0361`
+- 2026-12-22 · [Mira-Action: Canonical Visual Action Maps for Robotic World Models](action-coupling.md) · `WAM-0360`
+- 2026-12-22 · [HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models](action-coupling.md) · `WAM-0359`
+- 2026-12-22 · [State-Readout Decoupling for Latent World Models](temporal-modeling.md) · `WAM-0358`
+- 2026-12-22 · [Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models](temporal-modeling.md) · `WAM-0357`
+- 2026-12-21 · [CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](action-coupling.md) · `WAM-0356`
+- 2026-12-21 · [DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision](dynamics.md) · `WAM-0355`
+- 2026-12-21 · [REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation](temporal-modeling.md) · `WAM-0354`
+- 2026-12-20 · [CLEAR: Combining Scene Changes and Action Trajectories for Robot Control](action-coupling.md) · `WAM-0353`
+- 2026-12-20 · [ChangeJEPA: Learning and Planning in the Space of Changes](planning.md) · `WAM-0352`
+- 2026-12-20 · [How World Models Misjudge Actions: A Case Study of LeWM](planning.md) · `WAM-0351`
+- 2026-12-20 · [Minimally Intrusive Distribution Regularization for End-to-End Latent World Models](world-representation.md) · `WAM-0350`
+- 2026-12-19 · [SlotWorld: A Fast Object-Centric World Model for Robot Learning](world-representation.md) · `WAM-0349`
+- 2026-12-19 · [Tactile World Models for Robotic Grasping and Manipulation](dynamics.md) · `WAM-0348`
+- 2026-12-19 · [Act by Drawing: Robot Actions as Pixels for World Action Models](action-coupling.md) · `WAM-0347`
+- 2026-12-19 · [Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation](action-coupling.md) · `WAM-0346`
+- 2026-12-19 · [I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation](dynamics.md) · `WAM-0345`
+- 2026-12-19 · [CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading](temporal-modeling.md) · `WAM-0344`
+- 2026-12-19 · [AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies](action-coupling.md) · `WAM-0343`
 - 2026-12-18 · [Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](temporal-modeling.md) · `WAM-0342`
 - 2026-12-18 · [Res-JEPA: Residual Prediction for Latent World Modeling](dynamics.md) · `WAM-0341`
 - 2026-12-18 · [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](action-coupling.md) · `WAM-0340`

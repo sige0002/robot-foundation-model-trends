@@ -33,7 +33,7 @@
 ### Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals
 
 - ID: `VLA-0361`
-- Published: 2026-12-17
+- Published: 2026-12-17 · Updated: 2026-12-20
 - Authors: Shuai Shao; Yao Li; Chenxi Li; Yuxuan Xiao; WeiKai Shi; Wuyang Zhang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.28606) · [PDF](https://arxiv.org/pdf/2612.28606)
@@ -52,8 +52,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-18 · Review: verified
-- arXiv v1 §3–4・Tables 1/2・付録Gを確認。実機は各課題50試行；成功は課題全体の規定段階と最終構成で判定。工場運用での品質保証ではない。 本文の明示リンクから当該実装、学習済み重み、ライセンスを確認できず。
+- Checked: 2026-12-22 · Review: verified
+- arXiv v1 §3–4・Tables 1/2・付録Gを確認。実機は各課題50試行；成功は課題全体の規定段階と最終構成で判定。工場運用での品質保証ではない。 本文の明示リンクから当該実装、学習済み重み、ライセンスを確認できず。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。
 
 ### π1: Action-native pre-training for long-horizon reasoning and dexterous control
 

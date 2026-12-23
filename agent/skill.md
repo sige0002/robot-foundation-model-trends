@@ -3,12 +3,62 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents
+
+- ID: `AGENT-0294`
+- Published: 2026-12-22
+- Authors: Xingwu Zhang; Jingyi Zhang; Yuxi Wei; Fan Feng; Duanyang Du; Changxu Wei; Zhiyu Zheng; Dongzhou Cheng; Xiaojuan Qi; Jiangning Zhang; Jiaxing Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37516) · [PDF](https://arxiv.org/pdf/2612.37516) · [Code](https://github.com/xwzhang221/RUA-Arena) · [Project](https://xwzhang221.github.io/RUA-Arena/)
+- Tags: RUA-Arena, recursive-self-improvement, practice-freeze-transfer, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+練習・更新物凍結・未見条件への転移の手順でロボットエージェントの自己改善ハーネスを比較する。
+
+**主な貢献**
+
+7ハーネス×3モデル、4ロボット・8室内シーン、4410エピソード。最大held-out成功68.9%、モデル能力と制限時間で優位ハーネスが変化（Isaac Simのベンチマーク、最大値はEmbodiedEvo/GPT-6.3 Astra）。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式projectの到達を確認。 公式シミュレーションサーバ・評価コードとApache-2.0 LICENSEを確認。HFリンクはOpenUSD資産で重みではない。表2の68.9%はEmbodiedEvo/GPT-6.3 Astraの値。実機汎化とは区別。
+
+### Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+
+- ID: `AGENT-0288`
+- Published: 2026-12-21
+- Authors: Jing Liu; Toshiaki Koike-Akino; Ye Wang; Alexander Schperberg; Kei Suzuki; Pu Wang; Moitreya Chatterjee; Daniel Nikovski
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35284) · [PDF](https://arxiv.org/pdf/2612.35284)
+- Tags: AALS-1T, single-demonstration, micro-practice
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人の1回の遠隔操作例から不足スキルを抽出し、小区間をシミュレーションで練習して組立スキルを段階改善する。
+
+**主な貢献**
+
+卓上板を90度回す課題で7初期向きすべてから目標姿勢へ到達した実験を報告。単一課題の検証で一般化には追加評価が必要。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### Scaling Unattended Evolution of Robot-Use Agents in the Real World
 
 - ID: `AGENT-0265`
-- Published: 2026-12-16
+- Published: 2026-12-16 · Updated: 2026-12-21
 - Authors: Ting Mao; Bin Qiu; Kai Cheng; Hao Shi; Yiming Meng; Yanming Shao; Yao Mu; Ping Luo
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.27471) · [PDF](https://arxiv.org/pdf/2612.27471) · [Code](https://github.com/PhysicalRSI/COHERE) · [Project](https://hydrofoooil.github.io/COHERE/)
@@ -27,8 +77,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-18 · Review: verified
-- arXiv v1の書誌・初稿日および本文の実機フリート評価と公式プロジェクトを確認。既知タスク群・著者環境での実測であり、展開境界にはセッション再起動がある。公式実装のcoevolve/とMIT LICENSEを確認: https://github.com/PhysicalRSI/COHERE/blob/main/LICENSE。外部基盤モデルの重み公開は別。
+- Checked: 2026-12-22 · Review: verified
+- arXiv v1の書誌・初稿日および本文の実機フリート評価と公式プロジェクトを確認。既知タスク群・著者環境での実測であり、展開境界にはセッション再起動がある。公式実装のcoevolve/とMIT LICENSEを確認: https://github.com/PhysicalRSI/COHERE/blob/main/LICENSE。外部基盤モデルの重み公開は別。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。
 
 ### RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
 

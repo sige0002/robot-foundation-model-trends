@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-23 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents
+
+- ID: `AGENT-0293`
+- Published: 2026-12-22
+- Authors: Ruotong Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37232) · [PDF](https://arxiv.org/pdf/2612.37232) · [Code](https://github.com/mikamikasuki/StreamingRUA)
+- Tags: StreamingRUA, reachable-choice, real-time, full-duplex
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+モデルの推論途中で動くことによって後から指示を変更できる範囲が狭まる問題を、到達可能性と余裕に基づき分析する。
+
+**主な貢献**
+
+シミュレーション7腕で理論境界の両側の成功差を検証し、Pandaの5制御器で余裕符号による結果分類98.9%を報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 README・Apache-2.0 LICENSE確認。元データと図は別CC BY 4.0。実機への同等性は未検証。
+
+### ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting
+
+- ID: `AGENT-0291`
+- Published: 2026-12-22
+- Authors: Wangyu Sun; Shuai Li; Yuhua Zheng; Naimeng Cang; Suoquan Wu; Yihong Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36391) · [PDF](https://arxiv.org/pdf/2612.36391)
+- Tags: ForceDuplex, full-duplex, force-feedback, revocable-command
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動作中にも自然言語と接触情報を受け付け、期限・版管理・取消可能な命令で高速制御器に指示する。
+
+**主な貢献**
+
+432対MuJoCo課題で完了90.0%対半二重38.9%、シミュレーションで取消中央値4ms。UR5実機は監督下の未知物体pick/place実演であり全ベンチマークの実機再現ではない。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
 
@@ -83,8 +133,8 @@ RoboDojoでヒントなし71.74%、ヒントあり74.44%、別機体のRoboVoLo 
 ### StreamRUA: Full-Duplex Streaming Robot-Use Agents
 
 - ID: `AGENT-0262`
-- Published: 2026-12-16
-- Authors: Lin Yao; Jian Ma; Junbiao Zhang; Yuanzhe Lan; Nuo Sun; Rui Wang; Xiaohan Yi; Shizhao Sun
+- Published: 2026-12-16 · Updated: 2026-12-21
+- Authors: Lin Yao
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.26902) · [PDF](https://arxiv.org/pdf/2612.26902) · [Code](https://github.com/synsis/StreamRUA)
 - Tags: streaming-agent, asynchronous-execution, commit-validation, override, simulation
@@ -102,8 +152,8 @@ VLMが操作コードを行単位で生成し、ロボット側が生成と並�
 
 **確認記録**
 
-- Checked: 2026-12-17 · Review: verified
-- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26902v1）。著者のシミュレーション評価であり実機遅延ではない。本文の公式GitHubの実装とMITライセンス https://github.com/synsis/StreamRUA/blob/main/LICENSE を確認。依存基盤モデルに対するライセンス・重みと区別し、本手法固有の重みはunknown。
+- Checked: 2026-12-22 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26902v1）。著者のシミュレーション評価であり実機遅延ではない。本文の公式GitHubの実装とMITライセンス https://github.com/synsis/StreamRUA/blob/main/LICENSE を確認。依存基盤モデルに対するライセンス・重みと区別し、本手法固有の重みはunknown。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。
 
 ### Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO
 

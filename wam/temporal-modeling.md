@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+35 records · Published date 降順（同日 ID 降順）
+
+### State-Readout Decoupling for Latent World Models
+
+- ID: `WAM-0358`
+- Published: 2026-12-22
+- Authors: Xianxin Lai; Ziyi Ding; Weiyu Chen; Xiao-Ping Zhang; Jiayu Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36436) · [PDF](https://arxiv.org/pdf/2612.36436)
+- Tags: SRD, recurrent-hidden-state, LeWM, PLDM, efficient-rollout
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+予測潜在を次の予測入力とする自己回帰を避け、GRU内部状態の軌跡を進めて各時刻の未来潜在を共有readoutから取り出す。
+
+**主な貢献**
+
+LeWM・PLDMを用いた4視覚目標到達課題で8条件中7条件の平均成功を改善、予測器パラメータ53–58%減・平均評価時間44%減と報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models
+
+- ID: `WAM-0357`
+- Published: 2026-12-22
+- Authors: Junjie Gao; Zixuan Zhang; Zhonghua Wu; Siyuan Song; Zengrong Lin; Jiaxin Liu; Qingyi Tao; Yicheng Wu; Wen Nuan; Chen Change Loy; Mir Feroskhan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36341) · [PDF](https://arxiv.org/pdf/2612.36341)
+- Tags: State-WAM, persistent-task-state, visual-memory, recurrent-reasoner
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+履歴画像の保持とタスク状態の持続的更新を区別し、過去の視覚証拠を統合する再帰的な状態推論器を備える。
+
+**主な貢献**
+
+RoboMME平均53.75%（RTP48.63%、再帰経路なし41.58%）、実機4タスク平均61.7%と報告。履歴KVと構造化状態監督を動作生成へ接続。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation
+
+- ID: `WAM-0354`
+- Published: 2026-12-21
+- Authors: Xinyuan Lv; Zhen Zhao; Bowei Zhang; Shuanghao Bai; Xinhua Wang; Shufang Zhang; Jian Tang; Lei Sun; Zhengping Che
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35153) · [PDF](https://arxiv.org/pdf/2612.35153) · [Project](https://theia0001.github.io/rearview/)
+- Tags: REARVIEW, memory-slots, asynchronous
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+固定個数の履歴スロットを更新し、未来世界モデルから選んだ一つの重要潜在時点を低頻度で政策へ渡す。
+
+**主な貢献**
+
+履歴の保持・未来フレーム選択を行動損失で学び、全身操作の段階達成スコアを最強比較先より24.3ポイント改善と報告。完全成功率ではない。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 公式サイトへの到達を確認。
+
+### CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading
+
+- ID: `WAM-0344`
+- Published: 2026-12-19
+- Authors: Yangming Zhang; Siyi Wu; Yuanbin Man; Miao Yin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31771) · [PDF](https://arxiv.org/pdf/2612.31771)
+- Tags: CadenceKV, KV-cache, offloading
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画拡散世界モデルの履歴KVをホストへ退避し、前チャンクと層内の推定から必要な履歴を先読みする。
+
+**主な貢献**
+
+34秒のMiniWorldロールアウトで長窓比1.90倍、RoboTwinでLingBot-VAの履歴KVピークGPUメモリ64%削減と同程度の成功を報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction
 
@@ -383,14 +483,14 @@ LIBERO評価で動的プラン伝送量36.1 MB→0.34 MB。40ステップ遅延�
 ### SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models
 
 - ID: `WAM-0194`
-- Published: 2026-11-27
+- Published: 2026-11-27 · Updated: 2026-12-19
 - Authors: Hang Yu; Wenrui Bao; Kunyang Li; Anh Dao; Yuzhang Shang; Mubarak Shah
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2611.36798) · [PDF](https://arxiv.org/pdf/2611.36798)
+- Links: [Paper](https://arxiv.org/abs/2611.36798) · [PDF](https://arxiv.org/pdf/2611.36798) · [Code](https://github.com/HangyuDemo/SReWAM)
 - Tags: SReWAM, V-JEPA, test-time-training, one-step-policy
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / unavailable / open-source
 
 **概要（日本語）**
 
@@ -402,8 +502,8 @@ V-JEPA特徴から直接メモリを書き込み、選択した行動エキス�
 
 **確認記録**
 
-- Checked: 2026-11-30 · Review: verified
-- 一次資料arXiv v1の書誌・日時と要旨を確認。 公開HTMLの本文を確認できなかったため、要旨の範囲で記述。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。
+- Checked: 2026-12-22 · Review: verified
+- 一次資料arXiv v1の書誌・日時と要旨を確認。 公開HTMLの本文を確認できなかったため、要旨の範囲で記述。 確認した論文・公式案内の範囲で実装・重み・実装ライセンス未確認。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 v2公開実装（PyTorch・JAX、MIT: https://github.com/HangyuDemo/SReWAM/blob/main/LICENSE）を確認。READMEが本手法の学習済み重みを配布していないと明記。上流JEPA-WAM重みとは区別。
 
 ### Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation
 

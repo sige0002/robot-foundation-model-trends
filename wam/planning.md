@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-58 records · Published date 降順（同日 ID 降順）
+62 records · Published date 降順（同日 ID 降順）
+
+### Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model
+
+- ID: `WAM-0366`
+- Published: 2026-12-22
+- Authors: Ciem Cornelissen; David Vander Mijnsbrugge; Pieter Simoens
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37544) · [PDF](https://arxiv.org/pdf/2612.37544)
+- Tags: diffusion-planner, reachable-subspace, long-horizon, MPC
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動なし観測列を学習した拡散パス生成器と凍結世界モデルによるMPCを接続し、遠い目標に向けて中間点を選ぶ。
+
+**主な貢献**
+
+複数経路の不一致と行動限界内の到達可能成分に基づく追従・先読み調整。4シミュレーション課題とIsaac Lab DROIDベンチマークで評価。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### When World Models Stall: Execution-Conditioned Planning in Latent Space
+
+- ID: `WAM-0364`
+- Published: 2026-12-22
+- Authors: Chen Lin; Hongwei Wang; Yiyang Tu; Jiacheng Zhou; Shuangkang Fang; Bin Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37206) · [PDF](https://arxiv.org/pdf/2612.37206) · [Code](https://github.com/Celveen/ECP-JEPA) · [Project](https://ecp-jepa.github.io/)
+- Tags: ECP, stall-detection, execution-history, latent-planning
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unavailable / open-source
+
+**概要（日本語）**
+
+世界モデルの目標距離だけでは同じ行動を再計画して停滞する場合に、実行済み潜在と未達成の身体状態を使い最適化コストを補正する。
+
+**主な貢献**
+
+学習パラメータ追加なし。PushObjの凍結ResNet WMで43.7→72.3%、AdaJEPA併用77.7%、PushT視覚シフト平均63.7%と報告（シミュレーション）。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式projectの到達を確認。 公式実装MIT LICENSEを確認。READMEはモデル重み・データを同梱しないと明記。ECP自体は学習パラメータ追加なし、上流世界モデルとは区別。
+
+### ChangeJEPA: Learning and Planning in the Space of Changes
+
+- ID: `WAM-0352`
+- Published: 2026-12-20
+- Authors: Liang Yao; Fan Liu; Hongbo Lu; Xiang Gu; Yijun Shen; Chuanyi Zhang; Pai Peng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32781) · [PDF](https://arxiv.org/pdf/2612.32781)
+- Tags: ChangeJEPA, geometric-change, compact-latents
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+位置・角度・見かけの大きさの累積変化のみをRGB軌道から学習し、現在と目標の変化へ近い行動系列を選ぶ。
+
+**主な貢献**
+
+特定幾何計画クラスで全未来状態と同じ順位を得る条件を示し、4シミュレーション課題で平均90.61%を報告。出力は各時点2〜6スカラー。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者がコード公開予定と明記。案内のGitHubは取得できず、公開実装とは扱わない。
+
+### How World Models Misjudge Actions: A Case Study of LeWM
+
+- ID: `WAM-0351`
+- Published: 2026-12-20
+- Authors: Yingjie Lei
+- Venue: ICLR 2027 (accepted; arXiv)
+- Links: [Paper](https://arxiv.org/abs/2612.32755) · [PDF](https://arxiv.org/pdf/2612.32755)
+- Tags: LeWM, action-sensitivity, CEM, counterfactual
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+LeWMの候補行動評価を実行結果と対照し、入力の観測欠落、行動符号化、スコア、エリート平均の不一致を個別介入で調べる。
+
+**主な貢献**
+
+Cubeのランク10行動射影、TwoRoomの実行時クリップ、Reacher速度欠落、PushTスコアの交差項を特定。推論時3変更は50ステップ成功を改善、試した学習・構造変更の確実な改善は未確認。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 本文結論でCEM以外未検証、DINO-WM/JEPA-WMはスコア不一致のみ確認した点を区別。
 
 ### JEPath: a world model for first-person navigation
 
@@ -908,7 +1008,7 @@ WAMの未来評価に混在する行動由来の変化と環境由来の変化�
 ### LiteNWM: Efficient Latent World Models for Onboard Visual Navigation in the Wild
 
 - ID: `WAM-0100`
-- Published: 2026-10-08
+- Published: 2026-10-08 · Updated: 2026-12-21
 - Authors: Linkai Liu; Yuntian Zhang; Zhenshan Bing; Chen Chen; Lingjuan Lyu; Shangguang Wang; Mengwei Xu; Dongqi Cai
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2610.12368)
@@ -927,8 +1027,8 @@ WAMの未来評価に混在する行動由来の変化と環境由来の変化�
 
 **確認記録**
 
-- Checked: 2026-10-09 · Review: needs-review
-- v1初稿・著者・題名、HTML III/IV-E,F/Vを確認: https://arxiv.org/html/2610.12368v1 。実装・重み・LICENSEは本文リンクとLiteNWM検索で未確認。限界: image-goalの3scene/30試行、RTX5090上の速度、manipulation転移未検証。速度値に不整合: 要旨/IV-EはNWM-S16.86×/NWM-XL128.00×、結論は18.39×/132.02×。その比率は貢献欄から除外。追補はTable IVのtiming境界/比率訂正と専用release。
+- Checked: 2026-12-22 · Review: needs-review
+- v1初稿・著者・題名、HTML III/IV-E,F/Vを確認: https://arxiv.org/html/2610.12368v1 。実装・重み・LICENSEは本文リンクとLiteNWM検索で未確認。限界: image-goalの3scene/30試行、RTX5090上の速度、manipulation転移未検証。速度値に不整合: 要旨/IV-EはNWM-S16.86×/NWM-XL128.00×、結論は18.39×/132.02×。その比率は貢献欄から除外。追補はTable IVのtiming境界/比率訂正と専用release。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。
 
 ### Reliability-Aware Future Conditioning for Temporally Robust Robot Manipulation
 

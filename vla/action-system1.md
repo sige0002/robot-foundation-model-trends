@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-69 records · Published date 降順（同日 ID 降順）
+72 records · Published date 降順（同日 ID 降順）
+
+### PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models
+
+- ID: `VLA-0381`
+- Published: 2026-12-22
+- Authors: Aleksandar Krnjaic; Guodong Long; Dinh Dang Khoa Le; Dikai Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36206) · [PDF](https://arxiv.org/pdf/2612.36206) · [Project](https://alek5k.github.io/plan_span/)
+- Tags: PlanSpan, adaptive-horizon, semi-Markov, inference-efficiency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLAの出力した行動列のうち何ステップを実行してから再観測するかを軽量方策で選ぶ。
+
+**主な貢献**
+
+半マルコフ決定過程として終端報酬で学習。MetaWorld 50タスク・2バックボーンで最良の各固定比較より成功率向上と推論呼出71.4–74.1%削減を報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公式projectの到達を確認。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial
+
+- ID: `VLA-0379`
+- Published: 2026-12-21
+- Authors: Khagendra Khatri; Moayed Daniel Daneshyari
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35884) · [PDF](https://arxiv.org/pdf/2612.35884)
+- Tags: quantization, layer-sensitivity, mixed-precision, LIBERO
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+量子化で破綻するVLAの特定層と、その層だけ高精度で残した場合の回復を分けて評価する。
+
+**主な貢献**
+
+Cosmos Policyの時間埋込の4bit丸めのみで97/100→0/100。対象層を保護した条件で48/50（元精度49/50）、グループ化4bit全体で49/50。疑似量子化のシミュレーションで速度・メモリ未計測。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Understanding Learnable Structure in Robot Learning with Epiplexity
+
+- ID: `VLA-0374`
+- Published: 2026-12-18
+- Authors: Noel Elias
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31631) · [PDF](https://arxiv.org/pdf/2612.31631)
+- Tags: supporting-foundation, epiplexity, action-tokenization
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+有限の計算資源で抽出可能な構造情報というepiplexityの考えをロボット行動データへ適用する研究。
+
+**主な貢献**
+
+行動離散化の粒度に対して学習可能な情報量が中間で最大になり、モデル規模・訓練時間に応じ最大点が移動することを報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 ロボットデータ上のトークン粒度評価を支援研究として収録。
 
 ### Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
 

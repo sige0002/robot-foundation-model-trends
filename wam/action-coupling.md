@@ -3,7 +3,257 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-138 records · Published date 降順（同日 ID 降順）
+148 records · Published date 降順（同日 ID 降順）
+
+### Roll-JEPA: Compressing the World Without Losing Control
+
+- ID: `WAM-0365`
+- Published: 2026-12-22
+- Authors: Fan Yang; Yuting Su; Yuncheng You; Zesen Gan; Fugui Fan; Ningyuan Zhao; Xiaobo Wang; Peiguang Jing
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37438) · [PDF](https://arxiv.org/pdf/2612.37438) · [Code](https://github.com/teee000/Roll-JEPA) · [Project](https://teee000.github.io/Roll-JEPA/)
+- Tags: Roll-JEPA, latent-compression, action-supervision, edge-policy
+- Model size: 20M (inference)
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+短い専門家行動列に条件付けた未来潜在予測と行動監督を同時学習し、不要な外観変動を抑えながら制御に必要な情報を保持する。
+
+**主な貢献**
+
+20M推論モデル。LIBERO40タスク96.7%、特徴共分散effective rank79%減、上位32/384 PCだけで120試行中113成功と報告。低ランクが直ちに崩壊とは限らない実例。 表9の4×4条件で元108/120→上位32PC113/120（差+4.17ポイント、95%区間−1.67〜10.00）。実機2課題は補助損失なし61/100対72/100。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 LIBERO実装公開と他3環境の公開予定をREADMEで確認。ルートの実装ライセンス・訓練済み重みは確認できずunknown。 本文表9・11・12で圧縮保持・チャネル介入・readoutの区別を確認。単一PC崩壊を支持する結果ではない。
+
+### JEPA Dots 2: Toward General Physical Intelligence
+
+- ID: `WAM-0363`
+- Published: 2026-12-22
+- Authors: Xianhao Pan; Hanchao Li; Yunxin Liu; Jiankai Sun; Luhui Hu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36972) · [PDF](https://arxiv.org/pdf/2612.36972)
+- Tags: JEPA-Dots-2, dual-latent, object-goal-query, cross-view
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指示非依存の物理ダイナミクスと指示に応じた対象・目標queryを分け、複数カメラから関係する情報を取り出す。
+
+**主な貢献**
+
+潜在の部分空間正則化を実施。LIBERO5シーンおよび実機TR2で目標変更・落下後の再把持例を報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models
+
+- ID: `WAM-0362`
+- Published: 2026-12-22
+- Authors: Feiyang Fu; Jianrong Zhang; Hehe Fan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36925) · [PDF](https://arxiv.org/pdf/2612.36925) · [Code](https://github.com/feiyangfu/CoRe-WAM)
+- Tags: CoRe-WAM, distribution-matching-distillation, recurrent-refinement, latency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+未来動画生成と行動生成を逐次行うWAMで、生徒の未来動画を教師側・生徒側の行動蒸留条件に共用し行動損失を動画生成へ伝える。
+
+**主な貢献**
+
+前chunkの行動潜在を再利用して少ステップ生成。RoboTwin2.0のPRO 6000で平均chunk推論5443.70→281.38ms（19.35倍）と報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式リポジトリの訓練・推論・評価コードを確認。LICENSE.txtはFlash-WAMのdistillation等をCC BY-NC 4.0、wan\_vaをApache-2.0と明記するが、CoRe-WAM固有のコード名との対応不明のため実装全体のライセンスはunknown。HFリンクは教師・データであり専用生徒重みは未確認。
+
+### Mira-Action: Canonical Visual Action Maps for Robotic World Models
+
+- ID: `WAM-0360`
+- Published: 2026-12-22
+- Authors: Zeyuan He; Tianjia Liu; Yang-Tian Sun; Zehuan Huang; Rui Wang; Yan-Pei Cao; Li Jiang; Xiaojuan Qi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36781) · [PDF](https://arxiv.org/pdf/2612.36781)
+- Tags: Mira-Action, canonical-coordinate-map, visual-action, cross-embodiment
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット表面の基準姿勢における座標を画素ごとに格納するマップを動作表現とし、動画予測の条件または出力に用いる。
+
+**主な貢献**
+
+共通の視覚動作表現から形態固有の動作を学習デコーダまたは最適化で復元。RoboTwin2.0および実機の位置変化・視覚外乱で評価。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models
+
+- ID: `WAM-0359`
+- Published: 2026-12-22
+- Authors: Xian Wu; Minghui Kung; Xuehang Yang; Liulong Ma
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36753) · [PDF](https://arxiv.org/pdf/2612.36753)
+- Tags: HA-WAM, V-JEPA, DINO, VAE, camera-dropout
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ネイティブV-JEPA潜在WAMに対し、頭部カメラの浅層へVAE、手首カメラの中間層へDINOの教師信号を訓練時のみ付加する。
+
+**主な貢献**
+
+層・視点別の補助監督とカメラ欠落を組み合わせ、LIBERO-Plusで頑健性向上を報告。推論時には教師と補助headを削除。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
+
+- ID: `WAM-0356`
+- Published: 2026-12-21
+- Authors: Qipeng Liu; Zeyu Yan; Qingbo Duan; Haojun Li; Wenzhao Lian
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35237) · [PDF](https://arxiv.org/pdf/2612.35237)
+- Tags: CPAR, single-step, action-refinement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+現在状態に時点に応じたノイズを加え未来を1ステップで予測し、疎な未来特徴を軽量行動デコーダへ段階注入する。
+
+**主な貢献**
+
+LIBERO98.1%、LIBERO-Plus78.2%、FastWAMとFastWAM-IDMに対してそれぞれ5倍超・9倍超の速度を報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### CLEAR: Combining Scene Changes and Action Trajectories for Robot Control
+
+- ID: `WAM-0353`
+- Published: 2026-12-20
+- Authors: Jingxin Wang; Mingya Liu; Zhihao Xie; Junchao Huang; Feifan Huang; Shucheng Tu; Yan Xia; Li Jiang; Xinting Hu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.33052) · [PDF](https://arxiv.org/pdf/2612.33052)
+- Tags: CLEAR, effect-space, ActionVAE
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外見上の変化と同一変化を生む異なる姿勢・経路・把持タイミングを分け、効果潜在と行動軌跡潜在を学習する。
+
+**主な貢献**
+
+効果空間に幾何関係を課し、未来特徴から行動潜在とflow expertを条件付け。LIBERO99.1%、RoboTwin clean/randomized 93.86/90.92%、実機3タスク68.9%を報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Act by Drawing: Robot Actions as Pixels for World Action Models
+
+- ID: `WAM-0347`
+- Published: 2026-12-19
+- Authors: Runzhong Huang; Jiayi Su; Xiaoqian Cheng; Mi Yan; Shengliang Deng; Xiaoguang Zhao; Zhizheng Zhang; He Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32223) · [PDF](https://arxiv.org/pdf/2612.32223)
+- Tags: action-panel, video-generation, pixel-action
+- Model size: Wan2.2-5B backbone
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画画面内の正規化パネルに現時点の状態と未来の6自由度手先姿勢を描画し、生成画素から解析的に行動を復号する。
+
+**主な貢献**
+
+別行動トークンを必要としないWan2.2-5Bの共同動画目的。LIBERO-Plus 88.1%、Franka6実機タスク75.8%、Galbot3タスク58.3%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation
+
+- ID: `WAM-0346`
+- Published: 2026-12-19
+- Authors: Xiang Liu; Jun Lei; Liulong Ma; Shuyan Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32128) · [PDF](https://arxiv.org/pdf/2612.32128)
+- Tags: Ego-LAM, human-video, VQ-VAE
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット・合成行動のVQ-VAEで実行可能なコードを学習し、映像側の潜在行動をそのコードへ直接整合する。
+
+**主な貢献**
+
+元CLAP方式比で映像から行動への再構成を人映像約12倍・ロボット約27倍改善と報告。VLA下流方策の検証は今後。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies
+
+- ID: `WAM-0343`
+- Published: 2026-12-19
+- Authors: Yafei Zhang; Nan Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.31402) · [PDF](https://arxiv.org/pdf/2612.31402)
+- Tags: AcrossWAM, feature-prediction, capacity-control
+- Model size: 0.88–0.90B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結系VLMの表現を64×512の政策用コンテキストへ変換し、0.2秒・0.4秒先の特徴予測を任意に付加する。
+
+**主な貢献**
+
+LIBERO-10の3シードで非予測83.7%、直接87.7%、残差85.7%、容量対照83.7%。直接予測の差の区間は−7.0〜16.7ポイントで、予測誤差改善は制御改善の確証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs
 
@@ -433,8 +683,8 @@ DINOv3とDepth Anything 3の特徴を言語・ロボット状態で絞り込み�
 ### WindowWorld0: The Interface Between Video Prediction and Robot Control
 
 - ID: `WAM-0292`
-- Published: 2026-12-14
-- Authors: Bingye Chen; Hao Dong; Hongfei Niu; Houlong Xiong; Naiting Zhong; Peisen Jia; Qian Zhu; Ran Cheng; Travis Davies; Wenqun Wang; Xinyi Xie; Xiuxiu Zhang; Yiyu Ren; Youchao Zhang; Youzhang He; Zechen Wang; Zhenqi Qiu; Ziyang Liu
+- Published: 2026-12-14 · Updated: 2026-12-21
+- Authors: Bingye Chen; Hao Dong; Hongfei Niu; Houlong Xiong; Naiting Zhong; Peisen Jia; Qian Zhu; Ran Cheng; Travis Davies; Wenqun Wang; Xiaoqi Li; Xinyi Xie; Xiuxiu Zhang; Yiyu Ren; Youchao Zhang; Youzhang He; Zechen Wang; Zhenqi Qiu; Ziyang Liu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.22650) · [PDF](https://arxiv.org/pdf/2612.22650)
 - Tags: WindowWorld0, video-action, measured-trajectory
@@ -452,8 +702,8 @@ DINOv3とDepth Anything 3の特徴を言語・ロボット状態で絞り込み�
 
 **確認記録**
 
-- Checked: 2026-12-15 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+- Checked: 2026-12-22 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。
 
 ### AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models
 

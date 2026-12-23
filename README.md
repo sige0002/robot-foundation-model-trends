@@ -3,8 +3,8 @@
 
 ロボット基盤モデルとその周辺技術の研究データベース。CSV を唯一の正本として、分類別の Markdown を自動生成します。VLA / WAM / Agent / Hybrid の技術地図を継続的に育てるための公開リサーチ基盤です。
 
-- 正本: [papers.csv](papers.csv) · 937 records
-- Last updated: 2026-12-21（source_checked の最大値。ビルド日時には依存しません）
+- 正本: [papers.csv](papers.csv) · 994 records
+- Last updated: 2026-12-23（source_checked の最大値。ビルド日時には依存しません）
 - スキーマ: [schema.json](schema.json) · [フィールド定義](SCHEMA.md)
 - 更新手順: [AGENTS.md](AGENTS.md)
 - ソフトウェアのライセンスは未選定です。各論文・コード・PDF の権利は各権利者に帰属します
@@ -13,11 +13,11 @@
 
 | 分類 | 論文数 |
 | --- | ---: |
-| [VLA · Vision–Language–Action](vla/README.md) | 272 |
-| [WAM · World / Action Models](wam/README.md) | 339 |
-| [Agent](agent/README.md) | 184 |
-| [Hybrid](hybrid/README.md) | 142 |
-| **合計** | **937** |
+| [VLA · Vision–Language–Action](vla/README.md) | 288 |
+| [WAM · World / Action Models](wam/README.md) | 363 |
+| [Agent](agent/README.md) | 194 |
+| [Hybrid](hybrid/README.md) | 149 |
+| **合計** | **994** |
 
 件数は実際の CSV 行から計算されます。分類は主な研究貢献に基づく整理で、論文の公式分類や能力保証ではありません。複数分類にまたがる性質は tags と説明に残し、重複登録を避けます。
 
@@ -25,35 +25,35 @@
 
 ### [VLA · Vision–Language–Action](vla/README.md)
 
-- [perception-representation](vla/perception-representation.md) (60)
+- [perception-representation](vla/perception-representation.md) (67)
 - [reasoning-system2](vla/reasoning-system2.md) (16)
-- [action-system1](vla/action-system1.md) (69)
-- [memory-temporal](vla/memory-temporal.md) (27)
-- [adaptation](vla/adaptation.md) (100)
+- [action-system1](vla/action-system1.md) (72)
+- [memory-temporal](vla/memory-temporal.md) (29)
+- [adaptation](vla/adaptation.md) (104)
 
 ### [WAM · World / Action Models](wam/README.md)
 
-- [world-representation](wam/world-representation.md) (66)
-- [dynamics](wam/dynamics.md) (46)
-- [action-coupling](wam/action-coupling.md) (138)
-- [planning](wam/planning.md) (58)
-- [temporal-modeling](wam/temporal-modeling.md) (31)
+- [world-representation](wam/world-representation.md) (69)
+- [dynamics](wam/dynamics.md) (49)
+- [action-coupling](wam/action-coupling.md) (148)
+- [planning](wam/planning.md) (62)
+- [temporal-modeling](wam/temporal-modeling.md) (35)
 
 ### [Agent](agent/README.md)
 
-- [planning](agent/planning.md) (28)
-- [code](agent/code.md) (44)
-- [skill](agent/skill.md) (26)
-- [tool](agent/tool.md) (38)
-- [memory](agent/memory.md) (25)
-- [replanning](agent/replanning.md) (23)
+- [planning](agent/planning.md) (29)
+- [code](agent/code.md) (47)
+- [skill](agent/skill.md) (28)
+- [tool](agent/tool.md) (39)
+- [memory](agent/memory.md) (26)
+- [replanning](agent/replanning.md) (25)
 
 ### [Hybrid](hybrid/README.md)
 
-- [vla-agent](hybrid/vla-agent.md) (70)
-- [vla-wam](hybrid/vla-wam.md) (41)
-- [wam-agent](hybrid/wam-agent.md) (18)
-- [vla-wam-agent](hybrid/vla-wam-agent.md) (13)
+- [vla-agent](hybrid/vla-agent.md) (72)
+- [vla-wam](hybrid/vla-wam.md) (44)
+- [wam-agent](hybrid/wam-agent.md) (19)
+- [vla-wam-agent](hybrid/vla-wam-agent.md) (14)
 
 WAM の world-representation には、ロボットで使われる表現学習や動画基盤モデルなどの支援的研究も含められます。その場合は supporting-foundation などのタグと概要で位置づけを明記し、ロボット方策を直接学習した論文と混同しません。
 

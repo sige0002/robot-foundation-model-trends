@@ -3,7 +3,82 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-41 records · Published date 降順（同日 ID 降順）
+44 records · Published date 降順（同日 ID 降順）
+
+### PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh
+
+- ID: `HYBRID-0246`
+- Published: 2026-12-22
+- Authors: Di Wu; Xiaohui Wang; Rongtian Shen; Lihao Shang; Zhiwei Feng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.37657) · [PDF](https://arxiv.org/pdf/2612.37657) · [Project](https://wu-didi.github.io/PipeKV/)
+- Tags: PipeKV, flow-matching, KV-cache, latency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+古い観測のKVで行動生成を先に開始し、新観測のKVを段階的に反映することで知覚と生成を並行化する。
+
+**主な貢献**
+
+混合KVを訓練で再現しπ0.5でLIBERO96.45%・時間27.9%減、Fast-WAMでRoboTwin2.0成功91.06%・26.6%減、実機動的条件も評価。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公式projectの到達を確認。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Scaling Reinforcement Learning in World Models for Generalist Embodied Agents
+
+- ID: `HYBRID-0245`
+- Published: 2026-12-21
+- Authors: Zhilong Zhang; Yihao Sun; Longfei Li; Hao Luo; Da Peng; Yucheng Wang; Guanghao Li; Juncheng Mu; Heyuan Yao; Yang Yu; Ceyuan Yang; Qian Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35592) · [PDF](https://arxiv.org/pdf/2612.35592)
+- Tags: Omni, world-model-RL, task-construction, PPO
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人間の一人称動画・UMI・実機軌跡から多視点の行動条件付き世界モデルを適応し、既存動画からタスク候補を生成・検証する。
+
+**主な貢献**
+
+世界モデル内の並列ロールアウトでVLAをPPO更新する。著者は1024タスク・16384初期シーンへの拡張で未見実機228タスクの成功率41.58→70.70%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Boosting Compositional Generalization in VLAs with World Understanding from JEPA
+
+- ID: `HYBRID-0241`
+- Published: 2026-12-21
+- Authors: Miao Jin; Xin Zhou; Zhaoyang Shi; Xinzhu Dong; Wuxuan Gong; Chen Wei; Xiaobo Liu; Guoping Du; Jitong Huo; Pengbo Wang; Weiran Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.33834) · [PDF](https://arxiv.org/pdf/2612.33834)
+- Tags: JEPA, compositional-generalization, action-expert
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画事前学習JEPAの状態特徴を凍結π0.5の行動専門部へ接続する。
+
+**主な貢献**
+
+RoboCasa365では単一スキルに対する改善と組合せへの改善は一致せず、JEPAの直接action expert条件付けで組合せ成功が基準比約4倍。シミュレーション評価。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### NaviWAM: Coupled World-Action Prediction for Embodied Navigation
 

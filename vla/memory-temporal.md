@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-27 records · Published date 降順（同日 ID 降順）
+29 records · Published date 降順（同日 ID 降順）
+
+### MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs
+
+- ID: `VLA-0380`
+- Published: 2026-12-22
+- Authors: Daesol Cho; Wontaek Kim; Donghoon Baek; Jeongeun Park; Jinwoong Park; Akash Iyer; Joobee Park; Andrew Lieu; Jeonghwan Kim; Vineet Kulkarni; Jude Rifai; MinKi Kim; JinSeong Park; Seong-yeol Yoo; Jeyoun Dong; Joonho Lee; Sehoon Ha
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36166) · [PDF](https://arxiv.org/pdf/2612.36166) · [Project](https://dscho1234.github.io/MemSeek/)
+- Tags: MemSeek, humanoid, spatial-memory, active-perception
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視野内の探索と視野外物体への再接近を地図に紐付く物体記憶およびゲート付き経路で学習する全身VLA。
+
+**主な貢献**
+
+60時間の全身・手・首操作データを収集。G1実機の予備実験では探索時間がスクリプト走査より39.8%、隠れ目標探索時間がπ0.5より64.2%短縮。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公式projectの到達を確認。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies
+
+- ID: `VLA-0377`
+- Published: 2026-12-21
+- Authors: Chongyi Wang; Jianing Liang; Jiacheng Qv; Jiarui Zhu; Xiaoting Ye; Hengyang Zhou; Jianshan Yang; Yipeng Yu; Jian Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35054) · [PDF](https://arxiv.org/pdf/2612.35054)
+- Tags: closed-loop-memory, quantization, physical-margin
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動復元誤差ではなく、フィードバック後に残る偏差と物理許容幅を基準に記憶ビットを配分する。
+
+**主な貢献**
+
+RoboMME RouteStickで同じ圧縮条件下の候補記憶が53/128対17/128。より小さい全体行動誤差がより良い閉ループ結果とは限らないことを示す。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models
 

@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-66 records · Published date 降順（同日 ID 降順）
+69 records · Published date 降順（同日 ID 降順）
+
+### World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction
+
+- ID: `WAM-0361`
+- Published: 2026-12-22
+- Authors: Nan Sun; Runze Suo; Yongkun Yang; Lishan Yang; Wenxuan Song; Qinlei Xie; Ryan Ruihan Gao; Yujia Zeng; Qiwei Li; Jiaxi Song; Kangchen Lv; Jun Guo; Long Qian; Wen Ye; Mengzhen Liu; Zhengshen Zhang; Xiaoshen Han; Jiahang Cao; Hengkai Tan; Qize Yu; Hang Lai; Heyun Wang; Jihong Zhu; Xuanhan Wang; Xinghang Li; Tao Kong; Jingkuan Song; David Hsu; Huaping Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36783) · [PDF](https://arxiv.org/pdf/2612.36783)
+- Tags: WRP, egocentric-video, semantic-representation, geometric-representation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画像再構成ではなく意味・時空間・幾何表現の予測を通じ、多種の行動経験を統合する世界行動モデル。
+
+**主な貢献**
+
+著者は人間一人称動画10000時間のみの事前学習が実機軌跡1000時間の事前学習に匹敵し併用で改善すると報告。公開予定であり配布未確認。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者はデータ・重み・コードの将来公開を記載。
+
+### Minimally Intrusive Distribution Regularization for End-to-End Latent World Models
+
+- ID: `WAM-0350`
+- Published: 2026-12-20
+- Authors: Zhongliang Yu; Xiqiao Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32733) · [PDF](https://arxiv.org/pdf/2612.32733)
+- Tags: MIGReg, JEPA, distribution-regularization, collapse
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+エンドツーエンド潜在世界モデルの分布正則化を直交部分空間へ分け、回転直交フレームで安定した勾配を得る。
+
+**主な貢献**
+
+追加学習パラメータなしで部分空間の制約と予測自由度を両立する設計。4視覚制御ベンチで計画・状態読み出し・シード間安定性を評価。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### SlotWorld: A Fast Object-Centric World Model for Robot Learning
+
+- ID: `WAM-0349`
+- Published: 2026-12-19
+- Authors: Liangguang Zhou; Charles Cheng Ji; Tianxing Zhou; Lerrel Pinto; Nicklas Hansen; Irmak Guzey
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32619) · [PDF](https://arxiv.org/pdf/2612.32619) · [Code](https://github.com/slotworld/slotworld) · [Project](https://slotworld.github.io/)
+- Tags: SlotWorld, object-slots, latent-dynamics
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+少数の物体スロットと行動条件付きダイナミクスを共同学習して長期ロールアウトを行う世界モデル。
+
+**主な貢献**
+
+物体単位の小状態で生成速度を改善し、想像内エアホッケー方策学習29秒と動画世界モデル内15時間超の比較を報告。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv書誌・要旨・公式projectを確認。著者実装のREADME・ソースツリー・MIT LICENSE（https://github.com/slotworld/slotworld/blob/main/LICENSE）を確認。HF https://huggingface.co/SlotWorld/checkpoints のMIT記載と複数taskのworld/last.pthファイルを確認。公開データ・全比較実装・学習済み方策の公開とは区別。
 
 ### UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation
 

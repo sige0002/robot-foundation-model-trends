@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-44 records · Published date 降順（同日 ID 降順）
+47 records · Published date 降順（同日 ID 降順）
+
+### VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation
+
+- ID: `AGENT-0292`
+- Published: 2026-12-22
+- Authors: Tianqi Zhu; Jiangtong Wang; Cong Li; Jianliang Mao; Jun Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36946) · [PDF](https://arxiv.org/pdf/2612.36946) · [Project](https://vsap-robot.github.io/)
+- Tags: VSAP, visual-servoing, MPC, disturbance-observer
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+オフラインのエージェントが画像特徴、参照値、物理制約とフェーズ処理を宣言的な仕様へ編成し、実行中は固定MPCが視覚サーボを担う。
+
+**主な貢献**
+
+外乱オブザーバで目標運動・モデル誤差を扱う。人間のデモ1本から仕様を作成しLIBERO-Dynamicと実機の成立性を評価。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公式projectの到達を確認。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+
+### LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents
+
+- ID: `AGENT-0289`
+- Published: 2026-12-22
+- Authors: Dongping Liu; Wei Xiong; Chao Hua; Fei Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36158) · [PDF](https://arxiv.org/pdf/2612.36158) · [Code](https://github.com/LongShine-AI-Research/LongRua-Mech)
+- Tags: LongRua-Mech, runtime-contract, physical-verification, contact-servo, RoboDojo
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+上位のコード方策による動作選択と下位ホストによる物理的な状態・証拠の管理を分離し、観測の鮮度や把持確認を追跡する。
+
+**主な貢献**
+
+観測allowlist、動作版付きcustody ledger、三値証拠と選択的release許可、25Hz接触サーボ。RoboDojo-Sim 4次元の1700エピソードを局所評価（単一seed、Open抜き、公式確認未了）。 公式リポジトリ掲載の局所値は等次元平均88.27%、プール87.18%。既定安全ガードoffの結果。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 著者リポジトリのREADME・ソースツリー・Apache-2.0 LICENSEを確認。SAM3は外部事前学習重み。評価は局所4軸で安全認証ではない。
+
+### Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
+
+- ID: `AGENT-0285`
+- Published: 2026-12-19
+- Authors: Zijian Yang; Jianqin Yin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.32182) · [PDF](https://arxiv.org/pdf/2612.32182)
+- Tags: IK, generated-controller, regression
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+LLM生成の双腕制御プログラムを固定し、逆運動学ソルバー設定だけを変えた場合の成功変化をシミュレーションで分析。
+
+**主な貢献**
+
+引出しタスクで副目的変更により82.8%→47.5%。最初に候補が異なる問い合わせだけを復元する介入で失敗原因を追跡し、成功済み配置での回帰検証の必要性を示す。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
 

@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+26 records · Published date 降順（同日 ID 降順）
+
+### HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
+
+- ID: `AGENT-0290`
+- Published: 2026-12-22
+- Authors: Gio Huh; Cayden Gu; Takara E. Truong; Justin Gu; C. Karen Liu; Guy Tevet
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.36163) · [PDF](https://arxiv.org/pdf/2612.36163)
+- Tags: HomeBody, humanoid, semantic-map, exploration
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+未知の室内を自律探索して空間意味情報を蓄積し、言語目標に応じて既存スキルを組み合わせるヒューマノイド基盤。
+
+**主な貢献**
+
+タスク専用学習なしの実機G1で探索・記憶・計画修正を統合し、複数タスクにおける空間情報と意味情報の組合せを比較。
+
+**確認記録**
+
+- Checked: 2026-12-23 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
 
 ### From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
 
@@ -33,7 +58,7 @@
 ### Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
 
 - ID: `AGENT-0279`
-- Published: 2026-12-18
+- Published: 2026-12-18 · Updated: 2026-12-22
 - Authors: Yuxuan Yan; Shiqi Jiang; Siru Chen; Ruichun Ma; Yifan Yang; Xin Ding; Ting Cao; Qianqian Yang; Zhiguo Shi; Yuanchao Shu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.30218) · [PDF](https://arxiv.org/pdf/2612.30218)
@@ -52,8 +77,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-21 · Review: verified
-- arXiv v1の書誌・初稿日・要旨を確認。 要旨の公開実装リンクは掲載されているが、確認時にGitHubの公開ツリーを取得できず、配布はunknown。リンクのMMI-Navはデータセットで重みではない。 公式コード・専用重み・実装ライセンスの公開は未確認。
+- Checked: 2026-12-23 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 要旨の公開実装リンクは掲載されているが、確認時にGitHubの公開ツリーを取得できず、配布はunknown。リンクのMMI-Navはデータセットで重みではない。 公式コード・専用重み・実装ライセンスの公開は未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 改訂コメントは結果・評価記述更新。掲載のGitHubは404、HFデータセットは401で、実装・重みの公開状況は未確認。
 
 ### LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation
 

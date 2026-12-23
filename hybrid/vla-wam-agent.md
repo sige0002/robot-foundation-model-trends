@@ -3,15 +3,40 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-13 records · Published date 降順（同日 ID 降順）
+14 records · Published date 降順（同日 ID 降順）
+
+### DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+
+- ID: `HYBRID-0244`
+- Published: 2026-12-21
+- Authors: Sharpa; Shuai Chen; Yiming Chen; Yiyang Chen; Zhongxi Chen; Zhijie Deng; Xiaoyang Du; Haotian He; Xiao Huang; Jiachun Jin; Jiacheng Li; Yaping Li; Zhanhui Lin; Xiangcheng Liu; Zhihong Liu; Haonan Wang; Yiqing Wang; Xiaoqian Wu; Ziheng Xi; Xiao Xia; Wei Xiao; Congsheng Xu; Yi Yang; Mingzhe Ye; Wenchao Yue; Qi Zhang; Zhisheng Zheng; Jianbo Zhou; Zetong Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.35449) · [PDF](https://arxiv.org/pdf/2612.35449) · [Project](https://dexwla.github.io)
+- Tags: DexWLA, dexterity, tactile, critic
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+汎用VLMの意味推論と多指操作の反応的な世界言語行動モデルを分離し、触覚を含む異種データで学習する。
+
+**主な貢献**
+
+実機Sharpa Northで25Hz、10タスクzero-shot65%、接触6課題の微調整比較を報告。ユーザー割込反応平均146.6msは著者条件での値。
+
+**確認記録**
+
+- Checked: 2026-12-22 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 公式サイトへの到達を確認。 著者サイトはComing soonのみ。
 
 ### Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
 
 - ID: `HYBRID-0221`
-- Published: 2026-12-11
-- Authors: Thinker Team; Peng Gao; Jichao Jiao; Wenhao Li; Chen Liao; Daqin Luo; Baiyu Pan; Xiao Ren; Jiyuan Wang; Yiming Wang; Xiongwei Zhao; Yu Zheng
+- Published: 2026-12-11 · Updated: 2026-12-21
+- Authors: Thinker Team; Peng Gao; Jichao Jiao; Wenhao Li; Chen Liao; Daqin Luo; Zihao Mao; Baiyu Pan; Xiao Ren; Jiyuan Wang; Yiming Wang; Xiongwei Zhao; Yu Zheng
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.18668) · [PDF](https://arxiv.org/pdf/2612.18668)
+- Links: [Paper](https://arxiv.org/abs/2612.18668) · [PDF](https://arxiv.org/pdf/2612.18668) · [Project](https://thinkercosmos.ubtrobot.com/thinker-rsi/)
 - Tags: Thinker-RSI, robot-harness, policy-improvement
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -27,8 +52,8 @@ VLA、WAM、幾何ベースの動作生成、逆運動学を、推論・技能�
 
 **確認記録**
 
-- Checked: 2026-12-14 · Review: verified
-- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 本文のSenseNova-RoboRSIは先行・関連モデル。公開されている同モデルの実装と27B重みをThinker-RSI自体の公開とは扱わない。
+- Checked: 2026-12-22 · Review: verified
+- arXiv版履歴・要旨およびHTMLの手法・評価の関連箇所を確認。実装・重みは実行していない。 本文のSenseNova-RoboRSIは先行・関連モデル。公開されている同モデルの実装と27B重みをThinker-RSI自体の公開とは扱わない。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 公式プロジェクトリンクの到達を確認。
 
 ### Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
 
