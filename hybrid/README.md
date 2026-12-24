@@ -3,17 +3,30 @@
 
 [← データベース](../README.md)
 
-149 records · 正本: [papers.csv](../papers.csv)
+162 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 72 |
-| [vla-wam](vla-wam.md) | 44 |
-| [wam-agent](wam-agent.md) | 19 |
+| [vla-agent](vla-agent.md) | 77 |
+| [vla-wam](vla-wam.md) | 50 |
+| [wam-agent](wam-agent.md) | 21 |
 | [vla-wam-agent](vla-wam-agent.md) | 14 |
 
 ## 論文
 
+- 2026-12-23 · [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](vla-wam.md) · `HYBRID-0259`
+- 2026-12-23 · [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](vla-wam.md) · `HYBRID-0258`
+- 2026-12-23 · [RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation](vla-agent.md) · `HYBRID-0257`
+- 2026-12-23 · [ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency](vla-wam.md) · `HYBRID-0256`
+- 2026-12-23 · [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](vla-wam.md) · `HYBRID-0255`
+- 2026-12-23 · [Agent-Guided Reinforcement Learning for Robot Policy Improvement](vla-agent.md) · `HYBRID-0254`
+- 2026-12-23 · [HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation](vla-wam.md) · `HYBRID-0253`
+- 2026-12-23 · [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](wam-agent.md) · `HYBRID-0252`
+- 2026-12-23 · [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](vla-agent.md) · `HYBRID-0251`
+- 2026-12-23 · [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](vla-wam.md) · `HYBRID-0250`
+- 2026-12-23 · [Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping](vla-agent.md) · `HYBRID-0249`
+- 2026-12-23 · [Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN](vla-agent.md) · `HYBRID-0248`
+- 2026-12-22 · [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](wam-agent.md) · `HYBRID-0247`
 - 2026-12-22 · [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](vla-wam.md) · `HYBRID-0246`
 - 2026-12-21 · [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](vla-wam.md) · `HYBRID-0245`
 - 2026-12-21 · [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](vla-wam-agent.md) · `HYBRID-0244`

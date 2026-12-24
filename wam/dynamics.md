@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-49 records · Published date 降順（同日 ID 降順）
+53 records · Published date 降順（同日 ID 降順）
+
+### The Geometry of Action-Induced Change in World Models
+
+- ID: `WAM-0374`
+- Published: 2026-12-23
+- Authors: Yupu Yao; Lu Cheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39633) · [PDF](https://arxiv.org/pdf/2612.39633)
+- Tags: Locally-Linear-WM, low-rank-update, action-geometry, latent-planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+高次元状態全体を残し、状態依存で回転する局所的な低次元作用部分空間と動作依存座標混合に遷移を分解する。
+
+**主な貢献**
+
+4視覚制御ベンチマーク3シード平均93.3%（LeWM比10ポイント改善）と計画遅延9.66分の1。部分空間固定では5.9ポイント低下。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表1–2,4,15: 局所95%応答ランク4.5〜18.4、状態全体73〜99。平均Solve 572.4→59.3ms（画像encoder除外）、固定初期部分空間劣化の比較95%区間+4.0〜7.8pp。高次元状態自体の崩壊やLaWAMを評価していない。
+
+### DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models
+
+- ID: `WAM-0371`
+- Published: 2026-12-23
+- Authors: Haobo Li; Yanhong Zeng; Zeyu Lou; ZePeng Lin; Haoran Qian; Qin Zhao; Zhihao Xie; Zhipeng Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39173) · [PDF](https://arxiv.org/pdf/2612.39173) · [Code](https://github.com/robbyant-research/DreamTamer)
+- Tags: DreamTamer, action-conditioned-video, seed-variance, RL-post-training
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+同一入力でも動作結果がサンプリング乱数で変わる動画世界モデルの問題を、生成初期へのRLと運動・視覚の複合報酬で抑える。
+
+**主な貢献**
+
+画像類似報酬だけで動作を抑えてしまう現象を報告。RoboArena実軌跡の成功再現率はCtrl-World 72.7%に対しDreamTamer 90.6%。実ロボット方策の成功率とは別。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公式学習・評価実装、独自コードMIT: https://github.com/robbyant-research/DreamTamer/blob/main/LICENSE 。HF3種policy.ptはアダプタのみ: https://huggingface.co/Robbyant-Research/DreamTamer 。基盤重みの利用条件は別。 HTML §3.2–4.4表5: RoboArena128実軌跡×4予測。成功再現率は生成結果の正解との一致に関する評価で閉ループ実行成功率でない。
+
+### LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
+
+- ID: `WAM-0370`
+- Published: 2026-12-23
+- Authors: Zeru Zhao; Junhao Li; Yujun Liang; Yuzhi Jiang; Aoyang Li; Han Ding; Lijun Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39159) · [PDF](https://arxiv.org/pdf/2612.39159)
+- Tags: LatentBFM, TD-JEPA, humanoid, reference-metric
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ヒューマノイドの姿勢・動作・報酬を統一方策で扱う行動基盤モデルにTD-JEPAを採用し、オンライン学習時の非等方潜在座標を参照計量で整合する。
+
+**主な貢献**
+
+G1シミュレーションの姿勢300目標で270を保持（UFO 241）。物理G1でも固定ポリシーを50Hzで動作させる。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Fine-Tuning World Models Without Losing Their Sense of External Forces
+
+- ID: `WAM-0369`
+- Published: 2026-12-23
+- Authors: Niraj Pudasaini; Nikolaus Correll
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38820) · [PDF](https://arxiv.org/pdf/2612.38820)
+- Tags: force-observability, system-identification, fine-tuning, external-force
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外力未計測のロボットログを使う世界モデルの微調整が、外力と自発運動の識別性能を失わせる問題を調べる。
+
+**主な貢献**
+
+シミュレーションG1の20N牽引では未記録外力で微調整した場合の検出2%、外力なし98%。元モデル外力推定を補助入力とした学習で感度を保持。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML 手法・実験確認。計測外力のない行動ログからの外力感度喪失はシミュレーションで検証、元モデルの外力推定を補助入力として利用。外部ソルバ・upstreamコードと専用実装は区別。
 
 ### DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision
 

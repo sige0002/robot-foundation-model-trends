@@ -3,12 +3,37 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-148 records · Published date 降順（同日 ID 降順）
+149 records · Published date 降順（同日 ID 降順）
+
+### Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions
+
+- ID: `WAM-0368`
+- Published: 2026-12-23
+- Authors: Yating Lin; Necmiye Ozay; Yixin Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38386) · [PDF](https://arxiv.org/pdf/2612.38386)
+- Tags: TGM, transduction, diffusion, out-of-support
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+学習範囲外の条件を既知条件と変位の組で表し、生成モデルの速度場・ノイズ除去関数に双線形補正を学習する。
+
+**主な貢献**
+
+適用可能な条件の構造仮定を明示し、接触操作では未来状態予測と逆動力学にも適用。実機を含む未見条件で比較。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### Roll-JEPA: Compressing the World Without Losing Control
 
 - ID: `WAM-0365`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-23
 - Authors: Fan Yang; Yuting Su; Yuncheng You; Zesen Gan; Fugui Fan; Ningyuan Zhao; Xiaobo Wang; Peiguang Jing
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.37438) · [PDF](https://arxiv.org/pdf/2612.37438) · [Code](https://github.com/teee000/Roll-JEPA) · [Project](https://teee000.github.io/Roll-JEPA/)
@@ -27,8 +52,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 LIBERO実装公開と他3環境の公開予定をREADMEで確認。ルートの実装ライセンス・訓練済み重みは確認できずunknown。 本文表9・11・12で圧縮保持・チャネル介入・readoutの区別を確認。単一PC崩壊を支持する結果ではない。
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 LIBERO実装公開と他3環境の公開予定をREADMEで確認。ルートの実装ライセンス・訓練済み重みは確認できずunknown。 本文表9・11・12で圧縮保持・チャネル介入・readoutの区別を確認。単一PC崩壊を支持する結果ではない。 2026-12-24再確認: v2改訂コメントおよび要旨でRoboTwin 2.0の86.3/83.2%→86.3/83.7%訂正（元の数値訂正で新規実験効果とは扱わない）。公式project到達確認、v2 HTML関連表確認。
 
 ### JEPA Dots 2: Toward General Physical Intelligence
 
@@ -83,10 +108,10 @@
 ### Mira-Action: Canonical Visual Action Maps for Robotic World Models
 
 - ID: `WAM-0360`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-23
 - Authors: Zeyuan He; Tianjia Liu; Yang-Tian Sun; Zehuan Huang; Rui Wang; Yan-Pei Cao; Li Jiang; Xiaojuan Qi
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.36781) · [PDF](https://arxiv.org/pdf/2612.36781)
+- Links: [Paper](https://arxiv.org/abs/2612.36781) · [PDF](https://arxiv.org/pdf/2612.36781) · [Project](https://vast-eden.ai/?p=mira-action)
 - Tags: Mira-Action, canonical-coordinate-map, visual-action, cross-embodiment
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -102,8 +127,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 2026-12-24再確認: v2で公式projectリンク追記、要旨の手法・結果は同等。公式サイト到達、動的Loading表示のため実装・重み未確認。
 
 ### HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models
 

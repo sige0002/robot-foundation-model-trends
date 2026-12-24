@@ -8,7 +8,7 @@
 ### Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model
 
 - ID: `WAM-0366`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-23
 - Authors: Ciem Cornelissen; David Vander Mijnsbrugge; Pieter Simoens
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.37544) · [PDF](https://arxiv.org/pdf/2612.37544)
@@ -27,8 +27,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 2026-12-24再確認: v2要旨はv1と一致、第一著者2名の共著注記を確認。本文詳細の差異は未評価。
 
 ### When World Models Stall: Execution-Conditioned Planning in Latent Space
 

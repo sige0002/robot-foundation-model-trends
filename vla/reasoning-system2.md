@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+17 records · Published date 降順（同日 ID 降順）
+
+### IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation
+
+- ID: `VLA-0393`
+- Published: 2026-12-23
+- Authors: Xinzhu Dong; Xin Zhou; Zhaoyang Shi; Siting Li; Wuxuan Gong; Miao Jin; Chen Wei; Xiaobo Liu; Pengbo Wang; Weiran Xu; Sheng Gao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38776) · [PDF](https://arxiv.org/pdf/2612.38776)
+- Tags: IFRoboEval, instruction-following, conditional-requirements, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+対象選択・終端状態・動作順序・過程の要求を個別、同時または条件付きで組み合わせた指示追従ベンチマーク。
+
+**主な貢献**
+
+LIBERO40タスクから候補約1700、評価用416タスクを作成。6方策の通常成功と全指示満足が異なることを示す。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models
 

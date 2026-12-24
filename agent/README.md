@@ -3,19 +3,27 @@
 
 [← データベース](../README.md)
 
-194 records · 正本: [papers.csv](../papers.csv)
+202 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 29 |
+| [planning](planning.md) | 31 |
 | [code](code.md) | 47 |
-| [skill](skill.md) | 28 |
-| [tool](tool.md) | 39 |
-| [memory](memory.md) | 26 |
-| [replanning](replanning.md) | 25 |
+| [skill](skill.md) | 29 |
+| [tool](tool.md) | 41 |
+| [memory](memory.md) | 28 |
+| [replanning](replanning.md) | 26 |
 
 ## 論文
 
+- 2026-12-23 · [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](memory.md) · `AGENT-0302`
+- 2026-12-23 · [Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement](planning.md) · `AGENT-0301`
+- 2026-12-23 · [What Makes a Good Harness for Robot-Use Agents?](tool.md) · `AGENT-0300`
+- 2026-12-23 · [Not Your Average Joe: Role-Guided Robot Acclimation at Deployment](memory.md) · `AGENT-0299`
+- 2026-12-23 · [JevBot: Embodied Decision Models as Efficient Robot-Use Agents](skill.md) · `AGENT-0298`
+- 2026-12-23 · [Litchi: A Multiscale Agentic Simulator for Physical AI](tool.md) · `AGENT-0297`
+- 2026-12-22 · [maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis](replanning.md) · `AGENT-0296`
+- 2026-12-22 · [Anytime Spatio-Semantic 3D Grounding for Online Navigation](planning.md) · `AGENT-0295`
 - 2026-12-22 · [RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](skill.md) · `AGENT-0294`
 - 2026-12-22 · [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](replanning.md) · `AGENT-0293`
 - 2026-12-22 · [VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation](code.md) · `AGENT-0292`

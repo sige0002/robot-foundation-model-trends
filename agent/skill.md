@@ -3,12 +3,37 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+29 records · Published date 降順（同日 ID 降順）
+
+### JevBot: Embodied Decision Models as Efficient Robot-Use Agents
+
+- ID: `AGENT-0298`
+- Published: 2026-12-23
+- Authors: Tianshan Zhang; Arsh Chawla; Akira Zhao; Yue Yang; Hao Tang; Zeyu Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38446) · [PDF](https://arxiv.org/pdf/2612.38446) · [Code](https://github.com/AIGeeksGroup/JevBot) · [Project](https://aigeeksgroup.github.io/JevBot/)
+- Tags: JevBot, decision-model, RURL, keyframe
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / available / unknown
+
+**概要（日本語）**
+
+言語推論文を逐次生成せず、1回のモデル計算で8つの選択問題を解いて手先キーフレームを決め、運動計画器で実行する。
+
+**主な貢献**
+
+実演キーフレーム教師とシミュレーション中の二値報酬RLを組み合わせ、RLBench-18 59.1%、実機120回中100成功と報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。一次資料が案内する公式projectの到達確認。 公式repoのrlbench\_rl/robot\_useを確認。ルート実装ライセンス不明。HF公開アダプタ・ヘッド: https://huggingface.co/AIGeeksGroup/JevBot （重みライセンス未確認）。
 
 ### RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents
 
 - ID: `AGENT-0294`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-23
 - Authors: Xingwu Zhang; Jingyi Zhang; Yuxi Wei; Fan Feng; Duanyang Du; Changxu Wei; Zhiyu Zheng; Dongzhou Cheng; Xiaojuan Qi; Jiangning Zhang; Jiaxing Huang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.37516) · [PDF](https://arxiv.org/pdf/2612.37516) · [Code](https://github.com/xwzhang221/RUA-Arena) · [Project](https://xwzhang221.github.io/RUA-Arena/)
@@ -27,8 +52,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式projectの到達を確認。 公式シミュレーションサーバ・評価コードとApache-2.0 LICENSEを確認。HFリンクはOpenUSD資産で重みではない。表2の68.9%はEmbodiedEvo/GPT-6.3 Astraの値。実機汎化とは区別。
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式projectの到達を確認。 公式シミュレーションサーバ・評価コードとApache-2.0 LICENSEを確認。HFリンクはOpenUSD資産で重みではない。表2の68.9%はEmbodiedEvo/GPT-6.3 Astraの値。実機汎化とは区別。 2026-12-24再確認: v2の要旨と評価総数はv1と同じ。公式project・コード公開ページとv2 HTML評価節の関連箇所確認。モデル比較最大68.9%はシミュレーション。
 
 ### Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
 

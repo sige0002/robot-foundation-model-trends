@@ -8,7 +8,7 @@
 ### DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
 
 - ID: `HYBRID-0244`
-- Published: 2026-12-21
+- Published: 2026-12-21 · Updated: 2026-12-23
 - Authors: Sharpa; Shuai Chen; Yiming Chen; Yiyang Chen; Zhongxi Chen; Zhijie Deng; Xiaoyang Du; Haotian He; Xiao Huang; Jiachun Jin; Jiacheng Li; Yaping Li; Zhanhui Lin; Xiangcheng Liu; Zhihong Liu; Haonan Wang; Yiqing Wang; Xiaoqian Wu; Ziheng Xi; Xiao Xia; Wei Xiao; Congsheng Xu; Yi Yang; Mingzhe Ye; Wenchao Yue; Qi Zhang; Zhisheng Zheng; Jianbo Zhou; Zetong Zhou
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.35449) · [PDF](https://arxiv.org/pdf/2612.35449) · [Project](https://dexwla.github.io)
@@ -27,8 +27,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-22 · Review: verified
-- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 公式サイトへの到達を確認。 著者サイトはComing soonのみ。
+- Checked: 2026-12-24 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 公式サイトへの到達を確認。 著者サイトはComing soonのみ。 2026-12-24再確認: v2要旨はv1と一致、公式projectはComing soon。専用コード・重みは未確認。本文詳細の変更は評価していない。
 
 ### Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot
 

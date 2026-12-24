@@ -3,18 +3,30 @@
 
 [← データベース](../README.md)
 
-363 records · 正本: [papers.csv](../papers.csv)
+375 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 69 |
-| [dynamics](dynamics.md) | 49 |
-| [action-coupling](action-coupling.md) | 148 |
+| [world-representation](world-representation.md) | 73 |
+| [dynamics](dynamics.md) | 53 |
+| [action-coupling](action-coupling.md) | 149 |
 | [planning](planning.md) | 62 |
-| [temporal-modeling](temporal-modeling.md) | 35 |
+| [temporal-modeling](temporal-modeling.md) | 38 |
 
 ## 論文
 
+- 2026-12-23 · [RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception](world-representation.md) · `WAM-0378`
+- 2026-12-23 · [SolarWM-Lite: Less Is More for Interactive World Models](temporal-modeling.md) · `WAM-0377`
+- 2026-12-23 · [Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction](temporal-modeling.md) · `WAM-0376`
+- 2026-12-23 · [The Geometry of Action-Induced Change in World Models](dynamics.md) · `WAM-0374`
+- 2026-12-23 · [MV-JEPA: A World Model for Planning across Observation Conditions](world-representation.md) · `WAM-0373`
+- 2026-12-23 · [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](world-representation.md) · `WAM-0372`
+- 2026-12-23 · [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](dynamics.md) · `WAM-0371`
+- 2026-12-23 · [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](dynamics.md) · `WAM-0370`
+- 2026-12-23 · [Fine-Tuning World Models Without Losing Their Sense of External Forces](dynamics.md) · `WAM-0369`
+- 2026-12-23 · [Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions](action-coupling.md) · `WAM-0368`
+- 2026-12-22 · [PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model](world-representation.md) · `WAM-0375`
+- 2026-12-22 · [Spectral Latent World Models for Cadence-Flexible Planning](temporal-modeling.md) · `WAM-0367`
 - 2026-12-22 · [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](planning.md) · `WAM-0366`
 - 2026-12-22 · [Roll-JEPA: Compressing the World Without Losing Control](action-coupling.md) · `WAM-0365`
 - 2026-12-22 · [When World Models Stall: Execution-Conditioned Planning in Latent Space](planning.md) · `WAM-0364`

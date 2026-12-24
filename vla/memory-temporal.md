@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-29 records · Published date 降順（同日 ID 降順）
+30 records · Published date 降順（同日 ID 降順）
+
+### ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation
+
+- ID: `VLA-0391`
+- Published: 2026-12-23
+- Authors: Seungtae Hong; Seongjin Yun; Jeong-Si Kim
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38133) · [PDF](https://arxiv.org/pdf/2612.38133)
+- Tags: ResetGuard, KV-cache, edge, streaming-VLN
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ストリーミングVLNのコンテキスト再構築を前倒しして隔離したKV状態に保持し、実際のリセット要求と一致した際だけ切り替える。
+
+**主な貢献**
+
+Jetson AGX Orinの32ステップリセット応答2.1秒から0.51秒。平均だけでなく期限超過を抑える再構築ライフサイクル。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs
 

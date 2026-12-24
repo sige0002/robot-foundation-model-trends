@@ -3,7 +3,132 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-72 records · Published date 降順（同日 ID 降順）
+77 records · Published date 降順（同日 ID 降順）
+
+### RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation
+
+- ID: `HYBRID-0257`
+- Published: 2026-12-23
+- Authors: Zihao Li; Xihe Shao; Zihan Liu; Muqing Jiang; Ranpeng Qiu; Yincong Chen; Yusen Xie; Guoqiang Ren; Weiming Zhi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38929) · [PDF](https://arxiv.org/pdf/2612.38929)
+- Tags: RoboWeave, SafeKernel, skill-graph, continual-learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+オフラインのコードエージェントが固定スキル群を接続し、オンラインは画像・状態・履歴から境界遷移を一回の推論で判断する。
+
+**主な貢献**
+
+固定埋め込みの局所カーネル記憶でLoRA専門器を選び、競合する更新はオフラインのグラフ修正へ分離。RoboCasaと双腕実機を評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML手法・評価確認。凍結された技能ライブラリを前提とする。ゼロAPIトークンは配備時で、コード生成時の計算は別。
+
+### Agent-Guided Reinforcement Learning for Robot Policy Improvement
+
+- ID: `HYBRID-0254`
+- Published: 2026-12-23
+- Authors: Weijun Dong; Carl Qi; Mingyuan Zhang; Manikantan Nambi; Lillian J. Ratliff; Jeroen Vanbaar; Dylan Randle; Jose Barreiros
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38679) · [PDF](https://arxiv.org/pdf/2612.38679)
+- Tags: agent-guided-RL, failure-analysis, soft-imitation, LIBERO
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗ロールアウトをツール使用エージェントが非同期分析し、改善すべき状態と代替動作を提案する。RLとソフト模倣でその提案を利用。
+
+**主な貢献**
+
+LIBERO 10タスク400エピソード予算下で純RLの正規化成功スループットの6.9倍。提案の直接模倣との比較も実施。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success
+
+- ID: `HYBRID-0251`
+- Published: 2026-12-23
+- Authors: Langyong Shi; Pengfei Wang; Runru Zhang; Chengjin Pi; Yulong Zhao; Zhengxu Hou; Shuo Gao; Wenli Li; Lingfei Liao; Qiangang Zhu; Wei Cheng; Chaojie Dong; Xinyi Quan; Zixin Ye; Yongchao Huang; Chunle Gao; Yi He; Yuhang Li; Tongyu Wei; Zhiyu Sun; Huaxia Xia; Xiaoxiao Hu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38303) · [PDF](https://arxiv.org/pdf/2612.38303)
+- Tags: DexGauge, VTLA, tactile-ablation, independent-verifier
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+力・物体運動・変形を独立評価に使い、成功率だけでは区別できない把持過力や受け渡しの過程を測るシミュレーションベンチマーク。
+
+**主な貢献**
+
+同一初期状態で触覚の有無を比較。滑り回復では触覚除去により全段階到達が増えても過大初期把持力が5/20から20/20に増えた。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 absと書誌。HTML URL確認時404、本文数値の追加照合なし。全てシミュレーションであり物理的な触覚評価・品質保証ではない。
+
+### Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping
+
+- ID: `HYBRID-0249`
+- Published: 2026-12-23
+- Authors: Xiaodong Li; Guohui Tian; Heng Liu; Yongcheng Cui; Xuyang Shao; Mengyang Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38184) · [PDF](https://arxiv.org/pdf/2612.38184)
+- Tags: affordance, 3D-grounding, diffusion-grasp, UR3
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画像と言語から機能的な把持部位を選び、画素座標でなく意味条件だけを3D点群側へ再接地し、拡散モデルで把持姿勢を生成する。
+
+**主な貢献**
+
+空間根拠付き条件と対象座標系での再接地を分離。UR3の4タスク比較で端末成功27.5%から87.5%を報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN
+
+- ID: `HYBRID-0248`
+- Published: 2026-12-23
+- Authors: Hoseong Kim; Jay Shim; Junwon Son; Rakwon Choi; Younggi Kim; Hyungmo Koo; Seokjun Lee; Myeongsu Kang; Areum Kim; Wonseop Lee
+- Venue: RoboWorld Challenge 2026 technical report
+- Links: [Paper](https://arxiv.org/abs/2612.38127) · [PDF](https://arxiv.org/pdf/2612.38127)
+- Tags: VLN, lattice-A-star, human-aware, navigation
+- Model size: Qwen3-VL-4B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+言語経路を解釈するVLMとRGB-D地図に基づく格子探索を分け、移動人物への衝突リスクを加味して実行する。
+
+**主な貢献**
+
+実行器を学習ループに組み込みRFTとGRPOで移動提案を改善。モデル選択用300エピソードと公式テスト順位は別評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation
 
@@ -1308,8 +1433,8 @@ Orchestraはマルチモーダル指示を順序付きサブタスクに分解�
 ### EndoRSI: Physical-Evidence-Driven Recursive Improvement of Endoscopic Robot Policies
 
 - ID: `HYBRID-0134`
-- Published: 2026-10-09
-- Authors: Chi Kit Ng; Yidong Zhang; Tianchun Wu; Siu Hing Lui; Hanlin Zhao; Huxin Gao; Hongliang Ren
+- Published: 2026-10-09 · Updated: 2026-12-23
+- Authors: Chi Kit Ng; Yidong Zhang; Tianchun Wu; Siu Hing Lui; Hanlin Zhao; Jinsong Lin; Huxin Gao; Hongliang Ren
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2610.13376)
 - Tags: recursive-self-improvement, research-time-agent, physical-evidence, failure-supervision, endoscopy, human-authorisation, ex-vivo, real-robot
@@ -1327,8 +1452,8 @@ EndoForge coding agentが実験結果を解析して内視鏡方策を改訂す�
 
 **確認記録**
 
-- Checked: 2026-10-12 · Review: verified
-- abs履歴v1=2026-10-09、改訂なし。Oct12 announcement; canonical arXiv/DOI、normalized/fuzzy/subtitle照合は既存一致なし。HTML Results/Discussion/Methods/Supplementary Notes5–9を選択確認: https://arxiv.org/html/2610.13376v1 。Agentは研究時にcode/教師信号/候補を改訂し、armed robotのcamera/serial/motorへ直接accessしない。VLAのaction head更新が中心なのでHybrid/vla-agent、実行時agent orchestrationとは区別。6独立porcine specimen、単一挿入課題; Gen4 ex-vivo replication16/21、teleoperation21/21。世代間でcheckpoint・instruction・execution profileが変わり、failure supervisionの因果効果を分離しない。生体動物・患者・臨床判断の研究ではない。論文のreview archive記載は公開実装の証拠ではなく、abs/HTMLと題名限定web/GitHub検索で公式実装URL、専用checkpoint、実装licenseを独立確認できずunknown。PDF未保存。
+- Checked: 2026-12-24 · Review: verified
+- abs履歴v1=2026-10-09、改訂なし。Oct12 announcement; canonical arXiv/DOI、normalized/fuzzy/subtitle照合は既存一致なし。HTML Results/Discussion/Methods/Supplementary Notes5–9を選択確認: https://arxiv.org/html/2610.13376v1 。Agentは研究時にcode/教師信号/候補を改訂し、armed robotのcamera/serial/motorへ直接accessしない。VLAのaction head更新が中心なのでHybrid/vla-agent、実行時agent orchestrationとは区別。6独立porcine specimen、単一挿入課題; Gen4 ex-vivo replication16/21、teleoperation21/21。世代間でcheckpoint・instruction・execution profileが変わり、failure supervisionの因果効果を分離しない。生体動物・患者・臨床判断の研究ではない。論文のreview archive記載は公開実装の証拠ではなく、abs/HTMLと題名限定web/GitHub検索で公式実装URL、専用checkpoint、実装licenseを独立確認できずunknown。PDF未保存。 2026-12-24再確認: v2の著者Jinsong Lin追加を反映。要旨はEndoForgeを権限付き物理実験を含む研究枠組みと表現し直した。実機2/21→17/21の結果は要旨で維持。v2 HTML Results/Methods見出し・関連結果確認。
 
 ### REMM: Revisable Embodied Memory for Manipulation
 

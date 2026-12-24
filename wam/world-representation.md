@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-69 records · Published date 降順（同日 ID 降順）
+73 records · Published date 降順（同日 ID 降順）
+
+### RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception
+
+- ID: `WAM-0378`
+- Published: 2026-12-23
+- Authors: Jeongtae Kim; Giyong Moon; Chanyoung Lee; Soonmin Hwang
+- Venue: WACV 2027 (accepted)
+- Links: [Paper](https://arxiv.org/abs/2612.38470) · [PDF](https://arxiv.org/pdf/2612.38470) · [Code](https://github.com/shdragron/RoboGeo) · [Project](https://robogeo2027.github.io/)
+- Tags: RoboGeo, camera-geometry, BEV, viewpoint-robustness, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+カメラ外部パラメータだけの摂動と、実際に視点を変えた画像の摂動を分離するCARLAベンチマーク。車両間のカメラ構成移行も扱う。
+
+**主な貢献**
+
+同じシーンの再描画で画像と外部パラメータを整合させ、視点変更による認識性能変化を診断する。移動体BEV向け基礎評価でありアームの校正法ではない。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。一次資料が案内する公式projectの到達確認。 公式ベンチマークコードApache-2.0: https://github.com/shdragron/RoboGeo/blob/main/LICENSE 。HF 4モデル×3車両pthの公開確認、重みCC BY-NC-SA-4.0: https://huggingface.co/shdragron/RoboGeo-checkpoints 。一部依存物非商用。 公式project・書誌・要旨の範囲。BEV向けシミュレーション診断で、逆に未知外部パラメータを同定する手法とは区別。
+
+### MV-JEPA: A World Model for Planning across Observation Conditions
+
+- ID: `WAM-0373`
+- Published: 2026-12-23
+- Authors: Kaibo Xiang; Qingfeng Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39254) · [PDF](https://arxiv.org/pdf/2612.39254) · [Code](https://github.com/Qingfeng-Liu/MV-JEPA)
+- Tags: MV-JEPA, cross-view-prediction, camera-invariance, goal-planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unknown
+
+**概要（日本語）**
+
+同期した複数視点の各観測から次の物理状態の全視点潜在を予測し、観測条件の違いに依存しにくい表現を学ぶ。
+
+**主な貢献**
+
+3シミュレーション環境で視点・背景不一致時LeWM 1.2%、単純複数視点学習0.6%、提案28.6%。実ロボットやカメラ校正なしの幾何保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公式code/overlayと再現手順を確認。上流H-JEPAのMITライセンスは追加実装全体に自動適用しない。READMEは専用重みがリポジトリ外と記載、公開実体未確認。 HTML表2–3: 各視点条件50episode、3seed×3環境×2容量。MV-JEPA対Aug +28pp、18/18改善。ただしCube D192は1.7%、改善は一致学習条件内の評価で未知カメラ校正と異なる。
+
+### Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation
+
+- ID: `WAM-0372`
+- Published: 2026-12-23
+- Authors: Kunyi Tang; Shupei Gong; Haojie Zhang; Jing Wang; Shuailong Mou; Jun Wu; Qiuguo Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39328) · [PDF](https://arxiv.org/pdf/2612.39328) · [Project](https://oionus.github.io/brc)
+- Tags: BRC, LeWM, SIGReg, representation-collapse, action-learning
+- Model size: 17M base policy
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット実演で事前学習した小型LeWMを制御方策へ適応し、潜在のガウス整合・有効ランクと行動性能の関係を調べる。
+
+**主な貢献**
+
+SIGReg継続は整合を改善しても3学習試行で成功率低下。17M基礎方策のエンコーダ固定54.77%から全体学習86.82%（LIBERO40）。高ランクと制御性能は同義でない。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。一次資料が案内する公式projectの到達確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表I–III/図3確認。BCのみ86.82±2.73、BC+SIGReg81.38±3.28、凍結54.77±4.08（3学習×3評価seed）。有効rankは凍結92.56/192、全微調整74.17、評価seed平均とは区別。固定カメラ・既知タスクIDで、LaWAM IDMの32D μの検証ではない。
+
+### PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model
+
+- ID: `WAM-0375`
+- Published: 2026-12-22
+- Authors: Cheng Yang; Chen Shi; Li Jiang
+- Venue: AAAI 2027 (accepted)
+- Links: [Paper](https://arxiv.org/abs/2612.37847) · [PDF](https://arxiv.org/pdf/2612.37847)
+- Tags: PAVE, video-world-model, 3D-anchor, persistent-map
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+テキスト指示に沿って補完画像を仮想3Dアンカー化し、カメラ軌跡に再投影して固定動画世界モデルの生成を拘束する。
+
+**主な貢献**
+
+区間をまたぐ新規コンテンツを持続地図へ登録し、WorldScore-Staticと81生成ロールアウトで物体制御・保持と画質のトレードオフを評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction
 
@@ -1083,10 +1183,10 @@ DINO特徴を制御向けに較正し、時間表現ボトルネックを通し�
 ### Adaptive Latent Capacity for World Models
 
 - ID: `WAM-0012`
-- Published: 2026-09-26 · Updated: 2026-09-26
+- Published: 2026-09-26 · Updated: 2026-12-23
 - Authors: Idan Achituve; Lior Dikstein; Idit Diamant; Arnon Netzer; Hai Victor Habi
 - Venue: unknown / 未確認
-- Links: [Paper](https://arxiv.org/abs/2609.32921v1) · [PDF](https://arxiv.org/pdf/2609.32921v1)
+- Links: [Paper](https://arxiv.org/abs/2609.32921v1) · [PDF](https://arxiv.org/pdf/2609.32921v1) · [Project](https://arm-research.github.io/AAIR-ALeWM)
 - Tags: JEPA, Adaptive Capacity, Compression, MixSIGReg, ALeWM
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -1102,8 +1202,8 @@ DINO特徴を制御向けに較正し、時間表現ボトルネックを通し�
 
 **確認記録**
 
-- Checked: 2026-10-01 · Review: verified
-- Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation/weights release and license not independently verified.
+- Checked: 2026-12-24 · Review: verified
+- Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation/weights release and license not independently verified. 2026-12-24再確認: arXiv履歴v2=2026-10-06、v3=2026-12-23。v3要旨は公式project追記以外概ね同じ、projectはCode (soon) 表示。外部HFリンクはデータで専用重みでない。v3 HTML手法・実験関連箇所確認。
 
 ### Object-centric LeJEPA
 

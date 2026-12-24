@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-29 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement
+
+- ID: `AGENT-0301`
+- Published: 2026-12-23
+- Authors: Ziyuan Jiao; Xin Liu; Chenxin Ma; Hao Jing; Hangxin Liu
+- Venue: IEEE Transactions on Robotics (accepted)
+- Links: [Paper](https://arxiv.org/abs/2612.38731) · [PDF](https://arxiv.org/pdf/2612.38731) · [Project](https://g-tamp.pages.dev/)
+- Tags: G-TAMP, contact-graph, scene-graph, rearrangement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+接触関係付き階層シーングラフから物理制約を満たす目標グラフを合成し、グラフ編集距離と制約付きトポロジカルソートで動作列へ変換する。
+
+**主な貢献**
+
+語義と安定性・衝突制約を計画の上位段階で接続。30動作超のシミュレーションおよび実機再配置を評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。一次資料が案内する公式projectの到達確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Anytime Spatio-Semantic 3D Grounding for Online Navigation
+
+- ID: `AGENT-0295`
+- Published: 2026-12-22
+- Authors: Andrew Jong; Omar Alama; Junyang Zhang; Lihong Jin; Muhammad Fadhil Ginting; Andrzej Reinke; Shayegan Omidshafiei; Ali-akbar Agha-mohammadi; David D. Fan; Wenshan Wang; Sebastian Scherer
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38041) · [PDF](https://arxiv.org/pdf/2612.38041)
+- Tags: Quarry, 3D-grounding, spatial-constraints, navigation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+自然言語で示された立入禁止などの制約を、オンラインで更新する3D開語彙地図の連続スコア付き領域に変換する。
+
+**主な貢献**
+
+物体IDの確定を遅らせる地図管理と幾何演算の小言語を接続し、従来型経路計画器へ制約を与える。シミュレーションと四足実機で評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding
 

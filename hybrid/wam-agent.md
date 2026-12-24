@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-19 records · Published date 降順（同日 ID 降順）
+21 records · Published date 降順（同日 ID 降順）
+
+### WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
+
+- ID: `HYBRID-0252`
+- Published: 2026-12-23
+- Authors: Guangyang Wu; Zhibin Qin; Wenting Luan; Xiufeng Song; Wenzhen Li; Xinchao Wang; Yongbin Zheng; Xiaohong Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38306) · [PDF](https://arxiv.org/pdf/2612.38306) · [Code](https://github.com/WURO-AI/WorldRUA) · [Project](https://wuro-ai.github.io/WorldRUA/)
+- Tags: WorldRUA, foveated-world-model, active-perception, persistent-memory
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+コード型ロボットエージェントが次の操作に必要十分な3D世界表現を作り、事前リハーサルと能動観測、不確実な接触箇所の詳細化を組み合わせる。
+
+**主な貢献**
+
+同一基盤モデル比較でRoboTwin 2.0の成功85.0%から90.6%、物理双腕の3多段階タスク12試行で5から8成功。リハーサル判定は安全認証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。一次資料が案内する公式projectの到達確認。 公式実装のagent/runner/toolsを確認。独自コードApache-2.0: https://github.com/WURO-AI/WorldRUA/blob/main/LICENSE 。cuRoboと任意GraspGenには非商用制約、依存物は別。専用学習重み未確認。 HTML §3、§4表2・3確認。RoboTwin比較同一Opus 5.5, mean時間12.7→8.0分、実機は4試行×3タスク。未見領域は推測を含み、寸法余裕チェックの保証対象に注意。
+
+### WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models
+
+- ID: `HYBRID-0247`
+- Published: 2026-12-22
+- Authors: Tsung-Lung Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38068) · [PDF](https://arxiv.org/pdf/2612.38068)
+- Tags: WAM-Guard, failure-monitor, progress, uncertainty
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+世界行動モデルが出す進捗変化、予測視覚変化、内部特徴の3信号を共通尺度化し、失敗監視スコアにする。
+
+**主な貢献**
+
+Cosmos Policyの10操作タスク・7設定で単一信号より平均AUROC向上（0.725から0.795）。10%誤警報時の検出率改善には標本条件がある。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表III–IV: query16でまだ実行中のエピソード、各設定100新規開始状態。最強単一rise比AUROC差+0.070（95%区間0.013〜0.133）、10%誤警報時検出差+14pp（−3〜24）。探索時の固定閾値運用とは別。
 
 ### FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents
 

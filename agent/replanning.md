@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+26 records · Published date 降順（同日 ID 降順）
+
+### maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis
+
+- ID: `AGENT-0296`
+- Published: 2026-12-22
+- Authors: Bharath Muppasani; Biplav Srivastava; Vignesh Narayanan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38064) · [PDF](https://arxiv.org/pdf/2612.38064)
+- Tags: maPO-Exec, execution-graph, multi-robot, fault-diagnosis
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数ロボットの計画と実行の不一致を知識グラフ化し、観測事実・規則による導出・モデル推定を区別して記録する。
+
+**主な貢献**
+
+障害物ケース40件の局所修復で追加遅延の68%を削減、注入故障60件中56件で対象ロボットと種類を特定したと報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents
 

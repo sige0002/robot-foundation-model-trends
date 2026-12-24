@@ -558,8 +558,8 @@ G1向けSONIC・SuperMimicの既存重みを、勾配による再訓練なしに
 ### BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
 
 - ID: `AGENT-0214`
-- Published: 2026-12-04
-- Authors: Sun, Zheng; Wang, Ge; Jia, Mingkai; Zhu, Ziyue; Zhang, Rui; He, Qiang; Xiao, Zhiqi; Zhong, Yi; Pan, Quanxing; Tian, Ye; Shao, Lin
+- Published: 2026-12-04 · Updated: 2026-12-23
+- Authors: Zheng Sun; Ge Wang; Mingkai Jia; Ziyue Zhu; Rui Zhang; Qiang He; Zhiqi Xiao; Yi Zhong; Quanxing Pan; Ye Tian; Lin Shao
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.07080) · [PDF](https://arxiv.org/pdf/2612.07080) · [Code](https://github.com/Embodion/BennuFork) · [Project](https://embodion.github.io/BennuFork/)
 - Tags: BennuFork, development-time, paired-evaluation, RoboDojo, frozen-controller
@@ -577,8 +577,8 @@ G1向けSONIC・SuperMimicの既存重みを、勾配による再訓練なしに
 
 **確認記録**
 
-- Checked: 2026-12-07 · Review: verified
-- arXiv v1の書誌・初稿日・要旨と本文の手法・評価節・制約を確認。公開seed-2は自己評価。公式リポジトリで実装を確認したが、プロジェクト全体のコードライセンスは未確認。READMEが案内する外部知覚資産は技能プログラムそのものと別。
+- Checked: 2026-12-24 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の手法・評価節・制約を確認。公開seed-2は自己評価。公式リポジトリで実装を確認したが、プロジェクト全体のコードライセンスは未確認。READMEが案内する外部知覚資産は技能プログラムそのものと別。 2026-12-24再確認: v2要旨はv1と一致、正式著者順表記をarXiv本文の著者欄に合わせた。従来の実験結果を改訂の新規改善として扱わない。
 
 ### Cléo: From Robot-Use To Robot-Dev Agents
 

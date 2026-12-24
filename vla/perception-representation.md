@@ -3,7 +3,132 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-67 records · Published date 降順（同日 ID 降順）
+72 records · Published date 降順（同日 ID 降順）
+
+### TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation
+
+- ID: `VLA-0400`
+- Published: 2026-12-23
+- Authors: Xingting Li; Yifan Han; Yue Yuan; Wei Hou; Han Liu; Congsheng Xu; Chuqiao Lyu; Shoujie Li; Wenbo Ding
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39639) · [PDF](https://arxiv.org/pdf/2612.39639) · [Project](https://tacspace2026.github.io)
+- Tags: TacSpace, visual-tactile, hand-cloud, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+順運動学で手の表面をRGB-D点群と触覚点群の共通座標へ置き、手指近傍の視触覚情報を言語・状態条件で検索する。
+
+**主な貢献**
+
+流れ整合動作生成へ接触特徴を残差注入し、6実機接触タスクの平均77.8%、最強比較法より13.4ポイント高いと報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。一次資料が案内する公式projectの到達確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 公式projectと実演動画を確認。公開学習実装・重み・実装ライセンスは別途未確認。
+
+### PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning
+
+- ID: `VLA-0399`
+- Published: 2026-12-23
+- Authors: Haoran Qin; Yunzhi Wu; Minghui Lin; Shu Wang; Anpei Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39576) · [PDF](https://arxiv.org/pdf/2612.39576) · [Code](https://github.com/Inception3D/PrintTac) · [Project](https://peppasaur.github.io/PrintTac/)
+- Tags: PrintTac, tactile, UMI, sensor-calibration
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+3D印刷弾性機構と磁気センサで安価かつ交換可能な触覚指先を作り、スマホ上で画像・姿勢・触覚を同期記録する。
+
+**主な貢献**
+
+別個体センサへの力推定転移を比較し、同じ実演を用いた視覚のみと触覚付き実機方策を評価。著者報告の部品費35ドル未満。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。一次資料が案内する公式projectの到達確認。 公式iOS/desktop教示記録・ハードガイドの独自コードMIT: https://github.com/Inception3D/PrintTac/blob/main/LICENSE 。力推定・方策学習は別構成で、専用方策重み未確認。 HTML §IV–VI表Iと図5・8。フランカFR3/2F-85実験。低価格のセンサ製作と一般的な力・触覚校正不要は同義でない。
+
+### ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts
+
+- ID: `VLA-0397`
+- Published: 2026-12-23
+- Authors: Yangfan Xu; Lilian Zhang; Wenqi Wu; Jun Mao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39182) · [PDF](https://arxiv.org/pdf/2612.39182)
+- Tags: ZeroSync, sensor-synchronization, camera-IMU, LiDAR-IMU
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+異種センサを角速度系列へ変換し、一方の時刻だけをずらしたペアから相対オフセット推定器を教師なし時計ラベルで学習する。
+
+**主な貢献**
+
+共通の相関補正規則と運動不足の信頼度を学び、カメラIMU・LiDAR IMUの記録で注入遅延の補正とオドメトリ回復を検証。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表1–2: 時刻シフト注入、非消去23889窓73構成でMAE 1.203ms（4 seed）対Prior1.341ms、消去窓も含む8.577ms。絶対時計差の直接同定・外部パラメータ校正とは別。
+
+### MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking
+
+- ID: `VLA-0395`
+- Published: 2026-12-23
+- Authors: Qiulin Ding; Yue Jin; Aoming Liang; Wenkang Ji; Dashuai Chen; Qi Liu; Wentao Song; Cuibo Yang; Zhaoye Chen; Hao Chen; Weicheng Cui
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39048) · [PDF](https://arxiv.org/pdf/2612.39048)
+- Tags: MARLIN-VLA, motion-map, intermediate-supervision, docking
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+連続RGBからイベント風の運動マップを作り、VLA内の中間層へドッキング幾何の補助教師を与えて風外乱下の操作に適応する。
+
+**主な貢献**
+
+19層構成・8550シミュレーション試行で教師位置を比較。実機リプレイ成功11.7%から32.2%、実風の閉ループ例も報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks
+
+- ID: `VLA-0389`
+- Published: 2026-12-22
+- Authors: Jibao Yuan; Zixiang Zhao; Wensong Xu; Shaofei Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38039) · [PDF](https://arxiv.org/pdf/2612.38039)
+- Tags: GENRE, grasp-quality, equivariance, cross-detector
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数の把持候補生成器にまたがる品質推定を、グリッパと表面の幾何を表す等変異種グラフで学習する。
+
+**主な貢献**
+
+未見の検出器を対象としたGraspNet評価でAP向上を報告し、実機でも把持品質再ランキングを評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 absが案内する https://github.com/Minakanmi-Yuki/GenRe は確認時404。公開実装・ライセンス確定せずunknown。
 
 ### PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction
 

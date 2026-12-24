@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
+
+- ID: `AGENT-0302`
+- Published: 2026-12-23
+- Authors: Jiaji Rao; Shengbang Liu; Yixian Zhang; Xinyu Shi; Chang Ge; Yuyang Yan; Yufan Chen; Zhilong Wan; Wenbo Li; Wenhao Tang; Yang Zhao; Gongyue Teng; Feng Gao; Ziyu Xiong; Guanghui Ren; Maoqing Yao; Yu Wang; Wenbo Ding; Chao Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39037) · [PDF](https://arxiv.org/pdf/2612.39037)
+- Tags: SKIM, context-selection, long-horizon, token-efficiency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+長期操作エージェントの視覚、計画、動作フィードバック、経験の記録を別々に採点し、必要情報を選択するコンテキスト管理。
+
+**主な貢献**
+
+記録全体の要約を避け、軽量RLで選択閾値を調整。実機平均58.3%から71.7%、入力トークン73%削減と報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Not Your Average Joe: Role-Guided Robot Acclimation at Deployment
+
+- ID: `AGENT-0299`
+- Published: 2026-12-23
+- Authors: Jadelynn Dao; Milan Ganai; Yasmina Abukhadra; Mozhgan Nasr Azadani; Clark Barrett; Jiajun Wu; Marco Pavone
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38641) · [PDF](https://arxiv.org/pdf/2612.38641)
+- Tags: role-guided-acclimation, site-specific-knowledge, value-of-information
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+導入時の環境探索を単なる地図被覆でなく、ロボットの役割から想定される物体・判断に条件付ける。方策本体は固定する。
+
+**主な貢献**
+
+情報価値に基づいて探索先と保持経験を選ぶ。約44万シミュレーション評価・255実機試行で予算が小さい場合の効果を検証。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own
 

@@ -3,18 +3,30 @@
 
 [← データベース](../README.md)
 
-288 records · 正本: [papers.csv](../papers.csv)
+300 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 67 |
-| [reasoning-system2](reasoning-system2.md) | 16 |
-| [action-system1](action-system1.md) | 72 |
-| [memory-temporal](memory-temporal.md) | 29 |
-| [adaptation](adaptation.md) | 104 |
+| [perception-representation](perception-representation.md) | 72 |
+| [reasoning-system2](reasoning-system2.md) | 17 |
+| [action-system1](action-system1.md) | 76 |
+| [memory-temporal](memory-temporal.md) | 30 |
+| [adaptation](adaptation.md) | 105 |
 
 ## 論文
 
+- 2026-12-23 · [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](perception-representation.md) · `VLA-0400`
+- 2026-12-23 · [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](perception-representation.md) · `VLA-0399`
+- 2026-12-23 · [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](action-system1.md) · `VLA-0398`
+- 2026-12-23 · [ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts](perception-representation.md) · `VLA-0397`
+- 2026-12-23 · [MARPLE: Large Language Models Are Scalable Robot Policy Learners](action-system1.md) · `VLA-0396`
+- 2026-12-23 · [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](perception-representation.md) · `VLA-0395`
+- 2026-12-23 · [LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery](action-system1.md) · `VLA-0394`
+- 2026-12-23 · [IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation](reasoning-system2.md) · `VLA-0393`
+- 2026-12-23 · [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](action-system1.md) · `VLA-0392`
+- 2026-12-23 · [ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation](memory-temporal.md) · `VLA-0391`
+- 2026-12-23 · [VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning](adaptation.md) · `VLA-0390`
+- 2026-12-22 · [Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks](perception-representation.md) · `VLA-0389`
 - 2026-12-22 · [PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](perception-representation.md) · `VLA-0388`
 - 2026-12-22 · [InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification](perception-representation.md) · `VLA-0387`
 - 2026-12-22 · [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](adaptation.md) · `VLA-0386`

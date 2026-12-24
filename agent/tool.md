@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-39 records · Published date 降順（同日 ID 降順）
+41 records · Published date 降順（同日 ID 降順）
+
+### What Makes a Good Harness for Robot-Use Agents?
+
+- ID: `AGENT-0300`
+- Published: 2026-12-23
+- Authors: Hengyi Liu; Jiawei Gu; Linjie Li; Benlin Liu; Kangrui Wang; Yiming Liu; Xiang Fan; Manling Li; Ranjay Krishna
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38661) · [PDF](https://arxiv.org/pdf/2612.38661)
+- Tags: Robo-Pi, robot-use-agent, control-loop, harness
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コード型エージェントの持続Python環境に、モデル応答を待たずに動作修正する制御器や事前の幾何検査を接続する。
+
+**主な貢献**
+
+EFE Standard 481タスクで同じGPT-6.1 Solの比較においてCodexに近い成功率、入力トークン48.8%削減。汎用ハーネスの検証。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §実装・評価、EFEの評価データリンクを確認。比較は同じモデル・推論設定で、メーカー実機の安全・再現性能保証ではない。データは重みではない。
+
+### Litchi: A Multiscale Agentic Simulator for Physical AI
+
+- ID: `AGENT-0297`
+- Published: 2026-12-23
+- Authors: Wanqi Zhong; Tianyu Xin; Jiankun Zhong; Haoran Liao; Heyang Yu; Haomin Li; Mingkang Zhang; Xiaobiao Du; Jie Tan; Yiming Wang; Haotian Shen; Bo Peng; Zizhuo Wang; Weitao Xiong; Kexu Li; Zhenyi Yang; Zhenyu Yang; Jiakang Jin; Chi Wan; Liyi Luo; Yongliang Shi; Haoxi Ran; Xiaoyu Tian; Haozhe Lou; Yiming Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38163) · [PDF](https://arxiv.org/pdf/2612.38163)
+- Tags: Litchi, agentic-simulator, real2sim2real, physical-calibration
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+都市規模から接触作業セルまで、必要な空間・時間分解能に合わせてエージェントが物理シミュレータを構築・校正する構想と基盤を示す。
+
+**主な貢献**
+
+専門家の計測と検証可能なソルバー部品を再利用する。75タスクの開発集計と選択した実機移行評価を報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
 

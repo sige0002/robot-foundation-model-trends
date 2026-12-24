@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-104 records · Published date 降順（同日 ID 降順）
+105 records · Published date 降順（同日 ID 降順）
+
+### VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning
+
+- ID: `VLA-0390`
+- Published: 2026-12-23
+- Authors: Anjali Parashar; Apoorva Sharma; Heng Yang; Wenhao Ding; Zheng Lian; Chenyu Zhang; Boris Ivanovic; Chuchu Fan; Marco Pavone; Rachel Luo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38122) · [PDF](https://arxiv.org/pdf/2612.38122)
+- Tags: VALID, data-mixing, influence-estimation, fine-tuning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作・走行のデータをシナリオ属性で細分化し、少数の影響測定から階層ベイズ推定で対象環境向けの学習混合比を決める。
+
+**主な貢献**
+
+属性を共有するデータ単位間で推定を補い、検証集合を基準にKL制約付きのサンプリング比更新を行う。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning
 

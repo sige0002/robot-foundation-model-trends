@@ -3,7 +3,157 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-44 records · Published date 降順（同日 ID 降順）
+50 records · Published date 降順（同日 ID 降順）
+
+### Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks
+
+- ID: `HYBRID-0259`
+- Published: 2026-12-23
+- Authors: Haoyi Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39582) · [PDF](https://arxiv.org/pdf/2612.39582)
+- Tags: Intuit-WAM, mixture-of-experts, adaptive-compute, uncertainty
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+小型記憶アンサンブルが動作と許容度・無知・曖昧さを見積もり、固定WAMの省略、一回修正、通常予測の3状態を選ぶ。
+
+**主な貢献**
+
+実演保持集合だけでゲート校正し、LIBERO-Plusで記憶単独49.5%から統合86.7%、44%の判断でWAM全計算回避。シミュレーション評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表1,3,5: Fast-WAM及び独自compact WAM別々に比較。44%はLIBERO-Plusの判断割合で、壁時計速度や実機成功の保証ではない。
+
+### Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents
+
+- ID: `HYBRID-0258`
+- Published: 2026-12-23
+- Authors: Qingyu Fan; Yong Wang; Lei Zhou; Jinkun Hao; Tianyu Wang; Yanhong Zeng; Kecheng Zheng; Xing Zhu; Yujun Shen; Zuxuan Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39252) · [PDF](https://arxiv.org/pdf/2612.39252) · [Code](https://github.com/robbyant-research/Ego2Dex) · [Project](https://robbyant-research.github.io/Ego2Dex/)
+- Tags: Ego2Dex, human-robot-latent, dexterous-hand, action-decoding
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unavailable / open-source
+
+**概要（日本語）**
+
+人手姿勢と各ロボットハンドの関節配置を自己再構成・対応教師で共有潜在へ写像し、手首相対動作と手潜在を未来画像潜在と共同予測する。
+
+**主な貢献**
+
+身体固有デコーダと人手枝により複数の巧緻ハンドを結ぶ。シミュレーションベンチマークと実機操作で評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。一次資料が案内する公式projectの到達確認。 公式src/ego2dex、独自コードApache-2.0: https://github.com/robbyant-research/Ego2Dex/blob/main/LICENSE 。READMEは専用重み未公開と明記。外部基盤重みと区別。
+
+### ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency
+
+- ID: `HYBRID-0256`
+- Published: 2026-12-23
+- Authors: Aniket Roy; Yichi Zhang; Van Thanh Le; Sriram Narayanan; Rajnish Gupta; Ziyu Jiang; Yu-Kai Huang; Zaid Tasneem; Manmohan Chandraker
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38769) · [PDF](https://arxiv.org/pdf/2612.38769)
+- Tags: ReCycle, action-free-video, cycle-consistency, latent-action
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+共同分布の方策・順動力学・逆動力学を結ぶ潜在動作一貫性を利用し、動作ラベルのない動画を方策学習へ取り込む。
+
+**主な貢献**
+
+未見身体の実現不能遷移と教師勾配の競合に対しスロット混合・段階学習・再重み付けを導入。推論変更なしで複数モデルを比較。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation
+
+- ID: `HYBRID-0255`
+- Published: 2026-12-23
+- Authors: Rafael Miguel Andrade Costa; Isidora Paz Valenzuela Mella; Arnav Prithvi Chatterjee; Beatriz Leonor Figueiredo Matos; Jason Scott; Lukas Matthias Reinhardt; Mariana Isabel Cifuentes Robledo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38688) · [PDF](https://arxiv.org/pdf/2612.38688)
+- Tags: action-risk, latent-forecast, dynamic-manipulation, calibration
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+潜在未来予測を採用する基準をトークン一律の分散から、固定VLAの動作誤差予測に変える。許容リスクを超えれば予測を打ち切る。
+
+**主な貢献**
+
+OpenVLAの12シミュレーション動的設定で同じ期限・上限の分散基準より6.8ポイント高い成功、静止場面では0.6ポイント低下。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML 手法・実験節確認。高動作誤差分類AUROC0.71→0.79。誤差とタスク成功は別指標、6.8ppのpaired95%区間3.2〜10.4。同じ政策・将来予測器を使用。
+
+### HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation
+
+- ID: `HYBRID-0253`
+- Published: 2026-12-23
+- Authors: Boyang Cai; Shihang Weng; Qiwei Liang; Zhengtu Liang; Xiangyu Chen; Wenjie Zhang; Yu Yan; Jiawei Li; Xinping Huang; Renjing Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38369) · [PDF](https://arxiv.org/pdf/2612.38369)
+- Tags: HIVE, flow-matching, ACVB, history-initialization
+- Model size: ACVB 28.5M
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+過去の動作と視覚結果から初期値を作り、未来動作と視覚潜在を共同生成する。DINOv3パッチを操作中心の少数トークンへ圧縮。
+
+**主な貢献**
+
+RoboTwin 18タスクで6ステップ版は動作単独版より12.06ポイント高く、同条件の10ステップノイズ初期化版比でチャンク推論遅延56.3%削減と報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §4.2–5.7確認。ACVB 28.5Mは圧縮器で方策全体ではない。著者8動作チャンクの遅延比較、RoboTwinと実機条件は別。
+
+### Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert
+
+- ID: `HYBRID-0250`
+- Published: 2026-12-23
+- Authors: Pengyu An; Yancong Wei; Yu Zhang; Sicheng Liu; Kangkang Dong; Houde Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38187) · [PDF](https://arxiv.org/pdf/2612.38187)
+- Tags: Exo-UMI, tactile, demonstration, action-conditioned-touch
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+外骨格位置計測と薄型触覚センサを備えた可搬教示器を用い、視覚・動作・接触を同時に収集する。
+
+**主な貢献**
+
+触覚なし計画から期待接触を予測し、実測との差で未送信動作を有界修正。30cm範囲の平均位置誤差3.6mm、実験の軟質積み重ね65%から90%。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §III–Vと図4: stage2ではVLM/action expert凍結、実測触覚を先読み入力に混ぜず、差を残差補正へ入力。力学の直接計測とは区別。
 
 ### PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh
 
@@ -33,7 +183,7 @@
 ### Scaling Reinforcement Learning in World Models for Generalist Embodied Agents
 
 - ID: `HYBRID-0245`
-- Published: 2026-12-21
+- Published: 2026-12-21 · Updated: 2026-12-23
 - Authors: Zhilong Zhang; Yihao Sun; Longfei Li; Hao Luo; Da Peng; Yucheng Wang; Guanghao Li; Juncheng Mu; Heyuan Yao; Yang Yu; Ceyuan Yang; Qian Wang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.35592) · [PDF](https://arxiv.org/pdf/2612.35592)
@@ -52,8 +202,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 2026-12-24再確認: v2要旨はv1と一致。著者の228実機タスク結果は維持、本文詳細の変更は未評価。
 
 ### Boosting Compositional Generalization in VLAs with World Understanding from JEPA
 

@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-72 records · Published date 降順（同日 ID 降順）
+76 records · Published date 降順（同日 ID 降順）
+
+### Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning
+
+- ID: `VLA-0398`
+- Published: 2026-12-23
+- Authors: Qi Shao; Guangyan Chen; Pengyu Shen; Zichen Zhou; Xiaofan Li; Mingyu Zhang; Yi Yang; Yufeng Yue
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39232) · [PDF](https://arxiv.org/pdf/2612.39232) · [Code](https://github.com/DuckSQ-BIT/DIG) · [Project](https://ducksq-bit.github.io/DIG-website/)
+- Tags: DIG, in-context-imitation, human-video, progress-alignment
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+単一人間実演からロボット実行に対応する進捗位置を逐次予測し、参照動画の局所窓を更新する。
+
+**主な貢献**
+
+6388人間動画から19万件超の対応付き合成実演を生成し、未見タスクで最強比較法比シミュレーション21.3・実機30.6ポイント向上を報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。一次資料が案内する公式projectの到達確認。 公式training/evaluationコードApache-2.0: https://github.com/DuckSQ-BIT/DIG/blob/main/LICENSE 。HF専用DIG重み4 shardとApache-2.0表示: https://huggingface.co/Duck2151/DIG-Model 。データ・依存物の条件は別。
+
+### MARPLE: Large Language Models Are Scalable Robot Policy Learners
+
+- ID: `VLA-0396`
+- Published: 2026-12-23
+- Authors: Shijie Lian; Dongnan Gui; Bin Yu; Zhaolong Shen; Xiaopeng Lin; Zheng Chang; Jiazhen He; Changti Wu; Yao Zhang; Haishan Liu; Kai Hu; Yichao Du; Mao Zhang; Zhirui Zhang; Laurence Tianruo Yang; Jingdong Wang; Kai Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39169) · [PDF](https://arxiv.org/pdf/2612.39169)
+- Tags: MARPLE, waypoint, native-token, speculative-decoding
+- Model size: 27B; 9B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+時間同期距離で実演のウェイポイントを選び、絶対手先・関節目標を数値テキストとして既存MLLM語彙で学習する。
+
+**主な貢献**
+
+直前動作トークン再利用の投機復号で生成を最大8.95倍高速化。27B単一モデルでLIBERO 93.5%、RoboTwin Clean 76.4%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery
+
+- ID: `VLA-0394`
+- Published: 2026-12-23
+- Authors: Jaehyeok Oh; Yongmyeong Kwon; Joonhee Ryoo; Minho Hwang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38887) · [PDF](https://arxiv.org/pdf/2612.38887) · [Project](https://yongmyeong0225.github.io/latch/)
+- Tags: LATCH, connector-insertion, visual-force, recovery, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+端子挿入の実測係止力特性をシミュレータに反映し、正常および意図的失敗からの回復実演で視覚・軸方向力方策を学習する。
+
+**主な貢献**
+
+3424シミュレーション実演だけで物理端子挿入19/20、定義済み失敗状態からの回復実演有無で1/15から15/15。個別部品・条件の評価。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。一次資料が案内する公式projectの到達確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §実験と図7–8。実機の15回ずつの回復は既定失敗状態であり、一般的自律復旧率ではない。projectはcoming soon。
+
+### NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency
+
+- ID: `VLA-0392`
+- Published: 2026-12-23
+- Authors: Youngjin Hong; Tian Xie; Mingen Li; Hantao Ye; Ross Worobel; Houjian Yu; Yang Zhao; Changhyun Choi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38437) · [PDF](https://arxiv.org/pdf/2612.38437) · [Project](https://hongyoungjin.github.io/nudge_website/)
+- Tags: NUDGE, latency, residual-correction, asynchronous-VLA
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+遅延VLA命令を現在のロボット状態・画像・動作履歴から有界変換で補正する小型補助器。基盤VLAは固定する。
+
+**主な貢献**
+
+時刻の異なる実演入力で補正教師を構成。ALOHA2挿入の約1秒遅延で素朴な非同期実行53.3%から70.0%（各30試行）。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。一次資料が案内する公式projectの到達確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 公式projectはコードcoming soon、abs記載repoは404。実装公開・重み・ライセンス未確認。
 
 ### PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models
 
@@ -358,7 +458,7 @@ Fast-WAMのRoboTwinで1回推論91.03%対10ステップ91.26%；π0.5系LIBERO�
 ### Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies
 
 - ID: `VLA-0328`
-- Published: 2026-12-12
+- Published: 2026-12-12 · Updated: 2026-12-23
 - Authors: Zerui Yang; Quan Xue; Weikang Guo; Haolin Ruan; Chaorui Zhang; Xiyuan Wang; Xueyan Niu; Guangcheng Song; Weixi Zhang; Wei Han; Bo Bai
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.19947) · [PDF](https://arxiv.org/pdf/2612.19947)
@@ -377,8 +477,8 @@ Fast-WAMのRoboTwinで1回推論91.03%対10ステップ91.26%；π0.5系LIBERO�
 
 **確認記録**
 
-- Checked: 2026-12-15 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 2026-12-24再確認: v2要旨はv1と一致。HTML §3–4,6の関連箇所を確認、30ステップholdと校正の評価はシミュレーション。版日を更新。
 
 ### Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies
 

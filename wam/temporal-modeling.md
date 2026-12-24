@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-35 records · Published date 降順（同日 ID 降順）
+38 records · Published date 降順（同日 ID 降順）
+
+### SolarWM-Lite: Less Is More for Interactive World Models
+
+- ID: `WAM-0377`
+- Published: 2026-12-23
+- Authors: Junchao Huang; Shengju Qian; Zixin Zhang; Zhuoran Zhao; Guian Fang; Dongyue Lu; Xinye Li; Yue Su; Xianghao Kong; Yihua Du; Zhuotao Tian; Xinting Hu; Shaoshuai Shi; Xin WANG; Li Jiang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39765) · [PDF](https://arxiv.org/pdf/2612.39765)
+- Tags: SolarWM-Lite, video-world-model, LoRA, distillation
+- Model size: 33B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+少数の選別動画で因果動画モデルを学習し、教師強制モデルのLoRAを蒸留済み4ステップ生成器へ転用し機能追加する。
+
+**主な貢献**
+
+約143万クリップ中67kを使い、著者条件で双方向適応のFVD23%低下。記憶LoRAの長期生成評価はロボット制御評価ではない。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction
+
+- ID: `WAM-0376`
+- Published: 2026-12-23
+- Authors: Haolin Lu; Yanni Zhang; Jinxu Xiang; Hanlei Guo; Haodong Li; Alan Zhao; Ran Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.38546) · [PDF](https://arxiv.org/pdf/2612.38546)
+- Tags: speculative-camera-conditioning, video-world-model, late-correction, latency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+カメラ入力の到着を待たず予測入力で動画生成を始め、実際の入力が届いた時点で中間潜在をワープ・修正する。
+
+**主な貢献**
+
+Self-ForcingとRolling-Forcingへの適用で入力から潜在までの遅延1.65倍・6.01倍高速化と報告。映像生成評価でありロボット制御性能ではない。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Spectral Latent World Models for Cadence-Flexible Planning
+
+- ID: `WAM-0367`
+- Published: 2026-12-22
+- Authors: Manoj Alwani; Baishali Chaudhury; Himanshu Sharma; Chun-Hao Liu; Jae Oh Woo; Sungmin Hong; Divya Bhargavi
+- Venue: NeurIPS 2026 Workshop
+- Links: [Paper](https://arxiv.org/abs/2612.37900) · [PDF](https://arxiv.org/pdf/2612.37900)
+- Tags: Spectral-WM, DCT, latent-planning, replanning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+時間格子上で学習した潜在世界モデルを任意の観測間隔から使うため、未来潜在系列を離散コサイン変換の係数として一括予測する。
+
+**主な貢献**
+
+細粒度再計画で自己回帰型より平均5.8ポイント高い成功率。一方、同じ幹の直接予測＋線形補間と成功率は同等であり、DCT固有の改善と一括予測の効果を区別する。
+
+**確認記録**
+
+- Checked: 2026-12-24 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §3・Appendices E/F/J表3–6: 同一トランクDirectの線形補間はDCTの成功を同程度に保持し、予測誤差では有利。3.6倍はA10GでのCEM最適化ループ（画像encoderを除外）。
 
 ### State-Readout Decoupling for Latent World Models
 
