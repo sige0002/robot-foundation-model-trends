@@ -3,18 +3,32 @@
 
 [← データベース](../README.md)
 
-300 records · 正本: [papers.csv](../papers.csv)
+314 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 72 |
+| [perception-representation](perception-representation.md) | 76 |
 | [reasoning-system2](reasoning-system2.md) | 17 |
-| [action-system1](action-system1.md) | 76 |
+| [action-system1](action-system1.md) | 78 |
 | [memory-temporal](memory-temporal.md) | 30 |
-| [adaptation](adaptation.md) | 105 |
+| [adaptation](adaptation.md) | 113 |
 
 ## 論文
 
+- 2026-12-24 · [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](perception-representation.md) · `VLA-0414`
+- 2026-12-24 · [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](action-system1.md) · `VLA-0412`
+- 2026-12-24 · [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](adaptation.md) · `VLA-0411`
+- 2026-12-24 · [MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](adaptation.md) · `VLA-0410`
+- 2026-12-24 · [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](adaptation.md) · `VLA-0409`
+- 2026-12-24 · [DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos](adaptation.md) · `VLA-0408`
+- 2026-12-24 · [SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](adaptation.md) · `VLA-0407`
+- 2026-12-24 · [Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement](adaptation.md) · `VLA-0406`
+- 2026-12-24 · [Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution](action-system1.md) · `VLA-0405`
+- 2026-12-24 · [History-Guided Cross-Sensor Attention for Fault-Tolerant Robot State Estimation](perception-representation.md) · `VLA-0404`
+- 2026-12-24 · [The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming](adaptation.md) · `VLA-0403`
+- 2026-12-23 · [Fast Touch Processing via Tactile Token Pruning](perception-representation.md) · `VLA-0413`
+- 2026-12-23 · [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](perception-representation.md) · `VLA-0402`
+- 2026-12-23 · [What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing](adaptation.md) · `VLA-0401`
 - 2026-12-23 · [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](perception-representation.md) · `VLA-0400`
 - 2026-12-23 · [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](perception-representation.md) · `VLA-0399`
 - 2026-12-23 · [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](action-system1.md) · `VLA-0398`

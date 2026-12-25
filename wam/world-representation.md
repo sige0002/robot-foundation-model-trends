@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-73 records · Published date 降順（同日 ID 降順）
+75 records · Published date 降順（同日 ID 降順）
+
+### Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs
+
+- ID: `WAM-0392`
+- Published: 2026-12-24
+- Authors: Recep Kerem Çelik; Can Göloğlu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41268) · [PDF](https://arxiv.org/pdf/2612.41268) · [Code](https://github.com/cango91/beyond-full-rank)
+- Tags: JEPA, SIGReg, Jacobian-volume, OOD, representation-collapse, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+Gaussian化した潜在ヘッドが高rank・低共分散誤差でもJacobian log-volumeを使う異常検知の順位が反転する場合を画像実験と理論で調べる。
+
+**主な貢献**
+
+ビュー不変性がデータの高密度領域でJacobianを平坦化し得ること、ランダム射影sketchの異方性での上方偏りを分析。表現分布と局所微分特性、下流評価を別検証すべきと示す。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公式実験・検証スクリプト、Lean4証明、結果表はMIT: https://github.com/cango91/beyond-full-rank/blob/main/LICENSE 。論文は別の権利条件、専用学習重み未確認。 HTML §2–3,表2,12: 32D head rank&gt;98%、共分散誤差≤0.31でもOOD AUROC下限0.02（画像分類、ロボット実験でない）。1D理論のSIGRegとKLは論文設定内の比較でVAE KL一般を崩壊防止と断定不可。
+
+### SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation
+
+- ID: `WAM-0385`
+- Published: 2026-12-24
+- Authors: Wenzhi He; Yang Li
+- Venue: AAAI 2027 (accepted, arXiv)
+- Links: [Paper](https://arxiv.org/abs/2612.40948) · [PDF](https://arxiv.org/pdf/2612.40948) · [Project](https://vpx-ecnu.github.io/SplatWorlds-web)
+- Tags: SplatWorlds, Gaussian-splatting, visual-diversity, sim-to-real, world-model
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+静的な3DGS環境外観と動的相互作用を分離し、物理相互作用seedを一度取得して異なる環境へオフライン再構成するロボットデータ生成法。
+
+**主な貢献**
+
+1,116種環境を構築。未知環境でπ0.5平均82.7%対比較72.4%、限定実データ併用で実機72.2→91.1%と報告。再構成コストと全データ生成費用を区別。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。採択会議はarXivの著者コメントに基づく。一次資料リンク先の公式projectを確認。 公式projectではCodeおよびDatasetsが未公開と明記。専用重み・実装ライセンス未確認。 要旨: 環境静的外観と動的相互作用を分離して3DGS描画を再構成する。1,116環境、未知環境82.7% vs72.4%、実データ併用72.2→91.1%。H20の3.2sは限界再構成費用、初期環境生成や動力学データ収集とは区別。
 
 ### RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception
 
@@ -1205,30 +1255,30 @@ DINO特徴を制御向けに較正し、時間表現ボトルネックを通し�
 - Checked: 2026-12-24 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation/weights release and license not independently verified. 2026-12-24再確認: arXiv履歴v2=2026-10-06、v3=2026-12-23。v3要旨は公式project追記以外概ね同じ、projectはCode (soon) 表示。外部HFリンクはデータで専用重みでない。v3 HTML手法・実験関連箇所確認。
 
-### Object-centric LeJEPA
+### Mask-supervised Object-centric Representation Learning with LeJEPA
 
 - ID: `WAM-0031`
-- Published: 2026-07-02 · Updated: 2026-07-02
+- Published: 2026-07-02 · Updated: 2026-12-24
 - Authors: Jakob Geusen; Ender Konukoglu
-- Venue: unknown / 未確認
-- Links: [Paper](https://arxiv.org/abs/2607.02404v1) · [PDF](https://arxiv.org/pdf/2607.02404v1)
+- Venue: ICLR 2027 (accepted, arXiv)
+- Links: [Paper](https://arxiv.org/abs/2607.02404) · [PDF](https://arxiv.org/pdf/2607.02404) · [Code](https://github.com/jkbg/objectlejepa)
 - Tags: Foundation, Encoder, Object-centric, SAM Masks, LeJEPA
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
 
 **概要（日本語）**
 
-画像全体でなく物体単位の特徴を整合させ、少ないデータでLeJEPA表現を改善する研究。学習時には外部の物体マスクを使うため、完全な教師なし物体発見とは区別される。
+物体マスクによる異視点整合を学習し、1画像の複数物体を使って少量画像から表現を獲得する。主設定はCOCO GTマスク、SAM2分割も検証するため完全な教師なし物体発見とは区別。
 
 **主な貢献**
 
-SAMによる物体候補で整合を取り、可変長の物体集合にSIGRegを適用し、同じ画像の別物体を分離する損失を追加する。
+意味空間は物体単位のLeJEPA/SIGRegで負例なしに整合させ、instance空間では同一カテゴリを含む共存物体と背景をcontrastiveに分離。copy-paste別文脈を追加viewとし、COCO256画像までの転移評価を報告。
 
 **確認記録**
 
-- Checked: 2026-10-01 · Review: verified
-- Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation/weights release and license not independently verified.
+- Checked: 2026-12-25 · Review: verified
+- Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation/weights release and license not independently verified. 2026-12-25再確認: v3の正式タイトル・改訂日とICLR 2027採択（arXivコメント）を反映。COCO GTマスクを用いる主設定とSAM2事前分割の別設定を公式実装で確認。v3要旨とHTMLを確認し、初稿日・安定ID維持。 公式configs/srcの実体確認、専用重み未確認。 独自実装MIT確認: https://github.com/jkbg/objectlejepa/blob/main/LICENSE 。
 
 ### When Does LeJEPA Learn a World Model?
 

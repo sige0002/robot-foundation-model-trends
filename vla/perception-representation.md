@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-72 records · Published date 降順（同日 ID 降順）
+76 records · Published date 降順（同日 ID 降順）
+
+### A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing
+
+- ID: `VLA-0414`
+- Published: 2026-12-24
+- Authors: Shuyuan Zhang; Zizhu Chen; Tengxun Ye; Yuan Yin; Yixuan Li; Hanqing Lu; Keyu Guo; Huazhong Yang; Yongpan Liu; Jiancheng Lai; Hongyang Jia
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40755) · [PDF](https://arxiv.org/pdf/2612.40755)
+- Tags: tactile-to-control, edge-processor, contact-monitoring, ASIC, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画像・taxel触覚入力に対応する28nm低遅延処理器。接触監視、形状に基づく剪定、疎なデータ流とQP力制御を組み合わせる。
+
+**主な貢献**
+
+試作チップで0.9V/520MHz時4.6ms、1.4mJ/loopと報告。大規模汎用VLAの実測性能ではなく触覚反応回路の支援研究。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### History-Guided Cross-Sensor Attention for Fault-Tolerant Robot State Estimation
+
+- ID: `VLA-0404`
+- Published: 2026-12-24
+- Authors: Tianqi Jiang; Ji Shi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40398) · [PDF](https://arxiv.org/pdf/2612.40398)
+- Tags: cross-sensor, fault-detection, state-estimation, stale-frame, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+センサ間および履歴の関節角度推定の一致を利用して観測の重みを変えるロボット状態推定器。カメラ凍結などの観測故障をオフラインで注入する。
+
+**主な貢献**
+
+単一センサ故障の位置MAEを比較手法比でシミュレーション75.8%、実機記録70.7%低減。ただし実機記録の同時2ストリーム凍結3組では比較手法より悪化。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Fast Touch Processing via Tactile Token Pruning
+
+- ID: `VLA-0413`
+- Published: 2026-12-23
+- Authors: Max Haufe; Christian Mayr; Roberto Calandra
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40345) · [PDF](https://arxiv.org/pdf/2612.40345) · [Code](https://github.com/lasr-lab/tactile-token-pruning)
+- Tags: tactile-token-pruning, edge, ViT, Otsu, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+無接触時との差分とOtsu閾値で触覚画像の有用パッチを判別し、ViTの最初のブロック前に不要tokenを除く。
+
+**主な貢献**
+
+4触覚下流タスクと複数サイズで比較し、最大88%除去、Jetson AGX Xavierで最大3.5倍推論高速化と報告。閉ループロボット方策の成功保証とは別。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開src/eval、MIT実装: https://github.com/lasr-lab/tactile-token-pruning/blob/main/LICENSE 。別の事前学習重み・依存先条件は別。
+
+### Blink: Efficient Egocentric Video Labeling for Robot Foundation Models
+
+- ID: `VLA-0402`
+- Published: 2026-12-23
+- Authors: Runyu Lu; Shenggui Li; Ang Chen; Mosharaf Chowdhury
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40092) · [PDF](https://arxiv.org/pdf/2612.40092)
+- Tags: Blink, egocentric-data, SLAM, head-pose, data-labeling, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人間の一人称作業動画で、動画codecの動きベクトルとCPU上追跡を使い、高価なSLAMを頭部運動に応じたアンカー画像に集中させる前処理。
+
+**主な貢献**
+
+5公開データの37万超クリップで同等精度のGPU時間を7.9〜11.8分の1、全ラベル処理を2.6〜4.1倍と報告。得られたラベルでのモデル学習も比較。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation
 

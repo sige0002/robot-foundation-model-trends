@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-53 records · Published date 降順（同日 ID 降順）
+54 records · Published date 降順（同日 ID 降順）
+
+### WorldPACE: Physically Aligned Post-Training for Reliable World Modeling
+
+- ID: `WAM-0384`
+- Published: 2026-12-24
+- Authors: Yuquan Xue; Chuanrui Zhang; Zhiliang Zhu; Zhirui Fang; Jinwei Liu; Baorui Ma; Ziwei Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40834) · [PDF](https://arxiv.org/pdf/2612.40834)
+- Tags: WorldPACE, physical-alignment, self-forcing, contact-dynamics, post-training
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結方策を異なる物理相互作用へ誘導し、実際の結果を用いて世界モデルの校正と予測を後学習する。自己生成履歴を使う訓練と実観測特徴の整合化を併用。
+
+**主な貢献**
+
+動画の外観だけでなく接触・状態変化の一貫性を狙った学習。WorldArena2.0と実世界操作シナリオの予測品質を比較。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### The Geometry of Action-Induced Change in World Models
 
@@ -33,8 +58,8 @@
 ### DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models
 
 - ID: `WAM-0371`
-- Published: 2026-12-23
-- Authors: Haobo Li; Yanhong Zeng; Zeyu Lou; ZePeng Lin; Haoran Qian; Qin Zhao; Zhihao Xie; Zhipeng Zhang
+- Published: 2026-12-23 · Updated: 2026-12-24
+- Authors: Haobo Li; Yanhong Zeng; Zeyu Lou; ZePeng Lin; Haoran Qian; Qin Zhao; Zhihao Xie; Yujun Shen; Zhipeng Zhang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.39173) · [PDF](https://arxiv.org/pdf/2612.39173) · [Code](https://github.com/robbyant-research/DreamTamer)
 - Tags: DreamTamer, action-conditioned-video, seed-variance, RL-post-training
@@ -52,8 +77,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公式学習・評価実装、独自コードMIT: https://github.com/robbyant-research/DreamTamer/blob/main/LICENSE 。HF3種policy.ptはアダプタのみ: https://huggingface.co/Robbyant-Research/DreamTamer 。基盤重みの利用条件は別。 HTML §3.2–4.4表5: RoboArena128実軌跡×4予測。成功再現率は生成結果の正解との一致に関する評価で閉ループ実行成功率でない。
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公式学習・評価実装、独自コードMIT: https://github.com/robbyant-research/DreamTamer/blob/main/LICENSE 。HF3種policy.ptはアダプタのみ: https://huggingface.co/Robbyant-Research/DreamTamer 。基盤重みの利用条件は別。 HTML §3.2–4.4表5: RoboArena128実軌跡×4予測。成功再現率は生成結果の正解との一致に関する評価で閉ループ実行成功率でない。 2026-12-25再確認: v2の著者Yujun Shen追加を反映。v1/v2要旨の結果は一致、訓練・評価・重み公開の既存情報を維持。
 
 ### LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
 
@@ -708,7 +733,7 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 ### Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 
 - ID: `WAM-0227`
-- Published: 2026-12-03 · Updated: 2026-12-22
+- Published: 2026-12-03 · Updated: 2026-12-24
 - Authors: Tianhao Zang; Pengfei Zhou; Hanyu Zhou; Haidong Huang; Heng Zhang; Haoyuan Chen; Hexin Wang; Shixuan Chen; Chengtai Li; Ding Zhao; Wei Zhang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.06199) · [PDF](https://arxiv.org/pdf/2612.06199) · [Project](https://toccata-dex.github.io/)
@@ -727,8 +752,8 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 公式project到達を確認。改訂要旨ではToccata-WMとToccata-Simを明示。数値の詳細な条件は未再検証。 v2本文評価条件・実機節・結論を追加確認。
+- Checked: 2026-12-25 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 公式project到達を確認。改訂要旨ではToccata-WMとToccata-Simを明示。数値の詳細な条件は未再検証。 v2本文評価条件・実機節・結論を追加確認。 2026-12-25再確認: v3改訂コメントでToccata-Sim更新法の出典∇Mimic (2610.41654) とsimulator勾配NablaEngine (2612.14423) のv2での帰属欠落を訂正し∇POを追記。著者によると結果不変。v2/v3要旨も照合し、正確勾配はサンプル単位clipと明示。
 
 ### Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
 

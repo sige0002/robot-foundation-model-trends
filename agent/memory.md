@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+30 records · Published date 降順（同日 ID 降順）
+
+### Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots
+
+- ID: `AGENT-0316`
+- Published: 2026-12-24
+- Authors: Jonguk Cheon; Jeonghwa Heo; Seokjin Park; Yeonsoo Park; Gyeongrak Choe; H. Jin Kim; Youngseok Jang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41439) · [PDF](https://arxiv.org/pdf/2612.41439) · [Project](https://seasoned-place.github.io)
+- Tags: Seasoned-Place, long-term-spatial-memory, event-annotation, RGBD, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+2部屋・180時系列セッション・362物体インスタンスを収録し、永続ID・6DoF姿勢・メッシュ・配置変化の原因イベントと多センサ観測を関連づける。
+
+**主な貢献**
+
+時刻と活動の因果的手がかりを分離して場所履歴・予測を評価。時刻とイベントの対応崩れ条件で対象収納場所正解率39.5→79.9%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### When Should Robot-Use Agents Forget?
+
+- ID: `AGENT-0311`
+- Published: 2026-12-24
+- Authors: Yi Zhang; Linseng Zhang; Xiqiao Xiong; Xiang Fan; Hongwei Du
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41181) · [PDF](https://arxiv.org/pdf/2612.41181)
+- Tags: robot-use-agent, stale-dialogue, counterfactual-branching, memory-clearing, grasp-slip
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物理状態が変わって履歴と現状が矛盾する場合を、把持保持・滑落後の同一状態から会話保持/消去の反実仮想実験で調べる。
+
+**主な貢献**
+
+消去は滑落後+44.3ポイントだが保持時−42.0ポイントと相反。凍結視覚の検知で動きを止め古い対話を消去するAnchor Preemptionを評価。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 一次資料記載GitHub https://github.com/yikise/RUA-Forget は確認時404。資料の存在とコード提供を区別。 HTML counterfactual・closed-loop評価: 同一分岐状態と新カメラで対照。履歴消去の正負効果は滑落/保持を分けて評価、汎用の毎回消去則ではない。
 
 ### Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
 

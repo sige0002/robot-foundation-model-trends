@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-14 records · Published date 降順（同日 ID 降順）
+16 records · Published date 降順（同日 ID 降順）
+
+### MoRA-World: A World Robots Can Practice In
+
+- ID: `HYBRID-0268`
+- Published: 2026-12-24
+- Authors: Ye Fang; Shuai Yang; Xin Ma; Yixuan Li; Dongzhou Cheng; Gengxiong Zhuang; Weizhi Xue; Taoran Yi; Owen Cheng; Xingwu Zhang; Maoke Yang; Weizhi Chen; Yuxi Wei; Fan Feng; Xiruo Wang; Yikai Kang; Biyin Feng; Yao Li; Chufeng Tang; Jiaxing Huang; Jie Gui; Wenyao Jin; Siyuan Dong; Tianwei Lin; Xiaoqing Ye; Tai Wang; Qingqiu Huang; Tong Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40964) · [PDF](https://arxiv.org/pdf/2612.40964) · [Code](https://github.com/morphi-ai/MoRA-World)
+- Tags: MoRA-World, hybrid-simulator, video-world-model, coding-agent, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+明示的な3Dシミュレーション・グリッパ軌道で動画生成を誘導し、頭部・手首の同期映像を描く。coding agentで1教示を多環境の動作プログラムに展開。
+
+**主な貢献**
+
+7機体等5,000時間超の事前学習、4 denoising stepへの蒸留、24fps VR操作を報告。5物理タスクの拡張データ方策平均18→66%。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公式学習・推論コードApache-2.0: https://github.com/morphi-ai/MoRA-World/blob/main/LICENSE 。HFはアクセス申請が必要な4アダプタ構成（8 safetensors、license other）: https://huggingface.co/morphi-data/MoRA-World 。基盤重みMiniMax H3の条件別、利用可能性の実行確認なし。 HTML関連手法・実験節: 3D物理エンジンからのguidanceと画像生成を分担し、初期画像のみの対話モデルと区別。5タスク実機方策の評価は拡張データ効果。
+
+### Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation
+
+- ID: `HYBRID-0264`
+- Published: 2026-12-24
+- Authors: Chengcheng Wang; Yuheng Shi; Jinjing Zhao; Yutong Wang; Siyu Xu; Chenghao Xia; Yuechuan Ma; Wenbo Wang; Yanxiang Ma; Zijian Wang; Minjing Dong; Xiu Su; Yunke Wang; Chengbin Du; Tao Huang; Jianyuan Guo; Chang Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40608) · [PDF](https://arxiv.org/pdf/2612.40608) · [Code](https://github.com/StellarEdge-AI/Auriga-Atom)
+- Tags: Auriga-Atom, hierarchical-control, confidence-gating, trajectory-refinement, RoboDojo
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+重い視覚言語計画器と凍結した動作モデルを階層的に接続。構造化条件と履歴、実行中監視、境界軌道補正のインターフェースで両腕操作を調整する。
+
+**主な貢献**
+
+16 RoboDojoタスクの各システム800整列エピソードで52.3%対System2のみ49.5%、トークン14.1%削減。外部動作モデルと固定重みプリセットも比較。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公式実行コードApache-2.0: https://github.com/StellarEdge-AI/Auriga-Atom/blob/main/LICENSE 。HF Apache-2.0のmodel.safetensorsと任意judge.pt: https://huggingface.co/StellarEdge/Auriga-Atom 。Auriga計画器別repo: https://github.com/lose4578/Auriga 。 HTML表3・D.4: 418/800 vs396/800はsim。Judge停止無効の45遷移試行では強い計画器と組合せ88.9% vs planner単体80.0%、main比較とは別。
 
 ### DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
 

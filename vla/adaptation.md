@@ -3,7 +3,207 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-105 records · Published date 降順（同日 ID 降順）
+113 records · Published date 降順（同日 ID 降順）
+
+### AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation
+
+- ID: `VLA-0411`
+- Published: 2026-12-24
+- Authors: Haoyin Fan; Yifan Zhang; Xu Yang; Zilong Huang; Xianyu Shu; Longtao Zeng; Hao Chen; Mengjun Chao; Boren Jiang; Ke Tang; Yucheng Zhang; Shuiqi Cheng; Jiarong Feng; Kai Wang; Zilong Zhang; Yi Liu; Jian Yin; Tianyuan Wei; Chujie Qin; Jingbo Gong; Qibin Hou; Han Qi; Shengsheng Qian; Li Zhang; Peng Lu; Chao Yu; Daquan Zhou; Liyun Li; Xuanyi Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41209) · [PDF](https://arxiv.org/pdf/2612.41209) · [Project](https://engineai-robotics.github.io/Awaken/)
+- Tags: AWKN-Mark, humanoid, stage-level-benchmark, real-to-sim, loco-manipulation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+EngineAI T800 Proの18タスク62段階、1,800教示を含む全身操作診断ベンチマーク。物理的段階判定で次指示へ自動移行する。
+
+**主な貢献**
+
+4,320シミュレーション試行では同じ全体成功率の比較61組中48で進捗差を判別。実機との相対順位を2方策4タスクで確認。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs
+
+- ID: `VLA-0410`
+- Published: 2026-12-24
+- Authors: Yifan Chang; Jiangnan Shao; Xiaofeng Wang; Guosheng Zhao; Xinyu Zhou; Hengtao Li; Boyuan Wang; Guan Huang; Zheng Zhu; Xingang Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41128) · [PDF](https://arxiv.org/pdf/2612.41128)
+- Tags: MF-OPD, on-policy-distillation, flow-VLA, multi-task, confidence
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+フロー方策の決定論的サンプリングを確率化し、学生の軌跡に対するステップ単位の蒸留を連続動作チャンクへ適用。
+
+**主な貢献**
+
+学生観測を保持するバッファでオンライン教師相互作用を削減し、分布外の教師信頼性で重み付け。シミュレーション・実機の複数操作タスクで比較。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models
+
+- ID: `VLA-0409`
+- Published: 2026-12-24
+- Authors: Hankyeol Kim; Jinwoo Park; Woojun Lee; Jaeik Park; Pilsung Kang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41035) · [PDF](https://arxiv.org/pdf/2612.41035)
+- Tags: WSP4VLA, weight-space-programming, visual-projection, cross-task, retention
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+LLMが重み編集規則をコードとして生成し、清浄画像と変化画像間で視覚射影の出力を合わせる。編集規則の再利用と編集重み自体の転移を別評価。
+
+**主な貢献**
+
+カメラ回転時SmolVLAは他タスク更新の転用59.6→58.0%、タスク別に同じ規則を再実行77.7%。共同編集の改善と清浄画像での能力退行を分離。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos
+
+- ID: `VLA-0408`
+- Published: 2026-12-24
+- Authors: Haoxuan Xu; Yinghao Liu; Chengfeng Zhao; Haoran Xu; Yao Sun; Liang Pan; Yuan Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40788) · [PDF](https://arxiv.org/pdf/2612.40788) · [Project](https://haoxuanxu1024.github.io/DexTrust/)
+- Tags: DexTrust, human-video, residual-RL, contact-gating, retargeting
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単眼動画から推定した手・物体姿勢のノイズに対し、指先力で接触を判断し、接触前は手物体距離、接触後は物体動作を報酬の中心に切り替える残差RL。
+
+**主な貢献**
+
+誤差の重要性が接触前後で異なることを利用し、参照の偏り補正と到達済み接触前状態からの再開を組み込む。複数データ・3種の多指手で評価。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公式projectに対応するGitHubは静的サイトの内容のみ確認、学習コード実体・重み・実装ライセンス未確認。
+
+### SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models
+
+- ID: `VLA-0407`
+- Published: 2026-12-24
+- Authors: Bo Yin; Jingyun Chang; Yifan Chen; Kaiyou Song
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40558) · [PDF](https://arxiv.org/pdf/2612.40558)
+- Tags: SuTaR, tactile-residual, flow-matching, surrogate, contact
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結した触覚エンコーダと軽量アダプタを用い、動作専門器の中間特徴を接触条件付き残差で補正。学習時のみ代理モデルが有効な補正候補を探索する。
+
+**主な貢献**
+
+現行方策で予測誤差を減らす候補だけを残差教師に採用する。実機3タスク平均62.7%対代理誘導なし49.3%とGR00T26.7%。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement
+
+- ID: `VLA-0406`
+- Published: 2026-12-24
+- Authors: Yuxing Qin; Shuai Tian; Yuhui Chen; Yupeng Zheng; Mingcai Zhou; Zhengtao Zhang; Haoran Li; Dongbin Zhao
+- Venue: IEEE RA-L (accepted, arXiv)
+- Links: [Paper](https://arxiv.org/abs/2612.40531) · [PDF](https://arxiv.org/pdf/2612.40531)
+- Tags: Constrained-Chunking, online-RL, contact-cost, action-refinement, force
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+報酬を最大化する方策とコストを推定する微分可能なcriticを分離し、実行前に高コストを予測した動作チャンクを修正するオンラインRL。
+
+**主な貢献**
+
+修正済み動作を学習データに戻して低コスト行動を方策へ内在化。4実機タスクで最大接触力と予測コスト境界違反を低減、収束約1.5倍を報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。採択会議はarXivの著者コメントに基づく。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming
+
+- ID: `VLA-0403`
+- Published: 2026-12-24
+- Authors: Joung Min Choi; In Seon Jang; Hyun Jong Na; Jin Young Suh; Si Chan Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40286) · [PDF](https://arxiv.org/pdf/2612.40286)
+- Tags: changeover, imitation-learning, industrial-robot, operator-time, cost-model, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+多品種少量生産でのロボット再設定を模倣学習と従来プログラム修正で比較し、作業者の拘束時間、セル停止時間、費用を測定する。
+
+**主な貢献**
+
+27ジョブずつの2系列で模倣学習は作業者時間63%減だが段取り時間38%増。学習中の作業者再配置と集計期間が損益分岐を変える。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML実験・費用分析: 54比較中53で労働削減。学習中別業務をする仮定では労働+計算費が2系列48%/69%減、アイドルなら82%/7%増。セル機会費用は別。
+
+### What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing
+
+- ID: `VLA-0401`
+- Published: 2026-12-23
+- Authors: Xinyuan Liu; Ransalu Senanayake
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39999) · [PDF](https://arxiv.org/pdf/2612.39999)
+- Tags: BudgetMix, data-mixture, collection-cost, policy-hill-climbing, surrogate
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+方策を再学習・評価する反復で、各データ源の異なる収集費用とタスク別学習効果を代理モデルで見積もり、予算内の追加教示配分を更新する。
+
+**主な貢献**
+
+成功率の上昇と飽和をタスク別に予測して全目標到達の累積収集費用を最適化する。5シミュレーション設定とUnitree G1物理試験で最大半減と報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表I–III: 目標全て50%に同時到達、3seedでPeg-Regions 957±151→699±100教示、Cube-3Task 320±55→279±29。最大半減は全条件共通ではない。
 
 ### VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning
 

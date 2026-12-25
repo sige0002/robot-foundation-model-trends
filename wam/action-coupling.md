@@ -3,7 +3,157 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-149 records · Published date 降順（同日 ID 降順）
+155 records · Published date 降順（同日 ID 降順）
+
+### ORIGIN-0: Embracing Action-Centric Physical AI Pretraining
+
+- ID: `WAM-0387`
+- Published: 2026-12-24
+- Authors: Zikang Zhou; Chantong Wang; Hongxin Chen; Liang Zhong; Yangxin Wu; Yiming Wan; Bin Zhang; Ruixiang Sun; Yi Sun; Kai Liang; Ruoyu Chen; Hua Hu; Xingtai Gui; Chuangrong Chen; Jianming Li; Hao Sun; Haokun Wang; Linjunhao Xiao; Lu Zhang; Wei Zhang; Zhaoyuan Zou; Zichao Guo; Peiliang Li; Xiaozhi Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40796) · [PDF](https://arxiv.org/pdf/2612.40796)
+- Tags: ORIGIN-0, RAW-learning, JEPA, World-Transformer, cross-domain
+- Model size: 1.3B train; 1.1B rollout; 0.9B single-chunk inference
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物理相互作用列の潜在次状態予測と動作の復号を一体化するRepresentation-Action-World学習を提案。空間時間・動作を扱うWorld Transformerを画素生成なしで事前学習する。
+
+**主な貢献**
+
+異種センサ・可変長可変次元動作を共通潜在で処理し、運転・操作・移動・人視点の28,000時間データで1Bモデルをスクラッチ学習と報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §3–5表2–3: 物理動作再構築、潜在順方向、事前潜在行動予測の3損失。後二者の教師にstop-gradient。全学習1.3B、rollout1.1B、単チャンク0.9B、視覚観測のray埋込は既知校正を利用可能。一般的な崩壊防止保証ではない。
+
+### Motion World Models for Robot Control
+
+- ID: `WAM-0386`
+- Published: 2026-12-24
+- Authors: Xiang Li; Yichi Zhang; Kanchana Ranasinghe; Ryan Burgert; Michael S. Ryoo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41448) · [PDF](https://arxiv.org/pdf/2612.41448) · [Code](https://github.com/LostXine/MWMs) · [Project](https://lostxine.github.io/MWMs/)
+- Tags: Motion-World-Models, dense-motion, relative-depth, video-diffusion, action-expert
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+RGB観測と言語から将来RGB・画素移動・相対深度を共に学習するMotion Dreamerと、その内部特徴から動作チャンクを写像するTransformerを共同学習する。
+
+**主な貢献**
+
+複数ビューと動作・幾何情報を動画形式へタイル化し、RGBのみの世界モデルなどとのタスク成功比較を行う。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨と公式projectを確認。公式mwm学習・推論コードMIT: https://github.com/LostXine/MWMs/blob/main/LICENSE 。HF CALVIN専用3 safetensors、MIT表示: https://huggingface.co/variante/MWMs-CALVIN 。動画基盤モデルの条件は別。
+
+### JASPER: Joint Action-State Prediction with Embedding Regularization
+
+- ID: `WAM-0382`
+- Published: 2026-12-24
+- Authors: Akash Karnatak; Abhishek Parmar; Anurag Maurya
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40588) · [PDF](https://arxiv.org/pdf/2612.40588) · [Project](https://sentience.run/jasper)
+- Tags: JASPER, joint-action-state, latent-prediction, collapse, stop-gradient, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+エンコーダ、行動非条件付きの将来潜在予測器、想像した状態を参照する方策を共同学習するWAM。フロー予測に伴う表現崩壊に対処する。
+
+**主な貢献**
+
+クリーン潜在の損失重み付けとノイズ入力側stop-gradientを提案。同一モデルで予測を隠す比較を含む40操作タスクにおいて、推論時将来参照の効果を検証。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表1・2・7・10: 40タスク平均36.1 vs Masked future35.1 vs LeWAM29.6、3学習seed。ToolHang開発runの192D有効rankはnaive4.0、stop-grad単独11.7、再重み単独8.8、両方13.7。全rank回復ではなく視覚表現でありLaWAM IDMのμとは別。表10は1モデルのopen-loop標準化動作MSE。
+
+### Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions
+
+- ID: `WAM-0381`
+- Published: 2026-12-24
+- Authors: Junsung Park; Jaehwi Song; Byeongguk Jeon; Suchae Jeong; Sungdong Kim; Minjoon Seo; Hyungmok Son; Kimin Lee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40520) · [PDF](https://arxiv.org/pdf/2612.40520) · [Project](https://semi-supervised-idm.github.io/)
+- Tags: semi-supervised-IDM, human-video, metric-action, pseudo-label, robot-data
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+ロボットデータのみで教師IDMを学習し、人動画へ擬似動作をラベル付けしてロボット行動との半教師あり学習で生徒IDMを改善する。
+
+**主な貢献**
+
+潜在行動ではなく身体間転移可能な計測座標系の動作を推定し、tracker計測との比較および実機再生・双腕方策で評価。1万時間の擬似ラベル付き動画の公開を著者が報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 論文要旨はデータ・コード提供と記すが、公式projectのDataset/Codeはsoon表示。公開実体未確認。 HTML表2,4,5: 500人動画の1秒変位/方向誤差、実機3タスク15 replay/条件、部分工程スコアを採用。方策事前学習約8000h、実機fine-tuning100demo/taskと別条件。
+
+### VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB
+
+- ID: `WAM-0380`
+- Published: 2026-12-24
+- Authors: Tianyi Yan; Zijun Wang; Dubing Chen; Jiasen Zheng; Xingtai Gui; Huan Zheng; Siyu Ren; FengJiao Chen; Xuezhi Cao; Cheng-zhong Xu; Jianbing Shen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40194) · [PDF](https://arxiv.org/pdf/2612.40194) · [Code](https://github.com/yanty123/voxwam) · [Project](https://yanty123.github.io/voxwam/)
+- Tags: VoxWAM, 3D-occupancy, Eulerian-Lagrangian, multi-view, calibrated-RGB
+- Model size: 0.8B policy; 0.2B 4D DiT core
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+校正済み複数RGBと自己状態から2cm格子の意味付き占有場を作り、ロボット掃引体積を条件に4Dの状態変化を学習する。
+
+**主な貢献**
+
+固定空間セルの占有変化と動く表面の3D変位を同時監督。占有VAE・時空間DiTを予測用に学習し、方策は将来場を展開せずに制御する構成。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 公式LIBERO推論コード、Apache-2.0: https://github.com/yanty123/voxwam/blob/main/LICENSE 。HFに5モジュールsafetensors、Apache-2.0: https://huggingface.co/yanty123/voxwam 。RoboTwinや全学習の再現性とは別。 HTML表1・4・5・S4: RGB方策LIBERO98.65%、Plus82.51%、RoboTwin92.8/92.3（sim）。表4のoracle field+測定深度による部品ablationはRGB展開と別条件。推論の外部深度推定器DA3を含む。
+
+### SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining
+
+- ID: `WAM-0379`
+- Published: 2026-12-23
+- Authors: Jiaming Tan; Guodong Lv; Yixing Zhang; Xiangrui Wang; Daquan Zhou; Yuchao Yang; Yuqi Su
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39884) · [PDF](https://arxiv.org/pdf/2612.39884)
+- Tags: SwiftRTC, real-time-chunking, asynchronous-inference, flow-matching, edge-latency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+既存WAMのリアルタイムチャンク接続を再学習せず高速化する。動作に依存しない文脈を分離し、動作queryに勾配計算を絞り、動画側の次ステップと動作更新を並行実行する。
+
+**主な貢献**
+
+著者比較でCUDA Graph最適化済みRTCを1.71〜2.40倍高速化。30Hzの実双腕コンベヤ把持で同じPhoenix-MWA重みを使い86.7%、naive async 53.3%、推論時RTC 13.3%。GPU条件やタスクを限定した比較。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §実験: FP32のbitwise一致は決定論的参照試験400/500要求、BF16別測定。実機コンベヤ15試行/手法、同速度・指令制限・混合無効。
 
 ### Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions
 

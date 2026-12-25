@@ -3,18 +3,33 @@
 
 [← データベース](../README.md)
 
-375 records · 正本: [papers.csv](../papers.csv)
+390 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 73 |
-| [dynamics](dynamics.md) | 53 |
-| [action-coupling](action-coupling.md) | 149 |
-| [planning](planning.md) | 62 |
-| [temporal-modeling](temporal-modeling.md) | 38 |
+| [world-representation](world-representation.md) | 75 |
+| [dynamics](dynamics.md) | 54 |
+| [action-coupling](action-coupling.md) | 155 |
+| [planning](planning.md) | 64 |
+| [temporal-modeling](temporal-modeling.md) | 42 |
 
 ## 論文
 
+- 2026-12-24 · [MemAnchor: Memory-Anchored Denoising for Video World Models](temporal-modeling.md) · `WAM-0393`
+- 2026-12-24 · [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](world-representation.md) · `WAM-0392`
+- 2026-12-24 · [WorldShop: Training-Free Scene Editing for Interactive World Models](temporal-modeling.md) · `WAM-0391`
+- 2026-12-24 · [Strongly Language-Centric Causal World Models](temporal-modeling.md) · `WAM-0390`
+- 2026-12-24 · [Spatial World Model: Spatially Structured Latent Dynamics and Planning](planning.md) · `WAM-0389`
+- 2026-12-24 · [LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning](planning.md) · `WAM-0388`
+- 2026-12-24 · [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](action-coupling.md) · `WAM-0387`
+- 2026-12-24 · [Motion World Models for Robot Control](action-coupling.md) · `WAM-0386`
+- 2026-12-24 · [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](world-representation.md) · `WAM-0385`
+- 2026-12-24 · [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](dynamics.md) · `WAM-0384`
+- 2026-12-24 · [R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](temporal-modeling.md) · `WAM-0383`
+- 2026-12-24 · [JASPER: Joint Action-State Prediction with Embedding Regularization](action-coupling.md) · `WAM-0382`
+- 2026-12-24 · [Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions](action-coupling.md) · `WAM-0381`
+- 2026-12-24 · [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](action-coupling.md) · `WAM-0380`
+- 2026-12-23 · [SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](action-coupling.md) · `WAM-0379`
 - 2026-12-23 · [RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception](world-representation.md) · `WAM-0378`
 - 2026-12-23 · [SolarWM-Lite: Less Is More for Interactive World Models](temporal-modeling.md) · `WAM-0377`
 - 2026-12-23 · [Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction](temporal-modeling.md) · `WAM-0376`
@@ -340,7 +355,7 @@
 - 2026-07-27 · [FeelWorld: Visuo-Tactile World Model for Hierarchical Contact Prediction and Planning](dynamics.md) · `WAM-0038`
 - 2026-07-24 · [On the Identifiability of Controlled World Models](action-coupling.md) · `WAM-0010`
 - 2026-07-04 · [WSA₁: a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control](action-coupling.md) · `WAM-0127`
-- 2026-07-02 · [Object-centric LeJEPA](world-representation.md) · `WAM-0031`
+- 2026-07-02 · [Mask-supervised Object-centric Representation Learning with LeJEPA](world-representation.md) · `WAM-0031`
 - 2026-06-05 · [Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning](temporal-modeling.md) · `WAM-0014`
 - 2026-05-25 · [When Does LeJEPA Learn a World Model?](world-representation.md) · `WAM-0009`
 - 2026-05-07 · [OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation](world-representation.md) · `WAM-0156`

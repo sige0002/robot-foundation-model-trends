@@ -3,19 +3,34 @@
 
 [← データベース](../README.md)
 
-202 records · 正本: [papers.csv](../papers.csv)
+217 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 31 |
-| [code](code.md) | 47 |
-| [skill](skill.md) | 29 |
-| [tool](tool.md) | 41 |
-| [memory](memory.md) | 28 |
+| [planning](planning.md) | 33 |
+| [code](code.md) | 52 |
+| [skill](skill.md) | 31 |
+| [tool](tool.md) | 45 |
+| [memory](memory.md) | 30 |
 | [replanning](replanning.md) | 26 |
 
 ## 論文
 
+- 2026-12-24 · [Manicraft: Agentic Manipulation of Articulated Objects](code.md) · `AGENT-0317`
+- 2026-12-24 · [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](memory.md) · `AGENT-0316`
+- 2026-12-24 · [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](planning.md) · `AGENT-0315`
+- 2026-12-24 · [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](code.md) · `AGENT-0314`
+- 2026-12-24 · [GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](tool.md) · `AGENT-0313`
+- 2026-12-24 · [One-shot contact-rich manipulation via keypoint-anchored retargeting](skill.md) · `AGENT-0312`
+- 2026-12-24 · [When Should Robot-Use Agents Forget?](memory.md) · `AGENT-0311`
+- 2026-12-24 · [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](code.md) · `AGENT-0310`
+- 2026-12-24 · [$\\eta\_0$: On the Emergence of Robot Use Capabilities in Agentic Models](planning.md) · `AGENT-0309`
+- 2026-12-24 · [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](tool.md) · `AGENT-0308`
+- 2026-12-24 · [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](code.md) · `AGENT-0307`
+- 2026-12-24 · [WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](tool.md) · `AGENT-0306`
+- 2026-12-24 · [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](tool.md) · `AGENT-0305`
+- 2026-12-24 · [STARS\*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](skill.md) · `AGENT-0304`
+- 2026-12-24 · [Open-Ended Capability Expansion for Robots with General-Purpose Agents](code.md) · `AGENT-0303`
 - 2026-12-23 · [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](memory.md) · `AGENT-0302`
 - 2026-12-23 · [Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement](planning.md) · `AGENT-0301`
 - 2026-12-23 · [What Makes a Good Harness for Robot-Use Agents?](tool.md) · `AGENT-0300`

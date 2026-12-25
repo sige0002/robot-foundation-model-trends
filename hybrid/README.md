@@ -3,17 +3,27 @@
 
 [← データベース](../README.md)
 
-162 records · 正本: [papers.csv](../papers.csv)
+172 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 77 |
-| [vla-wam](vla-wam.md) | 50 |
-| [wam-agent](wam-agent.md) | 21 |
-| [vla-wam-agent](vla-wam-agent.md) | 14 |
+| [vla-agent](vla-agent.md) | 80 |
+| [vla-wam](vla-wam.md) | 54 |
+| [wam-agent](wam-agent.md) | 22 |
+| [vla-wam-agent](vla-wam-agent.md) | 16 |
 
 ## 論文
 
+- 2026-12-24 · [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](wam-agent.md) · `HYBRID-0269`
+- 2026-12-24 · [MoRA-World: A World Robots Can Practice In](vla-wam-agent.md) · `HYBRID-0268`
+- 2026-12-24 · [WAM Beats VLA on Most Tasks in a Controlled Comparison](vla-wam.md) · `HYBRID-0267`
+- 2026-12-24 · [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](vla-agent.md) · `HYBRID-0266`
+- 2026-12-24 · [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](vla-wam.md) · `HYBRID-0265`
+- 2026-12-24 · [Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation](vla-wam-agent.md) · `HYBRID-0264`
+- 2026-12-24 · [GRAM: Geometric Relational Action Model for Robotic Manipulation](vla-wam.md) · `HYBRID-0263`
+- 2026-12-24 · [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](vla-agent.md) · `HYBRID-0262`
+- 2026-12-23 · [Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](vla-agent.md) · `HYBRID-0261`
+- 2026-12-23 · [O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video](vla-wam.md) · `HYBRID-0260`
 - 2026-12-23 · [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](vla-wam.md) · `HYBRID-0259`
 - 2026-12-23 · [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](vla-wam.md) · `HYBRID-0258`
 - 2026-12-23 · [RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation](vla-agent.md) · `HYBRID-0257`

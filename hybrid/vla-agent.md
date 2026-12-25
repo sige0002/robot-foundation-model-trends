@@ -3,7 +3,82 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-77 records · Published date 降順（同日 ID 降順）
+80 records · Published date 降順（同日 ID 降順）
+
+### From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf
+
+- ID: `HYBRID-0266`
+- Published: 2026-12-24
+- Authors: Yichong Zhang; Jiayi Qian; Yanxiang Zhu; Zizhuo Wang; Jason Jabbour; Zishen Wan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40954) · [PDF](https://arxiv.org/pdf/2612.40954) · [Code](https://github.com/wan-research-group/EmbodiedPerf) · [Project](https://wan-research-group.github.io/EmbodiedPerf/)
+- Tags: EmbodiedPerf, execution-system, co-execution, edge-latency, P99
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+単独モデルだけでなく知覚・計画・制御を同時実行する身体AIシステムの計算資源競合を測る評価枠組み。
+
+**主な貢献**
+
+協調実行の仕組みを同じバックエンドで比較し、制御応答P99をThor最大5.8倍、H100最大3.0倍、Orin最大2.8倍短縮、閉ループ着地シミュレーション28→47/50と報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 SDK/evaluation/Policy Backboneの公開実装MIT: https://github.com/wan-research-group/EmbodiedPerf/blob/main/LICENSE 。測定対象各方策の重みは別。 HTML表3–4: H100のπ0.5ではRoboTwinの時間97.5%が動作実行、LIBERO-Spatialは57.1%。推論時間・全タスク時間・電力は別。表3は記録再生とsim成功率、着地は閉ループsim。
+
+### EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation
+
+- ID: `HYBRID-0262`
+- Published: 2026-12-24
+- Authors: Zhian Su; Wei Yu; Yicheng Ma; Xidan Zhang; Weijie Kong; Huixu Dong
+- Venue: ICLR 2027 (accepted, arXiv)
+- Links: [Paper](https://arxiv.org/abs/2612.40587) · [PDF](https://arxiv.org/pdf/2612.40587)
+- Tags: EquiKey, SE3-equivariance, keypose, one-shot, geometric-guidance
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単一教示からタスク関連のキーポーズを予測する物体中心SE(3)同変モデルと、キーポーズ条件付き凍結VLAを階層化する。
+
+**主な貢献**
+
+疎な幾何目標を時間方向に指定して現在観測から密な動作を生成。RoboTwin2.0の10未見タスクと実機one-shotで評価し、実機73.3%対最良比較18.3%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。採択会議はarXivの著者コメントに基づく。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion
+
+- ID: `HYBRID-0261`
+- Published: 2026-12-23
+- Authors: Kai Pei; Jiaqi Shan; Boyu Yang; Chencheng Wu; Siqi Zhang; Jiakang Wang; Qiufeng Wang; Yaran Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40013) · [PDF](https://arxiv.org/pdf/2612.40013)
+- Tags: Virtual-Hand, precision-insertion, digital-twin, grasp-offset, geometric-canonicalization
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+挿入物とグリッパの相対姿勢差を推定し、実ロボットは部品を穴に整列、仮想双子は教示時の標準把持で画像を描画する。仮想方策の指令を実腕座標へ戻す。
+
+**主な貢献**
+
+追加教示・再学習をせず方策入力の把持分布を標準化する。実機2タスク、半径方向2.5mmすきまで120試行90.8%と報告。正確な姿勢推定が前提。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表II–IV: 実機標準把持Pi0.5は20試行×2タスク、17.5→95%平均。変位あり正式試験はVirtual Handのみ、他手法は実機pilot失敗のためsim比較。実物姿勢推定/校正が必要。
 
 ### RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation
 

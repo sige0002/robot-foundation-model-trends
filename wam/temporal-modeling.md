@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-38 records · Published date 降順（同日 ID 降順）
+42 records · Published date 降順（同日 ID 降順）
+
+### MemAnchor: Memory-Anchored Denoising for Video World Models
+
+- ID: `WAM-0393`
+- Published: 2026-12-24
+- Authors: Yunyi Chen; Yiyan Xu; Xingrui Wang; Jiahao Wang; Hansheng Zeng; Alan Yuille; Yu-Cheng Chou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40151) · [PDF](https://arxiv.org/pdf/2612.40151)
+- Tags: MemAnchor, video-world-model, memory, latent-denoising, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+既観測視点を深度とカメラ姿勢に基づき再投影し、3D点記憶で不足を埋めて対象視点の潜在キャンバスを構成。
+
+**主な貢献**
+
+denoising初期に記憶とノイズ水準を揃えて部分領域を固定し、後半の生成自由度を残す。再訪整合性をMINDで比較、直接ロボット方策ではない。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### WorldShop: Training-Free Scene Editing for Interactive World Models
+
+- ID: `WAM-0391`
+- Published: 2026-12-24
+- Authors: Kiymet Akdemir; Yusuf Dalva; Pinar Yanardag
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41455) · [PDF](https://arxiv.org/pdf/2612.41455)
+- Tags: WorldShop, interactive-world-model, memory-editing, panorama, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+対話型動画世界モデルの観測履歴を編集インターフェースにし、重複視点をパノラマへ投影・編集して保持する潜在記憶間で同期する。
+
+**主な貢献**
+
+再学習なしで既生成場面への物体差替え・挿入・削除を後続の生成へ持続させる。画像の編集成功を評価し物理接触・制御性能とは別。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Strongly Language-Centric Causal World Models
+
+- ID: `WAM-0390`
+- Published: 2026-12-24
+- Authors: Shengqu Cai; Jiuhai Chen; Zhiyang Xu; Hansheng Chen; Boyang Deng; Ceyuan Yang; Zhengzhong Liu; Lvmin Zhang; Maneesh Agrawala; Leonidas Guibas; Gordon Wetzstein
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41447) · [PDF](https://arxiv.org/pdf/2612.41447) · [Project](https://primecai.github.io/lcwm/)
+- Tags: language-centric, causal-world-model, video-renderer, dense-state, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+数フレームごとに言語モデルで密な状態描写を更新し、テキストが表現できない部分を動画生成器で補う世界モデル。
+
+**主な貢献**
+
+言語と動画を共通履歴で共同訓練し、細粒度の言語遷移を長期生成の安定性・記憶に活用。直接ロボット制御の実証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。公式projectリンク到達。案内するGitHub https://github.com/primecai/LCWM はREADMEのみ確認、公開実装・重み・実装ライセンス未確認。
+
+### R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation
+
+- ID: `WAM-0383`
+- Published: 2026-12-24
+- Authors: Yiqi Deng; Jiafeng Xu; Haoming Xu; Xiaowen Chang; Xiurui Guo; Yaqing Xu; Hao Dong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40741) · [PDF](https://arxiv.org/pdf/2612.40741)
+- Tags: R3M-WAM, recurrent-memory, partial-observability, latent-action, auxiliary-supervision
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+履歴によって同じ観測でも異なる行動が必要な問題に対し、チャンク境界で固定サイズの再帰状態を更新し、補助予測器で意思決定用記憶を学習する。
+
+**主な貢献**
+
+単なる動作denoisingだけでなく潜在動作と未来特徴の予測を補助教師にする軽量記憶適応。既存VLA/WAMへの一段階後学習とシミュレーション・実機評価。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表1–6・Appendix A: LaWAM interface継承、9個のタスク別GRU 66.6%と共同Mamba2 61.1%は学習条件異なる。Put Back Block同10k設定でmemoryへの動作のみ勾配27%、予測のみ100%、両方100%（非memory部は常に全損失）。実機紙抜出LaWAM33/56 vs55/56、同データ・更新数だがサンプリング相違。
 
 ### SolarWM-Lite: Less Is More for Interactive World Models
 

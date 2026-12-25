@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-62 records · Published date 降順（同日 ID 降順）
+64 records · Published date 降順（同日 ID 降順）
+
+### Spatial World Model: Spatially Structured Latent Dynamics and Planning
+
+- ID: `WAM-0389`
+- Published: 2026-12-24
+- Authors: Chi-Yao Huang; Xiangrui Liu; Sangmin Jung; Aayush Atul Verma; Shlok Mohanty; Duo Lu; Yezhou Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41156) · [PDF](https://arxiv.org/pdf/2612.41156)
+- Tags: Spatial-World-Model, orthogonal-directions, directional-ordering, latent-roadmap
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+潜在空間の方向を直交化し、状態遷移成分に対応して潜在遷移の射影を順序づける。学んだ方向で目標への変位を評価する探索法。
+
+**主な貢献**
+
+幾何構造を持つ潜在ロードマップ上で局所予測を長期計画へ合成。OGBench PointMazeの遠距離目標・長い実行区間で比較。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning
+
+- ID: `WAM-0388`
+- Published: 2026-12-24
+- Authors: Sihai Liu; Jiangliu Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40732) · [PDF](https://arxiv.org/pdf/2612.40732)
+- Tags: LS-JEPA, latent-planning, forward-inverse-dynamics, long-short-term, replanning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単ステップ未来予測と固定区間rollout、潜在始終点から単動作・動作列を復号する逆動力学を一緒に学ぶ。
+
+**主な貢献**
+
+目標動作列を直接復号し、新観測で1ステップ補正するTTR。4シミュレーション課題で平均98.92%、計画1判断11msと報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公式GitHub https://github.com/danmo497/LS-JEPA はREADME・assetsのみ確認。学習・推論コード/重み/実装ライセンスの実体は未確認。 HTML表1–5: 3seed×100試行/seed、25ステップ目標FD+ID TTR98.92、IDのみ96.25、FDのみ23.25。11msは潜在計画遅延、単pass6ms。50ステップ目標で25ステップtrain TTR70.58 vs50ステップtrain93.42。
 
 ### Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model
 
@@ -33,7 +83,7 @@
 ### When World Models Stall: Execution-Conditioned Planning in Latent Space
 
 - ID: `WAM-0364`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-24
 - Authors: Chen Lin; Hongwei Wang; Yiyang Tu; Jiacheng Zhou; Shuangkang Fang; Bin Li
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.37206) · [PDF](https://arxiv.org/pdf/2612.37206) · [Code](https://github.com/Celveen/ECP-JEPA) · [Project](https://ecp-jepa.github.io/)
@@ -52,8 +102,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式projectの到達を確認。 公式実装MIT LICENSEを確認。READMEはモデル重み・データを同梱しないと明記。ECP自体は学習パラメータ追加なし、上流世界モデルとは区別。
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式projectの到達を確認。 公式実装MIT LICENSEを確認。READMEはモデル重み・データを同梱しないと明記。ECP自体は学習パラメータ追加なし、上流世界モデルとは区別。 2026-12-25再確認: v2版履歴・要旨とHTML関連手法・評価を確認。要旨と従来報告数値はv1と一致、本文拡張を追加の改善結果とは扱わない。
 
 ### ChangeJEPA: Learning and Planning in the Space of Changes
 

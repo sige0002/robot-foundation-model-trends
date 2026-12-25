@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-29 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### One-shot contact-rich manipulation via keypoint-anchored retargeting
+
+- ID: `AGENT-0312`
+- Published: 2026-12-24
+- Authors: Xinjian Deng; Jianhua Liu; Haozhe Wang; Huishi Huang; Hao Gong; Marcelo H. Ang Jr
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41192) · [PDF](https://arxiv.org/pdf/2612.41192) · [Code](https://github.com/ThoughtToTorque/alk-retarget-anon)
+- Tags: keypoint-retargeting, one-shot, precision-assembly, VLM, admittance
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+単一教示から異なる物体・姿勢へ技能を移植する。VLMに離散的な軸端点選択をさせ、マスクと深度の4キーポイントから幾何的に6DoF姿勢を求め、登録とアドミッタンス制御で修正する。
+
+**主な貢献**
+
+シミュレーション300試行の正解選択81%、Qwen3-VL-32B 68%、物理UR3で5タスク34/50。モデル依存のフロントエンド誤りと幾何計算を分離して事前評価。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公式pipeline/simtasks/baselines/testsの公開確認。独自コードMIT: https://github.com/ThoughtToTorque/alk-retarget-anon/blob/main/LICENSE 。専用学習重み未確認。 HTML手法・実験節: VLM離散選択を正解にしたoracle、実モデル、異モデルの同タスク比較。実機5タスク50試行。対象軸やランドマークに依存し万能校正ではない。
+
+### STARS\*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model
+
+- ID: `AGENT-0304`
+- Published: 2026-12-24
+- Authors: Chang Liu; Sibo Tian; Jiuzhou Lei; Xiao Liang; Minghui Zheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40330) · [PDF](https://arxiv.org/pdf/2612.40330) · [Project](https://stars-disassembly.github.io)
+- Tags: STARS-star, recursive-self-improvement, disassembly, RGB-only, real-robot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実ロボットの基板分解を対象に、ソース基板で測った姿勢誤差とRGB・ロボット状態からメモとコード技能を反復改訂する。接触技能には部品種ごとに1教示を使う。
+
+**主な貢献**
+
+他基板の情報漏えいを別モデルで監査してライブラリを凍結し、新規モデル呼出しで再利用を評価。技能開始姿勢への到達はソース100%、未見5基板64.6%（分解全工程の完了とは異なる）。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表I: 許容姿勢領域、source board 51/51、未見A〜E 181/280。比較は開始姿勢の計測で全分解/品質保証ではない。OnlineとOffline+（A–D試験から更新）は別条件。
 
 ### JevBot: Embodied Decision Models as Efficient Robot-Use Agents
 

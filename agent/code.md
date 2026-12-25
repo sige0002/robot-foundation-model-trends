@@ -3,7 +3,132 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-47 records · Published date 降順（同日 ID 降順）
+52 records · Published date 降順（同日 ID 降順）
+
+### Manicraft: Agentic Manipulation of Articulated Objects
+
+- ID: `AGENT-0317`
+- Published: 2026-12-24
+- Authors: Fernando Julio Cendra; Shangzhe Wu; Gül Varol
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41040) · [PDF](https://arxiv.org/pdf/2612.41040) · [Project](https://manicraft-agent.github.io)
+- Tags: Manicraft, articulated-objects, synthetic-data, contact, agentic-coding
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+関節付き物体の幾何から接触候補・手の役割・テンプレートを選択し、LLMが実行可能プログラムを生成して物理シミュレーションの接触・関節進捗で修正する。
+
+**主な貢献**
+
+240カテゴリ7,914物体に23,316操作エピソードを構成し、事前学習による手物体動作生成を比較。実機教示や製造品質保証とは別。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies
+
+- ID: `AGENT-0314`
+- Published: 2026-12-24
+- Authors: Sooyoung Kim; Nicolas Dickenmann; Sai Haneesh Allu; Daniel Wu; Jack Xu; Ankit Goyal
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41434) · [PDF](https://arxiv.org/pdf/2612.41434)
+- Tags: ProDigi, dexterous, self-generated-tools, calibration, planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unavailable / unknown / unknown
+
+**概要（日本語）**
+
+タスクを見る前に一度だけロボットモデル、カメラ校正、動作検査を使って知覚・計画・把持コードを生成し、実行時に57関節の短期運動を繰り返し決める。
+
+**主な貢献**
+
+シミュレーションRoboLab-Dexで110/120（採点補正113/120）、実機5タスク15試行12成功。準備段階・可動腰部を除去して比較。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公式GitHub https://github.com/Proception-AI/pro-digi はCode coming soonと明記、実装・重み・実装ライセンス未公開/未確認。 HTML評価表: RoboLab-Dexと元のRoboLab-120のロボット身体が異なる。採点補正は原成功と区別。実機は5タスク各3試行。
+
+### COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback
+
+- ID: `AGENT-0310`
+- Published: 2026-12-24
+- Authors: Xing Liu; Jun Wan; Haochen Liu; Zhenyu Zou; Yunlong Dong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41132) · [PDF](https://arxiv.org/pdf/2612.41132)
+- Tags: COLD, sim-to-real, human-feedback, trajectory-correction, dexterous-assembly
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+シミュレーションRLの開ループ軌道を物理ロボットで再生し、人による短い失敗説明と映像・点群・関節記録をLLMが解析して軌道を修正する。
+
+**主な貢献**
+
+16DoF手と7DoF腕の脚部組立で7編集・40実機実行を経て52秒の全工程を達成。人の介入あり、再学習不要だが一回の修正だけでの汎化とは異なる。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
+
+- ID: `AGENT-0307`
+- Published: 2026-12-24
+- Authors: Jiaming Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40549) · [PDF](https://arxiv.org/pdf/2612.40549)
+- Tags: LoopRUA, recursive-self-improvement, dual-mobile-manipulation, deformable, human-supervision
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+2移動マニピュレータによる着衣タスクのプログラムを、固定重みのcoding agentが人の監督下で仮説・シミュレーション試験・検証・記憶更新を反復して改善する。
+
+**主な貢献**
+
+PhyRC 2027 Phase 1の未見配置で全50点を取得し、0.39点/秒と報告。シミュレーション競技・人の監督を伴う改善であって完全自律実機学習ではない。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### Open-Ended Capability Expansion for Robots with General-Purpose Agents
+
+- ID: `AGENT-0303`
+- Published: 2026-12-24
+- Authors: Xingrong Diao; Hui Cheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40243) · [PDF](https://arxiv.org/pdf/2612.40243)
+- Tags: OCE, capability-expansion, open-source-reuse, general-purpose-agent, program-retention
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+汎用エージェントが与えられたロボット・目標に対して既存ソフトの利用、コード開発、専用モデル学習などを選び、得られた解を再利用可能な手順として保持する。
+
+**主な貢献**
+
+固定技能の汎化と異なり未知能力を獲得する過程を評価。3ロボットのシミュレーション開発27セッション中24で動く解を得たと報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表I–VII: 開発セッションの成功と凍結プログラムでのheld-out実行を区別。事前コード・学習済み公開方策の取得を許す設定、実機無検証。
 
 ### VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation
 

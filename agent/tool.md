@@ -3,7 +3,107 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-41 records · Published date 降順（同日 ID 降順）
+45 records · Published date 降順（同日 ID 降順）
+
+### GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents
+
+- ID: `AGENT-0313`
+- Published: 2026-12-24
+- Authors: Yuanshuai Li; Yuping Yan; Yunqi Zhao; Jiaqi Cheng; Bingxun Guo; Yaochu Jin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41331) · [PDF](https://arxiv.org/pdf/2612.41331)
+- Tags: GroundedRUA, physical-grounding, feasibility, deviation-diagnosis, progress
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+GPT系凍結モデルを車載観測と局所状態に基づく決定論的な可到達性、逸脱診断、進捗維持の計算で支援する長期移動操作。
+
+**主な貢献**
+
+BEHAVIOR-1K全100タスク300エピソードで70.7%、2回試行78.0%。同推論費用の規定20タスクで構成除去75→30%と報告。物理センサによる安全認証とは別。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML評価・ablation節: 300 BEHAVIOR-1Kはsim、20タスクablation別。2回独立rolloutのPass@2は単一実行成功率ではない。
+
+### Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback
+
+- ID: `AGENT-0308`
+- Published: 2026-12-24
+- Authors: Weiyao Zhang; Guojin Zhong; Yue Han; Qirong Wen; Yunbo Tao; Shikun Yang; Conghan Yue; Xingsong Ye; Zhineng Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40783) · [PDF](https://arxiv.org/pdf/2612.40783)
+- Tags: Obs2Act, tool-evolution, blackboard, failure-attribution, visuotactile
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+目標・観測・判断・動作・検証を構造化Blackboardに保存。戦略のテキスト記憶と自己検査付き実行可能な知覚ツールを別々に改良する。
+
+**主な貢献**
+
+3実機タスク3回の改良でテキスト記憶比較より全体成功40ポイント増、成功当たりトークン44.3%減と報告。凍結後の視点・対象移動と未見視触覚タスクへの転移を検証。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表I–III・実機節: 凍結Qwen評価はsim UniVTAC 0/5→3/5。RoboDojo同タスク33.3→53.3%、一部退行、simの成功当たり費用は増加。Blackboard判断QAは失敗7チェックポイント、遮蔽3件のみ。実機改善はテキスト記憶比較と区別。
+
+### WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?
+
+- ID: `AGENT-0306`
+- Published: 2026-12-24
+- Authors: WorldEngine AI Inc.; Boqian Li; Changhao Song; Jieyu Zhao; Haonan Chang; Jiawei Yang; Di Huang; Yue Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40532) · [PDF](https://arxiv.org/pdf/2612.40532) · [Code](https://github.com/worldEngineDev/WEDex-Harness) · [Project](https://worldengine.ai/wedex/)
+- Tags: WEDex, bimanual-dexterous, benchmark, frontier-model, harness
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+両腕・5指手を持つ実ロボットで同じ画像・状態・操作ツールを使うモデルを段階点数と完了率で比較する。
+
+**主な貢献**
+
+33タスク4,305試行、最良モデル成功45.2%だが10回すべて成功は5タスク。把持物で別物体に作用する工程や幾何校正、手の姿勢ライブラリ、推論待機の影響を診断。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 実機/simハーネスと試験コード、MIT: https://github.com/worldEngineDev/WEDex-Harness/blob/main/LICENSE 。外部APIモデル重みとは別。 HTML表2: full harnessは各330試行（33×10）、全4,305はablationを含む、最良149/330（95% bootstrap31.5–58.5）。異なる最高推論努力の追加評価は別。
+
+### SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements
+
+- ID: `AGENT-0305`
+- Published: 2026-12-24
+- Authors: Haocheng Wang; Sha Zhang; Youquan Liu; Ben Fei; Runnan Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40507) · [PDF](https://arxiv.org/pdf/2612.40507) · [Code](https://github.com/SII-ESILab/SkydivetoLab) · [Project](https://haochengwang23.github.io/SkydivetoLab/)
+- Tags: SkydivetoLab, screen-agent, execution-trace, laboratory-automation, verification
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+画面エージェントの操作を実際に呼ばれたロボット動作・測定結果へ対応付け、クリック、手順、物理操作の失敗を分離する実験基盤。
+
+**主な貢献**
+
+シミュレーションでウィジェット名指定による操作と座標クリックを対にして比較。異なる測定条件でも点数が満点になったケースを検出し、結果採点の盲点を示す。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公式adapters/scripts/tests・MIT LICENSEを確認: https://github.com/SII-ESILab/SkydivetoLab/blob/main/LICENSE 。専用学習重み未確認。
 
 ### What Makes a Good Harness for Robot-Use Agents?
 

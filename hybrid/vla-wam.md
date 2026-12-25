@@ -3,7 +3,107 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-50 records · Published date 降順（同日 ID 降順）
+54 records · Published date 降順（同日 ID 降順）
+
+### WAM Beats VLA on Most Tasks in a Controlled Comparison
+
+- ID: `HYBRID-0267`
+- Published: 2026-12-24
+- Authors: Ying Wu; Boxuan Dong; Heshuai Li; Xuanchen Liu; Yuanhao Guo; Junyi Hu; Weijia Wu; Zhenxiong Tan; Weihao Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41454) · [PDF](https://arxiv.org/pdf/2612.41454) · [Code](https://github.com/iPPLab/WAM-vs-VLA)
+- Tags: controlled-comparison, Q-VLA, W-WAM, future-video-supervision, Fast-WAM
+- Model size: Qwen3-VL-8B; Wan2.2-TI2V-5B + frozen UMT5-XXL 5.7B; 638M action expert
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+同設計の638Mフロー動作専門器をQwen3-VLとWan動画基盤に組み合わせてデータ・学習日程を揃える比較。標準W-WAMは動画予測を訓練時だけ利用する。
+
+**主な貢献**
+
+114タスクでW-WAM 62勝・20同点、摂動下の差拡大を報告。動画教師の除去と将来tokenへの推論時参照を別比較。バックボーン事前学習を完全に一致させた比較ではない。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公式JAX学習・評価コードMIT: https://github.com/iPPLab/WAM-vs-VLA/blob/main/LICENSE 。HFでQ-VLA/W-WAMのOrbax manifestおよびparams dataファイルの存在確認: https://huggingface.co/ipplab/WAM-vs-VLA 。モデルカードlicense欄未確認、基盤モデル条件別。 HTML表1・4–6・11・S24: 標準LIBERO 97.30 vs96.25、Plus71.05 vs64.62、Pro43.55 vs34.47。実機4タスク各25試行78/100 vs72/100、外部π0.5は93/100。背景摂動39.41 vs79.37と逆転。1.5倍data Plusでは動画共学習なし73.04、標準87.17、Joint90.31、offline 32動作平均83.25→399.91ms。
+
+### Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
+
+- ID: `HYBRID-0265`
+- Published: 2026-12-24
+- Authors: Ming Yang; Lulu Tang; Zhaowei Lu; Xin Deng; Hao Ji; Jingming Wu; Siyu Chen; Xinrun Xu; Yibo Peng; Ziluo Ding; Zhiyuan Xu; Jian Tang; Tiejun Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40758) · [PDF](https://arxiv.org/pdf/2612.40758)
+- Tags: Hi-H2H, human-motion, mid-training, humanoid, wearable
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人間の一人称映像・全身・手動作を同期取得し、事前学習と実機後学習の間に対象タスクの人間データで中間学習する。
+
+**主な貢献**
+
+人姿勢、ロボット関節目標、シミュレータ追跡を比較。5長期タスクでGR00T84%、FasterWAM76%、実ロボット教示時間最大66.7%削減と報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+
+### GRAM: Geometric Relational Action Model for Robotic Manipulation
+
+- ID: `HYBRID-0263`
+- Published: 2026-12-24
+- Authors: Yingji Zhong; Xiaoji Zheng; Xiaoyang Guo; Xiaoyu Yue; Jiawang Bai; Jiacheng Wei; Yixiao Ge; Dan Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40603) · [PDF](https://arxiv.org/pdf/2612.40603) · [Project](https://xpeng-robotics.github.io/gram/)
+- Tags: GRAM, geometric-relations, inverse-dynamics, spatial-generalization, RoboCasa-Geom
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+将来画像へのショートカット依存を抑えるため、操作対象間の幾何特徴を個別に表現し、それらの関係から動作候補を生成するモデル。
+
+**主な貢献**
+
+横位置・奥行き・高さを統制するRoboCasa-Geomを設け、組合せ・外挿の空間汎化と実機での幾何推論を評価。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公式projectのCode欄は無効で実装未確認、重み・ライセンス未確認。
+
+### O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video
+
+- ID: `HYBRID-0260`
+- Published: 2026-12-23
+- Authors: Pavan Mantripragada; Tszyu Mickey Lin; Sehaj Singh; Cornelia Fermüller; Yiannis Aloimonos
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.39984) · [PDF](https://arxiv.org/pdf/2612.39984) · [Project](https://O2RFlow.github.io)
+- Tags: O2RFlow, object-flow, human-video, cross-embodiment, one-shot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単一人間動画の物体の動きを新しいシーンに転写し、その物体変化を生むロボット表面の移動を予測する模倣法。
+
+**主な貢献**
+
+手と物体が常に剛体的に動く仮定を緩め、身体固有の関節動作ではなく表面flowを用いる。学習データにないロボットで剛体・関節・変形物体を評価。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公式projectのCode欄が無効。公開実体未確認、重み・実装ライセンス未確認。
 
 ### Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks
 

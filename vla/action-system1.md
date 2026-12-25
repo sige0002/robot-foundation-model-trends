@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-76 records · Published date 降順（同日 ID 降順）
+78 records · Published date 降順（同日 ID 降順）
+
+### YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations
+
+- ID: `VLA-0412`
+- Published: 2026-12-24
+- Authors: Minghua Liu; Bingqing Zhao; Han Yu; Yuchen Huang; Yifan Wang; LingTak Chung; Jintao Xu; Xinzhou Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41243) · [PDF](https://arxiv.org/pdf/2612.41243) · [Code](https://github.com/ForgeAI-Robotics/YanLing) · [Project](https://forgeai-robotics.github.io/YanLing/)
+- Tags: YanLing, contact-centric, whole-body, retargeting, humanoid
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+言語指示と人教示からロボットと移動面の接触を表現し、接触を軸に姿勢転写・配置探索・物体状態条件付き制御を行う。
+
+**主な貢献**
+
+接触を保持・変化させる転写手法。400配置要求の325運動教示が独立フリーベース再生を通過、物体feedbackの有無を比較。実機G1の複数操作は実演。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公開DataAugment/Policy等実装Apache-2.0: https://github.com/ForgeAI-Robotics/YanLing/blob/main/LICENSE 。checkpointフォルダがあるが実際の全モデル重み未確認。
+
+### Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution
+
+- ID: `VLA-0405`
+- Published: 2026-12-24
+- Authors: Malek Aburub; Cristian C. Beltran-Hernandez; Masashi Hamaya; Kensuke Harada
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40440) · [PDF](https://arxiv.org/pdf/2612.40440)
+- Tags: FORTE, force-setpoint, compliant-execution, factored-action, contact
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+力目標をニュートン単位で軌道と分離した拡散方策と、実測力を目標値に追従させる積分フィードバックの実行層を組み合わせる。
+
+**主な貢献**
+
+UR3eの拭き動作で15/35Nを同じ場面で選択、行程中盤平均誤差0.4N以内。重荷重の箱反転で25N設定と閉ループ実行により0/15→15/15。力目標だけでは0/15。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML実験・実行器節: セットポイントは測定できる接触力、行程中盤の平均偏差はピーク・全行程精度とは異なる。3Nで反転成功と変形量低減も報告。
 
 ### Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning
 

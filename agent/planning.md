@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+33 records · Published date 降順（同日 ID 降順）
+
+### RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+
+- ID: `AGENT-0315`
+- Published: 2026-12-24
+- Authors: Zhexuan Xu; Yuchen Yan; Zuojun Li; Ke Cheng; Changwei Peng; Hao Lin; Chunyang Zhu; Zhen Guo; Zhanpeng Huang; Ranwen Jia; Caizimu Shen; Jialin Zhang; Xu Fu; Lei Ke; Zhijun Chen; Yanghao Li; Wenhao Tang; Wenbo Li; Yinuo Chen; Qi Yao; Ke Yang; Weiyang Wang; Shengbang Liu; Yufan Chen; Haoyang Yu; Tianlin Li; Quanlu Zhang; Boxun Li; Feng Gao; Chao Yu; Yu Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41437) · [PDF](https://arxiv.org/pdf/2612.41437) · [Code](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1) · [Project](https://rua-r1.github.io)
+- Tags: RUA-R1, online-RL, heterogeneous-simulators, robot-use, frontier-curriculum
+- Model size: 27B base
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+汎用ロボットエージェントを7シミュレータ・5物理エンジン・10身体の13,890シナリオでオンラインRL学習する。共通幾何インターフェースと非同期収集を用いる。
+
+**主な貢献**
+
+固定更新予算のシミュレータ多様性および難度境界に沿うカリキュラムの効果を比較。4ベンチマーク平均80.0%、物理4プラットフォームへの転移と報告。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 指定再現branchの公開コードを確認。HF公式18 shardのモデル、Apache-2.0: https://huggingface.co/RLinf/RUA-R1 。独自コードApache-2.0: https://github.com/RLinf/RLinf/blob/reproduce/rua-r1/LICENSE 。専用重みは別途記載の確認範囲。 HTML手法・評価表確認。比較は複数シム統合訓練、公開重みの自前動作検証なし。
+
+### $\\eta\_0$: On the Emergence of Robot Use Capabilities in Agentic Models
+
+- ID: `AGENT-0309`
+- Published: 2026-12-24
+- Authors: Yifei Zhang; Zezheng Huai; Jinhao Wu; Yitong Chen; Yubang Wang; Yang Wang; Changyi Li; Yuhao Xu; Haocheng Xu; Jiahao Lu; Shicheng Fang; Sixian Li; Haozhe Zhang; Xuyang Ge; Lei Xiao; Pengfang Qian; Qiming Fan; Yikang Zhou; Jingjing Gong; Yang Gao; Jing Huo; Jie Tang; Hechang Chen; Yuxin Wang; Kai Lv; Xipeng Qiu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.40976) · [PDF](https://arxiv.org/pdf/2612.40976) · [Code](https://github.com/OpenMOSS/OpenETA) · [Project](https://openmoss.ai/OpenETA/index.html)
+- Tags: ETA0, robot-use-agent, OpenETA, simulation-transfer, one-shot
+- Model size: 27B
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+共通のOpenETAインターフェースで観測と動作を反復選択する27Bエージェント。成功シミュレーション軌跡を用いた追加学習と実機データ併用の構成を比較。
+
+**主な貢献**
+
+38 LIBEROタスク2,083成功軌跡のみの微調整で24 RoboCasaタスク25→50.4%、物理Frankaの移動物体回復5/5。実・シミュレーション併用版の実機29/30とは別条件。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 公式OpenETA runtime・シミュレーション・評価コードApache-2.0: https://github.com/OpenMOSS/OpenETA/blob/main/LICENSE 。HF公式27Bモデル18 shard、Apache-2.0: https://huggingface.co/OpenMOSS-Team/ETA0-27B 。外部モデルや環境の条件別。 HTML表3–7,11: 実機29/30は実機+sim学習版、sim-only5/5回復とは別。LIBERO-Proは1変種5試行、文献のVLAは50試行/変種。実機中断は失敗扱い。
 
 ### Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement
 

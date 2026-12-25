@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-21 records · Published date 降順（同日 ID 降順）
+22 records · Published date 降順（同日 ID 降順）
+
+### ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents
+
+- ID: `HYBRID-0269`
+- Published: 2026-12-24
+- Authors: Bohao Liao; Boyu Deng; Qipeng Song; Jin Cao; Jieling Wang; Jingchao Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41074) · [PDF](https://arxiv.org/pdf/2612.41074)
+- Tags: ForeGuard, predictive-safety, world-model, closed-loop, goal-grounding
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+タスクに対するテキスト・空間・画像のリスクを分け、世界モデルの予測観測とエージェント方策の次行動を交互に生成し閉ループの先読みを行う。
+
+**主な貢献**
+
+現在観測に基づく動作許可と予測警告を分離して、UAV-ONの4エージェントでタスク成功、衝突、誤停止を評価。実環境の安全保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-25 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
 
 ### WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
 
