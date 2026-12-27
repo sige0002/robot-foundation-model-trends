@@ -3,15 +3,15 @@
 
 [← データベース](../README.md)
 
-390 records · 正本: [papers.csv](../papers.csv)
+397 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 75 |
-| [dynamics](dynamics.md) | 54 |
+| [world-representation](world-representation.md) | 77 |
+| [dynamics](dynamics.md) | 56 |
 | [action-coupling](action-coupling.md) | 155 |
 | [planning](planning.md) | 64 |
-| [temporal-modeling](temporal-modeling.md) | 42 |
+| [temporal-modeling](temporal-modeling.md) | 45 |
 
 ## 論文
 
@@ -348,12 +348,14 @@
 - 2026-09-25 · [InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](action-coupling.md) · `WAM-0062`
 - 2026-09-25 · [I Act Therefore I Am: When Is JEPA's Action-Conditioning Enough to Learn Causal Mechanisms?](action-coupling.md) · `WAM-0011`
 - 2026-09-22 · [An Action Is Worth One Patch: Unified World-Action Modeling with PatchWAM](action-coupling.md) · `WAM-0064`
+- 2026-09-16 · [Learning Fractional-Order Dynamics from a Single Trajectory](dynamics.md) · `WAM-0398`
 - 2026-09-14 · [Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling](action-coupling.md) · `WAM-0325`
 - 2026-08-07 · [Dueling World Models: Advantage-Style Action Channels for Common-Mode Distractor Rejection](action-coupling.md) · `WAM-0326`
 - 2026-08-06 · [LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models](dynamics.md) · `WAM-0036`
 - 2026-08-01 · [Round-Trip Consistency: Bidirectional Diffusion Models Can Predict Their Own Rollout Errors](temporal-modeling.md) · `WAM-0045`
 - 2026-07-27 · [FeelWorld: Visuo-Tactile World Model for Hierarchical Contact Prediction and Planning](dynamics.md) · `WAM-0038`
 - 2026-07-24 · [On the Identifiability of Controlled World Models](action-coupling.md) · `WAM-0010`
+- 2026-07-09 · [Equation-Free Screening of Mittag-Leffler-Compatible Dynamics from Scalar Time Series via kNN Multi-Horizon Profiles](temporal-modeling.md) · `WAM-0400`
 - 2026-07-04 · [WSA₁: a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control](action-coupling.md) · `WAM-0127`
 - 2026-07-02 · [Mask-supervised Object-centric Representation Learning with LeJEPA](world-representation.md) · `WAM-0031`
 - 2026-06-05 · [Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning](temporal-modeling.md) · `WAM-0014`
@@ -367,10 +369,14 @@
 - 2025-10-13 · [Diffusion Transformers with Representation Autoencoders](world-representation.md) · `WAM-0023`
 - 2025-08-13 · [DINOv3](world-representation.md) · `WAM-0020`
 - 2025-06-11 · [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](action-coupling.md) · `WAM-0033`
+- 2025-03-20 · [Efficient Training of Neural Fractional-Order Differential Equation via Adjoint Backpropagation](temporal-modeling.md) · `WAM-0397`
+- 2024-12-09 · [Flow Matching Guide and Code](world-representation.md) · `WAM-0395`
 - 2024-11-07 · [DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning](planning.md) · `WAM-0032`
 - 2024-10-26 · [OGBench: Benchmarking Offline Goal-Conditioned RL](planning.md) · `WAM-0050`
 - 2024-10-09 · [Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think](world-representation.md) · `WAM-0022`
+- 2024-06-06 · [Physics-Informed Neural Network based inverse framework for time-fractional differential equations for rheology](dynamics.md) · `WAM-0399`
 - 2024-03-25 · [Learning Action-based Representations Using Invariance](action-coupling.md) · `WAM-0017`
+- 2024-03-05 · [Neural Fractional Differential Equations](temporal-modeling.md) · `WAM-0396`
 - 2024-02-15 · [Revisiting Feature Prediction for Learning Visual Representations from Video](world-representation.md) · `WAM-0007`
 - 2023-10-25 · [TD-MPC2: Scalable, Robust World Models for Continuous Control](planning.md) · `WAM-0039`
 - 2023-10-09 · [Learning Interactive Real-World Simulators](dynamics.md) · `WAM-0131`
@@ -382,6 +388,7 @@
 - 2023-01-19 · [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](world-representation.md) · `WAM-0006`
 - 2023-01-10 · [Mastering Diverse Domains through World Models](planning.md) · `WAM-0041`
 - 2022-11-20 · [Joint Embedding Predictive Architectures Focus on Slow Features](temporal-modeling.md) · `WAM-0013`
+- 2022-10-06 · [Flow Matching for Generative Modeling](world-representation.md) · `WAM-0394`
 - 2022-10-06 · [Real-World Robot Learning with Masked Visual Pre-training](world-representation.md) · `WAM-0026`
 - 2022-09-30 · [VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training](world-representation.md) · `WAM-0028`
 - 2022-06-30 · [Denoised MDPs: Learning World Models Better Than the World Itself](dynamics.md) · `WAM-0016`

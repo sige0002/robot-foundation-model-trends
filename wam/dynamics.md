@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-54 records · Published date 降順（同日 ID 降順）
+56 records · Published date 降順（同日 ID 降順）
 
 ### WorldPACE: Physically Aligned Post-Training for Reliable World Modeling
 
@@ -1130,6 +1130,31 @@ DROID-3Dの幾何校正と、点地図補助損失を備えた動画世界モデ
 - Checked: 2026-10-06 · Review: verified
 - 2026-09-23〜2026-10-06の選択増分調査。本文取得前に既存165件とのrevisionなしarXiv/DOI・正規化/類似タイトル照合で一致なし。arXiv書誌とv1初稿日2026-10-05を確認、後続版なし。HTML https://arxiv.org/html/2610.06598v1 の§3-5、Table 1/5、Appendix A.3/A.5を確認。研究の主対象は行動条件付き映像予測で、事前学習中に行動を生成するモデルではないためWAM/dynamics。教師の合成データはロボット運動に集中し、物体相互作用と背景を除く。標準設定は初期腕領域のsegmentationを要し、計測条件による遅延の制約も記載。論文からリンクされた公式実装、projectを確認。実装MIT: https://github.com/Wang-Xiaodong1899/SimForcing/blob/main/LICENSE 。READMEは第三者コードの元ライセンスを保持しWanのApache-2.0も同梱と明記。READMEの重み・学習手順とprojectを別に確認したが、学習済みSimForcing重みの公開配布先は未確認でunknown。コードにはsimulation renderingが含まれないと明記。PDFリンクを確認、ダウンロードなし。
 
+### Learning Fractional-Order Dynamics from a Single Trajectory
+
+- ID: `WAM-0398`
+- Published: 2026-09-16 · Updated: 2026-11-30
+- Authors: Xiaole Zhang; Ziyi Zhang; Zehao Zhao; Stephen Tu; Guannan Qu; Yorie Nakahira; Paul Bogdan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2609.18127) · [PDF](https://arxiv.org/pdf/2609.18127) · [Code](https://github.com/Eric0312/FO-GS)
+- Tags: supporting-foundation, fractional-calculus, system-identification, non-markovian, long-memory, theory
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unspecified
+
+**概要（日本語）**
+
+離散時間の分数階線形時不変システムを1本の観測軌跡から同定する。各状態成分が異なる次数を持つことを許し、過去全体をGrünwald–Letnikov差分で扱う。物理的記憶を仮定する動力学モデルの基礎研究。
+
+**主な貢献**
+
+行ごとの次数グリッド探索と最小二乗推定を組み合わせる。安定性、励起・分離、局在化、十分な軌跡長とグリッド精度等の条件下で次数・行列の高確率推定誤差境界（tの平方根に反比例するオーダー）を与える。合成とEEG（36名、19チャンネル、1ステップ予測）で評価、非線形ロボット世界モデルの保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-27 · Review: verified
+- arXiv v2 §3–6、Theorems 1–2、§6.2を確認。論文リンク先の公式Synthetic\_Experiment・EEG\_Experiment実装を確認。ライセンスファイル・重み未確認。
+
 ### LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models
 
 - ID: `WAM-0036`
@@ -1204,6 +1229,31 @@ DROID-3Dの幾何校正と、点地図補助損失を備えた動画世界モデ
 
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Implementation license checked: MIT; source: https://github.com/lucas-maes/le-wm.
+
+### Physics-Informed Neural Network based inverse framework for time-fractional differential equations for rheology
+
+- ID: `WAM-0399`
+- Published: 2024-06-06
+- Authors: Sukirt Thakur; Harsa Mitra; Arezoo M. Ardekani
+- Venue: Biology 2025
+- Links: [Paper](https://arxiv.org/abs/2407.09496) · [PDF](https://arxiv.org/pdf/2407.09496)
+- Tags: supporting-foundation, fractional-calculus, viscoelasticity, PINN, system-identification, physical-memory
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+時間分数階の異常拡散方程式と粘弾性の分数階Maxwellモデルを対象に、観測と物理制約を組み合わせて未知パラメータを逆推定する。柔軟物体や接触の履歴依存力学をモデル化する際の基礎研究で、ロボット方策は扱わない。
+
+**主な貢献**
+
+分数階の数値近似をPINNの残差損失へ組み込み、データの標準偏差に応じたスケールを使用。合成拡散（25%ガウス雑音を含む）で拡散係数と次数の相対誤差10%未満、豚組織3試料の既報緩和弾性率との相対誤差10%未満と報告。一般の触覚・接触性能は未検証。
+
+**確認記録**
+
+- Checked: 2026-12-27 · Review: verified
+- arXiv v1 §2–3、Fig. 2、Table 1を確認。出版版 https://www.mdpi.com/2079-7737/14/7/779 。実装・重み・コードライセンスは独立未確認。
 
 ### Learning Interactive Real-World Simulators
 

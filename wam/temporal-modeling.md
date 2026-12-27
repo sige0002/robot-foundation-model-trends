@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-42 records · Published date 降順（同日 ID 降順）
+45 records · Published date 降順（同日 ID 降順）
 
 ### MemAnchor: Memory-Anchored Denoising for Video World Models
 
@@ -1005,6 +1005,31 @@ clean観測・400ms欠測・5seedで線形学生98.3%、GRU97.8%の守備成功�
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation and MIT license license checked at https://github.com/alexscheinker/round-trip-consistency.
 
+### Equation-Free Screening of Mittag-Leffler-Compatible Dynamics from Scalar Time Series via kNN Multi-Horizon Profiles
+
+- ID: `WAM-0400`
+- Published: 2026-07-09 · Updated: 2026-10-29
+- Authors: N'Gbo N'Gbo; Andrei Velichko; Bruno Carpentieri
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2607.08588) · [PDF](https://arxiv.org/pdf/2607.08588)
+- Tags: supporting-foundation, fractional-calculus, system-identification, model-selection, long-memory, diagnostics
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+スカラー時系列からk近傍法で複数予測ホライズンの緩和プロファイルを作り、Mittag-Leffler関数と指数関数等の候補を比較する。最新v3では分数階機構の同定ではなく、有限区間でのモデル適合性検査に問題を限定している。
+
+**主な貢献**
+
+異なる時定数を持つ整数階過程の混合も分数階らしい応答を示すことを合成実験で検証。ノイズなしでは二重指数を候補に入れると誤選択が消えた設定がある一方、ノイズありの3候補比較では古典系60%対分数階参照72%でMittag-Lefflerを選択。推定次数を物理的次数と同一視せず、競合モデルと独立した物理証拠が必要。
+
+**確認記録**
+
+- Checked: 2026-12-27 · Review: verified
+- arXiv v3の改題・著者追加・§3–4、Table 7–8、Data Availabilityを確認。初稿の単一カオス記録に関する解釈は数値検証で撤回。合成のみ。論文が示すMATLAB再現資料 https://doi.org/10.5281/zenodo.23494805 はアクセス403で実体・ライセンス未確認、重み未確認。
+
 ### Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning
 
 - ID: `WAM-0014`
@@ -1029,6 +1054,56 @@ clean観測・400ms欠測・5seedで線形学生98.3%、GRU97.8%の守備成功�
 
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation/weights release and license not independently verified.
+
+### Efficient Training of Neural Fractional-Order Differential Equation via Adjoint Backpropagation
+
+- ID: `WAM-0397`
+- Published: 2025-03-20
+- Authors: Qiyu Kang; Xuhao Li; Kai Zhao; Wenjun Cui; Yanan Zhao; Weihua Deng; Wee Peng Tay
+- Venue: AAAI 2025
+- Links: [Paper](https://arxiv.org/abs/2503.16666) · [PDF](https://arxiv.org/pdf/2503.16666) · [Code](https://github.com/kangqiyu/torchfde)
+- Tags: supporting-foundation, fractional-calculus, neural-fde, adjoint, memory-efficiency, dynamics
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+分数階微分方程式で状態を進めるNeural FDEの勾配計算を随伴法で効率化する。将来の履歴依存世界モデルを訓練する際のメモリ負担に関係する基礎研究で、評価は合成捕食者・被食者系や画像・グラフ分類。
+
+**主な貢献**
+
+拡張した分数階方程式を逆向きに解き、順方向ソルバ全体への直接自動微分を避ける。Table 4のMNIST学習・積分時間T=200ではGPUメモリ20.7→8.4GB。§4.4で履歴和由来の時間二次項は残り、実機推論の高速化を保証するものではない。
+
+**確認記録**
+
+- Checked: 2026-12-27 · Review: verified
+- arXiv v1 §4–5、Tables 3–4、著者コメント会議名を確認。公式torchfde/fdeadjoint.py・ソルバ・examples・MIT LICENSE https://github.com/kangqiyu/torchfde/blob/main/LICENSE を確認。重み未確認。
+
+### Neural Fractional Differential Equations
+
+- ID: `WAM-0396`
+- Published: 2024-03-05 · Updated: 2024-07-25
+- Authors: C. Coelho; M. Fernanda P. Costa; L.L. Ferrás
+- Venue: Applied Mathematical Modelling 2025
+- Links: [Paper](https://arxiv.org/abs/2403.02737) · [PDF](https://arxiv.org/pdf/2403.02737) · [Code](https://github.com/CeciliaCoelho/neuralFDE)
+- Tags: supporting-foundation, fractional-calculus, neural-fde, non-markovian, long-memory, dynamics
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unspecified
+
+**概要（日本語）**
+
+Caputo分数階微分を用い、ニューラルネットで未知の連続時間ダイナミクスと微分次数を推定する。合成の緩和振動・個体数増加と実際の株価時系列でNeural ODEと比較した。ロボットの物理的履歴依存モデルへの基礎研究。
+
+**主な貢献**
+
+全履歴に重みを付ける予測子・修正子法を微分可能な学習モデルに統合。§3.2の素朴な離散化は時間O(N²)、履歴の記憶O(N)。§4.3の初期実験（Altaba・3試行）では外挿MSEが0.0793から0.0542、ロボットでの性能や物理的次数の同定保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-27 · Review: verified
+- arXiv v2 §3–4、Table 8、journal-refを確認。著者公式 https://github.com/CeciliaCoelho/neuralFDE のREADMEが当該arXivを明示しPECE.py/neuralFDE.pyを公開。リポジトリのライセンス明記を確認できず、重み未確認。
 
 ### Joint Embedding Predictive Architectures Focus on Slow Features
 

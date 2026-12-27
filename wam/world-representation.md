@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-75 records · Published date 降順（同日 ID 降順）
+77 records · Published date 降順（同日 ID 降順）
 
 ### Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs
 
@@ -1455,6 +1455,31 @@ Gram anchoringで長時間学習中の密な特徴劣化を抑え、解像度・
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Implementation license checked: DINOv3 custom license; source: https://github.com/facebookresearch/dinov3.
 
+### Flow Matching Guide and Code
+
+- ID: `WAM-0395`
+- Published: 2024-12-09
+- Authors: Yaron Lipman; Marton Havasi; Peter Holderrieth; Neta Shaul; Matt Le; Brian Karrer; Ricky T. Q. Chen; David Lopez-Paz; Heli Ben-Hamu; Itai Gat
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2412.06264) · [PDF](https://arxiv.org/pdf/2412.06264) · [Code](https://github.com/facebookresearch/flow_matching)
+- Tags: supporting-foundation, flow-matching, generative-model, continuous-discrete, riemannian-flow
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / unknown / non-open-source
+
+**概要（日本語）**
+
+Flow Matchingの理論、時間経路の設計、各種拡張を体系化し、PyTorch実装と学習例を提供する。ロボットの生成方策・潜在未来予測で利用する設計の参照資料であり、ロボット実機検証ではない。
+
+**主な貢献**
+
+連続・離散・リーマン多様体上のFlow Matchingをまとめ、確率経路、損失、数値ソルバを組み替えられるライブラリを提供する。
+
+**確認記録**
+
+- Checked: 2026-12-27 · Review: verified
+- arXiv v1の書誌と要旨、公式flow\_matching/path・solver・lossおよびexamplesを確認。実装CC BY-NC 4.0（商用制限）: https://github.com/facebookresearch/flow\_matching/blob/main/LICENSE 。学習済み重みの配布は未確認。
+
 ### Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think
 
 - ID: `WAM-0022`
@@ -1629,6 +1654,31 @@ Gram anchoringで長時間学習中の密な特徴劣化を抑え、解像度・
 
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Implementation license checked: CC-BY-NC 4.0; source: https://github.com/facebookresearch/ijepa. arXiv comment lists ICCV, but the official repository identifies the original paper as CVPR; venue follows official repository.
+
+### Flow Matching for Generative Modeling
+
+- ID: `WAM-0394`
+- Published: 2022-10-06 · Updated: 2023-02-08
+- Authors: Yaron Lipman; Ricky T. Q. Chen; Heli Ben-Hamu; Maximilian Nickel; Matt Le
+- Venue: ICLR 2023
+- Links: [Paper](https://arxiv.org/abs/2210.02747) · [PDF](https://arxiv.org/pdf/2210.02747)
+- Tags: supporting-foundation, flow-matching, continuous-normalizing-flow, generative-model, probability-path
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+条件付き確率経路に対応する速度場を回帰することで、連続正規化フローを学習する。ガウス経路や最適輸送型の条件付き補間を扱い、画像生成で評価した。VLA・WAMの生成型行動ヘッドや未来予測を支える基礎手法。
+
+**主な貢献**
+
+条件付き速度場と周辺速度場の関係、および条件付きFlow Matchingの学習勾配の等価性を示し、学習時にODE軌道を逐次求解しない方法を構成。通常の時間微分・連続の式に基づき、分数階時間微分への一般化は示していない。
+
+**確認記録**
+
+- Checked: 2026-12-27 · Review: verified
+- arXiv v2 §2–4、付録A–B、ImageNet評価の範囲を確認。会議版 https://openreview.net/forum?id=PqvMRDCJT9t 。著者らの後続ライブラリ https://github.com/facebookresearch/flow\_matching は別のガイド論文に対応するため、原論文の再現コード・重み・実装ライセンスは未確認。
 
 ### Real-World Robot Learning with Masked Visual Pre-training
 
