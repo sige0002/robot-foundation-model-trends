@@ -3,15 +3,15 @@
 
 [← データベース](../README.md)
 
-397 records · 正本: [papers.csv](../papers.csv)
+406 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [world-representation](world-representation.md) | 77 |
-| [dynamics](dynamics.md) | 56 |
+| [dynamics](dynamics.md) | 57 |
 | [action-coupling](action-coupling.md) | 155 |
 | [planning](planning.md) | 64 |
-| [temporal-modeling](temporal-modeling.md) | 45 |
+| [temporal-modeling](temporal-modeling.md) | 53 |
 
 ## 論文
 
@@ -362,6 +362,7 @@
 - 2026-05-25 · [When Does LeJEPA Learn a World Model?](world-representation.md) · `WAM-0009`
 - 2026-05-07 · [OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation](world-representation.md) · `WAM-0156`
 - 2026-03-25 · [Latent-WAM: Latent World Action Modeling for End-to-End Autonomous Driving](planning.md) · `WAM-0037`
+- 2026-03-16 · [Mamba-3: Improved Sequence Modeling using State Space Principles](temporal-modeling.md) · `WAM-0409`
 - 2026-03-15 · [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](world-representation.md) · `WAM-0008`
 - 2026-03-13 · [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](dynamics.md) · `WAM-0001`
 - 2026-02-20 · [Learning Invariant Visual Representations for Planning with Joint-Embedding Predictive World Models](world-representation.md) · `WAM-0018`
@@ -375,9 +376,11 @@
 - 2024-10-26 · [OGBench: Benchmarking Offline Goal-Conditioned RL](planning.md) · `WAM-0050`
 - 2024-10-09 · [Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think](world-representation.md) · `WAM-0022`
 - 2024-06-06 · [Physics-Informed Neural Network based inverse framework for time-fractional differential equations for rheology](dynamics.md) · `WAM-0399`
+- 2024-05-31 · [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](temporal-modeling.md) · `WAM-0408`
 - 2024-03-25 · [Learning Action-based Representations Using Invariance](action-coupling.md) · `WAM-0017`
 - 2024-03-05 · [Neural Fractional Differential Equations](temporal-modeling.md) · `WAM-0396`
 - 2024-02-15 · [Revisiting Feature Prediction for Learning Visual Representations from Video](world-representation.md) · `WAM-0007`
+- 2023-12-01 · [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](temporal-modeling.md) · `WAM-0407`
 - 2023-10-25 · [TD-MPC2: Scalable, Robust World Models for Continuous Control](planning.md) · `WAM-0039`
 - 2023-10-09 · [Learning Interactive Real-World Simulators](dynamics.md) · `WAM-0131`
 - 2023-06-07 · [Object-Centric Learning for Real-World Videos by Predicting Temporal Feature Similarities](world-representation.md) · `WAM-0030`
@@ -395,18 +398,24 @@
 - 2022-03-23 · [R3M: A Universal Visual Representation for Robot Manipulation](world-representation.md) · `WAM-0024`
 - 2022-03-11 · [Masked Visual Pre-training for Motor Control](world-representation.md) · `WAM-0125`
 - 2021-11-11 · [Masked Autoencoders Are Scalable Vision Learners](world-representation.md) · `WAM-0021`
+- 2021-10-31 · [Efficiently Modeling Long Sequences with Structured State Spaces](temporal-modeling.md) · `WAM-0406`
+- 2021-06-21 · [Neural Controlled Differential Equations for Online Prediction Tasks](temporal-modeling.md) · `WAM-0404`
 - 2021-05-11 · [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](world-representation.md) · `WAM-0003`
 - 2021-03-04 · [Barlow Twins: Self-Supervised Learning via Redundancy Reduction](world-representation.md) · `WAM-0004`
 - 2020-11-06 · [The Value Equivalence Principle for Model-Based Reinforcement Learning](planning.md) · `WAM-0043`
 - 2020-10-05 · [Mastering Atari with Discrete World Models](action-coupling.md) · `WAM-0105`
+- 2020-08-17 · [HiPPO: Recurrent Memory with Optimal Polynomial Projections](temporal-modeling.md) · `WAM-0405`
 - 2020-06-26 · [Object-Centric Learning with Slot Attention](world-representation.md) · `WAM-0029`
 - 2020-06-18 · [Learning Invariant Representations for Reinforcement Learning without Reconstruction](world-representation.md) · `WAM-0015`
 - 2020-06-13 · [Bootstrap your own latent: A new approach to self-supervised Learning](world-representation.md) · `WAM-0005`
+- 2020-05-18 · [Neural Controlled Differential Equations for Irregular Time Series](temporal-modeling.md) · `WAM-0403`
 - 2019-12-03 · [Dream to Control: Learning Behaviors by Latent Imagination](action-coupling.md) · `WAM-0104`
 - 2019-11-27 · [Contrastive Learning of Structured World Models](dynamics.md) · `WAM-0048`
 - 2019-11-19 · [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](planning.md) · `WAM-0042`
 - 2019-09-12 · [Hierarchical Foresight: Self-Supervised Learning of Long-Horizon Tasks via Visual Subgoal Generation](planning.md) · `WAM-0047`
+- 2019-07-08 · [Latent ODEs for Irregularly-Sampled Time Series](temporal-modeling.md) · `WAM-0402`
 - 2018-11-12 · [Learning Latent Dynamics for Planning from Pixels](dynamics.md) · `WAM-0040`
+- 2018-06-19 · [Neural Ordinary Differential Equations](dynamics.md) · `WAM-0401`
 - 2018-05-30 · [Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models](dynamics.md) · `WAM-0044`
 - 2018-03-27 · [World Models](dynamics.md) · `WAM-0103`
 - unknown · [Being-M0.7: A Latent World-Action Model for Humanoid Robots](action-coupling.md) · `WAM-0108`

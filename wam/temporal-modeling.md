@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-45 records · Published date 降順（同日 ID 降順）
+53 records · Published date 降順（同日 ID 降順）
 
 ### MemAnchor: Memory-Anchored Denoising for Video World Models
 
@@ -1055,6 +1055,31 @@ clean観測・400ms欠測・5seedで線形学生98.3%、GRU97.8%の守備成功�
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation/weights release and license not independently verified.
 
+### Mamba-3: Improved Sequence Modeling using State Space Principles
+
+- ID: `WAM-0409`
+- Published: 2026-03-16
+- Authors: Aakash Lahoti; Kevin Y. Li; Berlin Chen; Caitlin Wang; Aviv Bick; J. Zico Kolter; Tri Dao; Albert Gu
+- Venue: ICLR 2026
+- Links: [Paper](https://arxiv.org/abs/2603.15569) · [PDF](https://arxiv.org/pdf/2603.15569) · [Code](https://github.com/state-spaces/mamba)
+- Tags: supporting-foundation, mamba-3, state-space-model, complex-valued-state, mimo, exponential-trapezoidal
+- Model size: up to 1.5B in reported comparisons
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+指数台形則に基づく離散化、複素状態の遷移、多入力多出力（MIMO）によって選択的SSMの再帰表現と推論計算効率を改善する。
+
+**主な貢献**
+
+再帰に隣接入力の寄与を持たせ、複素状態で状態追跡の表現力を増す。MIMO 1.5Bは言語評価の平均で次点Gated DeltaNetより1.8ポイント高いと報告。ロボット接触・物理記憶の実証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v1 §§3,4,Tables3,6,7。論文のICLR 2026記載。公式mamba\_ssm/modules/mamba3.py、Apache-2.0 LICENSE https://github.com/state-spaces/mamba/blob/main/LICENSE 。https://huggingface.co/state-spaces/mamba3-siso-1.5b と https://huggingface.co/state-spaces/mamba3-mimo-1.5b のpytorch\_model.bin、Apache-2.0メタデータ確認。MIMOのprefill負担や計測条件を区別。
+
 ### Efficient Training of Neural Fractional-Order Differential Equation via Adjoint Backpropagation
 
 - ID: `WAM-0397`
@@ -1079,6 +1104,31 @@ clean観測・400ms欠測・5seedで線形学生98.3%、GRU97.8%の守備成功�
 
 - Checked: 2026-12-27 · Review: verified
 - arXiv v1 §4–5、Tables 3–4、著者コメント会議名を確認。公式torchfde/fdeadjoint.py・ソルバ・examples・MIT LICENSE https://github.com/kangqiyu/torchfde/blob/main/LICENSE を確認。重み未確認。
+
+### Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality
+
+- ID: `WAM-0408`
+- Published: 2024-05-31
+- Authors: Tri Dao; Albert Gu
+- Venue: ICML 2024
+- Links: [Paper](https://arxiv.org/abs/2405.21060) · [PDF](https://arxiv.org/pdf/2405.21060) · [Code](https://github.com/state-spaces/mamba)
+- Tags: supporting-foundation, mamba-2, structured-state-space-duality, semiseparable, linear-attention, state-space-model
+- Model size: 130M–2.7B (released language models)
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+状態空間モデルと構造化マスク付きattentionを半分離行列の表現で統一し、Structured State Space Duality（SSD）からMamba-2を構成する。
+
+**主な貢献**
+
+状態行列をスカラー倍の単位行列とする構造のもとで、チャンク内の行列積とチャンク間の再帰を組み合わせる。論文のコア層比較でMambaに対し2–8倍高速、全ロボットシステムの速度ではない。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v1 §§3–6および要旨、公式コード内mamba2.py/ssd\_minimal.pyとApache-2.0 LICENSE https://github.com/state-spaces/mamba/blob/main/LICENSE 。公式READMEの https://huggingface.co/state-spaces/mamba2-130m にpytorch\_model.bin、Apache-2.0メタデータ確認。
 
 ### Neural Fractional Differential Equations
 
@@ -1105,6 +1155,31 @@ Caputo分数階微分を用い、ニューラルネットで未知の連続時�
 - Checked: 2026-12-27 · Review: verified
 - arXiv v2 §3–4、Table 8、journal-refを確認。著者公式 https://github.com/CeciliaCoelho/neuralFDE のREADMEが当該arXivを明示しPECE.py/neuralFDE.pyを公開。リポジトリのライセンス明記を確認できず、重み未確認。
 
+### Mamba: Linear-Time Sequence Modeling with Selective State Spaces
+
+- ID: `WAM-0407`
+- Published: 2023-12-01 · Updated: 2024-05-31
+- Authors: Albert Gu; Tri Dao
+- Venue: COLM 2024
+- Links: [Paper](https://arxiv.org/abs/2312.00752) · [PDF](https://arxiv.org/pdf/2312.00752) · [Code](https://github.com/state-spaces/mamba)
+- Tags: supporting-foundation, mamba, selective-ssm, state-space-model, linear-recurrence, long-context
+- Model size: 130M–2.8B (released language models)
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+入力に依存して状態空間モデルの離散化間隔・入力/出力射影を変える選択的再帰により、系列中の情報の保持と忘却を制御する。ハードウェアを意識した並列scanを用いる。
+
+**主な貢献**
+
+固定係数SSMでは難しい入力依存の選択を導入し、再帰による系列長に対する線形計算量と固定サイズ状態を維持。言語・音声・DNA等で評価され、ロボット用の精度やエッジ遅延は未検証。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v2 §§3–4及びCOLM一次資料 https://openreview.net/forum?id=tEYskw1VY2 。公式mamba実装、Apache-2.0: https://github.com/state-spaces/mamba/blob/main/LICENSE 。公式READMEモデル群のうち https://huggingface.co/state-spaces/mamba-130m にpytorch\_model.binとApache-2.0メタデータ確認、ロボット重みではない。
+
 ### Joint Embedding Predictive Architectures Focus on Slow Features
 
 - ID: `WAM-0013`
@@ -1129,3 +1204,128 @@ Caputo分数階微分を用い、ニューラルネットで未知の連続時�
 
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation and MIT license license checked at https://github.com/vladisai/JEPA\_SSL\_NeurIPS\_2022.
+
+### Efficiently Modeling Long Sequences with Structured State Spaces
+
+- ID: `WAM-0406`
+- Published: 2021-10-31 · Updated: 2022-08-05
+- Authors: Albert Gu; Karan Goel; Christopher Ré
+- Venue: ICLR 2022
+- Links: [Paper](https://arxiv.org/abs/2111.00396) · [PDF](https://arxiv.org/pdf/2111.00396) · [Code](https://github.com/state-spaces/s4)
+- Tags: supporting-foundation, s4, state-space-model, long-context, hippo, recurrent-dynamics
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+連続線形状態空間モデルを離散化し、学習には畳み込み表現、逐次推論には再帰表現を利用するS4。状態行列の構造を利用して長系列計算の負担を減らす。
+
+**主な貢献**
+
+normal-plus-low-rankパラメータ化とCauchyカーネルにより効率的な長系列学習を実現し、Long Range Arenaなどで評価。WAMの履歴保持モジュールの基礎だが、ロボット推論時間や物理状態同定を保証しない。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v3 §§2–4を確認。論文のHazyResearch/state-spacesはstate-spaces/s4に転送、公式実験構成あり。Apache-2.0: https://github.com/state-spaces/s4/blob/main/LICENSE 。公式READMEリンク先 https://huggingface.co/krandiash/sashimi-release/tree/main/checkpoints にS4 WikiText-103 v3/v4のptを確認、重みライセンス不明。原論文の全実験重みとは区別。
+
+### Neural Controlled Differential Equations for Online Prediction Tasks
+
+- ID: `WAM-0404`
+- Published: 2021-06-21
+- Authors: James Morrill; Patrick Kidger; Lingyi Yang; Terry Lyons
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2106.11028) · [PDF](https://arxiv.org/pdf/2106.11028) · [Code](https://github.com/jambo6/online-neural-cdes)
+- Tags: supporting-foundation, neural-cde, causal-interpolation, online-prediction, async-sensors, irregular-sampling
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unspecified
+
+**概要（日本語）**
+
+Neural CDEで非因果な補間が未来情報を使う問題を整理し、時間と観測チャネルを別々に更新する矩形状経路と、後退差分を用いる区分的三次Hermite補間を導入する。
+
+**主な貢献**
+
+適合可測性、滑らかさ、有界性、一意性の条件から補間方式を比較。連続的なオンライン観測にはrectilinear方式が適し、MIMIC-IVの3監視タスクで実験した。センサ到着順に扱う世界モデルの設計基盤だがロボット閉ループは未検証。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v1 §§2–4,6、公式リンクのexperiments実装を確認。リポジトリ全体のLICENSEなし（GitHub license API 404、内包torchcdeには別LICENSEあり）。重み未確認。
+
+### HiPPO: Recurrent Memory with Optimal Polynomial Projections
+
+- ID: `WAM-0405`
+- Published: 2020-08-17 · Updated: 2020-10-23
+- Authors: Albert Gu; Tri Dao; Stefano Ermon; Atri Rudra; Christopher Ré
+- Venue: NeurIPS 2020
+- Links: [Paper](https://arxiv.org/abs/2008.07669) · [PDF](https://arxiv.org/pdf/2008.07669) · [Code](https://github.com/HazyResearch/hippo-code)
+- Tags: supporting-foundation, hippo, orthogonal-polynomial, online-memory, state-space-model, timescale
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+過去の連続信号を時間に応じた測度の下で直交多項式へ射影し、有限次元の係数を逐次更新する履歴圧縮法。HiPPO-LegSは時間長に応じて測度を拡張する。
+
+**主な貢献**
+
+履歴の最適近似問題から再帰更新則を導き、タイムスケール変化への頑健性を理論・系列タスクで評価する。有限次元の圧縮記憶を規定する基盤であり、物理的な分数階記憶の同定ではない。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v2 §§2–4と会議一次資料 https://proceedings.neurips.cc/paper\_files/paper/2020/hash/102f0bb6efb3a6128a3c750dd16729be-Abstract.html を確認。公式実装model/hippo.py、model/memory.py、GitHub LICENSE APIでApache-2.0確認 https://github.com/HazyResearch/hippo-code/blob/master/LICENSE 。重み未確認。
+
+### Neural Controlled Differential Equations for Irregular Time Series
+
+- ID: `WAM-0403`
+- Published: 2020-05-18 · Updated: 2020-11-05
+- Authors: Patrick Kidger; James Morrill; James Foster; Terry Lyons
+- Venue: NeurIPS 2020
+- Links: [Paper](https://arxiv.org/abs/2005.08926) · [PDF](https://arxiv.org/pdf/2005.08926) · [Code](https://github.com/patrick-kidger/NeuralCDE)
+- Tags: supporting-foundation, neural-cde, irregular-sampling, continuous-time, missing-data, control-path
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+不規則に観測される多変量時系列を補間して制御経路とし、その増分が隠れ状態の微分方程式を駆動するモデル。欠損チャネルや不均一な観測間隔を扱う。
+
+**主な貢献**
+
+通常の潜在ODEと異なり、観測を導入する制御経路を連続時間モデルへ直接組み込む。一定条件下の関数近似性を示す一方、原論文の自然三次スプラインは非因果でリアルタイム予測にはそのまま使えない。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v2 §§3,4,6.1を確認、NeurIPS 2020 Spotlight記載。公式論文リンクの実験・controldiffeqコード、Apache-2.0: https://github.com/patrick-kidger/NeuralCDE/blob/master/LICENSE 。重み未確認。ロボット実機評価なし。
+
+### Latent ODEs for Irregularly-Sampled Time Series
+
+- ID: `WAM-0402`
+- Published: 2019-07-08
+- Authors: Yulia Rubanova; Ricky T. Q. Chen; David Duvenaud
+- Venue: NeurIPS 2019
+- Links: [Paper](https://arxiv.org/abs/1907.03907) · [PDF](https://arxiv.org/pdf/1907.03907) · [Code](https://github.com/YuliaRubanova/latent_ode)
+- Tags: supporting-foundation, latent-ode, ode-rnn, irregular-sampling, latent-dynamics, uncertainty
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+観測の間隔に応じて隠れ状態をODEで進め、観測時にRNNで更新するODE-RNNと、それを認識器に用いる変分潜在ODEを提案する。MuJoCoのホッパー軌道、医療時系列、人の活動データを用いて評価する。
+
+**主な貢献**
+
+状態のダイナミクス・観測尤度・認識モデルを分離し、任意の観測時刻と潜在初期状態の不確実性を扱う。時刻間隔を明示する通常微分ベースラインであり、実機の行動方策や接触計測の保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v1 §§3,4.3,Table3と会議一次資料を確認: https://proceedings.neurips.cc/paper/2019/hash/42a6845a557bef704ad8ac9cb4461d43-Abstract.html 。著者実装lib/latent\_ode.py、lib/ode\_rnn.pyとMIT LICENSE: https://github.com/YuliaRubanova/latent\_ode/blob/master/LICENSE 。重み未確認。

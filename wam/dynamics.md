@@ -3,7 +3,7 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-56 records · Published date 降順（同日 ID 降順）
+57 records · Published date 降順（同日 ID 降順）
 
 ### WorldPACE: Physically Aligned Post-Training for Reliable World Modeling
 
@@ -1354,6 +1354,31 @@ DROID-3Dの幾何校正と、点地図補助損失を備えた動画世界モデ
 
 - Checked: 2026-10-01 · Review: verified
 - Primary metadata and abstract checked via arXiv Atom API; first submission and latest revision are separate. Official implementation and Apache-2.0 license license checked at https://github.com/google-research/planet.
+
+### Neural Ordinary Differential Equations
+
+- ID: `WAM-0401`
+- Published: 2018-06-19 · Updated: 2026-10-09
+- Authors: Ricky T. Q. Chen; Yulia Rubanova; Jesse Bettencourt; David Duvenaud
+- Venue: NeurIPS 2018
+- Links: [Paper](https://arxiv.org/abs/1806.07366) · [PDF](https://arxiv.org/pdf/1806.07366) · [Code](https://github.com/rtqichen/torchdiffeq)
+- Tags: supporting-foundation, neural-ode, continuous-dynamics, adjoint, continuous-normalizing-flow
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+隠れ状態の時間微分をニューラルネットで表現し、数値積分による連続深度モデルを構成する。連続正規化フローや潜在時系列モデルにも応用する。
+
+**主な貢献**
+
+随伴方程式を逆向きに解いて勾配を求めることで、積分ステップごとの中間状態を保存しない学習を可能にした。時間発展の通常微分モデルとして比較基盤になるが、分数階記憶やロボット方策を検証したものではない。
+
+**確認記録**
+
+- Checked: 2026-12-28 · Review: verified
+- arXiv v6 §§2,4,5,6とFig.3cを確認。2026-10-09 v6で関数評価回数の訂正（後向き/前向き中央値約0.8、指定許容誤差範囲、旧版の約0.5を撤回）。著者のtorchdiffeqに実装・実験例あり。MIT: https://github.com/rtqichen/torchdiffeq/blob/master/LICENSE 。重み未確認。
 
 ### Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models
 
