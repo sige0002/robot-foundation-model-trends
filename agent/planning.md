@@ -8,7 +8,7 @@
 ### RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
 
 - ID: `AGENT-0315`
-- Published: 2026-12-24
+- Published: 2026-12-24 · Updated: 2026-12-28
 - Authors: Zhexuan Xu; Yuchen Yan; Zuojun Li; Ke Cheng; Changwei Peng; Hao Lin; Chunyang Zhu; Zhen Guo; Zhanpeng Huang; Ranwen Jia; Caizimu Shen; Jialin Zhang; Xu Fu; Lei Ke; Zhijun Chen; Yanghao Li; Wenhao Tang; Wenbo Li; Yinuo Chen; Qi Yao; Ke Yang; Weiyang Wang; Shengbang Liu; Yufan Chen; Haoyang Yu; Tianlin Li; Quanlu Zhang; Boxun Li; Feng Gao; Chao Yu; Yu Wang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.41437) · [PDF](https://arxiv.org/pdf/2612.41437) · [Code](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1) · [Project](https://rua-r1.github.io)
@@ -23,12 +23,12 @@
 
 **主な貢献**
 
-固定更新予算のシミュレータ多様性および難度境界に沿うカリキュラムの効果を比較。4ベンチマーク平均80.0%、物理4プラットフォームへの転移と報告。
+固定更新予算でシミュレータ多様性と難度境界に沿うカリキュラムを評価。v2の9ベンチ平均57.3（8操作成功率とArkPaint類似度の混合）、LIBERO89.0%、未見LIBERO-PRO83.8%。旧版の4ベンチ平均80.0%とは別の集計。物理4プラットフォームへの転移を報告。
 
 **確認記録**
 
-- Checked: 2026-12-25 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 指定再現branchの公開コードを確認。HF公式18 shardのモデル、Apache-2.0: https://huggingface.co/RLinf/RUA-R1 。独自コードApache-2.0: https://github.com/RLinf/RLinf/blob/reproduce/rua-r1/LICENSE 。専用重みは別途記載の確認範囲。 HTML手法・評価表確認。比較は複数シム統合訓練、公開重みの自前動作検証なし。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。一次資料リンク先の公式projectを確認。 指定再現branchの公開コードを確認。HF公式18 shardのモデル、Apache-2.0: https://huggingface.co/RLinf/RUA-R1 。独自コードApache-2.0: https://github.com/RLinf/RLinf/blob/reproduce/rua-r1/LICENSE 。専用重みは別途記載の確認範囲。 HTML手法・評価表確認。比較は複数シム統合訓練、公開重みの自前動作検証なし。 2026-12-29再確認: v2 HTML https://arxiv.org/html/2612.41437v2 Table 1–2 captionと要旨確認。7訓練simと8種の統合対応を区別。9ベンチ平均57.3は8操作成功率+ArkPaint画像類似度であり旧4ベンチ80.0と直接比較できない。LIBERO89.0、LIBERO-PRO zero-shot83.8%。 公式project到達確認。
 
 ### $\\eta\_0$: On the Emergence of Robot Use Capabilities in Agentic Models
 

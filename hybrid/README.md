@@ -3,17 +3,23 @@
 
 [← データベース](../README.md)
 
-172 records · 正本: [papers.csv](../papers.csv)
+178 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [vla-agent](vla-agent.md) | 80 |
-| [vla-wam](vla-wam.md) | 54 |
-| [wam-agent](wam-agent.md) | 22 |
+| [vla-wam](vla-wam.md) | 57 |
+| [wam-agent](wam-agent.md) | 25 |
 | [vla-wam-agent](vla-wam-agent.md) | 16 |
 
 ## 論文
 
+- 2026-12-27 · [From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI](vla-wam.md) · `HYBRID-0275`
+- 2026-12-27 · [E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents](wam-agent.md) · `HYBRID-0274`
+- 2026-12-27 · [DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling](vla-wam.md) · `HYBRID-0273`
+- 2026-12-26 · [RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](wam-agent.md) · `HYBRID-0272`
+- 2026-12-25 · [Code2World2Action: Code-Guided World Action Models](wam-agent.md) · `HYBRID-0271`
+- 2026-12-25 · [DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement](vla-wam.md) · `HYBRID-0270`
 - 2026-12-24 · [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](wam-agent.md) · `HYBRID-0269`
 - 2026-12-24 · [MoRA-World: A World Robots Can Practice In](vla-wam-agent.md) · `HYBRID-0268`
 - 2026-12-24 · [WAM Beats VLA on Most Tasks in a Controlled Comparison](vla-wam.md) · `HYBRID-0267`

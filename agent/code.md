@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-52 records · Published date 降順（同日 ID 降順）
+53 records · Published date 降順（同日 ID 降順）
+
+### PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
+
+- ID: `AGENT-0324`
+- Published: 2026-12-28
+- Authors: Chongyu Fan; Gaowen Liu; Ramana Rao Kompella; Sijia Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45377) · [PDF](https://arxiv.org/pdf/2612.45377)
+- Tags: compact-VLM, code-as-action, pointing, speculative-decoding
+- Model size: 2B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+2B VLMが画素位置や3Dオフセットを引数にするコードを生成し、9個のハーネスプリミティブを通じてロボットを操作する。
+
+**主な貢献**
+
+シミュレーションからコード訓練データを生成し、量子化と定型コードの投機復号で1 turn推論1.17→0.22秒。物理Franka3タスク成功84.4%は著者報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### Manicraft: Agentic Manipulation of Articulated Objects
 
@@ -1133,14 +1158,14 @@ Claude CodeとOpus 5の組合せでCaP-Bench成功率99.0%、LIBERO-PRO 87.0%、
 ### Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools
 
 - ID: `AGENT-0121`
-- Published: 2026-09-30
+- Published: 2026-09-30 · Updated: 2026-12-25
 - Authors: Shijia Ge; Alex Zhou; Jianshu Zeng; Yexing Wan; Di Wu; Zelin Zheng; Yazhe Wang; Zhiqi Jia; Xuan Shangguan; Jay Zhu; Yijun Liu; Lingyu He; Sihang Wu; Xiao He; Hongcheng Gao
-- Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2609.39018) · [PDF](https://arxiv.org/pdf/2609.39018)
+- Venue: ICLR 2027（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2609.39018) · [PDF](https://arxiv.org/pdf/2609.39018) · [Code](https://github.com/HexaFuture/URAI) · [Project](https://hexafuture.github.io/URAI/)
 - Tags: URAI, Code-as-Policy, tool-synthesis, feedback-driven-selection, persistent-tools, bimanual-manipulation
 - Model size: unknown
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
 
 **概要（日本語）**
 
@@ -1152,8 +1177,8 @@ RoboDojoの5タスク・4実行エージェント・各5seedの比較で、直�
 
 **確認記録**
 
-- Checked: 2026-10-04 · Review: verified
-- 書誌と履歴: https://arxiv.org/abs/2609.39018 。v1は2026-09-30 05:23:25 UTC、改訂なし。方法・評価・限界: https://arxiv.org/html/2609.39018v1 の3節・4節・5節・付録C。シミュレーション評価時のツールと実行モデルは固定し、ツール作成と人間の指示に要する時間・tokenは未計測。実機はAgileX双腕の7タスクで、既報比較は別ハードウェア・異なる呼び出し計数規則を含むため、因果的な高速化率とは扱わない。abs/HTMLとタイトル・URAI・著者所属を用いた公開検索では公式コード・project・重みの提供先を確認できず、公開状況と実装ライセンスはunknown。論文のCC BY 4.0を実装ライセンスに流用しない。PDF URLはabsページのリンクのみ確認し、PDFを取得していない。
+- Checked: 2026-12-29 · Review: verified
+- 書誌と履歴: https://arxiv.org/abs/2609.39018 。v1は2026-09-30 05:23:25 UTC、改訂なし。方法・評価・限界: https://arxiv.org/html/2609.39018v1 の3節・4節・5節・付録C。シミュレーション評価時のツールと実行モデルは固定し、ツール作成と人間の指示に要する時間・tokenは未計測。実機はAgileX双腕の7タスクで、既報比較は別ハードウェア・異なる呼び出し計数規則を含むため、因果的な高速化率とは扱わない。abs/HTMLとタイトル・URAI・著者所属を用いた公開検索では公式コード・project・重みの提供先を確認できず、公開状況と実装ライセンスはunknown。論文のCC BY 4.0を実装ライセンスに流用しない。PDF URLはabsページのリンクのみ確認し、PDFを取得していない。 2026-12-29再確認: v2 arXivコメントICLR 2027採択と公式project・コードを確認。要旨では15追加タスク14/225→74/225、ツール作成token償却およそ400エピソードを追加。旧結果の比較条件を維持し、旧版の費用未計測記述は当時の確認範囲。 公式project到達確認。 公式Git公開ツリーのurai/とApache-2.0の実装ライセンス（https://github.com/HexaFuture/URAI/blob/HEAD/LICENSE）確認。第三者資産は別条件。
 
 ### SimEX: Simulation-Integrated Robotics AutoResearch
 

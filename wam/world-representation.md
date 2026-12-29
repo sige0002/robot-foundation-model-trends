@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-77 records · Published date 降順（同日 ID 降順）
+80 records · Published date 降順（同日 ID 降順）
+
+### Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It
+
+- ID: `WAM-0422`
+- Published: 2026-12-28
+- Authors: Yigui Feng; Junhan Sun; Mingzhe Liu; Yaojie Shen; Zhengxian Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.44217) · [PDF](https://arxiv.org/pdf/2612.44217)
+- Tags: V-JEPA, predictor, linear-probe, belief, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+映像の主体の信念をエンコーダから線形復号できても、予測器が期待する未来に反映されるとは限らないことを調べる。
+
+**主な貢献**
+
+信念の異なる最小対で潜在予測の変化を測り、予測器のみの追加学習や活性置換も評価。人の心的状態を完全にモデル化した結果ではない。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics
+
+- ID: `WAM-0421`
+- Published: 2026-12-26
+- Authors: Kaixiang Shu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42651) · [PDF](https://arxiv.org/pdf/2612.42651)
+- Tags: frozen-dynamics, encoder-alignment, readout, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+固定DINO-WMを異なる視覚エンコーダや目標量と組み合わせるため、共通画像対から潜在整合写像を推定する。
+
+**主な貢献**
+
+PushTの3,072閉ループ開始で予測に基づく位置読出し校正は平均誤差15.06→12.49px。別の要因実験では知覚変更と読出し再校正に相互作用があるが、両方変更の総合改善は未確立。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### DSSF: Robust Latent State Construction for JEPA-Based Visual Planning
+
+- ID: `WAM-0420`
+- Published: 2026-12-25
+- Authors: Hongda Zhang; Yi Liu; Siao Liu; Ziqing Zhou; Chen Yuning; Linqiang Hu; Chun Ouyang; Zhongxue Gan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42044) · [PDF](https://arxiv.org/pdf/2612.42044)
+- Tags: JEPA, visual-distractors, prototype, sparsity
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚特徴の訓練分布における支持と、行動条件付き遷移に対する関連性を別々に判定して潜在状態を作る。
+
+**主な貢献**
+
+プロトタイプで分布外の局所特徴を除き、残りを疎に選択。連続制御タスクの未見妨害物・異なる外観系列で計画の頑健性を評価。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs
 

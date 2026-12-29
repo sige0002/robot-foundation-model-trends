@@ -3,13 +3,163 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-155 records · Published date 降順（同日 ID 降順）
+161 records · Published date 降順（同日 ID 降順）
+
+### Inverse Forcing for World Action Modeling
+
+- ID: `WAM-0417`
+- Published: 2026-12-28
+- Authors: Lihong Lin; Kaining Ying; Guanglu Wan; Jie Hu; Henghui Ding
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.44619) · [PDF](https://arxiv.org/pdf/2612.44619) · [Code](https://github.com/FudanCVL/Inverse-Forcing)
+- Tags: inverse-forcing, reverse-dynamics, training-objective
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+通常の将来予測に加えて、自己予測または実軌跡由来の将来観測と行動を条件に現在の観測潜在を復元する。
+
+**主な貢献**
+
+直近未来をマスクし遠い未来と途中行動で現在をdenoise、逆側勾配を遮断。5種のWAMに適用し複数分布外評価で改善を報告。展開時追加計算なし、物理因果同定の保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.44619v1 本文Fig.1–4・Tables 1–3のcaption確認。近未来の潜在をマスク、逆損失の勾配遮断。 公式Git公開ツリーのinverse\_forcing/・wams/とApache-2.0の実装ライセンス（https://github.com/FudanCVL/Inverse-Forcing/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式重み: https://huggingface.co/FudanCVL/Inverse-Forcing のファイルFast-WAM/LIBERO/model.safetensorsとカードのライセンス表記CC BY-NC-SA 4.0（基盤モデルは別条件）を確認。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
+
+- ID: `WAM-0416`
+- Published: 2026-12-28
+- Authors: Zhaowei Lu; Ziluo Ding; Xin Deng; Ming Yang; Weicong Liang; Siyu Chen; Fengchen Du; Jingming Wu; Hao Ji; Dongping Li; Yibo Peng; Rongkun Sun; Lulu Tang; Zhiyuan Xu; Jian Tang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.44425) · [PDF](https://arxiv.org/pdf/2612.44425)
+- Tags: compact-WAM, semantic-feature, improved-mean-flow, humanoid
+- Model size: 0.9B active deployment
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結視覚特徴の未来予測と行動生成を小型モデルで行い、訓練専用の高次元速度ヘッドを展開時に取り除く。
+
+**主な貢献**
+
+0.9BのHi-AMはiMFで未来を一回、動作を2ステップ生成。LIBERO-Plus68.1%・RTX5090 eager70.4ms、追加事前学習で82.2%。実機二足タスク評価は別条件。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.44425v1 Fig.1–3とTables 1–4のcaptionを確認。5090 eagerは機体制御込みではない。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence
+
+- ID: `WAM-0415`
+- Published: 2026-12-28
+- Authors: Genmo Team
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.44398) · [PDF](https://arxiv.org/pdf/2612.44398) · [Project](https://www.genmo.ai/blog/mochi2)
+- Tags: next-frame, sparse-MoE, zero-shot, inverse-dynamics
+- Model size: 45B sparse MoE
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+多数の人・ロボット身体を含む動画で因果的な次フレーム予測を学習し、指令軌跡のシミュレーションと内部特徴から動作復号を行うMochi 2。
+
+**主な貢献**
+
+特権条件を用いた自己蒸留で少ステップ化。MolmoSpacesでゼロショット59.6%、YAM/G1で70超の実機タスクの動作を報告（全タスク一律成功率ではない）。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。 公式project到達確認。 Genmo公式ブログはMochi 1の実装・重みリンクあり。Mochi 2とは区別。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation
+
+- ID: `WAM-0414`
+- Published: 2026-12-26
+- Authors: Jiaming Huang; Sicheng He; Sunlai Chen; Haoyi Jiang; Qi Lu; Yi Pan; Zhewen Zou; Qiuting Yu; Jun Zhang; Wenqi Zhang; Xuhong Zhang; Jie Zhang; Zeke Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42918) · [PDF](https://arxiv.org/pdf/2612.42918)
+- Tags: key-events, anchor, adaptive-tempo
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+把持・解放付近を通常速度で維持し、それ以外は学習目標の間隔を広げる。次の重要フレームの特徴を予測して行動生成に与える。
+
+**主な貢献**
+
+展開時に映像生成や教師エンコーダは不要。著者はLIBERO系等で成功エピソード当たりモデル呼び出し23.7–35.3%減、実機で40.1→26.3秒、成功75→90%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Do We Really Need Video Pretraining for Learning Latent Actions?
+
+- ID: `WAM-0419`
+- Published: 2026-12-25
+- Authors: Yuejia Li; Yiyang Gu; Xiao Luo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41733) · [PDF](https://arxiv.org/pdf/2612.41733)
+- Tags: latent-action, state-motion-disentanglement, DINO, optical-flow
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+対のフレームを逆順でも符号化し、特徴差に方向性のある動き、順方向特徴に持続状態を担わせる。動きには光流と相対深度変化の教師を用いる。
+
+**主な貢献**
+
+12データセット平均線形probe R²のDINOv2-L対V-JEPA2差を90.2%縮小、状態・動作枝入れ替えと運動転移を検証。LaWAMの潜在崩壊を直接検証した結果ではない。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.41733v1 選択本文Fig.2・Tables 1–4の記述・caption。平均R²は12データセット（Procgen除外）、各probe/適応3seed。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Teaching World Action Models to Put the Future into Words
+
+- ID: `WAM-0411`
+- Published: 2026-12-25
+- Authors: Chongkei Chang; Zhidong Deng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42047) · [PDF](https://arxiv.org/pdf/2612.42047)
+- Tags: text-future, semantic-dynamics, video-prediction
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+将来の視覚変化だけでなく、次に生じる物体操作の意味をテキストで予測するWAMを学習する。
+
+**主な貢献**
+
+RoboLab120タスクで未来テキストのみは未来予測なしに比べ8.2ポイント、動画とテキストの併用は動画単独より5.0ポイント高い成功率と報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### ORIGIN-0: Embracing Action-Centric Physical AI Pretraining
 
 - ID: `WAM-0387`
-- Published: 2026-12-24
-- Authors: Zikang Zhou; Chantong Wang; Hongxin Chen; Liang Zhong; Yangxin Wu; Yiming Wan; Bin Zhang; Ruixiang Sun; Yi Sun; Kai Liang; Ruoyu Chen; Hua Hu; Xingtai Gui; Chuangrong Chen; Jianming Li; Hao Sun; Haokun Wang; Linjunhao Xiao; Lu Zhang; Wei Zhang; Zhaoyuan Zou; Zichao Guo; Peiliang Li; Xiaozhi Chen
+- Published: 2026-12-24 · Updated: 2026-12-25
+- Authors: Zikang Zhou; Chantong Wang; Hongxin Chen; Liang Zhong; Yangxin Wu; Ruixiang Sun; Yiming Wan; Bin Zhang; Yi Sun; Kai Liang; Ruoyu Chen; Hua Hu; Xingtai Gui; Chuangrong Chen; Jianming Li; Hao Sun; Haokun Wang; Linjunhao Xiao; Lu Zhang; Wei Zhang; Zhaoyuan Zou; Zichao Guo; Peiliang Li; Xiaozhi Chen
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.40796) · [PDF](https://arxiv.org/pdf/2612.40796)
 - Tags: ORIGIN-0, RAW-learning, JEPA, World-Transformer, cross-domain
@@ -27,8 +177,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-25 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §3–5表2–3: 物理動作再構築、潜在順方向、事前潜在行動予測の3損失。後二者の教師にstop-gradient。全学習1.3B、rollout1.1B、単チャンク0.9B、視覚観測のray埋込は既知校正を利用可能。一般的な崩壊防止保証ではない。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。HTML関連手法・評価を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML §3–5表2–3: 物理動作再構築、潜在順方向、事前潜在行動予測の3損失。後二者の教師にstop-gradient。全学習1.3B、rollout1.1B、単チャンク0.9B、視覚観測のray埋込は既知校正を利用可能。一般的な崩壊防止保証ではない。 2026-12-29再確認: v2履歴・要旨確認。RAWと28,000h事前学習の記載は維持。旧versionの本文評価を新versionまで再現したわけではない。
 
 ### Motion World Models for Robot Control
 
@@ -3533,7 +3683,7 @@ RGB-Dと固有感覚から関節・物体中心・接触点の疎な3D骨格を�
 ### One from Infinity: Actualizing Futures from Pretrained World Models into Robot Actions
 
 - ID: `WAM-0060`
-- Published: 2026-09-29 · Updated: 2026-10-01
+- Published: 2026-09-29 · Updated: 2026-12-25
 - Authors: Bang Du; Yichen Xie; Shuqi Zhao; Yuxin Chen; Menglin Wu; Masayoshi Tomizuka
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2609.36413) · [Code](https://github.com/7mare/RoboActualizer) · [Project](https://zhao-sq.github.io/RoboActualizer/)
@@ -3552,8 +3702,8 @@ RGB-Dと固有感覚から関節・物体中心・接触点の疎な3D骨格を�
 
 **確認記録**
 
-- Checked: 2026-10-03 · Review: verified
-- arXiv v1/v2の日付を区別。HTML https://arxiv.org/html/2609.36413v2 の3節、4.1–4.2節、4.5.2–4.5.3節と5節を確認。本文には採択後のcode release予定が残るが、公式project経由の現在のrepoにはsrcと学習/評価実装がある。root MITを確認: https://github.com/7mare/RoboActualizer/blob/main/LICENSE 。第三者コードは元条項。専用重みを https://huggingface.co/db12312607/RoboActualizer のmodel card、MIT表示、libero\_dits/step\_173580.ptのファイル一覧で独立確認。公開repoの拡張評価設定を論文の評価範囲に混ぜない。PDF未取得。
+- Checked: 2026-12-29 · Review: verified
+- arXiv v1/v2の日付を区別。HTML https://arxiv.org/html/2609.36413v2 の3節、4.1–4.2節、4.5.2–4.5.3節と5節を確認。本文には採択後のcode release予定が残るが、公式project経由の現在のrepoにはsrcと学習/評価実装がある。root MITを確認: https://github.com/7mare/RoboActualizer/blob/main/LICENSE 。第三者コードは元条項。専用重みを https://huggingface.co/db12312607/RoboActualizer のmodel card、MIT表示、libero\_dits/step\_173580.ptのファイル一覧で独立確認。公開repoの拡張評価設定を論文の評価範囲に混ぜない。PDF未取得。 2026-12-29再確認: v5要旨でRoboActualizerのactualization概念を明示、60Mは学習部分、単GPU peak32GB、39msと報告。実行時間の測定条件・本文差分は未再検証。
 
 ### Efficient World Action Model Inference with Adaptive Intermediate States
 

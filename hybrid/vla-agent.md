@@ -333,14 +333,14 @@ RGBとロボット状態から、校正付き3Dアンカーを使うPythonサブ
 ### XR-Harness: Unified Embodiment Primitives for Physical Foundation Models
 
 - ID: `HYBRID-0229`
-- Published: 2026-12-16 · Updated: 2026-12-19
-- Authors: Heiro Lin; Vincent Chen; Haolin Zhuang; Alan Song; Niko Huang; Ebbo Xue; Tim Ma; Leon Pan; Adam Lee; Banghong Liang; Cris Wu; Ruiyang Xu; Harrison Huang; Lumen Zhang; Lily Li; Howard Chen; Sloan Han; Kevin Cheung; Aden Zhou; Alex Li; Regis Cheng; Ryan Yu; Pushi Zhang; Wynton Wang; Enzo Yu; Porter Pan; Ingrid Yu; Howard Lu; Lian Ruan; Cloud Yan; Lane Jin; Shalfun Li; Roy Gan; Hao Wang
+- Published: 2026-12-16 · Updated: 2026-12-26
+- Authors: Heiro Lin; Vincent Chen; Haolin Zhuang; Alan Song; Niko Huang; Ebbo Xue; Tim Ma; Leon Pan; Adam Lee; Banghong Liang; Cris Wu; Ruiyang Xu; Harrison Huang; Lumen Zhang; Chris Pan; Lily Li; Howard Chen; Sloan Han; Kevin Cheung; Aden Zhou; Alex Li; Regis Cheng; Ryan Yu; Pushi Zhang; Wynton Wang; Enzo Yu; Porter Pan; Ingrid Yu; Howard Lu; Lian Ruan; Cloud Yan; Lane Jin; Shalfun Li; Roy Gan; Hao Wang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.26417) · [PDF](https://arxiv.org/pdf/2612.26417) · [Code](https://github.com/X-Square-Robot/xr-harness) · [Project](https://x2robot.com/pages/xr-harness)
 - Tags: Robot-Agent-Protocol, embodiment-discovery, asynchronous-execution, provenance, RoboDojo
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: available / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
 
 **概要（日本語）**
 
@@ -352,8 +352,8 @@ Robot Agent Protocolが実機構成を実行時に解決し、計測された状
 
 **確認記録**
 
-- Checked: 2026-12-22 · Review: verified
-- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26417v1）。本文§2–4・公式実装とREADMEを確認。XR Brain内の上流MIT表記は実装全体に適用できない。GitHubルートの統一ライセンスと固有重みの公開は未確認。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 v2はRoboDojoの追加バックボーン結果とレイアウト変更。公式リポジトリの統一ライセンスは依然未確認。
+- Checked: 2026-12-29 · Review: verified
+- arXiv v1の初稿日・書誌・本文を確認（https://arxiv.org/html/2612.26417v1）。本文§2–4・公式実装とREADMEを確認。XR Brain内の上流MIT表記は実装全体に適用できない。GitHubルートの統一ライセンスと固有重みの公開は未確認。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 v2はRoboDojoの追加バックボーン結果とレイアウト変更。公式リポジトリの統一ライセンスは依然未確認。 2026-12-29再確認: v3改訂コメントはChris Panの著者追加。最新著者と公式ライセンスを再確認。 公式project到達確認。 公式Git公開ツリーのrap-runtime/・xr-harness/とMITの実装ライセンス（https://github.com/X-Square-Robot/xr-harness/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式READMEはX Square Robot所有統合コード・XRプラグイン・RAP RuntimeについてMITを明示。第三者依存・モデル・APIは別条件。
 
 ### Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
 

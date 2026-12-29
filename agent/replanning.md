@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-26 records · Published date 降順（同日 ID 降順）
+27 records · Published date 降順（同日 ID 降順）
+
+### REGAIN: Understanding Failure Handling in Robot Foundation Models
+
+- ID: `AGENT-0322`
+- Published: 2026-12-27
+- Authors: Jiajun Liu; Yifan Chen; Mingkang Zhang; Yangming Xiong; Heyang Li; Chenyu Zhang; Haozhe Lou; Weili Fu; Chuxi Xu; Liu Cao; Ruoqu Chen; Sicheng He; Jinyi Bai; Caiyun Liu; Yiming Li; Mengdi Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.43849) · [PDF](https://arxiv.org/pdf/2612.43849) · [Project](https://regain-robotics.github.io/)
+- Tags: failure-detection, recovery, paired-trials, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同一状態からの失敗継続と修正動作を組にしたデータを構築し、オンライン失敗検出・局所回復・タスク全体の救済を分けて調べる。
+
+**主な貢献**
+
+9方策38操作タスクの12,368記録。最良回復エージェントでも750失敗中33.1%を修復。切替が成功軌跡を損なう例を対照試行で確認し、検出性能と全体成功を区別。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.43849v1 本文評価の表III・IVのcaptionで介入条件とpaired ON/OFFの分母を確認。 公式project到達確認。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis
 
@@ -33,14 +58,14 @@
 ### StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents
 
 - ID: `AGENT-0293`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-25
 - Authors: Ruotong Wang
-- Venue: arXiv
+- Venue: AAAI 2027 Workshop MultiRobust（arXiv記載）
 - Links: [Paper](https://arxiv.org/abs/2612.37232) · [PDF](https://arxiv.org/pdf/2612.37232) · [Code](https://github.com/mikamikasuki/StreamingRUA)
 - Tags: StreamingRUA, reachable-choice, real-time, full-duplex
 - Model size: unknown / 未確認
-- Open-source: true
-- Code / weights / license: available / unknown / open-source
+- Open-source: false
+- Code / weights / license: available / unknown / non-open-source
 
 **概要（日本語）**
 
@@ -52,8 +77,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 README・Apache-2.0 LICENSE確認。元データと図は別CC BY 4.0。実機への同等性は未検証。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 README・Apache-2.0 LICENSE確認。元データと図は別CC BY 4.0。実機への同等性は未検証。 2026-12-29再確認: v2改訂履歴、AAAI 2027 MultiRobust採択記載、公開コードと利用条件を再確認。 公式Git公開ツリーのsrc/とMITNC-1.1の実装ライセンス（https://github.com/mikamikasuki/StreamingRUA/blob/HEAD/LICENSE）確認。第三者資産は別条件。 旧Apache-2.0記録を現行MITNC-1.1（OSI非承認との記載、利用制限あり）へ訂正。データ・図はCC BY 4.0。
 
 ### ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting
 

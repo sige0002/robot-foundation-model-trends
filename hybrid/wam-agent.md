@@ -3,7 +3,82 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-22 records · Published date 降順（同日 ID 降順）
+25 records · Published date 降順（同日 ID 降順）
+
+### E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents
+
+- ID: `HYBRID-0274`
+- Published: 2026-12-27
+- Authors: Lingwei Dang; Yang Liu; Hanzhang Tu; Tianshun Han; Zhenhao Zhang; Zhanfeng Liao; Rong Zhang; Hongwen Zhang; Yuxiang Zhang; Wenbin Ning; Kaida Shi; Pang Xiao; Yibin Zhou; Wei Min; Yebin Liu; Qingyao Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.43366) · [PDF](https://arxiv.org/pdf/2612.43366) · [Project](https://e5prit.github.io)
+- Tags: 4D-contract, verification, self-improvement, event-driven-agent
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+4D WAMによる予測状態と実行後状態を共通の物理表現で比較し、プログラムの各工程に必要な条件を契約として表す。
+
+**主な貢献**
+
+Criticが実行前と後を別々に検査して予測不一致と実行失敗を区別し、解決不能時にLLMを呼ぶ。RoboDojoでRSIの有無を評価。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.43366v1 選択本文・比較図表caption。物理契約の満足判定は安全認証ではない。 公式project到達確認。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves
+
+- ID: `HYBRID-0272`
+- Published: 2026-12-26
+- Authors: Yunbei Zhang; Janet Wang; Yue Yang; Peilin Meng; Yunhao Luo; Jihun Hamm; Nuno Vasconcelos; Yijiang Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.43061) · [PDF](https://arxiv.org/pdf/2612.43061) · [Code](https://github.com/RUA-RSI/RUA-RSI) · [Project](https://RUA-RSI.github.io)
+- Tags: recursive-self-improvement, rehearsal, physics-simulation, harness
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+初期観測から物理シミュレーションを構築し、摂動下のリハーサルで得た修正・検査手順をハーネスに記録して実機実行へ渡す。
+
+**主な貢献**
+
+LIBERO由来の3頑健性ベンチ640未見シーンで同じLLMの一発コード63.3%、ライブ67.8%、リハーサル79.7%、以前の改善ハーネスから83.6%。Frankaは10試行の小規模比較。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。 公式project到達確認。 公式Git公開ツリーのrua\_rsi/とMITの実装ライセンス（https://github.com/RUA-RSI/RUA-RSI/blob/HEAD/LICENSE）確認。第三者資産は別条件。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Code2World2Action: Code-Guided World Action Models
+
+- ID: `HYBRID-0271`
+- Published: 2026-12-25
+- Authors: Wenrui Bao; Xinxin Liu; Bin Ren; Yunhao Ge; Yuzhang Shang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42338) · [PDF](https://arxiv.org/pdf/2612.42338)
+- Tags: code, digital-twin, video-conditioning, sim-to-real
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+RGB-Dから構築した物理ツイン内でコードエージェントが操作計画を修正し、成功動画をWAMの条件にする。
+
+**主な貢献**
+
+同じWAMと学習データでRoboTwin未見7タスクの平均成功61.6%（人実演動画54.6%）。実機では未見缶の配置30試行中24成功。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents
 
@@ -33,7 +108,7 @@
 ### WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
 
 - ID: `HYBRID-0252`
-- Published: 2026-12-23
+- Published: 2026-12-23 · Updated: 2026-12-28
 - Authors: Guangyang Wu; Zhibin Qin; Wenting Luan; Xiufeng Song; Wenzhen Li; Xinchao Wang; Yongbin Zheng; Xiaohong Liu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.38306) · [PDF](https://arxiv.org/pdf/2612.38306) · [Code](https://github.com/WURO-AI/WorldRUA) · [Project](https://wuro-ai.github.io/WorldRUA/)
@@ -52,8 +127,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。一次資料が案内する公式projectの到達確認。 公式実装のagent/runner/toolsを確認。独自コードApache-2.0: https://github.com/WURO-AI/WorldRUA/blob/main/LICENSE 。cuRoboと任意GraspGenには非商用制約、依存物は別。専用学習重み未確認。 HTML §3、§4表2・3確認。RoboTwin比較同一Opus 5.5, mean時間12.7→8.0分、実機は4試行×3タスク。未見領域は推測を含み、寸法余裕チェックの保証対象に注意。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。一次資料が案内する公式projectの到達確認。 公式実装のagent/runner/toolsを確認。独自コードApache-2.0: https://github.com/WURO-AI/WorldRUA/blob/main/LICENSE 。cuRoboと任意GraspGenには非商用制約、依存物は別。専用学習重み未確認。 HTML §3、§4表2・3確認。RoboTwin比較同一Opus 5.5, mean時間12.7→8.0分、実機は4試行×3タスク。未見領域は推測を含み、寸法余裕チェックの保証対象に注意。 2026-12-29再確認: v2要旨の同一モデルRoboTwin90.6%対85.0%、37%時間削減を確認。旧版実機結果の条件は旧確認記録、v2本文詳細未再検証。 公式project到達確認。
 
 ### WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models
 

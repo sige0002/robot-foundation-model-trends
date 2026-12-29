@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-76 records · Published date 降順（同日 ID 降順）
+77 records · Published date 降順（同日 ID 降順）
+
+### PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps
+
+- ID: `VLA-0417`
+- Published: 2026-12-27
+- Authors: Dongyoon Hwang; Dongjin Kim; Byungkun Lee; Kyungmin Lee; Dohyun Lee; Hojoon Lee; Minho Park; Jaegul Choo
+- Venue: ICLR 2027（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.43639) · [PDF](https://arxiv.org/pdf/2612.43639) · [Code](https://github.com/DAVIAN-Robotics/PointmapVLA) · [Project](https://godnpeter.github.io/PointmapVLA-projectpage/)
+- Tags: pointmap, 3D-grounding, spatial-vqa, pretraining
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+ロボット基準の点位置マップ付き実演と3D空間VQAを併用して、計量的な空間理解と行動を共同事前学習する。
+
+**主な貢献**
+
+21.03万実演と1070万VQA例のコーパス。LIBERO99.0%、Plus92.4%、RoboCasa78.2%と報告し、実機で高さ・照明・視点の変化を比較。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。 公式project到達確認。 公式Git公開ツリーのstarVLA/とMITの実装ライセンス（https://github.com/DAVIAN-Robotics/PointmapVLA/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式重み: https://huggingface.co/DAVIAN-Robotics/PointmapVLA-LIBERO のファイルcheckpoints/model-00001-of-00003.safetensorsとカードのライセンス表記MITを確認。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing
 
@@ -208,14 +233,14 @@
 ### Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks
 
 - ID: `VLA-0389`
-- Published: 2026-12-22
-- Authors: Jibao Yuan; Zixiang Zhao; Wensong Xu; Shaofei Chen
+- Published: 2026-12-22 · Updated: 2026-12-26
+- Authors: Jibao Yuan; Zixiang Zhao; Wensong Xu; Chao Xu; Xieyuanli Chen; Longwen Chen; Chuang Cheng; Shaofei Chen
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.38039) · [PDF](https://arxiv.org/pdf/2612.38039)
+- Links: [Paper](https://arxiv.org/abs/2612.38039) · [PDF](https://arxiv.org/pdf/2612.38039) · [Code](https://github.com/Minakanmi-Yuki/GenRe)
 - Tags: GENRE, grasp-quality, equivariance, cross-detector
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: false
+- Code / weights / license: available / available / non-open-source
 
 **概要（日本語）**
 
@@ -223,12 +248,12 @@
 
 **主な貢献**
 
-未見の検出器を対象としたGraspNet評価でAP向上を報告し、実機でも把持品質再ランキングを評価。
+GraspNet-1BillionのAPはRealSense/Kinectで+13.7/+11.1、未見検出器では+14.8/+10.7と報告。実機把持品質再ランキングも評価。
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 absが案内する https://github.com/Minakanmi-Yuki/GenRe は確認時404。公開実装・ライセンス確定せずunknown。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 absが案内する https://github.com/Minakanmi-Yuki/GenRe は確認時404。公開実装・ライセンス確定せずunknown。 2026-12-29再確認: v2書誌・要旨、旧404だった公式Git、実装・重み・ライセンスの公開を個別確認。 公式Git公開ツリーのgenre/とMITNC-1.0の実装ライセンス（https://github.com/Minakanmi-Yuki/GenRe/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式重み: https://huggingface.co/jibaoyuan/GenRe-Models のファイルgeneralist/gehgn\_kinect\_generalist.ptとカードのライセンス表記other（公式コードREADMEはMITNC-1.0をモデルにも適用と明記）を確認。 現行MITNC-1.0は除外対象への許諾制限を設けるため公開ソースでもopen-source=false。
 
 ### PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction
 
@@ -1033,7 +1058,7 @@ RGB-Dから作った点群に視覚特徴と言語条件を重ね、共通の3D�
 ### APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models
 
 - ID: `VLA-0245`
-- Published: 2026-11-09 · Updated: 2026-11-14
+- Published: 2026-11-09 · Updated: 2026-12-25
 - Authors: Xiaoyang Xing; Chun-Mei Feng; Anthony Cohn; Xiaoliang Gong; Asoke Nandi
 - Venue: arXiv preprint
 - Links: [Paper](https://arxiv.org/abs/2611.13030) · [Code](https://github.com/xingxiaoyang-888/APS-VLA)
@@ -1052,8 +1077,8 @@ RGB-Dから作った点群に視覚特徴と言語条件を重ね、共通の3D�
 
 **確認記録**
 
-- Checked: 2026-11-22 · Review: verified
-- https://arxiv.org/html/2611.13030v2 の手法・実機評価を確認。時間は方策推論であり全動作時間ではない。この成功率差を改善の実証とは扱わない。著者リポジトリにはOpenVLA-OFT/LIBEROの手順あり。固有重み未確認、公開実装のライセンス明示なし。PDFは取得検証せずURLを空欄にした。
+- Checked: 2026-12-29 · Review: verified
+- https://arxiv.org/html/2611.13030v2 の手法・実機評価を確認。時間は方策推論であり全動作時間ではない。この成功率差を改善の実証とは扱わない。著者リポジトリにはOpenVLA-OFT/LIBEROの手順あり。固有重み未確認、公開実装のライセンス明示なし。PDFは取得検証せずURLを空欄にした。 2026-12-29再確認: v3要旨確認。実機5タスク137.25→93.25ms、平均成功60→61%の記載は維持。本文差分は未再検証。
 
 ### From Pixels to Actions--Towards Native Vision-Language-Action Policies
 

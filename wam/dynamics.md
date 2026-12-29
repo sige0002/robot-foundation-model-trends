@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-57 records · Published date 降順（同日 ID 降順）
+58 records · Published date 降順（同日 ID 降順）
+
+### 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics
+
+- ID: `WAM-0410`
+- Published: 2026-12-25
+- Authors: Ali Bahri; Hongliang Li; Mehrdad Noori; Mahdi Beitollahi; Sobhan Hemati; Mehdi Setayesh; Jie Chuai; Zhitang Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41623) · [PDF](https://arxiv.org/pdf/2612.41623)
+- Tags: programmatic-world-model, 3D-dynamics, data-efficiency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測点群と行動から将来の点位置を予測する実行可能なプログラムをLLMが作成し、記録クリップからパラメータを学習する。
+
+**主な貢献**
+
+BEHAVIOR-1KとRoboTwinでニューラル予測器との点位置誤差を比較。データ適合後のプログラムはLLMやシミュレータを介さずCPUで実行できると報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### WorldPACE: Physically Aligned Post-Training for Reliable World Modeling
 
@@ -408,14 +433,14 @@ G1シミュレーションの姿勢300目標で270を保持（UFO 241）。物�
 ### Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators
 
 - ID: `WAM-0303`
-- Published: 2026-12-16
+- Published: 2026-12-16 · Updated: 2026-12-27
 - Authors: Qin Zhao; Haobo Li; Yanhong Zeng; Xinyang Wang; Zeyu Lou; Yujun Shen; Bo Dai
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.26425) · [PDF](https://arxiv.org/pdf/2612.26425)
+- Links: [Paper](https://arxiv.org/abs/2612.26425) · [PDF](https://arxiv.org/pdf/2612.26425) · [Code](https://github.com/robbyant-research/TwinTrial)
 - Tags: TwinTrial, Ego-100k, robot-policy-evaluation, paired-evaluation, DROID
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / available / open-source
 
 **概要（日本語）**
 
@@ -427,8 +452,8 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 
 **確認記録**
 
-- Checked: 2026-12-17 · Review: verified
-- arXiv v1の初稿・書誌と本文を確認。本文のTwinTrial設計、開・閉ループ評価を確認。閉ループの一致率48〜52%、再試行した実機同士は71%と報告。対象モデルと機体の結果であり、一般のWAM全てに外挿しない。公式実装・重み・実装ライセンス未確認。
+- Checked: 2026-12-29 · Review: verified
+- arXiv v1の初稿・書誌と本文を確認。本文のTwinTrial設計、開・閉ループ評価を確認。閉ループの一致率48〜52%、再試行した実機同士は71%と報告。対象モデルと機体の結果であり、一般のWAM全てに外挿しない。公式実装・重み・実装ライセンス未確認。 2026-12-29再確認: v2書誌・要旨と本文の公式重み/コードリンク確認。現行要旨の419実機試行、個別判定と順位の区別は維持。 公式Git公開ツリーのtwintrial/とApache-2.0の実装ライセンス（https://github.com/robbyant-research/TwinTrial/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式重み: https://huggingface.co/Robbyant-Research/TwinTrial-WM のファイルego-100k/model.safetensorsとカードのライセンス表記Apache-2.0を確認。
 
 ### World-Model-Based System Identification and Adaptive Humanoid Control
 
@@ -733,10 +758,10 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 ### Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 
 - ID: `WAM-0227`
-- Published: 2026-12-03 · Updated: 2026-12-24
-- Authors: Tianhao Zang; Pengfei Zhou; Hanyu Zhou; Haidong Huang; Heng Zhang; Haoyuan Chen; Hexin Wang; Shixuan Chen; Chengtai Li; Ding Zhao; Wei Zhang
+- Published: 2026-12-03 · Updated: 2026-12-25
+- Authors: Tianhao Zang; Pengfei Zhou; Hanyu Zhou; Haidong Huang; Heng Zhang; Haoyuan Chen; Hexin Wang; Shixuan Chen; Chengtai Li; Wei Zhang
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.06199) · [PDF](https://arxiv.org/pdf/2612.06199) · [Project](https://toccata-dex.github.io/)
+- Links: [Paper](https://arxiv.org/abs/2612.06199) · [PDF](https://arxiv.org/pdf/2612.06199) · [Project](https://toccata-dex.github.io)
 - Tags: Toccata, differentiable-dynamics, dexterous-tracking, contact-wrench
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -752,8 +777,8 @@ Ego-100kは実測行動による再生で3方策の順位が一致しても、�
 
 **確認記録**
 
-- Checked: 2026-12-25 · Review: verified
-- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 公式project到達を確認。改訂要旨ではToccata-WMとToccata-Simを明示。数値の詳細な条件は未再検証。 v2本文評価条件・実機節・結論を追加確認。 2026-12-25再確認: v3改訂コメントでToccata-Sim更新法の出典∇Mimic (2610.41654) とsimulator勾配NablaEngine (2612.14423) のv2での帰属欠落を訂正し∇POを追記。著者によると結果不変。v2/v3要旨も照合し、正確勾配はサンプル単位clipと明示。
+- Checked: 2026-12-29 · Review: verified
+- arXiv v1の書誌・初稿日・要旨とPDFリンクを確認。 公開実装・重み・実装ライセンスは未確認。 12月23日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価は旧確認記録に基づく。 公式project到達を確認。改訂要旨ではToccata-WMとToccata-Simを明示。数値の詳細な条件は未再検証。 v2本文評価条件・実機節・結論を追加確認。 2026-12-25再確認: v3改訂コメントでToccata-Sim更新法の出典∇Mimic (2610.41654) とsimulator勾配NablaEngine (2612.14423) のv2での帰属欠落を訂正し∇POを追記。著者によると結果不変。v2/v3要旨も照合し、正確勾配はサンプル単位clipと明示。 2026-12-29再確認: v4履歴・要旨確認。v3の出典訂正記録を維持、最新要旨の28倍計算量差は特定のシミュレーション比較。本文差分未再検証。 公式project到達確認。
 
 ### Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
 

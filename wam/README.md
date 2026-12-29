@@ -3,18 +3,31 @@
 
 [← データベース](../README.md)
 
-406 records · 正本: [papers.csv](../papers.csv)
+420 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 77 |
-| [dynamics](dynamics.md) | 57 |
-| [action-coupling](action-coupling.md) | 155 |
-| [planning](planning.md) | 64 |
+| [world-representation](world-representation.md) | 80 |
+| [dynamics](dynamics.md) | 58 |
+| [action-coupling](action-coupling.md) | 161 |
+| [planning](planning.md) | 68 |
 | [temporal-modeling](temporal-modeling.md) | 53 |
 
 ## 論文
 
+- 2026-12-28 · [Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It](world-representation.md) · `WAM-0422`
+- 2026-12-28 · [Learning Which Experiences to Reuse in World Action Models](planning.md) · `WAM-0418`
+- 2026-12-28 · [Inverse Forcing for World Action Modeling](action-coupling.md) · `WAM-0417`
+- 2026-12-28 · [Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation](action-coupling.md) · `WAM-0416`
+- 2026-12-28 · [Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence](action-coupling.md) · `WAM-0415`
+- 2026-12-26 · [World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics](world-representation.md) · `WAM-0421`
+- 2026-12-26 · [AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation](action-coupling.md) · `WAM-0414`
+- 2026-12-26 · [When Can Local Planning Replace Search in World Models?](planning.md) · `WAM-0413`
+- 2026-12-26 · [Rank-JEPA: Relative Action Scoring with Latent Prediction Differences](planning.md) · `WAM-0412`
+- 2026-12-25 · [DSSF: Robust Latent State Construction for JEPA-Based Visual Planning](world-representation.md) · `WAM-0420`
+- 2026-12-25 · [Do We Really Need Video Pretraining for Learning Latent Actions?](action-coupling.md) · `WAM-0419`
+- 2026-12-25 · [Teaching World Action Models to Put the Future into Words](action-coupling.md) · `WAM-0411`
+- 2026-12-25 · [3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics](dynamics.md) · `WAM-0410`
 - 2026-12-24 · [MemAnchor: Memory-Anchored Denoising for Video World Models](temporal-modeling.md) · `WAM-0393`
 - 2026-12-24 · [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](world-representation.md) · `WAM-0392`
 - 2026-12-24 · [WorldShop: Training-Free Scene Editing for Interactive World Models](temporal-modeling.md) · `WAM-0391`
@@ -52,6 +65,7 @@
 - 2026-12-22 · [HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models](action-coupling.md) · `WAM-0359`
 - 2026-12-22 · [State-Readout Decoupling for Latent World Models](temporal-modeling.md) · `WAM-0358`
 - 2026-12-22 · [Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models](temporal-modeling.md) · `WAM-0357`
+- 2026-12-21 · [Language-Reasoning JEPA: A Latent World Model for Planning over Language](planning.md) · `WAM-0423`
 - 2026-12-21 · [CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](action-coupling.md) · `WAM-0356`
 - 2026-12-21 · [DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision](dynamics.md) · `WAM-0355`
 - 2026-12-21 · [REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation](temporal-modeling.md) · `WAM-0354`

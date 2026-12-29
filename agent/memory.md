@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-30 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents
+
+- ID: `AGENT-0318`
+- Published: 2026-12-25
+- Authors: Zefan Feng; Yaoyu Yang; Tianqi Ni; Zhi Tao; Sifan Zhou; Fengyu Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41662) · [PDF](https://arxiv.org/pdf/2612.41662)
+- Tags: robot-use-agent, self-improvement, tool-reuse, scene-binding
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット操作の再利用可能なツールと、現在の場面から決める座標・引数を分離し、成功手順と失敗診断を別々に保存する。
+
+**主な貢献**
+
+RoboDojoの4能力平均で成功93.15%と報告。モデル重みを変えず、場面ごとに引数を再推定するメモリによって同一タスク反復時の実行時間を削減。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots
 

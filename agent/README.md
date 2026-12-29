@@ -3,19 +3,26 @@
 
 [← データベース](../README.md)
 
-217 records · 正本: [papers.csv](../papers.csv)
+224 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
 | [planning](planning.md) | 33 |
-| [code](code.md) | 52 |
-| [skill](skill.md) | 31 |
-| [tool](tool.md) | 45 |
-| [memory](memory.md) | 30 |
-| [replanning](replanning.md) | 26 |
+| [code](code.md) | 53 |
+| [skill](skill.md) | 33 |
+| [tool](tool.md) | 47 |
+| [memory](memory.md) | 31 |
+| [replanning](replanning.md) | 27 |
 
 ## 論文
 
+- 2026-12-28 · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](code.md) · `AGENT-0324`
+- 2026-12-28 · [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](tool.md) · `AGENT-0323`
+- 2026-12-27 · [REGAIN: Understanding Failure Handling in Robot Foundation Models](replanning.md) · `AGENT-0322`
+- 2026-12-27 · [SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](skill.md) · `AGENT-0321`
+- 2026-12-26 · [CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object](tool.md) · `AGENT-0320`
+- 2026-12-25 · [ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation](skill.md) · `AGENT-0319`
+- 2026-12-25 · [Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents](memory.md) · `AGENT-0318`
 - 2026-12-24 · [Manicraft: Agentic Manipulation of Articulated Objects](code.md) · `AGENT-0317`
 - 2026-12-24 · [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](memory.md) · `AGENT-0316`
 - 2026-12-24 · [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](planning.md) · `AGENT-0315`

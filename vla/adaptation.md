@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-113 records · Published date 降順（同日 ID 降順）
+115 records · Published date 降順（同日 ID 降順）
+
+### From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks
+
+- ID: `VLA-0420`
+- Published: 2026-12-25
+- Authors: Zimo Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41997) · [PDF](https://arxiv.org/pdf/2612.41997) · [Code](https://github.com/Embodied-Evaluation-Observatory/EEO-PhAIL-analysis)
+- Tags: evaluation, effective-sample-size, within-episode-correlation, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+実機VLAの反復操作が独立でない場合の評価精度を、PhAILの配置時間データと級内相関から定量化する。
+
+**主な貢献**
+
+60秒時点のepisode内項目完了の相関0.09–0.34、225–240操作が有効72–139観測相当。評価量とクラスタを定義した報告・予算設計を提案、全評価指標への一律係数ではない。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.41997v1 HTML到達・要旨の有効標本数定義を確認。 公式Git公開ツリーのanalysis/とApache-2.0の実装ライセンス（https://github.com/Embodied-Evaluation-Observatory/EEO-PhAIL-analysis/blob/HEAD/LICENSE-APACHE-2.0.txt）確認。第三者資産は別条件。 分析コードApache-2.0、データ・表・図CC BY 4.0。別DOI https://doi.org/10.5281/zenodo.25606951 も重複照合。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models
+
+- ID: `VLA-0415`
+- Published: 2026-12-25
+- Authors: Jinyi Li; Jingbo Wang; Xuemiao Xu; Zilai Wang; Yiyang Yao; Dijia Zhan; Jie Tang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41990) · [PDF](https://arxiv.org/pdf/2612.41990)
+- Tags: counterfactual-distillation, language-grounding, action-guidance
+- Model size: 7B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚に依存して言語指示を無視する方策に対し、空指示の視覚事前分布を参照して反事実的動作を蒸留する。
+
+**主な貢献**
+
+開いたグリッパの段階に誘導を限定し、把持直前の不要な姿勢誘導を停止。LIBERO-CFの4系列平均は4.68%対VA-CAG2.20%で、絶対成功率は低い。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation
 
@@ -1533,14 +1583,14 @@ VLA・WAMなどのブラックボックス教師を使い、教師の重みを�
 ### Towards Pose-Robust Few-Shot Vision-Language-Action Models
 
 - ID: `VLA-0239`
-- Published: 2026-11-18
+- Published: 2026-11-18 · Updated: 2026-12-27
 - Authors: Wenhao Li; Zhongyi Han; Yuhao Wei; Liang Han; Yilong Yin; Liqiang Nie
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2611.24360)
+- Links: [Paper](https://arxiv.org/abs/2611.24360) · [Code](https://github.com/peacelwh/WACO) · [Project](https://peacelwh.github.io/WACO/)
 - Tags: WACO, camera-shift, base-shift, RGB-D, few-shot, canonicalization
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / available / open-source
 
 **概要（日本語）**
 
@@ -1552,8 +1602,8 @@ VLA・WAMなどのブラックボックス教師を使い、教師の重みを�
 
 **確認記録**
 
-- Checked: 2026-11-19 · Review: verified
-- arXiv v1初稿2026-11-18。論文HTMLの方式と評価設計を確認。校正時の基準情報と実行時のRGB-Dが必要で、任意の単眼視点への一般化ではない。論文記載の公式project https://peacelwh.github.io/WACO/ は閲覧未確認。コード・重み・実装ライセンスはunknown。
+- Checked: 2026-12-29 · Review: verified
+- arXiv v1初稿2026-11-18。論文HTMLの方式と評価設計を確認。校正時の基準情報と実行時のRGB-Dが必要で、任意の単眼視点への一般化ではない。論文記載の公式project https://peacelwh.github.io/WACO/ は閲覧未確認。コード・重み・実装ライセンスはunknown。 2026-12-29再確認: v2要旨でWACOのRGB-D単フレーム推定、シミュレーションのずれ条件で+13.2ポイント、oracle差の90%回復と報告。校正基準と別座標への補正の区別を維持。 公式project到達確認。 公式Git公開ツリーのsrc/とApache-2.0の実装ライセンス（https://github.com/peacelwh/WACO/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式重み: https://huggingface.co/Bluexxx/WACO-pi05-LIBERO のファイルmodel.safetensorsとカードのライセンス表記gemmaを確認。
 
 ### Hidden Variables Behind Real-Robot Data Quality: Lessons from Hundreds of Thousands of Hours
 

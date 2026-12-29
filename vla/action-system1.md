@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-78 records · Published date 降順（同日 ID 降順）
+81 records · Published date 降順（同日 ID 降順）
+
+### ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference
+
+- ID: `VLA-0419`
+- Published: 2026-12-28
+- Authors: Sifan Zhou; Ao Li; Hongbo Gao; Yicheng Tang; Yumeng Ji; Zefan Feng; Jianing Yang; Chenyang Ma; Hanbin Zhao; Zhi Tao; Fengyu Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.44403) · [PDF](https://arxiv.org/pdf/2612.44403)
+- Tags: adaptive-chunking, asynchronous, latency, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+チャンクの後半をどこまで実行するかを一回のフロー復号途中の変化から決め、最近の推論遅延から次回開始時点を調整する。
+
+**主な貢献**
+
+リスク予算と非対称タイミング費用を組み合わせ、既存方策を再学習しない。実機でπ0.5比1.66倍end-to-end高速化と平均成功6ポイント増と報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Real-Time Action Chunking for Relative-Action Robot Policies
+
+- ID: `VLA-0418`
+- Published: 2026-12-28
+- Authors: Anlan Yu; Zaishu Chen; Shanshan Wang; Zhiqing Hong; Peili Song; Haotian Wang; Desheng Zhang; Tian He; Yi Ding; Daqing Zhang
+- Venue: ICLR 2027（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.44153) · [PDF](https://arxiv.org/pdf/2612.44153)
+- Tags: relative-action, real-time-chunking, tracking-error, robot-free
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+相対座標の行動チャンクは、更新時の基準姿勢の変化や追従ずれによって同じ数値でも絶対目標が一致しない。
+
+**主な貢献**
+
+前チャンクの重なり区間を実現姿勢基準に再表現し、追従誤差条件を学習するRRTC。実演の時間ずらしで擬似誤差を生成し、実機・シミュレーションで評価。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models
+
+- ID: `VLA-0416`
+- Published: 2026-12-25
+- Authors: Feihong Zhang; Yinuo Wang; Shiqi Liu; Zeyu He; Maanping Shao; Guojian Zhan; Zuxing Lu; Jiang Wu; Letian Tao; Tianyi Zhang; Tianze Zhu; Jingliang Duan; Yao Lyu; Shengbo Eben Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42222) · [PDF](https://arxiv.org/pdf/2612.42222)
+- Tags: hierarchical-tokenization, autoregressive, trajectory-refinement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動を粗い軌跡から細部へ段階的に復元するトークン表現を、異なる時間解像度の教師軌跡で訓練する。
+
+**主な貢献**
+
+尺度間を逐次、尺度内を並列に生成。LIBERO98.4%、RoboCasa-GR1 59.8%、実機USB挿入では既存比較法よりID13.3/OOD26.7ポイント向上と報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations
 
@@ -708,14 +783,14 @@ VLA特有の行数の少ない行列積と注意演算を最適化する。約65
 ### TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection
 
 - ID: `VLA-0300`
-- Published: 2026-12-04
-- Authors: Shen, Mingxiang; Lyu, Tianhao; Fu, Yutong; Chen, Yuting; Li, Qingchen; Ding, Guanglei; Chen, Jiajia; Zhang, Yijia; He, Guanghui; Xu, Ningyi
+- Published: 2026-12-04 · Updated: 2026-12-25
+- Authors: Mingxiang Shen; Tianhao Lyu; Yutong Fu; Yuting Chen; Qingchen Li; Guanglei Ding; Jiajia Chen; Yijia Zhang; Guanghui He; Ningyi Xu
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.06941) · [PDF](https://arxiv.org/pdf/2612.06941)
+- Links: [Paper](https://arxiv.org/abs/2612.06941) · [PDF](https://arxiv.org/pdf/2612.06941) · [Code](https://github.com/TDSmike/TRACE) · [Project](https://tdsmike.github.io/TRACE/)
 - Tags: TRACE, failure-detection, action-attention, closed-loop, no-resampling
-- Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Model size: 542562 detector parameters（公開README記載）
+- Open-source: true
+- Code / weights / license: available / unavailable / open-source
 
 **概要（日本語）**
 
@@ -727,8 +802,8 @@ VLA実行中の把持失敗や停滞を検出するため、行動チャンク�
 
 **確認記録**
 
-- Checked: 2026-12-07 · Review: verified
-- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。
+- Checked: 2026-12-29 · Review: verified
+- arXiv v1の書誌・初稿日・要旨と本文の関連節を確認。公開実装・専用重み・実装ライセンスは未確認。 2026-12-29再確認: v2要旨・作者projectと現在の公開実装を確認。元検出器重みとリンク先基盤方策を区別。 公式project到達確認。 公式Git公開ツリーのfailure\_detector/とMITの実装ライセンス（https://github.com/TDSmike/TRACE/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式READMEは元TRACE検出器重みと生の学習用map非同梱を明記。リンク先π0.5は元方策であり検出器重みではない。
 
 ### LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
 

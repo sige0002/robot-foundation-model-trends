@@ -3,7 +3,82 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-54 records · Published date 降順（同日 ID 降順）
+57 records · Published date 降順（同日 ID 降順）
+
+### From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI
+
+- ID: `HYBRID-0275`
+- Published: 2026-12-27
+- Authors: Zeyu Guo; He Zhu; Yihang Fu; Yilai Chen; Hao Lou; Zihan Liu; Anbang Wu; Han Zhao; Tianrui Ma; Yuhui Hao; Yiming Gan; Yinhe Han; Quan Chen; Jingwen Leng; Yu Feng; Minyi Guo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.43411) · [PDF](https://arxiv.org/pdf/2612.43411)
+- Tags: edge, hardware-characterization, memory-bandwidth, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+Jetson AGX OrinとThorで6種のVLA、9種のWAMの推論を計測し、主要演算のメモリ転送制約を解析する。
+
+**主な貢献**
+
+時間相関を利用した計算削減がメモリ転送量を増やす懸念を示し、3D積層ハードウェアの設計方向を論じる。提案チップの実装実証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.43411v1 Fig.1–5の推論方式・測定対象と段階/演算子ごとの計測を確認。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling
+
+- ID: `HYBRID-0273`
+- Published: 2026-12-27
+- Authors: Yibiao Hu; Haoyu Zhao; Xudong Wang; Weiguang Zhao; Xun Xu; Ziyi Ye; Hong Han; Zuxuan Wu; Shuicheng Yan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.43260) · [PDF](https://arxiv.org/pdf/2612.43260) · [Project](https://hybdxxw.github.io/DexTacMimic/)
+- Tags: tactile, contact-history, dexterous, slip
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手掌・指先の法線力とせん断力で動作を逐次修正し、触覚世界モデルの階層表現で把持の安定性と次の部分目標を推定する。
+
+**主な貢献**
+
+DexMimicGen6タスクの摩擦変化・遮蔽を含む評価で55.0%対再帰BC51.9%。合成遮蔽学習時64.7%対59.7%。実機一般化は未確認。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。 公式project到達確認。 公式Codeリンク先はprojectサイトのHTML/画像のみ、学習実装の確認には至らずunknown。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement
+
+- ID: `HYBRID-0270`
+- Published: 2026-12-25
+- Authors: Changhong He; Xuetao Xing; Zhibo Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41909) · [PDF](https://arxiv.org/pdf/2612.41909)
+- Tags: torque, dexterous-manipulation, action-refinement, failure-aware
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+手先の接触状態を画像だけで識別しづらい問題に対し、VLAの候補動作に対する将来の視覚特徴とトルクを同時予測する。
+
+**主な貢献**
+
+共通の開始状態から成功・失敗した軌跡で評価器を学習し、その勾配で行動列のみを更新。実機産業組立の平均41.5%（基礎方策比14.5ポイント増）、産業DexJoCo2シミュレーションは今後の報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### WAM Beats VLA on Most Tasks in a Controlled Comparison
 
@@ -283,7 +358,7 @@ RoboTwin 18タスクで6ステップ版は動作単独版より12.06ポイント
 ### Scaling Reinforcement Learning in World Models for Generalist Embodied Agents
 
 - ID: `HYBRID-0245`
-- Published: 2026-12-21 · Updated: 2026-12-23
+- Published: 2026-12-21 · Updated: 2026-12-28
 - Authors: Zhilong Zhang; Yihao Sun; Longfei Li; Hao Luo; Da Peng; Yucheng Wang; Guanghao Li; Juncheng Mu; Heyuan Yao; Yang Yu; Ceyuan Yang; Qian Wang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.35592) · [PDF](https://arxiv.org/pdf/2612.35592)
@@ -302,8 +377,8 @@ RoboTwin 18タスクで6ステップ版は動作単独版より12.06ポイント
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 2026-12-24再確認: v2要旨はv1と一致。著者の228実機タスク結果は維持、本文詳細の変更は未評価。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 2026-12-24再確認: v2要旨はv1と一致。著者の228実機タスク結果は維持、本文詳細の変更は未評価。 2026-12-29再確認: v3改訂履歴・要旨確認。実機228未見タスク41.58→70.70%の記載は維持、本文差分未検証。
 
 ### Boosting Compositional Generalization in VLAs with World Understanding from JEPA
 

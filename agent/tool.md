@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-45 records · Published date 降順（同日 ID 降順）
+47 records · Published date 降順（同日 ID 降順）
+
+### ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents
+
+- ID: `AGENT-0323`
+- Published: 2026-12-28
+- Authors: Yuanbo Yang; Yulun Wu; Shaoxiong Duan; Quanquan Peng; Junda Chen; Yi Sun; Siyi Chen; Zhaoning Wang; Yu-Yang Qian; Jun Gao; Hao Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45193) · [PDF](https://arxiv.org/pdf/2612.45193) · [Code](https://github.com/fast-rua/ORA) · [Project](https://fastrua.ai/ora)
+- Tags: open-weight, scaffolding, action-abstraction, 3D-sensing
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+オープン重みVLMによるコード型操作のためのモジュール式ハーネスで、知覚ツールと行動抽象度を比較する。
+
+**主な貢献**
+
+較正3D計測と短いツールプログラムが有効。RoboDojo40%、RoboTwin2.0 80%、LIBERO-Pro88%の評価条件と物理双腕での試行を報告。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.45193v1 本文関連公開リンクと実験条件の概要を確認。 公式project到達確認。 公式Git公開ツリーのora/とApache-2.0の実装ライセンス（https://github.com/fast-rua/ORA/blob/HEAD/LICENSE）確認。第三者資産は別条件。 公式HFのtracesはデータであり本手法の学習済み重みではない。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object
+
+- ID: `AGENT-0320`
+- Published: 2026-12-26
+- Authors: Sunny Raj; Sumit Kumar Jha
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42946) · [PDF](https://arxiv.org/pdf/2612.42946) · [Code](https://github.com/sunnyraj10411/CRANE)
+- Tags: training-free, wrist-camera, SO-101, demonstration-replay
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+単眼手先カメラの視覚フィードバックを用いるVLMの計画・進捗確認と、IK・安全範囲・実演再生を担当する決定論的コードを分離する。
+
+**主な貢献**
+
+物体ごと1実演と手動可動範囲記録を利用。VLA-REPLICAのSO-101 10タスクで120/150成功、既報微調整VLA最高0.53。別個体・別カメラ・台所への移設も評価。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。 公式Git公開ツリーのagent.py・arm\_geometry.pyとMITの実装ライセンス（https://github.com/sunnyraj10411/CRANE/blob/HEAD/LICENSE）確認。第三者資産は別条件。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents
 
@@ -133,7 +183,7 @@ EFE Standard 481タスクで同じGPT-6.1 Solの比較においてCodexに近い
 ### Litchi: A Multiscale Agentic Simulator for Physical AI
 
 - ID: `AGENT-0297`
-- Published: 2026-12-23
+- Published: 2026-12-23 · Updated: 2026-12-28
 - Authors: Wanqi Zhong; Tianyu Xin; Jiankun Zhong; Haoran Liao; Heyang Yu; Haomin Li; Mingkang Zhang; Xiaobiao Du; Jie Tan; Yiming Wang; Haotian Shen; Bo Peng; Zizhuo Wang; Weitao Xiong; Kexu Li; Zhenyi Yang; Zhenyu Yang; Jiakang Jin; Chi Wan; Liyi Luo; Yongliang Shi; Haoxi Ran; Xiaoyu Tian; Haozhe Lou; Yiming Li
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.38163) · [PDF](https://arxiv.org/pdf/2612.38163)
@@ -152,8 +202,8 @@ EFE Standard 481タスクで同じGPT-6.1 Solの比較においてCodexに近い
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 2026-12-29再確認: v2改訂履歴・要旨確認。75タスクのソルバー利用・初期実機検証は維持、本文差分未検証。
 
 ### Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
 

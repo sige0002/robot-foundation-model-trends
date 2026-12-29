@@ -458,7 +458,7 @@ H100上の4モデルでチャンク境界待ち・生成・デコードを切り
 ### DuplexWAM: Memory Deserves Its Own Expert in World Action Models
 
 - ID: `WAM-0290`
-- Published: 2026-12-13
+- Published: 2026-12-13 · Updated: 2026-12-26
 - Authors: Xinyu Wang; Yuzhuo Chen; Huafeng Shi; Yucheng Wang; Ruicheng Zhang; Zexuan Yan; Yinhan Zhang; Jiahang Tu; Yikun Miao; Songlin Tang; Yulong Xu; Teng Xi; Guoxin Zhang; Pengfei Wan; Yue Ma
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.20826) · [PDF](https://arxiv.org/pdf/2612.20826)
@@ -477,8 +477,8 @@ H100上の4モデルでチャンク境界待ち・生成・デコードを切り
 
 **確認記録**
 
-- Checked: 2026-12-15 · Review: verified
-- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。
+- Checked: 2026-12-29 · Review: verified
+- arXiv書誌・版履歴、要旨・HTMLの手法と評価の関連箇所を確認。コード・重みは実行していない。 2026-12-29再確認: v2要旨・改訂日確認。現行要旨でRMBench共学習Avg-9 72.6%、Fast-WAM-J比64.6ポイント、実機85%と報告。詳細条件は未再検証。
 
 ### WorldMemory: Unifying Recall and Prediction in World Action Models
 

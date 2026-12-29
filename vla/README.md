@@ -3,18 +3,24 @@
 
 [← データベース](../README.md)
 
-314 records · 正本: [papers.csv](../papers.csv)
+320 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 76 |
+| [perception-representation](perception-representation.md) | 77 |
 | [reasoning-system2](reasoning-system2.md) | 17 |
-| [action-system1](action-system1.md) | 78 |
+| [action-system1](action-system1.md) | 81 |
 | [memory-temporal](memory-temporal.md) | 30 |
-| [adaptation](adaptation.md) | 113 |
+| [adaptation](adaptation.md) | 115 |
 
 ## 論文
 
+- 2026-12-28 · [ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference](action-system1.md) · `VLA-0419`
+- 2026-12-28 · [Real-Time Action Chunking for Relative-Action Robot Policies](action-system1.md) · `VLA-0418`
+- 2026-12-27 · [PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps](perception-representation.md) · `VLA-0417`
+- 2026-12-25 · [From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks](adaptation.md) · `VLA-0420`
+- 2026-12-25 · [TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models](action-system1.md) · `VLA-0416`
+- 2026-12-25 · [Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models](adaptation.md) · `VLA-0415`
 - 2026-12-24 · [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](perception-representation.md) · `VLA-0414`
 - 2026-12-24 · [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](action-system1.md) · `VLA-0412`
 - 2026-12-24 · [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](adaptation.md) · `VLA-0411`

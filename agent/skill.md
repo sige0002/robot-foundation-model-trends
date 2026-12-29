@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+33 records · Published date 降順（同日 ID 降順）
+
+### SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control
+
+- ID: `AGENT-0321`
+- Published: 2026-12-27
+- Authors: Wei Xiao; Qi Zhang; Jianan Li; Yunfan Zhang; Maokai Qing; Xiang Zhang; Xuan Hou; Zehui Kong; Yiqing Wang; Jisong Cai; Li Zhang; Yao Mu; Yong Li; Hansen Zhong; Fuxian Huang; Weinan Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.43622) · [PDF](https://arxiv.org/pdf/2612.43622)
+- Tags: precision, force-control, physical-self-improvement, optical-alignment
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット・計測機器を操作するコードと実行時の複数計測値を使い、精密操作の失敗を診断し実機試行で技能を改善する。
+
+**主な貢献**
+
+ねじ組立と光ファイバ結合を含む実機評価。光結合の初回成功時平均1.224mWから最良回3.467mW（手動参考約3.5mW）。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation
+
+- ID: `AGENT-0319`
+- Published: 2026-12-25
+- Authors: Hung Mai; Hanh Nguyen; Tuan Do; Bin Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.41945) · [PDF](https://arxiv.org/pdf/2612.41945)
+- Tags: agentic-imitation, geometric-constraints, harness-refinement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+参照実演の物体間の幾何学関係を現在のシーンへ移し、実践を通じて模倣用ハーネスを改善する。
+
+**主な貢献**
+
+初期のRoboDojo4タスクで、タスク成功だけでなく実演の相互作用制約を守ることを評価。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### One-shot contact-rich manipulation via keypoint-anchored retargeting
 

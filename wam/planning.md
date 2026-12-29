@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-64 records · Published date 降順（同日 ID 降順）
+68 records · Published date 降順（同日 ID 降順）
+
+### Learning Which Experiences to Reuse in World Action Models
+
+- ID: `WAM-0418`
+- Published: 2026-12-28
+- Authors: Wenzhan Li; Haomin Zuo; Zijie Zheng; Zijian Liang; Zhanhong Tan; Yujie Chen; Ruimao Zhang; Yulan Guo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45018) · [PDF](https://arxiv.org/pdf/2612.45018)
+- Tags: experience-retrieval, history, effect-matching, WARM
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+履歴から次に必要な変化を予測し、過去の実演の効果と照合して候補を現在の場面に適応する。
+
+**主な貢献**
+
+履歴を保持し候補への依存をゲートで制御。LIBERO40タスク99.3%、RMBench9タスク86.6%、複数過去観測が必要な課題でMemoryWAM比5.8ポイント増。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### When Can Local Planning Replace Search in World Models?
+
+- ID: `WAM-0413`
+- Published: 2026-12-26
+- Authors: Ashesh Kaji
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42714) · [PDF](https://arxiv.org/pdf/2612.42714) · [Code](https://github.com/ashesh8500/local-planning-world-models)
+- Tags: local-planning, Gauss-Newton, action-perturbation, CEM
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+潜在世界モデルの局所計画を、微小行動変更に対する予測の滑らかさと方向精度から検討する。
+
+**主な貢献**
+
+前向き計算のみのRay-GNをCEMと比較。単一盆地PushTでPALM再実装より5–12倍低い実行時間、複数盆地や押す前の非接触plateauでは大域探索・粗い初期候補が必要。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.42714v1 選択本文と図表caption。単一盆地と多峰性、計算条件を区別。 公式Git公開ツリーのplanners/とMITの実装ライセンス（https://github.com/ashesh8500/local-planning-world-models/blob/HEAD/LICENSE）確認。第三者資産は別条件。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+
+### Rank-JEPA: Relative Action Scoring with Latent Prediction Differences
+
+- ID: `WAM-0412`
+- Published: 2026-12-26
+- Authors: Ling Chen; Junhao Chen; Zhen Tian
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.42507) · [PDF](https://arxiv.org/pdf/2612.42507)
+- Tags: JEPA, action-ranking, relative-score
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+潜在予測の誤差と候補行動の優劣が一致しない問題に対し、同じ開始状態で方策提案からの動作・予測状態の差を評価する。
+
+**主な貢献**
+
+H-JEPAで順位が逆転した把持ペアを対象に77.8%対距離基準67.3%。Cube Hardは30 stepで90%だが50 stepでは提案方策95.3%がRank-JEPA90.7%を上回る。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### Spatial World Model: Spatially Structured Latent Dynamics and Planning
 
@@ -104,6 +179,31 @@
 
 - Checked: 2026-12-25 · Review: verified
 - arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式projectの到達を確認。 公式実装MIT LICENSEを確認。READMEはモデル重み・データを同梱しないと明記。ECP自体は学習パラメータ追加なし、上流世界モデルとは区別。 2026-12-25再確認: v2版履歴・要旨とHTML関連手法・評価を確認。要旨と従来報告数値はv1と一致、本文拡張を追加の改善結果とは扱わない。
+
+### Language-Reasoning JEPA: A Latent World Model for Planning over Language
+
+- ID: `WAM-0423`
+- Published: 2026-12-21
+- Authors: Filipe Laitenberger; Patrick Haller; Alan Akbik
+- Venue: ICLR 2027（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.35332) · [PDF](https://arxiv.org/pdf/2612.35332)
+- Tags: JEPA, language-reasoning, temporal-difference, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+推論の導出手順を行動とみなし、次の文の潜在表現を予測し、TDで残り手数を推定するエネルギーを学習する。
+
+**主な貢献**
+
+演繹列と依存グラフ上の算術で候補手順を潜在空間で先読みする。言語上の世界モデルの基礎であり、ロボット操作評価ではない。
+
+**確認記録**
+
+- Checked: 2026-12-29 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
 
 ### ChangeJEPA: Learning and Planning in the Space of Changes
 
