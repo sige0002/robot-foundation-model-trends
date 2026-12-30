@@ -3,13 +3,63 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-25 records · Published date 降順（同日 ID 降順）
+27 records · Published date 降順（同日 ID 降順）
+
+### Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement
+
+- ID: `HYBRID-0281`
+- Published: 2026-12-29
+- Authors: Hanjiang Hu; Silong Yong; Cheng Yang; Menglei Chai; Spencer Ma; Bowei Li; Chen Cao; Leo Chenghui Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46234) · [PDF](https://arxiv.org/pdf/2612.46234) · [Project](https://persimlabs.ai/blog/announcement/#closing-loop)
+- Tags: RS2R, sim-to-real, system-identification, residual-RL
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実機軌跡に基づく物理パラメータ同定とシミュレータ上の残差方策学習を交互に実行し、実機での最良動作から次の反復を始める。
+
+**主な貢献**
+
+54関節双腕ロボットの鍵盤演奏でMIDI出力を独立スコアとし、同一368音区間の誤音245→0。複数曲で改善を報告するが、他の操作の一般化は未確認。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式project到達確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Agentic Interactive Real-to-Sim for Robotic Manipulation
+
+- ID: `HYBRID-0276`
+- Published: 2026-12-28
+- Authors: Jiaxin Yang; Zofie Christian; Pranay Thangeda; Wanxin Jin; Yifan Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45572) · [PDF](https://arxiv.org/pdf/2612.45572)
+- Tags: active-perception, real-to-sim, physical-identification
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+基盤モデルAgentがアームを操作して観測を補い、形状・質量・外観を含むシミュレーション環境を構築する。
+
+**主な貢献**
+
+既知の隠れた真値を持つSim2SimBenchと実機卓上で同じAPIを評価。視覚だけでは不可視な物性を介入から推定するが、摩擦・接触力・未見行動下予測は課題。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.45572 の関連評価・表または本文を確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents
 
 - ID: `HYBRID-0274`
-- Published: 2026-12-27
-- Authors: Lingwei Dang; Yang Liu; Hanzhang Tu; Tianshun Han; Zhenhao Zhang; Zhanfeng Liao; Rong Zhang; Hongwen Zhang; Yuxiang Zhang; Wenbin Ning; Kaida Shi; Pang Xiao; Yibin Zhou; Wei Min; Yebin Liu; Qingyao Wu
+- Published: 2026-12-27 · Updated: 2026-12-29
+- Authors: Lingwei Dang; Yang Liu; Hanzhang Tu; Tianshun Han; Zhenhao Zhang; Ying Chai; Zhanfeng Liao; Jiajun Zhang; Chenghong Li; Rong Zhang; Hongwen Zhang; Yuxiang Zhang; Wenbin Ning; Kaida Shi; Pang Xiao; Yibing Zhou; Wei Min; Yebin Liu; Qingyao Wu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.43366) · [PDF](https://arxiv.org/pdf/2612.43366) · [Project](https://e5prit.github.io)
 - Tags: 4D-contract, verification, self-improvement, event-driven-agent
@@ -27,8 +77,8 @@ Criticが実行前と後を別々に検査して予測不一致と実行失敗�
 
 **確認記録**
 
-- Checked: 2026-12-29 · Review: verified
-- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.43366v1 選択本文・比較図表caption。物理契約の満足判定は安全認証ではない。 公式project到達確認。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 HTML https://arxiv.org/html/2612.43366v1 選択本文・比較図表caption。物理契約の満足判定は安全認証ではない。 公式project到達確認。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 公式project到達確認。
 
 ### RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves
 
@@ -155,30 +205,30 @@ Cosmos Policyの10操作タスク・7設定で単一信号より平均AUROC向�
 - Checked: 2026-12-24 · Review: verified
 - arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表III–IV: query16でまだ実行中のエピソード、各設定100新規開始状態。最強単一rise比AUROC差+0.070（95%区間0.013〜0.133）、10%誤警報時検出差+14pp（−3〜24）。探索時の固定閾値運用とは別。
 
-### FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents
+### PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool
 
 - ID: `HYBRID-0243`
-- Published: 2026-12-21
+- Published: 2026-12-21 · Updated: 2026-12-29
 - Authors: Jiachen Zhang; Kexin Chen; Wei Cheng; Junlin Wu; Binbin Chen; Yongxiang Tang; Jingyuan Zhang; Yuyang Du; Shentao Qin
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.34891) · [PDF](https://arxiv.org/pdf/2612.34891)
-- Tags: FoCo-WAM, force, counterfactual, contact
+- Tags: PreAct, FoCo-WAM, force, counterfactual, contact
 - Model size: unknown / 未確認
 - Open-source: unknown
 - Code / weights / license: unknown / unknown / unknown
 
 **概要（日本語）**
 
-提案動作と静止の差として力の変化と接触結果を予測し、LLM計画器が実行前に候補を修正する。
+提案動作と静止との接触力・物理結果の差を予測するWAMを、LLMの実行前評価ツールに用いる。
 
 **主な貢献**
 
-RoboDojo5双腕接触課題の進捗20.8→42.2（反応力覚24.1）、実機双腕成功30→70%を報告。コード・重み・人データは公開予定の記述。
+RoboDojo5双腕接触課題の平均進捗20.8→42.2（反応力覚24.1）。実機双腕で成功30→70%（各10対応初期姿勢）。局所候補補正と不確実性による発動制御。
 
 **確認記録**
 
-- Checked: 2026-12-22 · Review: verified
-- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者はコード・重み・データを公開予定と記述。
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者はコード・重み・データを公開予定と記述。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 v2でFoCo-WAMからPreActへ改題（同じarXiv ID・stable ID）。Table1–3、Appendix D.1のツール利用条件と未選別値を確認。進捗は最終成功率ではない。コード・重み・データ公開予定。
 
 ### ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
 

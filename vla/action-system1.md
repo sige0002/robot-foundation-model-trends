@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-81 records · Published date 降順（同日 ID 降順）
+85 records · Published date 降順（同日 ID 降順）
+
+### DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding
+
+- ID: `VLA-0428`
+- Published: 2026-12-29
+- Authors: Yanyan Zhang; Xinpeng Li; Wang Yang; Chaoda Song; Shouren Wang; Mohsen Hariri; Debargha Ganguly; Kai Ye; Vipin Chaudhary; Yu Yin
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46521) · [PDF](https://arxiv.org/pdf/2612.46521)
+- Tags: DuoFrame, spatial-grounding, frozen-VLA, action-fusion
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボット座標系の対象位置関係から大域移動方向を決める枝と、元画像を使う固定VLAの精密操作枝を行動レベルで融合する。
+
+**主な貢献**
+
+視点変化・遮蔽下の再学習不要な補正。複数simで最大42.24ポイント、実機で平均44.44ポイント元方策より高いと報告。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies
+
+- ID: `VLA-0427`
+- Published: 2026-12-29
+- Authors: Weijue Bu; Jingfeng Zhang; Jilong Wang; Qiheng Lyu; Xingjun Ma
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46317) · [PDF](https://arxiv.org/pdf/2612.46317)
+- Tags: ChunkResume, action-chunking, progress-regression, latency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測が指令状態に遅れると、新chunkが既に発行した軌道を再出力する現象を分析する。
+
+**主な貢献**
+
+前後chunkの時系列対応から現指令に合う位置を探索して再開。7双腕sim課題でACT・π0・π0.5を評価、実機π0.5でも再実行を低減。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.46317 の関連評価・表または本文を確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### On Relational Contact Grounding for Visual Robotic Manipulation from Play
+
+- ID: `VLA-0426`
+- Published: 2026-12-29
+- Authors: Adam T. Müller; Nicolaj C. Stache; Robby T. Tan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46151) · [PDF](https://arxiv.org/pdf/2612.46151)
+- Tags: contact-grounding, play-data, waypoints, object-order
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+非構造化playからFKで3D接触位置を抽出し、画像からその位置を推定して生成軌跡の端点を拘束する。
+
+**主な貢献**
+
+OGBench Cubeで接触位置と順序を使い84〜88%（比較38〜40.7%）。Sceneの75.3〜84%はoracle位置・yaw・順序あり。接触拘束で単純モデルとの差が縮小。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies
+
+- ID: `VLA-0423`
+- Published: 2026-12-29
+- Authors: Tong Wang; Qiang Wang; Fangyi Jiang; Donghai Shi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45862) · [PDF](https://arxiv.org/pdf/2612.45862)
+- Tags: counterfactual-guidance, language-grounding, training-free
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指示の有無で初期denoising速度を比較し、言語感度が低ければ短い視覚・速度ガイダンス、そうでなければ速度のみを選ぶ。
+
+**主な貢献**
+
+LIBERO-CFの指示忠実成功率で全horizon CAGより11.6/10.0ポイント高く、VLM呼出23.4/29.0%削減。持上げ検出以降は元方策へ戻す。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference
 

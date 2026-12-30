@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-47 records · Published date 降順（同日 ID 降順）
+48 records · Published date 降順（同日 ID 降順）
+
+### RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
+
+- ID: `AGENT-0332`
+- Published: 2026-12-29
+- Authors: Zixing Lei; Pei Lin; Haoyang Li; Anzhe Chen; Yichen Li; Gengze Zhou; Ye Wang; Chenxi Xiao; Ziyuan Jiao; Weixin Li; Siheng Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46910) · [PDF](https://arxiv.org/pdf/2612.46910)
+- Tags: RoboX, end-to-end-RL, geometric-tools, feedback
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+知覚から手先姿勢の決定を1つの学習可能なVLMに残し、幾何APIのbatch化・閉ループ計画・feedbackスキルを組み合わせる。
+
+**主な貢献**
+
+Codex型構成とのzero-shot比較で4sim75.8→90.0%、実機60.0→88.0%。訓練後の分布内・未見カテゴリ改善も報告。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents
 

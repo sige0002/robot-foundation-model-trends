@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-80 records · Published date 降順（同日 ID 降順）
+83 records · Published date 降順（同日 ID 降順）
+
+### JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models
+
+- ID: `WAM-0432`
+- Published: 2026-12-29
+- Authors: Zhewen He; Junyi Hu; Jiazhao Liang; Haomian Huang; Yi Fang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45727) · [PDF](https://arxiv.org/pdf/2612.45727) · [Code](https://github.com/openhe-hub/jepa-le) · [Project](https://openhe-hub.github.io/jepa-le/)
+- Tags: JLE, JEPA, paired-evidence, decision-diagnostics
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+同一候補から反対の回答が必要な対応ペアにより、状態・履歴・行動・再利用・目標・リスクの6区別を世界モデルが保持し使えるか調べる。
+
+**主な貢献**
+
+36 checkpoint。Table4 PushT物体目標LeWM実endpoint100%、予測86.7%、regret0.39。TwoRoomでは実100%、予測0%、途中観測から74.6%。下流成績を単一精度で説明できない。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.45727 の関連評価・表または本文を確認。 公式project到達確認。 公式Gitツリーに実装を確認、MIT実装ライセンス（https://github.com/openhe-hub/jepa-le/blob/HEAD/LICENSE）。 評価・scorer・inference wrapper。データは別条件（CC BY 4.0、外部素材は個別）。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### On JEPA Isotropy
+
+- ID: `WAM-0431`
+- Published: 2026-12-29
+- Authors: Thomas Y.L. Lin; Han Liu; Jerry Yao-Chieh Hu
+- Venue: NeurIPS 2026（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.47036) · [PDF](https://arxiv.org/pdf/2612.47036) · [Code](https://github.com/thermau5/on-jepa-isotropy)
+- Tags: JEPA, predictive-isotropy, rank, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+線形JEPAのランク制約付き回帰と経験リスク最小化を分析し、encoderの等方性と予測スペクトルの等方性を区別する。
+
+**主な貢献**
+
+仮定下で最適性に効くのは平坦な予測スペクトルと示し正則化を提案。Table1 CIFAR10 latent risk0.538（なし）→0.477（予測正則化）、10 seed。ロボット・LaWAMの崩壊の解消は未検証。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.47036 の関連評価・表または本文を確認。 公式Gitツリーに実装を確認、MIT実装ライセンス（https://github.com/thermau5/on-jepa-isotropy/blob/HEAD/LICENSE）。 experiments/、models/、Lean形式証明を含む。 §3–4の線形・ランク制約での過剰リスク上界、予測の共分散spectrumと可逆gaugeを区別。Table1 10 seedの実画像予測、実機・行動潜在VAEでの確認なし。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### MixWorld: Sim-and-Real Co-Training for Robotic World Models
+
+- ID: `WAM-0428`
+- Published: 2026-12-29
+- Authors: Lei Huang; Abhay Deshpande; Samuel M. Batema; Edison Zhu; Muhammad Zubair Irshad; Sergey Zakharov; Zhengbo Zou; Dhruv Shah
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47093) · [PDF](https://arxiv.org/pdf/2612.47093)
+- Tags: MixWorld, sim-real, off-nominal, policy-evaluation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実世界軌跡と、失敗把持・物体間接触・視点変化を含むシミュレータ軌跡を同時学習する行動条件付き世界モデル。
+
+**主な貢献**
+
+3実データ評価で生成品質改善、方策評価Spearman0.196→0.475、Best-of-N4課題で平均成功16.7ポイント向上。感度と実機成功は別評価。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It
 

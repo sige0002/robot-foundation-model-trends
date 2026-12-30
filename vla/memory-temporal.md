@@ -3,7 +3,32 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-30 records · Published date 降順（同日 ID 降順）
+31 records · Published date 降順（同日 ID 降順）
+
+### When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models
+
+- ID: `VLA-0432`
+- Published: 2026-12-29
+- Authors: Huawei Ji; Siting Wang; Yuanhao Sun; Lei Ren; Kun Zhan; Xie Yan; Yuhui Wan; Cheng Deng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46477) · [PDF](https://arxiv.org/pdf/2612.46477)
+- Tags: BIND-VLA, memory-gate, normalization, identifiability
+- Model size: 3.6168B backbone +118.6M inference memory
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+メモリ注入のgateと射影の積だけが拘束される尺度曖昧性を分析し、現在表現と直交化・単位正規化した方向に固定予算の一部を注入する。
+
+**主な貢献**
+
+同一構成のMIKASA-Robo9課題でdot-gate32.4→38.4%、固定平均gateで9.2ポイント低下。LIBEROでは92.4対memoryなし92.2%。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.46477 の関連評価・表または本文を確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation
 

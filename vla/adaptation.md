@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-115 records · Published date 降順（同日 ID 降順）
+119 records · Published date 降順（同日 ID 降順）
+
+### Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations
+
+- ID: `VLA-0430`
+- Published: 2026-12-29
+- Authors: Mingxi Jiang; Zikang Chen; Xinran Yu; Yasutaka Narazaki; Ziying Song
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46774) · [PDF](https://arxiv.org/pdf/2612.46774)
+- Tags: SOLVER, recursive-self-improvement, forgetting, LoRA
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+成功失敗のみの自己学習で正しい動作prefixまで悪化する問題と、易しい課題の成功に偏る更新を分析する。
+
+**主な貢献**
+
+分岐位置分割・グリッパ状態guard・速度場の基準固定・複数基準による更新制約を一つのAction Expert LoRAに適用。推論時の追加処理なし。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### RegICL: In-Context Robot Learning with Region-Level Retrieval
+
+- ID: `VLA-0429`
+- Published: 2026-12-29
+- Authors: Ningwei Bai; Zonghao Yan; Jiarui Li; Liuhaichen Yang; Bojun Long; Hanbo Ma; Yi Dong; Zezhi Tang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46574) · [PDF](https://arxiv.org/pdf/2612.46574)
+- Tags: RegICL, in-context-learning, region-retrieval, grounding
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画像全体だけでなく対象物のboxでデモを検索し、言語入力にも位置boxを含め、重み更新なしで操作する。
+
+**主な貢献**
+
+真値box付き未見LIBEROで7〜8物体の成功1.9→15.5%、4物体10.0→24.3%。固定配置では改善せず、検出器誤差条件とは区別する。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning
+
+- ID: `VLA-0425`
+- Published: 2026-12-29
+- Authors: Xinlei Li; Jing Du; Xian Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46019) · [PDF](https://arxiv.org/pdf/2612.46019) · [Code](https://github.com/Xinleilijonathan/gripper-cut-audit)
+- Tags: gripper-events, data-export, idle-removal, audit
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+腕が静止するフレームを間引くデータ出力で、把持・解放イベントが削除または境界に近づくことを検証する。
+
+**主な貢献**
+
+積み重ね/注ぎの影響イベント49/29%→5.6/3.1%（間引きなし）。UR12e小標本の注ぎ持上げ0/5対5/10、解放1/5対4/5。前後1秒保護ルールの再学習は未検証。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.46019 の関連評価・表または本文を確認。 公式Gitツリーに実装を確認、MIT実装ライセンス（https://github.com/Xinleilijonathan/gripper-cut-audit/blob/HEAD/LICENSE）。 監査スクリプトであり基盤方策の専用重みとは別。 本文Limitation: replayは訓練データ上、実機5〜10試行は非blind・非interleaved、照明等の差あり。再出力注ぎモデルは持上げ後に人の手が入り、把持閉動作の改善までで注ぎの完了を意味しない。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin
+
+- ID: `VLA-0421`
+- Published: 2026-12-28
+- Authors: Simon Cowling
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45470) · [PDF](https://arxiv.org/pdf/2612.45470)
+- Tags: SO-101, data-efficiency, repeatability, digital-twin
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / available / unknown
+
+**概要（日本語）**
+
+実機で収集した12〜200デモでACT、SmolVLA、π0.5を訓練し、学習長と配置・照明変化の影響をデジタルツインで比較する。
+
+**主な貢献**
+
+123 checkpoint・9,840試行。25デモのACTで同程度のaction誤差でも60/80対33/80成功。標準条件の実機との比較でツインは25ポイント高く、学習長の実機効果は未試験。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 事前規定・モデル一覧は https://huggingface.co/datasets/fysical/so101-training-length 。 重み: https://huggingface.co/fysical/study2-smolvla-s050-6000（Apache-2.0（当該SmolVLA checkpointのみ）、safetensorsのファイル一覧を独立確認）。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks
 

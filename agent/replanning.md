@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-27 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### DuoRUA: Full-Duplex Human-Robot Interaction While Acting
+
+- ID: `AGENT-0330`
+- Published: 2026-12-29
+- Authors: Yicheng Shi; Zhe Wu; Shiyuan Dong; Jianrong Cai; Yirun Sun; Xintao Chao; Peibo Sun; Yunkai Gao; Fang Chen; Yan Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46803) · [PDF](https://arxiv.org/pdf/2612.46803)
+- Tags: DuoRUA, full-duplex, human-feedback, interruptibility
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ロボットが次の工程を早期に発話し、動作と発話中にも割込み指示を受けて対象工程だけを更新する。
+
+**主な貢献**
+
+合成音声・模擬人間によるsimで誤った初手後の期限内成功44.0→67.8%。Fast-RUAの変更指示120件で期限内1→44、停止時間の多い設定では予告単独の利益なし。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### REGAIN: Understanding Failure Handling in Robot Foundation Models
 

@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-33 records · Published date 降順（同日 ID 降順）
+35 records · Published date 降順（同日 ID 降順）
+
+### Instant-RUA: Less Reasoning through Skill and Program Reuse
+
+- ID: `AGENT-0328`
+- Published: 2026-12-29
+- Authors: Kangjie Chen; Xiangyu Li; Boyi Sun; Wenxuan Zeng; Choo Sin Wai; Dake Zhong; Puyi Wang; Jinlong Wang; Dongbin Zhang; Yu Zhang; Xianming Liu; Boyang Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46283) · [PDF](https://arxiv.org/pdf/2612.46283) · [Code](https://github.com/chenkangjie1123/Instant-RUA) · [Project](https://chenkangjie1123.github.io/Instant-RUA/)
+- Tags: Instant-RUA, program-reuse, contact-alignment, repair
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+成功したプログラムの接触点を個別に再対応付けし、局所修正で不十分な場合にのみ言語モデルへ戻す。
+
+**主な貢献**
+
+固定ライブラリ6sim suiteでFast-RUA\*比8.44倍（共通成功のwall time）・82.6→95.9%。オンライン作成込みでは3.70倍、95.8→95.1%。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式project到達確認。 公式Gitツリーに実装を確認、Apache-2.0実装ライセンス（https://github.com/chenkangjie1123/Instant-RUA/blob/HEAD/LICENSE）。 instant\_rua/実装を確認。本文の公開予定記載より後の公開状態。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents
+
+- ID: `AGENT-0327`
+- Published: 2026-12-29
+- Authors: Dongze He; Qianqian Xu; Zitai Wang; Cong Hua; Qingming Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45878) · [PDF](https://arxiv.org/pdf/2612.45878)
+- Tags: SchemaRUA, skill-library, fault-recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+低レベル関節制御プログラムを保存し、試行間に既存の歩容を短い校正試験で選択し、全て失敗した場合だけ固定LLMで書き直す。
+
+**主な貢献**
+
+初期ライブラリなし・段階間リセットなしのシミュレーションで四足5段階951/960、過去条件への回帰745/768対435/768。事前に故障ラベルは入力しない。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control
 

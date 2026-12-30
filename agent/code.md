@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-53 records · Published date 降順（同日 ID 降順）
+54 records · Published date 降順（同日 ID 降順）
+
+### Can Large Language Models Directly Construct Neural Robot Policies?
+
+- ID: `AGENT-0325`
+- Published: 2026-12-28
+- Authors: Qian Ye; Xinlin Wang; Jianyu Wang; Zhen Wang; Lu Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45610) · [PDF](https://arxiv.org/pdf/2612.45610)
+- Tags: LAW, weight-space-programming, SNN
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+LLMがニューラル方策の構造と重みを明示的規則で直接生成し、閉ループ軌跡で修正する。
+
+**主な貢献**
+
+勾配学習なしの単一固定方策でLIBERO40課題の最良ANN91.60%、SNN94.25%。推論LLM不要だが視点・指示の変化では性能低下。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
 
@@ -108,10 +133,10 @@
 ### LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1
 
 - ID: `AGENT-0307`
-- Published: 2026-12-24
-- Authors: Jiaming Wang
+- Published: 2026-12-24 · Updated: 2026-12-29
+- Authors: Jiaming Wang; Harold Soh
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.40549) · [PDF](https://arxiv.org/pdf/2612.40549)
+- Links: [Paper](https://arxiv.org/abs/2612.40549) · [PDF](https://arxiv.org/pdf/2612.40549) · [Project](https://jiaming.im/looprua/)
 - Tags: LoopRUA, recursive-self-improvement, dual-mobile-manipulation, deformable, human-supervision
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -127,8 +152,8 @@ PhyRC 2027 Phase 1の未見配置で全50点を取得し、0.39点/秒と報告�
 
 **確認記録**
 
-- Checked: 2026-12-25 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+- Checked: 2026-12-30 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 公式project到達確認。
 
 ### Open-Ended Capability Expansion for Robots with General-Purpose Agents
 

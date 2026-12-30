@@ -3,19 +3,27 @@
 
 [← データベース](../README.md)
 
-224 records · 正本: [papers.csv](../papers.csv)
+232 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 33 |
-| [code](code.md) | 53 |
-| [skill](skill.md) | 33 |
-| [tool](tool.md) | 47 |
+| [planning](planning.md) | 36 |
+| [code](code.md) | 54 |
+| [skill](skill.md) | 35 |
+| [tool](tool.md) | 48 |
 | [memory](memory.md) | 31 |
-| [replanning](replanning.md) | 27 |
+| [replanning](replanning.md) | 28 |
 
 ## 論文
 
+- 2026-12-29 · [RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents](tool.md) · `AGENT-0332`
+- 2026-12-29 · [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](planning.md) · `AGENT-0331`
+- 2026-12-29 · [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](replanning.md) · `AGENT-0330`
+- 2026-12-29 · [Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](planning.md) · `AGENT-0329`
+- 2026-12-29 · [Instant-RUA: Less Reasoning through Skill and Program Reuse](skill.md) · `AGENT-0328`
+- 2026-12-29 · [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](skill.md) · `AGENT-0327`
+- 2026-12-29 · [When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models](planning.md) · `AGENT-0326`
+- 2026-12-28 · [Can Large Language Models Directly Construct Neural Robot Policies?](code.md) · `AGENT-0325`
 - 2026-12-28 · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](code.md) · `AGENT-0324`
 - 2026-12-28 · [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](tool.md) · `AGENT-0323`
 - 2026-12-27 · [REGAIN: Understanding Failure Handling in Robot Foundation Models](replanning.md) · `AGENT-0322`

@@ -3,7 +3,132 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-161 records · Published date 降順（同日 ID 降順）
+166 records · Published date 降順（同日 ID 降順）
+
+### From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models
+
+- ID: `WAM-0429`
+- Published: 2026-12-29
+- Authors: Jiahao Li; Tinghe Ding; He Wang
+- Venue: AAAI 2027（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.45950) · [PDF](https://arxiv.org/pdf/2612.45950)
+- Tags: future-token, 3D-Action-RoPE, OOD
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+観測のみ・共同denoising・逆動力学の条件方式を比較し、将来tokenの参照遮断・ノイズ置換と行動側位置符号化を分析する。
+
+**主な貢献**
+
+予測未来への依存を評価し、映像グリッドと整合する3D Action RoPEでLIBERO最大99.0%、Plus70.6%、RoboTwin92.3%。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling
+
+- ID: `WAM-0427`
+- Published: 2026-12-29
+- Authors: Shubin Chen; Zhiyuan Liu; Zhihao Zhan; Jianhao Lai; Guangrun Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46953) · [PDF](https://arxiv.org/pdf/2612.46953)
+- Tags: ReCAST-WAM, causal-VAE, augmentation, robustness
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画像条件と未来教師を因果VAEで一括符号化すると現在画像の拡張が未来潜在へ混入する。現在だけ別符号化し未来教師を保つ。
+
+**主な貢献**
+
+RoboTwin50課題・各条件50 cleanデモでRandom成功OpenWAMα48.78→71.90%、Fast-WAM4.20→55.28%、InternW0Δ72.50→80.88%。実機Dual-Piper/Franka4課題各10試行も評価。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.46953 の関連評価・表または本文を確認。 Table6 256本9-frameのWan2.2 VAEで最初の未来latentのL2相対変化最大20.99%、別符号化0%。Table1 OpenWAMα Clean88.44→86.08%と低下も記録。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding
+
+- ID: `WAM-0426`
+- Published: 2026-12-29
+- Authors: Guiyi Wu; Siyuan Xu
+- Venue: ICLR 2027（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.46840) · [PDF](https://arxiv.org/pdf/2612.46840)
+- Tags: InstantWAM, temporal-reuse, one-step-decoding, attention
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+最初の計画のみ多段生成し、次のreplanでは前chunk未実行suffixをノイズ付きで引き継いで1回の評価で更新する。
+
+**主な貢献**
+
+FastWAMに対し平均NFE10→1.62、計画呼出590.6→185.2ms、episode計画6.814→2.755秒。RoboTwin91.27対91.83%、全体動作時間とは別。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.46840 の関連評価・表または本文を確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### ED-WAM: Execution-Aware Adaptive Denoising for World Action Models
+
+- ID: `WAM-0425`
+- Published: 2026-12-29
+- Authors: Hongbo Gao; Sifan Zhou; Ao Li; Yicheng Tang; Yumeng Ji; Zefan Feng; Yang Jianing; Chenyang Ma; Hanbin Zhao; Zhi Tao; Fengyu Yang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46225) · [PDF](https://arxiv.org/pdf/2612.46225) · [Project](https://dammongao.github.io/ed-wam/)
+- Tags: ED-WAM, adaptive-denoising, execution-aware
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+Fast-WAMのdenoising途中で、次回観測までの実行予定区間の手先・グリッパ・動作段階の一致度を判定する。
+
+**主な貢献**
+
+段階別最低反復回数と履歴残差補正により全方策推論をLIBERO1.7倍、RoboTwin2.0 3.5倍高速化。同条件平均成功97.0→97.1%、91.4→91.4%。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.46225 の関連評価・表または本文を確認。 公式project到達確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Accelerating World Action Models at Test Time via Parallel Sampling
+
+- ID: `WAM-0424`
+- Published: 2026-12-29
+- Authors: Yuanzhe Liu; Dongxing Mao; Weicheng Yu; Gen Li; Jianchong Chen; Jingyuan Zhu; Tianjiao Yu; Yanbang Li; Yuejiang Liu; Ismini Lourentzou; Mengdi Xu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46000) · [PDF](https://arxiv.org/pdf/2612.46000)
+- Tags: DASH, parallel-sampling, inference, Picard
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画・行動の速度外挿で並列denoising候補を初期化し、Picard反復で同時に精緻化する。
+
+**主な貢献**
+
+最終行動の偏差への感度を校正し、誤差予算を満たす連続prefixだけ確定。RoboTwin2.0で1.89〜2.66倍、LIBERO-Plusで1.75〜2.04倍のwall-clock高速化。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.46000 の関連評価・表または本文を確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### Inverse Forcing for World Action Modeling
 
@@ -383,7 +508,7 @@ RGB観測と言語から将来RGB・画素移動・相対深度を共に学習�
 ### CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models
 
 - ID: `WAM-0362`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-29
 - Authors: Feiyang Fu; Jianrong Zhang; Hehe Fan
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.36925) · [PDF](https://arxiv.org/pdf/2612.36925) · [Code](https://github.com/feiyangfu/CoRe-WAM)
@@ -402,8 +527,8 @@ RGB観測と言語から将来RGB・画素移動・相対深度を共に学習�
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式リポジトリの訓練・推論・評価コードを確認。LICENSE.txtはFlash-WAMのdistillation等をCC BY-NC 4.0、wan\_vaをApache-2.0と明記するが、CoRe-WAM固有のコード名との対応不明のため実装全体のライセンスはunknown。HFリンクは教師・データであり専用生徒重みは未確認。
+- Checked: 2026-12-30 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公式リポジトリの訓練・推論・評価コードを確認。LICENSE.txtはFlash-WAMのdistillation等をCC BY-NC 4.0、wan\_vaをApache-2.0と明記するが、CoRe-WAM固有のコード名との対応不明のため実装全体のライセンスはunknown。HFリンクは教師・データであり専用生徒重みは未確認。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 公開Gitツリー再確認。LICENSE.txtのFlash-WAM/wan\_va記述とcorewam/の対応が不明な状態は継続。
 
 ### Mira-Action: Canonical Visual Action Maps for Robotic World Models
 

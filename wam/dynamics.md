@@ -283,7 +283,7 @@ G1シミュレーションの姿勢300目標で270を保持（UFO 241）。物�
 ### STANCE: Contact-Routed World Models for Differentiable Humanoid Control
 
 - ID: `WAM-0336`
-- Published: 2026-12-18
+- Published: 2026-12-18 · Updated: 2026-12-29
 - Authors: Xiaolei Chu; Guanren Zhou; Ziqi Wang; Khalid Mosalam
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.30257) · [PDF](https://arxiv.org/pdf/2612.30257)
@@ -298,12 +298,12 @@ G1シミュレーションの姿勢300目標で270を保持（UFO 241）。物�
 
 **主な貢献**
 
-支持脚を介さない架空の力を使って最適化される問題を抑える。MuJoCo/Drakeとオフライン実機ログを使い、実機の閉ループ運転とは区別する。
+支持脚を介さない架空の力の最適化を抑える。v2は既訪問平面上の閉ループreplayと未見氷上の摩擦円錐を比較。MuJoCo/Drake・オフライン実機ログであり実機閉ループとは別。
 
 **確認記録**
 
-- Checked: 2026-12-21 · Review: verified
-- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。
+- Checked: 2026-12-30 · Review: verified
+- arXiv v1の書誌・初稿日・要旨を確認。 公式コード・専用重み・実装ライセンスの公開は未確認。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。
 
 ### DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling
 

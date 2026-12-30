@@ -3,18 +3,30 @@
 
 [← データベース](../README.md)
 
-320 records · 正本: [papers.csv](../papers.csv)
+332 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 77 |
+| [perception-representation](perception-representation.md) | 80 |
 | [reasoning-system2](reasoning-system2.md) | 17 |
-| [action-system1](action-system1.md) | 81 |
-| [memory-temporal](memory-temporal.md) | 30 |
-| [adaptation](adaptation.md) | 115 |
+| [action-system1](action-system1.md) | 85 |
+| [memory-temporal](memory-temporal.md) | 31 |
+| [adaptation](adaptation.md) | 119 |
 
 ## 論文
 
+- 2026-12-29 · [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](memory-temporal.md) · `VLA-0432`
+- 2026-12-29 · [When and How to Apply Visual Instructions for Vision-Language-Action Models](perception-representation.md) · `VLA-0431`
+- 2026-12-29 · [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](adaptation.md) · `VLA-0430`
+- 2026-12-29 · [RegICL: In-Context Robot Learning with Region-Level Retrieval](adaptation.md) · `VLA-0429`
+- 2026-12-29 · [DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](action-system1.md) · `VLA-0428`
+- 2026-12-29 · [Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies](action-system1.md) · `VLA-0427`
+- 2026-12-29 · [On Relational Contact Grounding for Visual Robotic Manipulation from Play](action-system1.md) · `VLA-0426`
+- 2026-12-29 · [Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning](adaptation.md) · `VLA-0425`
+- 2026-12-29 · [Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation](perception-representation.md) · `VLA-0424`
+- 2026-12-29 · [Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies](action-system1.md) · `VLA-0423`
+- 2026-12-29 · [LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining](perception-representation.md) · `VLA-0422`
+- 2026-12-28 · [Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin](adaptation.md) · `VLA-0421`
 - 2026-12-28 · [ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference](action-system1.md) · `VLA-0419`
 - 2026-12-28 · [Real-Time Action Chunking for Relative-Action Robot Policies](action-system1.md) · `VLA-0418`
 - 2026-12-27 · [PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps](perception-representation.md) · `VLA-0417`

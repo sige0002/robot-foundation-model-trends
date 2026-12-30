@@ -3,17 +3,25 @@
 
 [← データベース](../README.md)
 
-178 records · 正本: [papers.csv](../papers.csv)
+186 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 80 |
-| [vla-wam](vla-wam.md) | 57 |
-| [wam-agent](wam-agent.md) | 25 |
-| [vla-wam-agent](vla-wam-agent.md) | 16 |
+| [vla-agent](vla-agent.md) | 82 |
+| [vla-wam](vla-wam.md) | 59 |
+| [wam-agent](wam-agent.md) | 27 |
+| [vla-wam-agent](vla-wam-agent.md) | 18 |
 
 ## 論文
 
+- 2026-12-29 · [Selection Regret: Validating Automatic Evaluators for Robot Policies](vla-wam.md) · `HYBRID-0283`
+- 2026-12-29 · [Code-Guided Policy Learning](vla-agent.md) · `HYBRID-0282`
+- 2026-12-29 · [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](wam-agent.md) · `HYBRID-0281`
+- 2026-12-29 · [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](vla-wam-agent.md) · `HYBRID-0280`
+- 2026-12-29 · [TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation](vla-wam.md) · `HYBRID-0279`
+- 2026-12-29 · [One Action Protocol for All Robots](vla-agent.md) · `HYBRID-0277`
+- 2026-12-28 · [Failure-Driven Flywheel](vla-wam-agent.md) · `HYBRID-0278`
+- 2026-12-28 · [Agentic Interactive Real-to-Sim for Robotic Manipulation](wam-agent.md) · `HYBRID-0276`
 - 2026-12-27 · [From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI](vla-wam.md) · `HYBRID-0275`
 - 2026-12-27 · [E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents](wam-agent.md) · `HYBRID-0274`
 - 2026-12-27 · [DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling](vla-wam.md) · `HYBRID-0273`
@@ -46,7 +54,7 @@
 - 2026-12-22 · [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](vla-wam.md) · `HYBRID-0246`
 - 2026-12-21 · [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](vla-wam.md) · `HYBRID-0245`
 - 2026-12-21 · [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](vla-wam-agent.md) · `HYBRID-0244`
-- 2026-12-21 · [FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents](wam-agent.md) · `HYBRID-0243`
+- 2026-12-21 · [PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool](wam-agent.md) · `HYBRID-0243`
 - 2026-12-21 · [PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation](vla-agent.md) · `HYBRID-0242`
 - 2026-12-21 · [Boosting Compositional Generalization in VLAs with World Understanding from JEPA](vla-wam.md) · `HYBRID-0241`
 - 2026-12-19 · [A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0240`

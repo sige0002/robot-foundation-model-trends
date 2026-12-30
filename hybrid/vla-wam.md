@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-57 records · Published date 降順（同日 ID 降順）
+59 records · Published date 降順（同日 ID 降順）
+
+### Selection Regret: Validating Automatic Evaluators for Robot Policies
+
+- ID: `HYBRID-0283`
+- Published: 2026-12-29
+- Authors: Dongda Li; Senem Velipasalar
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47170) · [PDF](https://arxiv.org/pdf/2612.47170) · [Code](https://github.com/dongdongbh/selection-regret)
+- Tags: selection-regret, evaluation, policy-selection, uncertainty
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+方策評価器の順位相関ではなく、実際に選ぶ方策と人間基準の最良方策との性能差・不確実性を報告する。
+
+**主な貢献**
+
+ArmnetBenchで相関+0.52と+0.43でも選択損失0対12.5成功率ポイント。RoboArena5,106 episodeで外部カメラ条件の正相関評価器は最良または僅差2位。評価器一般への保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 HTML https://arxiv.org/html/2612.47170 の関連評価・表または本文を確認。 公式Gitツリーに実装を確認、MIT実装ライセンス（https://github.com/dongdongbh/selection-regret/blob/HEAD/LICENSE）。 src/、scripts/、評価データ等。外部評価器重みとは別。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation
+
+- ID: `HYBRID-0279`
+- Published: 2026-12-29
+- Authors: Shilin Zhu; Xincheng Yang; Haonan Jiang; Hang Sheng; Jingyi Wu; Boyan Li; Qingdong Xu; Chengpeng Quan; Zhengxue Cheng; Daolin Ma
+- Venue: ICLR 2027（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.46047) · [PDF](https://arxiv.org/pdf/2612.46047)
+- Tags: TCR-ARM, tactile, contact-context, adaptive-refinement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+共有触覚encoderから、未来潜在予測とVLMの持続コンテキスト、手先画像tokenへの条件付き局所修正を分ける。
+
+**主な貢献**
+
+触覚なし・コンテキストのみ・全触覚の訓練経路を切替。1,500時間事前学習＋各100デモで実機6接触課題70.3%、最強比較より15.9ポイント高い。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI
 
@@ -108,7 +158,7 @@ DexMimicGen6タスクの摩擦変化・遮蔽を含む評価で55.0%対再帰BC5
 ### Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
 
 - ID: `HYBRID-0265`
-- Published: 2026-12-24
+- Published: 2026-12-24 · Updated: 2026-12-29
 - Authors: Ming Yang; Lulu Tang; Zhaowei Lu; Xin Deng; Hao Ji; Jingming Wu; Siyu Chen; Xinrun Xu; Yibo Peng; Ziluo Ding; Zhiyuan Xu; Jian Tang; Tiejun Huang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.40758) · [PDF](https://arxiv.org/pdf/2612.40758)
@@ -127,8 +177,8 @@ DexMimicGen6タスクの摩擦変化・遮蔽を含む評価で55.0%対再帰BC5
 
 **確認記録**
 
-- Checked: 2026-12-25 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+- Checked: 2026-12-30 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 改訂要旨の数値と手法は既存記述と整合。コード・重みは未確認。
 
 ### GRAM: Geometric Relational Action Model for Robotic Manipulation
 

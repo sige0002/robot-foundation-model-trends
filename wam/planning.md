@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-68 records · Published date 降順（同日 ID 降順）
+70 records · Published date 降順（同日 ID 降順）
+
+### Auditing world models with limited controller access
+
+- ID: `WAM-0433`
+- Published: 2026-12-29
+- Authors: Ayush Bhardwaj; Aditya Varna Iyer
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45978) · [PDF](https://arxiv.org/pdf/2612.45978)
+- Tags: controller-access, world-model-audit, decision-regret, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+選択した行動と結果しか見えないログから、世界モデルの推奨行動の損失を統計的に同定できる条件を分析する。
+
+**主な貢献**
+
+連続初期状態に各1軌跡・無制約の動力学とfeedbackでは一様に有効な判定は不可能。限定された既知モデルの有限木では追加のcontroller比較で信頼下限の不足を縮小。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models
+
+- ID: `WAM-0430`
+- Published: 2026-12-29
+- Authors: Pradeep Kr. Banerjee; Frank Röder; Nihat Ay
+- Venue: NeurIPS 2026（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.46760) · [PDF](https://arxiv.org/pdf/2612.46760) · [Project](https://wham-rl.github.io/)
+- Tags: WHAM, causal-credit, bottleneck, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+世界モデル内で遠い結果に効く意思決定状態を同定し、replay・imaginationを集中させて疎なbottleneck列で価値を伝播する。
+
+**主な貢献**
+
+Crafter68.9%、比較より9.6ポイント高い。階層criticの誤差境界を議論するがゲーム環境での結果でロボット実機ではない。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式project到達確認。 公式projectのコードはcoming soon、公開取得できず。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### Learning Which Experiences to Reuse in World Action Models
 
@@ -183,14 +233,14 @@ H-JEPAで順位が逆転した把持ペアを対象に77.8%対距離基準67.3%�
 ### Language-Reasoning JEPA: A Latent World Model for Planning over Language
 
 - ID: `WAM-0423`
-- Published: 2026-12-21
+- Published: 2026-12-21 · Updated: 2026-12-29
 - Authors: Filipe Laitenberger; Patrick Haller; Alan Akbik
 - Venue: ICLR 2027（arXiv記載）
-- Links: [Paper](https://arxiv.org/abs/2612.35332) · [PDF](https://arxiv.org/pdf/2612.35332)
+- Links: [Paper](https://arxiv.org/abs/2612.35332) · [PDF](https://arxiv.org/pdf/2612.35332) · [Code](https://github.com/Thiggel/lr-jepa)
 - Tags: JEPA, language-reasoning, temporal-difference, supporting-foundation
 - Model size: unknown / 未確認
-- Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Open-source: true
+- Code / weights / license: available / available / open-source
 
 **概要（日本語）**
 
@@ -202,20 +252,20 @@ H-JEPAで順位が逆転した把持ペアを対象に77.8%対距離基準67.3%�
 
 **確認記録**
 
-- Checked: 2026-12-29 · Review: verified
-- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。  未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 上記unknownは旧版時点、今回以下を確認。 公式Gitツリーに実装を確認、MIT実装ライセンス（https://github.com/Thiggel/lr-jepa/blob/HEAD/LICENSE）。 lrjepa/、環境、学習・planner、比較実装を確認。 重み: https://huggingface.co/flaitenberger/lr-jepa（MIT、FSA/iGSM等の.ptのファイル一覧を独立確認）。 v2の主な追加はコード・checkpointリンクと実装詳細。ロボット重みではない。
 
 ### ChangeJEPA: Learning and Planning in the Space of Changes
 
 - ID: `WAM-0352`
-- Published: 2026-12-20
+- Published: 2026-12-20 · Updated: 2026-12-29
 - Authors: Liang Yao; Fan Liu; Hongbo Lu; Xiang Gu; Yijun Shen; Chuanyi Zhang; Pai Peng
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.32781) · [PDF](https://arxiv.org/pdf/2612.32781)
+- Links: [Paper](https://arxiv.org/abs/2612.32781) · [PDF](https://arxiv.org/pdf/2612.32781) · [Code](https://github.com/1e12Leon/ChangeJEPA) · [Project](https://changejepa.github.io/)
 - Tags: ChangeJEPA, geometric-change, compact-latents
-- Model size: unknown / 未確認
+- Model size: 6.546M total; 0.096M predictor
 - Open-source: unknown
-- Code / weights / license: unknown / unknown / unknown
+- Code / weights / license: available / available / unspecified
 
 **概要（日本語）**
 
@@ -223,12 +273,12 @@ H-JEPAで順位が逆転した把持ペアを対象に77.8%対距離基準67.3%�
 
 **主な貢献**
 
-特定幾何計画クラスで全未来状態と同じ順位を得る条件を示し、4シミュレーション課題で平均90.61%を報告。出力は各時点2〜6スカラー。
+特定の幾何計画クラスで全未来状態と同じ順位を得る条件を示す。v2は予測2〜6スカラーと閉ループ修正で4 sim課題平均97.81±0.29%（旧90.61%）、10%データ95.69%。Table2 LeWM再現83.72→変化学習89.83→変化計画90.72→feedback97.81%。
 
 **確認記録**
 
-- Checked: 2026-12-22 · Review: verified
-- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者がコード公開予定と明記。案内のGitHubは取得できず、公開実装とは扱わない。
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・著者・要旨を確認。 要旨の範囲で記述。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 著者がコード公開予定と明記。案内のGitHubは取得できず、公開実装とは扱わない。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 上記は旧版確認の記録。現在は以下の公開状態を確認。 v2本文Table1–3確認、初回計画919.4→232.5ms（LeWM比較、encoder事前学習を更新数から除外）。Git公開ツリーにtrain/evaluate/変更予測・計画実装あり。ルートの自作実装ライセンス記載なし、同梱LeWMのMITは別。 公式project到達確認。 重み: https://huggingface.co/1e12Leon/ChangeJEPA（Apache-2.0表記、24予測器・encoderの.ptのファイル一覧を独立確認）。
 
 ### How World Models Misjudge Actions: A Case Study of LeWM
 

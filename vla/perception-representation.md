@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-77 records · Published date 降順（同日 ID 降順）
+80 records · Published date 降順（同日 ID 降順）
+
+### When and How to Apply Visual Instructions for Vision-Language-Action Models
+
+- ID: `VLA-0431`
+- Published: 2026-12-29
+- Authors: Aleksander Wojsz; Franciszek Sobota; Marek Cygan; Markus Wulfmeier; Mateusz Wyszyński
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46896) · [PDF](https://arxiv.org/pdf/2612.46896)
+- Tags: visual-instruction, marker, temporal-alignment
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+言語だけで曖昧な対象指示を視覚マーカーで補い、更新時期・遅延・形状・入力方法・カメラ選択を比較する。
+
+**主な貢献**
+
+観測ごとの更新が最初のframeのみより有効。秒単位遅延では静的マーカーより悪化し得る。3実機課題でも言語単独と比較。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation
+
+- ID: `VLA-0424`
+- Published: 2026-12-29
+- Authors: Jiahao Zhao; Chaofan Yang; Mingjun Yang; Bo Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45925) · [PDF](https://arxiv.org/pdf/2612.45925)
+- Tags: material-discrimination, matched-pair, dataset
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+形状・色が近い素材の対象と位置を独立に入れ替え、視覚方策の素材識別を評価するRGBシミュレーションデータを設計する。
+
+**主な貢献**
+
+37課題群・7,400デモ。位置相関による正解と物性識別を分ける対応ペアで、反復選別や制約付き配置もカバーする。閉ループ性能は今後の評価。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining
+
+- ID: `VLA-0422`
+- Published: 2026-12-29
+- Authors: Guozhong Luo; Jun Zhang; Cheng Ge; Bing Shen; Lihui Cheng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45830) · [PDF](https://arxiv.org/pdf/2612.45830)
+- Tags: LongcheerVLA-1, gaze, cross-tower, flow-matching
+- Model size: 4.70B
+- Open-source: unknown
+- Code / weights / license: unknown / available / unknown
+
+**概要（日本語）**
+
+指示段階ごとの注視ヒートマップを教師から学び、VLMの8層のキー・値を対応する行動expertへ提供する。
+
+**主な貢献**
+
+13,284時間の人・ロボットデモの事前学習、教師は推論時不要。LIBERO98.30%、RoboCasa Panda68.2%（別々にfine-tune、公開値との比較）。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 重み: https://huggingface.co/alexanta/longcheervla-1-base（Apache-2.0、Orbax params/・manifestのファイル一覧を独立確認）。 モデルカードは基盤重みのみで個別課題方策なしと明記。カードの公式GitHubリンクは公開取得できず、実装とライセンスunknown。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps
 
@@ -733,8 +808,8 @@ LoRAで密なVGGT監督を加えた対比較では、腕状態プローブのR²
 ### JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models
 
 - ID: `VLA-0296`
-- Published: 2026-12-03
-- Authors: Li, Zhengxin; Tian, Chongzhen; Yuan, Hui; Qian, Longyue; Zhou, Tao; Zhang, Jinglin
+- Published: 2026-12-03 · Updated: 2026-12-29
+- Authors: Zhengxin Li; Chongzhen Tian; Hui Yuan; Longyue Qian; Tao Zhou; Jinglin Zhang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.05108) · [PDF](https://arxiv.org/pdf/2612.05108)
 - Tags: JPT-Pruner, visual-patch-pruning, token-pruning, training-free, edge-inference
@@ -752,8 +827,8 @@ VLAの視覚エンコーダ前のパッチとLLM前の視覚トークンを、�
 
 **確認記録**
 
-- Checked: 2026-12-06 · Review: verified
-- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。論文はコードの将来公開を記載。実装・重み・実装ライセンスは未確認。
+- Checked: 2026-12-30 · Review: verified
+- arXiv v1の初稿日・書誌・要旨と本文の手法・評価節を確認。論文はコードの将来公開を記載。実装・重み・実装ライセンスは未確認。 2026-12-30再確認: v2（2026-12-29）の正式書誌・版履歴・要旨確認。 要旨ではコード公開予定のまま、独立確認できる公開実装なし。
 
 ### Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation
 

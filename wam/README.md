@@ -3,18 +3,28 @@
 
 [← データベース](../README.md)
 
-420 records · 正本: [papers.csv](../papers.csv)
+430 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 80 |
+| [world-representation](world-representation.md) | 83 |
 | [dynamics](dynamics.md) | 58 |
-| [action-coupling](action-coupling.md) | 161 |
-| [planning](planning.md) | 68 |
+| [action-coupling](action-coupling.md) | 166 |
+| [planning](planning.md) | 70 |
 | [temporal-modeling](temporal-modeling.md) | 53 |
 
 ## 論文
 
+- 2026-12-29 · [Auditing world models with limited controller access](planning.md) · `WAM-0433`
+- 2026-12-29 · [JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models](world-representation.md) · `WAM-0432`
+- 2026-12-29 · [On JEPA Isotropy](world-representation.md) · `WAM-0431`
+- 2026-12-29 · [When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models](planning.md) · `WAM-0430`
+- 2026-12-29 · [From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models](action-coupling.md) · `WAM-0429`
+- 2026-12-29 · [MixWorld: Sim-and-Real Co-Training for Robotic World Models](world-representation.md) · `WAM-0428`
+- 2026-12-29 · [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](action-coupling.md) · `WAM-0427`
+- 2026-12-29 · [InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding](action-coupling.md) · `WAM-0426`
+- 2026-12-29 · [ED-WAM: Execution-Aware Adaptive Denoising for World Action Models](action-coupling.md) · `WAM-0425`
+- 2026-12-29 · [Accelerating World Action Models at Test Time via Parallel Sampling](action-coupling.md) · `WAM-0424`
 - 2026-12-28 · [Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It](world-representation.md) · `WAM-0422`
 - 2026-12-28 · [Learning Which Experiences to Reuse in World Action Models](planning.md) · `WAM-0418`
 - 2026-12-28 · [Inverse Forcing for World Action Modeling](action-coupling.md) · `WAM-0417`

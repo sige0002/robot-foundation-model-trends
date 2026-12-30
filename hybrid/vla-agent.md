@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-80 records · Published date 降順（同日 ID 降順）
+82 records · Published date 降順（同日 ID 降順）
+
+### Code-Guided Policy Learning
+
+- ID: `HYBRID-0282`
+- Published: 2026-12-29
+- Authors: Yaoyutong Shen; Di Wu; Dongchen Zheng; Jiahui Chen; Feiran You; Jiayu Chen; Hongyang Du
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46251) · [PDF](https://arxiv.org/pdf/2612.46251) · [Code](https://github.com/yutong021/CGPL) · [Project](https://yutong021.github.io/CGPL)
+- Tags: CGPL, code-guided, on-policy-distillation, small-policy
+- Model size: 3.1–4.5M
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+特権sim状態を使う閉ループプログラム教師をcoding agentが作り、RGB方策にon-policy蒸留する。
+
+**主な貢献**
+
+学生の失敗を診断して教師を変更。3.1〜4.5M CNN-MLPでDexJoCo98.4%、EmbodiedSWE94.4%、実機3課題でzero-shot転移を報告。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式project到達確認。 公式Gitツリーに実装を確認、MIT実装ライセンス（https://github.com/yutong021/CGPL/blob/HEAD/LICENSE）。 cgpl/実装、thirdpartyは別条件。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### One Action Protocol for All Robots
+
+- ID: `HYBRID-0277`
+- Published: 2026-12-29
+- Authors: Fengxiaoxiao Li; Chao Liang; Xu Huang; Yufeng Sun; Ke Chen; Jianhuan Lai; Tianyi Ding; Jiawen Chen; Zhipeng Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45982) · [PDF](https://arxiv.org/pdf/2612.45982)
+- Tags: US0, embodiment-transfer, action-interface, runtime
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+上位Agent・方策の動作意図を111次元共通インタフェースに変換し、機体別最適化・手のretarget・substep feedbackを下位層に残す。
+
+**主な貢献**
+
+上位固定で3種機体への転移を2ベンチマークで評価。RoboTwin50課題57.92%、BEHAVIOR-1K10課題36.67%スキル完了。固定上位命令で下位の改善も比較。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 個別実装・重みの公開は未確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf
 

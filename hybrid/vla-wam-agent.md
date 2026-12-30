@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-16 records · Published date 降順（同日 ID 降順）
+18 records · Published date 降順（同日 ID 降順）
+
+### BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications
+
+- ID: `HYBRID-0280`
+- Published: 2026-12-29
+- Authors: Dahui Gao; Kewei Shi; Meishan Guo; Lu Liu; Ruonan Wu; Xiangrui Hou; Jiayi Zhou; Chaozhuo Li; Chenhao Yu; Yaodong Yang; Wei Cui; Bowen Qin; Xi Wang; Jiakang Liu; Wenxuan Song; Boyuan Chen; Yuhao Zhang; Huanran Wang; Huan Yang; Shaqi Luo; Guocai Yao; Pengwei Wang; Zhiwei Yu; Yance Jiao; Zhe Lin; Haoyu Zhu; Guozheng Li; Bingqing Wei; Yuanchen Su; Junyang Shu; Yuanzhi Liu; Shuo Zhang; Yuxuan Zhang; Ruining Chang; Tairan Peng; Jingbin Wang; Yufei Liao; Changwen Dong; Yongtao Wang; Kongming Liang; Zheqi He; Xuejing Li; Ying Liu; Jingshu Zheng; Haiyu Xu; Wenting Zhang; Borong Zhang; Tianlin Huo; Ziyuan He; Yuwan Liu; Zhaoxing Ren; Chenyang Zhao; Boning Zhao; Ruoxuan Feng; Di Hu; Wanyue Zhang; Shuo Ren; Han Dong; Zhi Lu; Yang Yang; Qiwei Ye; Chongxuan Li; Hongyang Li; Huazhe Xu; Bo An; Jun Wang; Yonghua Lin; Zhongyuan Wang; Tiejun Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46224) · [PDF](https://arxiv.org/pdf/2612.46224)
+- Tags: REAL, physical-AI, benchmark, deployment
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+Physical AIの55能力を5領域・14次元に整理し、世界モデル、身体推論、sim操作、実機操作の評価を構築する。
+
+**主な貢献**
+
+59モデル（世界モデル18）を比較し成功率以外のコスト・効率・安全・実行品質も診断する。評価上の制約遵守は現場安全認証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Failure-Driven Flywheel
+
+- ID: `HYBRID-0278`
+- Published: 2026-12-28
+- Authors: Heliang Pu; Yeyi Chen; Yunpeng Xiong; Hao Yin; Dong Huang; Cheng Wang; Limeng Wang; Cheng Chi
+- Venue: RoboSynChallenge 2026 technical report（arXiv記載）
+- Links: [Paper](https://arxiv.org/abs/2612.46009) · [PDF](https://arxiv.org/pdf/2612.46009)
+- Tags: failure-driven, synthetic-data, sim-to-real, competition
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+データ生成・訓練・実行の3層を故障診断から見直し、閉ループexpert・回復デモ・実データ併用・実行時平滑化を反復改善する。
+
+**主な貢献**
+
+RoboSynChallenge 2026の提出結果。広い配置範囲7課題77.1対46.7%、本戦10双腕課題でシミュレーション80.8%、実機156/200。複数変更の総合効果。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 個別実装・重みの公開は未確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### MoRA-World: A World Robots Can Practice In
 

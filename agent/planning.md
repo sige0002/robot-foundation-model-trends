@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-33 records · Published date 降順（同日 ID 降順）
+36 records · Published date 降順（同日 ID 降順）
+
+### WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+
+- ID: `AGENT-0331`
+- Published: 2026-12-29
+- Authors: Suhwan Choi; Jaeyoon Jung; Seonghu Jeon; Woojin Cheong; MinSeo Kim; Tongmin Kim; Jin Hyeon Kim; Junsu Kim; Kyochul Jang; Junhyeok Choi; Hyunkoo Lee; Seungryong Kim; Youngjae Yu; Sunghwan Hong; Yunsung Lee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47164) · [PDF](https://arxiv.org/pdf/2612.47164) · [Code](https://github.com/worv-ai/WoRV-0) · [Project](https://worv-ai.github.io/worv-0)
+- Tags: WoRV-0, memory, reasoning, adaptive-keypose
+- Model size: 9B
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+記憶・推論・行動を1会話に記録し、テキストのAdaptive Keyposeで制御・観測要求を表現する9B VLM。
+
+**主な貢献**
+
+26K simデモ、401 H200 GPU時間の教師あり学習でRoboMME93.1%、LIBERO-PRO71.5%。実機一般化はこれらの数値からは保証されない。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式project到達確認。 公式Gitツリーに実装を確認、Apache-2.0実装ライセンス（https://github.com/worv-ai/WoRV-0/blob/HEAD/LICENSE）。 worv0/推論コードと評価例を確認。 重み: https://huggingface.co/worv-ai/WoRV-0-9B（CC BY-NC 4.0、safetensors4分割・追加MTP（コードのライセンスとは別）のファイル一覧を独立確認）。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation
+
+- ID: `AGENT-0329`
+- Published: 2026-12-29
+- Authors: Peiran Wu; Yunze Liu; Jing Wang; Haonan Ge; Yuchao Gu; Jin Cao; Yunong Liu; Zhuoyang Zhang; Wenkun He; Yecheng Wu; Dantong Niu; Zhen Dong; Yuke Zhu; Linxi Fan; Song Han; Han Cai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.46308) · [PDF](https://arxiv.org/pdf/2612.46308) · [Project](https://robota-ai.github.io/robota-pd/)
+- Tags: Robota-PD, privileged-distillation, RL
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同じ初期状態から特権情報を持つ同系統VLM教師と学生を比較し、報酬・advantage経由でのみ蒸留する。
+
+**主な貢献**
+
+FastでLIBERO13.3→46.3%、zero-shot RoboDojo17.7→29.3%、思考token2.5〜2.7分の1。Liteは4-suite71.3%（6k+ GPU時間）対PEAR74.4%（20k+）。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式project到達確認。 公式 https://github.com/robota-ai/robota のrobota-pd/はREADMEと画像のみ。実装全体は公開予定、Apache-2.0の親repo表記だけで実装公開とは扱わない。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+
+### When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models
+
+- ID: `AGENT-0326`
+- Published: 2026-12-29
+- Authors: Shrish Choudhary
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.45801) · [PDF](https://arxiv.org/pdf/2612.45801)
+- Tags: safety-evaluation, plan-change, ambiguity
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+危険な事実だけが異なる言語計画ペアで、安全判断と実際の選択を分けて評価する。
+
+**主な貢献**
+
+39ペア中、別計画を強制するのは8。64不確実状態のうち26は両単一状態最適と異なる行動が必要。正しい安全表でも選択違反が残る。テキスト実験。
+
+**確認記録**
+
+- Checked: 2026-12-30 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 個別実装・重みの公開は未確認。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
 
 ### RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
 
