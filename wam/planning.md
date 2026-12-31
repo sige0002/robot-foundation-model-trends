@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-70 records · Published date 降順（同日 ID 降順）
+71 records · Published date 降順（同日 ID 降順）
+
+### SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models
+
+- ID: `WAM-0436`
+- Published: 2026-12-30
+- Authors: Guojie Wang; Haitao Wang; Guowei Zou; Hejun Wu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47561) · [PDF](https://arxiv.org/pdf/2612.47561)
+- Tags: SHSE, H-JEPA, MPC, hierarchical-planning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+上位目標を保持しつつ中間計画は次に実行する短い区間に絞り、長期予測の途中経路を固定しすぎないようにする。
+
+**主な貢献**
+
+凍結H-JEPAの一つの潜在macro-actionを上位射影の終点距離で最適化。Visual AntMaze/FourRoomで固定目標方式が著者再現baseline比+4.67/+4.00pp。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### Auditing world models with limited controller access
 

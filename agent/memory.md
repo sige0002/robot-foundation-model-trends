@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+34 records · Published date 降順（同日 ID 降順）
+
+### MEMI: Reverse-Engineering What Robots Should Remember
+
+- ID: `AGENT-0342`
+- Published: 2026-12-30
+- Authors: Sooyoung Ryu; Yinpei Dai; Yilun Du; Chelsea Finn; Yuejiang Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48606) · [PDF](https://arxiv.org/pdf/2612.48606)
+- Tags: MEMI, inverse-memory, reasoning, self-improvement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+デモの将来行動を説明するために過去観測から必要な記憶を逆問題として推定し、注釈器・方策のpromptを反復改善する。
+
+**主な貢献**
+
+十分性、予測可能性、必要性で記憶候補を制約し、RoboMME16・MIKASA5・実機2タスクで評価。強力な推論モデルでRoboMME97.0%、下位制御あり99.4%。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations
+
+- ID: `AGENT-0341`
+- Published: 2026-12-30
+- Authors: Wenqi Jiang; Qi Wen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48582) · [PDF](https://arxiv.org/pdf/2612.48582)
+- Tags: RoboDB, Robot-RAG, internet-demonstrations, SO-101
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+公開ロボットデータの映像・指示から検索索引を作り、現在の指示と場面に近い他機種のデモをRUAのin-context例として利用する。
+
+**主な貢献**
+
+1.1万超のHFデータセットからエピソードを選別・索引化。SO-101の実機対象タスクで成功47→67%、進行70→84。対象機種同一学習済み方策とは別の比較。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 本文表3の後日追加カード課題ではRoboDB3/5、デモなし3/5で全タスクに改善を保証しない。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents
+
+- ID: `AGENT-0333`
+- Published: 2026-12-29
+- Authors: Haochen Zhang; Sachit Mahajan; Omid Alizadeh; Richard Kim; Yonatan Bisk; Luca Carlone
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47401) · [PDF](https://arxiv.org/pdf/2612.47401)
+- Tags: streaming, audio-visual, memory-evaluation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ストリーミング映像音声の長期記憶を暗黙・生データ・構造化・混合方式に整理し、逐次の更新と問い合せに必要な指標を比較する。
+
+**主な貢献**
+
+正確性、保持、強化、可塑性に加え容量と読書き遅延を同じ枠組みで比較し、有力方式の保持のボトルネックを改良。ロボット制御実績の代替指標ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents
 
@@ -83,10 +158,10 @@ RoboDojoの4能力平均で成功93.15%と報告。モデル重みを変えず�
 ### Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
 
 - ID: `AGENT-0302`
-- Published: 2026-12-23
+- Published: 2026-12-23 · Updated: 2026-12-30
 - Authors: Jiaji Rao; Shengbang Liu; Yixian Zhang; Xinyu Shi; Chang Ge; Yuyang Yan; Yufan Chen; Zhilong Wan; Wenbo Li; Wenhao Tang; Yang Zhao; Gongyue Teng; Feng Gao; Ziyu Xiong; Guanghui Ren; Maoqing Yao; Yu Wang; Wenbo Ding; Chao Yu
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.39037) · [PDF](https://arxiv.org/pdf/2612.39037)
+- Links: [Paper](https://arxiv.org/abs/2612.39037) · [PDF](https://arxiv.org/pdf/2612.39037) · [Project](https://rpent-skim.github.io/)
 - Tags: SKIM, context-selection, long-horizon, token-efficiency
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -102,8 +177,8 @@ RoboDojoの4能力平均で成功93.15%と報告。モデル重みを変えず�
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+- Checked: 2026-12-31 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。要旨の範囲で記述。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 12/31：v2 12/30に改訂、要旨・実験表・公式projectを確認。公式projectの実装リンク https://github.com/RLinf/RPent/tree/dev/rpent-skim はdev refを取得できず、既定branch上に該当実装未確認。外部RPentライセンスを当該手法と混同せずunknown維持。
 
 ### Not Your Average Joe: Role-Guided Robot Acclimation at Deployment
 

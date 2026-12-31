@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-35 records · Published date 降順（同日 ID 降順）
+37 records · Published date 降順（同日 ID 降順）
+
+### Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents
+
+- ID: `AGENT-0343`
+- Published: 2026-12-30
+- Authors: Jinghong Xu; Shengdong Du; Xiuwen Yi; Jie Hu; Yan Yang; Tianrui Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48877) · [PDF](https://arxiv.org/pdf/2612.48877)
+- Tags: PhaseRUA, phase-aware, local-feedback, decision-allocation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+上位VLMは現在の操作段階・対象・制約を選び、繰り返す幾何的修正は視覚・身体feedbackの局所スキルへ委譲する。
+
+**主な貢献**
+
+言語を必要としない再利用スキルを評価タスクから独立したランダム合成場面で学習。重要判断時に上位へ戻すことで呼出し頻度と一回の推論負担の両方を削減。 LIBERO-PRO各120試行で112→113成功、全平均時間10:55→7:41、推論token 55.77%減。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 HTML表I–II確認：LIBERO-PRO各120試行で112→113成功、全平均時間10:55→7:41、VLM呼出し44.68→36.13、reasoning tokens 99,359→43,946。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent
+
+- ID: `AGENT-0334`
+- Published: 2026-12-30
+- Authors: Lijie Wang; Yiming Wang; Xiaoyu Wang; Zheng Lu; Zhengbo Zhang; Yi Xiong; Yizhou Hong; Chenqing Wang; Fan Yang; Wei Shan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47702) · [PDF](https://arxiv.org/pdf/2612.47702)
+- Tags: Second-Nature, habit, deliberation, self-improvement
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+推論しながら練習した成功経験を同一モデルの高速な習慣モードにまとめ、失敗兆候で熟考へ切り替える。
+
+**主な貢献**
+
+既知LIBEROタスクで習慣モード84.7%対熟考83.7%、エピソード中央値15倍高速と報告。目標変更時に習慣が妨げとなることも示す。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 公式GitHub https://github.com/NorwegianSmokedSalmon/Second-Nature はREADMEのみ（実装・重み未確認、公開予告）。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### Instant-RUA: Less Reasoning through Skill and Program Reuse
 
@@ -233,8 +283,8 @@
 ### Scaling Unattended Evolution of Robot-Use Agents in the Real World
 
 - ID: `AGENT-0265`
-- Published: 2026-12-16 · Updated: 2026-12-21
-- Authors: Ting Mao; Bin Qiu; Kai Cheng; Hao Shi; Yiming Meng; Yanming Shao; Yao Mu; Ping Luo
+- Published: 2026-12-16 · Updated: 2026-12-30
+- Authors: Ting Mao; Hao Shi; Bin Qiu; Kai Cheng; Yiming Meng; Yanming Shao; Yao Mu; Ping Luo
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.27471) · [PDF](https://arxiv.org/pdf/2612.27471) · [Code](https://github.com/PhysicalRSI/COHERE) · [Project](https://hydrofoooil.github.io/COHERE/)
 - Tags: COHERE, unattended, real-robot, autonomous-reset, asynchronous-reflection, skill-library
@@ -248,12 +298,12 @@
 
 **主な貢献**
 
-実機5台の3展開で延べ200.6ロボット時間・311エピソードの無介入運転を報告。異なる機体で進化済みスキル51件中44件が参照され、ツール33件中29件が実行された。
+実機5台3身体、延べ200時間超の無人介入運転を報告。v3の10タスク各5試行、記憶なし・進化済みライブラリの新規agentで41/50（82%）対ASPIRE12/50（24%、+58pp）。ロボット横断の技能・ツール再利用も報告。
 
 **確認記録**
 
-- Checked: 2026-12-22 · Review: verified
-- arXiv v1の書誌・初稿日および本文の実機フリート評価と公式プロジェクトを確認。既知タスク群・著者環境での実測であり、展開境界にはセッション再起動がある。公式実装のcoevolve/とMIT LICENSEを確認: https://github.com/PhysicalRSI/COHERE/blob/main/LICENSE。外部基盤モデルの重み公開は別。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1の書誌・初稿日および本文の実機フリート評価と公式プロジェクトを確認。既知タスク群・著者環境での実測であり、展開境界にはセッション再起動がある。公式実装のcoevolve/とMIT LICENSEを確認: https://github.com/PhysicalRSI/COHERE/blob/main/LICENSE。外部基盤モデルの重み公開は別。 12月22日：arXiv改訂履歴・要旨・著者欄を確認。旧版本文の評価条件は旧確認記録に基づく。 要旨では従来の主要手法・評価を確認。改訂箇所の全差分は未確認。 12/31：v3 12/30改訂の要旨・本文タスク別比較表を照合。GitHub COHERE e299a82ac9a3でcoevolve実装とMIT再確認。全変更点未監査。
 
 ### RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
 

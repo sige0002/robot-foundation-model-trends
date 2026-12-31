@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-83 records · Published date 降順（同日 ID 降順）
+87 records · Published date 降順（同日 ID 降順）
+
+### COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy
+
+- ID: `WAM-0447`
+- Published: 2026-12-30
+- Authors: Stefano Ferraro; Akihiro Nakano; Tal Daniel; Masahiro Suzuki; Yutaka Matsuo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48739) · [PDF](https://arxiv.org/pdf/2612.48739)
+- Tags: COMB, object-centric, factorization, linear-readout, model-based-RL
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+対象単位の潜在をさらに位置・見た目等の明示属性に分解し、想像rolloutで方策を学習するモデルベースRL。
+
+**主な貢献**
+
+世界モデル凍結後に情報を失わない可逆変換で属性を混ぜる実験。位置・色組合せの未見条件で固定budgetのreturnが31–37%低下する比較例、線形scrambleに明確な低下なし。表現の情報量と読出しやすさを区別。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 HTML表6–9等を確認。可逆変換で情報量を維持する比較であり潜在ランク崩壊や一般的直交回転の悪影響を示すものではない。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed
+
+- ID: `WAM-0446`
+- Published: 2026-12-30
+- Authors: Shubh Garg; Divyansh Pandey; Kapil Wanaskar; Aman Chadha; Vinija Jain; Gaytri Jena; Amit Sheth
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48619) · [PDF](https://arxiv.org/pdf/2612.48619)
+- Tags: interaction-contrast, JEPA, change-detection, nuisance-invariance
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+世界モデルの予測誤差が物体移動と照明・埃など無関係な変動を区別しない問題に、操作前後の変化領域に基づく対照学習を導入する。
+
+**主な貢献**
+
+変化patchを離し、非変化・外乱patchを近づける。未見sim住居の再訪AUC0.537→0.769、単視点だけでは判定できないbalanced条件0.519→0.635、同じペアの教師付き0.643。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 HTML式2・再訪/paired test表を確認。対照領域の抽出方式・ベースラインの設定依存。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models
+
+- ID: `WAM-0445`
+- Published: 2026-12-30
+- Authors: Zeqiang Zhang; Zhao Yang; Julian Zeitler; Fabian Wurzberger; Maximilian Otte; Xinrui Zu; Jacob Eeuwe Kooi; Lincen Yang; Shujian Yu; Daniel Alexander Braun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48468) · [PDF](https://arxiv.org/pdf/2612.48468)
+- Tags: S2-JEPA, LeWM, ordered-slots, SIGReg, MPC
+- Model size: 3.42M
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+各フレームを順序付きの位置・特徴slotとして独立に符号化し、同じ番号のslotを予測することで追跡器や復号器を用いずに対象の対応を学習する。
+
+**主な貢献**
+
+3.42M（予測器2.75M）。LeWM4タスク平均83.5%対再学習82.6%、PushTは82.6対92.0%。PushT slot別SIGReg82.6%、pool版13.3%、なし3.2%（3 seed×500）。同色対象のidentityは弱い。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 HTML表1・C.1〜C.2・B.1.1確認。個別slotの同色等identity失敗も記載。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory
+
+- ID: `WAM-0439`
+- Published: 2026-12-30
+- Authors: Qing Su; Jiaxin Yuan; Shihao Ji
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47753) · [PDF](https://arxiv.org/pdf/2612.47753)
+- Tags: PEBA, streaming-memory, scene-register, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+単眼映像を既知の場所に対応する複数の記憶レジスタへ逐次蓄積し、未説明の観測に対して新規レジスタを生成する。
+
+**主な貢献**
+
+Noisy-OR予測エネルギーと文脈key・外観valueの分離を使用。室内・一人称・道路映像における再訪認識、追跡、3D整合性を評価。実機方策ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models
 

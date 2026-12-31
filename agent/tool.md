@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-48 records · Published date 降順（同日 ID 降順）
+50 records · Published date 降順（同日 ID 降順）
+
+### AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI
+
+- ID: `AGENT-0340`
+- Published: 2026-12-30
+- Authors: Rongkang Chen; Yuchen Kang; Lei Yi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48312) · [PDF](https://arxiv.org/pdf/2612.48312)
+- Tags: AVeG, simulation-generation, scene-skills, evidence
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指示から機能的場面プログラムを構成し、幾何・視覚意味・タスク成立条件を生成器と独立の評価器で検査する。
+
+**主な貢献**
+
+制御した欠陥39/45検出、人の多数選好との一致84%。66派生場面のbinding成立53→66。場面難易度に伴うG1 simナビ成功低下を確認。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos
+
+- ID: `AGENT-0338`
+- Published: 2026-12-30
+- Authors: Tianyu Xiong; Yi Lu; Qiu Shen; Xun Cao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48047) · [PDF](https://arxiv.org/pdf/2612.48047)
+- Tags: ActMirror, real2sim, monocular-video, reconstruction
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人の操作映像から手・物体の整合した編集可能な3D場面を、専用手推定器と再構築手順を反復修正するコーディングagentで得る。
+
+**主な貢献**
+
+HOT3D 10映像で手関節誤差21.38→18.27mm、20物体が編集確認を通過。MuJoCoで軌道利用と別動画の形状・動作の組合せを検討。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
 

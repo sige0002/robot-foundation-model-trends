@@ -3,19 +3,31 @@
 
 [← データベース](../README.md)
 
-232 records · 正本: [papers.csv](../papers.csv)
+244 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 36 |
+| [planning](planning.md) | 39 |
 | [code](code.md) | 54 |
-| [skill](skill.md) | 35 |
-| [tool](tool.md) | 48 |
-| [memory](memory.md) | 31 |
-| [replanning](replanning.md) | 28 |
+| [skill](skill.md) | 37 |
+| [tool](tool.md) | 50 |
+| [memory](memory.md) | 34 |
+| [replanning](replanning.md) | 30 |
 
 ## 論文
 
+- 2026-12-30 · [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](planning.md) · `AGENT-0344`
+- 2026-12-30 · [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](skill.md) · `AGENT-0343`
+- 2026-12-30 · [MEMI: Reverse-Engineering What Robots Should Remember](memory.md) · `AGENT-0342`
+- 2026-12-30 · [RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](memory.md) · `AGENT-0341`
+- 2026-12-30 · [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](tool.md) · `AGENT-0340`
+- 2026-12-30 · [ThinkTime-Bench: How Fast Must a Robot Think?](planning.md) · `AGENT-0339`
+- 2026-12-30 · [ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos](tool.md) · `AGENT-0338`
+- 2026-12-30 · [RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps](replanning.md) · `AGENT-0337`
+- 2026-12-30 · [RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion](replanning.md) · `AGENT-0336`
+- 2026-12-30 · [CellRUA: A shared runtime for industrial robot-use agents](planning.md) · `AGENT-0335`
+- 2026-12-30 · [Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent](skill.md) · `AGENT-0334`
+- 2026-12-29 · [A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents](memory.md) · `AGENT-0333`
 - 2026-12-29 · [RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents](tool.md) · `AGENT-0332`
 - 2026-12-29 · [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](planning.md) · `AGENT-0331`
 - 2026-12-29 · [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](replanning.md) · `AGENT-0330`

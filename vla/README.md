@@ -3,18 +3,27 @@
 
 [← データベース](../README.md)
 
-332 records · 正本: [papers.csv](../papers.csv)
+341 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 80 |
+| [perception-representation](perception-representation.md) | 84 |
 | [reasoning-system2](reasoning-system2.md) | 17 |
-| [action-system1](action-system1.md) | 85 |
+| [action-system1](action-system1.md) | 87 |
 | [memory-temporal](memory-temporal.md) | 31 |
-| [adaptation](adaptation.md) | 119 |
+| [adaptation](adaptation.md) | 122 |
 
 ## 論文
 
+- 2026-12-30 · [AnthroVLA: Towards Human-Like Whole-Body Intelligence](action-system1.md) · `VLA-0441`
+- 2026-12-30 · [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](perception-representation.md) · `VLA-0440`
+- 2026-12-30 · [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](perception-representation.md) · `VLA-0439`
+- 2026-12-30 · [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](perception-representation.md) · `VLA-0438`
+- 2026-12-30 · [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](adaptation.md) · `VLA-0437`
+- 2026-12-30 · [AirDive: Selective Corrections for Frozen Robot Policies](adaptation.md) · `VLA-0436`
+- 2026-12-30 · [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](action-system1.md) · `VLA-0435`
+- 2026-12-30 · [Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](perception-representation.md) · `VLA-0434`
+- 2026-12-29 · [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](adaptation.md) · `VLA-0433`
 - 2026-12-29 · [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](memory-temporal.md) · `VLA-0432`
 - 2026-12-29 · [When and How to Apply Visual Instructions for Vision-Language-Action Models](perception-representation.md) · `VLA-0431`
 - 2026-12-29 · [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](adaptation.md) · `VLA-0430`

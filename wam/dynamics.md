@@ -3,7 +3,132 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-58 records · Published date 降順（同日 ID 降順）
+63 records · Published date 降順（同日 ID 降順）
+
+### Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
+
+- ID: `WAM-0448`
+- Published: 2026-12-30
+- Authors: Chen Gao; Ke Jin; Yuhang Zheng; Xiangrun Meng; Tianye Zhou; Zekai Huang; Jiayi Luo; Jingxiang Guo; Weize Li; Yujie Zang; Wei Huang; Xiaobin Hu; Yue Liao; Shuicheng Yan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48815) · [PDF](https://arxiv.org/pdf/2612.48815) · [Code](https://github.com/chengaopro/Dual-Sim) · [Project](https://dual-sim-project.github.io/)
+- Tags: Dual-Sim, physics-generative, kinematic-seeding, video-state
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+物理simの軌道と状態を使い、生成simで映像と自己状態を同時に予測する。物理的な関節運動と視覚の実在性を組み合わせる。
+
+**主な貢献**
+
+video-state MoTの共通flow、物理simの運動をノイズ付加した初期値にするkinematic seedingで長期指令追従と未見身体を評価。学習・評価利用も報告するが物理正当性の一般保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式プロジェクトの到達確認。公式repo 4c5394992583：dualsim/実装とMIT LICENSE。公式HF https://huggingface.co/JK2727/Dual-Sim にAgibot/Robotwinのsafetensors重み（MIT cardメタデータ）、外部基盤・素材の条件は別。 実装MIT https://github.com/chengaopro/Dual-Sim/blob/4c5394992583712ebc26ab148f5e3b2379c5d2bb/LICENSE 。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Test-Time Morphology Adaptation for Shared Model-Based Control
+
+- ID: `WAM-0443`
+- Published: 2026-12-30
+- Authors: Bingsheng Wei; Ziqing Zhou; Yuning Chen; Yuanjun Zhou; Zhongxue Gan; Chun Ouyang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48252) · [PDF](https://arxiv.org/pdf/2612.48252)
+- Tags: TTMA, morphology-adaptation, latent-dynamics, MPC
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数の機体を一つの世界モデル・plannerで扱い、未知形状には学習済みネットを凍結したまま身体埋込みを適合させる。
+
+**主な貢献**
+
+DMC10身体で学習し18未見身体で1000実行stepを用いて予測誤差を最適化。walker557→761、humanoid319→395平均return。複数初期候補と選択が寄与。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation
+
+- ID: `WAM-0441`
+- Published: 2026-12-30
+- Authors: Chak-Wing Mak; Zewen Yang; Xiaojie Zhang; Guanyu Zhu; Yuhan Rui; Yu-Kai Wang; Yinyu Wu; Chuyao Fu; Kuangzhi Ge; Shengjie Gao; Kevin Zhang; Xiaowei Chi; Yike Guo; Sirui Han; Shanghang Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47800) · [PDF](https://arxiv.org/pdf/2612.47800) · [Code](https://github.com/tower-benchmark/TOWER) · [Project](https://tower-benchmark.com)
+- Tags: TOWER, contact-rich, Jenga, real2sim, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+接触で構造安定性が変化するJengaを用い、長期双腕操作の実機・シミュレーション対の評価環境を構築する。
+
+**主な貢献**
+
+6タスク群12構成に実機6000・sim6000デモ。四方策48設定960人手評価rolloutで進行度・撹乱を測定。実機sim相関r=0.880、成功ゼロでも部分進行11.9–77.5%。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式プロジェクトの到達確認。公式repo c9f378641f3f：公式sim実装。HF https://huggingface.co/datasets/tower-benchmark/TOWER-SimData に600公開HDF5デモ、https://huggingface.co/datasets/tower-benchmark/TOWER-Assets に場面asset（両方CC BY 4.0メタデータ）。論文の12,000全デモ公開とは区別。 実装Apache-2.0 https://github.com/tower-benchmark/TOWER/blob/c9f378641f3f64173ea4f2ba7dd00785149516ff/LICENSE 。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Outcome Testing and Grounding for Action-Conditioned Video World Models
+
+- ID: `WAM-0435`
+- Published: 2026-12-29
+- Authors: Sajib Acharjee Dip; Rakibul Hasan Rafi; Adrika Zafor; Xuan Wang; Liqing Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47408) · [PDF](https://arxiv.org/pdf/2612.47408)
+- Tags: hazard-twins, action-conditioning, contact, outcome-evaluation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同じ保存状態から落下・滑り・押しの原因となる動作成分だけを変えたペアで、動画世界モデルが行動の物理的結果を区別できるか検査する。
+
+**主な貢献**
+
+4モデルで物体結果判別が偶然水準。接触モデルの軌道条件を追加した結果判別はAUROC最大0.81（実映像0.87）、落下は未見タスクへ一部転移するが滑りでは転移せず、軌道単体の判別が動画より良い。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Pain as a Common Interface Between Failure Models and Robot Policies
+
+- ID: `WAM-0434`
+- Published: 2026-12-29
+- Authors: Andrey Morozov
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47391) · [PDF](https://arxiv.org/pdf/2612.47391) · [Code](https://github.com/SafeAutonomousIntelligence/pain-policy)
+- Tags: failure-model, condition-monitoring, supporting-foundation, protective-control
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+関節の劣化予測と動作時の害の指標を共通化し、故障モデルごとに別の方策を一から実装する負担を減らす。
+
+**主な貢献**
+
+温度・劣化等の異なるモデルを二種類の関節別指標へ変換し、RL・模倣・最適化方策で利用。8故障モデルのシミュレーションで最初の関節故障までの進行距離を比較。実機安全認証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式repo 31ce387b0702：pain\_policy/の実装を確認。robots/\*/policies/\*.npzとLICENSES.mdで自作方策もBSD-3-Clause。外部機体モデルは別ライセンス。 実装BSD-3-Clause https://github.com/SafeAutonomousIntelligence/pain-policy/blob/31ce387b07020046fa438eccb2ab3d50f27bd4c8/LICENSE 。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics
 

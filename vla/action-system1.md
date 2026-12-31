@@ -3,7 +3,57 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-85 records · Published date 降順（同日 ID 降順）
+87 records · Published date 降順（同日 ID 降順）
+
+### AnthroVLA: Towards Human-Like Whole-Body Intelligence
+
+- ID: `VLA-0441`
+- Published: 2026-12-30
+- Authors: Xuchuan Chen; Zekun Qi; Yintianrun Zhang; Ruixi Yu; Dairu Liu; Luyang Niu; Yuxuan Wan; Weiheng Liu; Zekai Li; Chenghuai Lin; Yingsheng Zhang; Zhuo Cao; He Wang; Li Yi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49157) · [PDF](https://arxiv.org/pdf/2612.49157) · [Project](https://galaxygeneralrobotics.github.io/anthrovla/)
+- Tags: AnthroVLA, whole-body, anchored-RTC, human-video
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+上位方策で手首・足首の姿勢を生成し、下位全身trackerが体全体を連続的に動かす。移動する身体座標系でchunkを接続する。
+
+**主な貢献**
+
+約5万時間一人称動画・4000時間超人体運動から各層を事前学習。Unitree G1四タスクで各ロボット200、人1000デモ、平均成功82.5%。A-RTCでは予測時の座標系を維持してchunk境界を平滑化。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式プロジェクトの到達確認。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation
+
+- ID: `VLA-0435`
+- Published: 2026-12-30
+- Authors: Jingsheng Shi; Yakun Shi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47654) · [PDF](https://arxiv.org/pdf/2612.47654)
+- Tags: Dobot-Robotics, humanoid, flow-matching, training-only-JEPA
+- Model size: 4.84B total; 629.9M trainable
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+一般VLMを起点にHumanoidDojoのデモで頭部RGBから全身制御を学習し、追加のロボット事前学習なしで動作方策を構成する。
+
+**主な貢献**
+
+14層action DiTと訓練時Roll-JEPA・進行予測、chunk実行方式。Main-40の800試行で進行38.34%、完全成功23.25%（186/800）。実機ではなく公式シミュレーションプロトコル。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding
 

@@ -3,7 +3,57 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-53 records · Published date 降順（同日 ID 降順）
+55 records · Published date 降順（同日 ID 降順）
+
+### Successor Targets for Representation Alignment in Decoder-Free World Models
+
+- ID: `WAM-0444`
+- Published: 2026-12-30
+- Authors: Zeqiang Zhang; Zhao Yang; Fabian Wurzberger; Vincent François-Lavet; Arne Peter Raulf; Daniel Alexander Braun
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48464) · [PDF](https://arxiv.org/pdf/2612.48464)
+- Tags: STREAM, successor-alignment, slow-context, RSSM
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+一時点の表現一致の代わりに割引した後続表現を学習目標にし、即時制御と緩慢な隠れ状態用の潜在streamを分ける。
+
+**主な貢献**
+
+割引係数0でR2-Dreamerの瞬時目標、極限1でSlow Feature Analysis型の目標。slow-context DMCとMeta-Worldで比較、標準環境でもR2-Dreamerに近い。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation
+
+- ID: `WAM-0437`
+- Published: 2026-12-30
+- Authors: Wanruo Zhang; Minyang Li; Zhiwei Yang; Xiao Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47704) · [PDF](https://arxiv.org/pdf/2612.47704)
+- Tags: TideWAM, memory-routing, KV-cache, edge, RMBench
+- Model size: 1.0B (excludes offline feature extractors)
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+過去特徴を再符号化せずにキャッシュし、空間参照・過去の相互作用・予測変化を別々のattentionで取得する軽量WAM。
+
+**主な貢献**
+
+1B（オフライン特徴抽出器除外）でRMBench9タスク85.56%、RT clean83.12%。実機PiPER3タスク51/60、2タスクの再計画待ち平均118.5ms。履歴なし56.78%、単一ゲート75.00%。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 HTML表I–IV確認。公開済み事前学習付き・副タスクlabels付きの比較と同条件の学習規模を混同しない。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### MemAnchor: Memory-Anchored Denoising for Video World Models
 

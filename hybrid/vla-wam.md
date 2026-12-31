@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-59 records · Published date 降順（同日 ID 降順）
+61 records · Published date 降順（同日 ID 降順）
+
+### ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation
+
+- ID: `HYBRID-0289`
+- Published: 2026-12-30
+- Authors: Ziyu Wei; Ziqin Wang; Liyao Wang; Yulu Gao; Bo Wang; Zhigang Li; Si Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48670) · [PDF](https://arxiv.org/pdf/2612.48670)
+- Tags: ICLDuo, human-video, reference-video, dual-system
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人のデモ動画を現在のロボット場面に整合した参照動画へ翻訳し、別の実行器が参照と現観測から未来画像・動作chunkを共同予測する。
+
+**主な貢献**
+
+人・ロボット対動画とロボット行動付き動画を分けて訓練。未見RoboTwin7タスク60.05%、最強比較+13.10pp、実機3タスクでも比較評価。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO
+
+- ID: `HYBRID-0284`
+- Published: 2026-12-29
+- Authors: Bojun Long; Zonghao Yan; Xuanlu Zhao; Zhonghao Sun; Hanbo Ma; Liuhaichen Yang; Ningwei Bai; Zezhi Tang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47436) · [PDF](https://arxiv.org/pdf/2612.47436)
+- Tags: WoVR, action-replay, visual-reward, LIBERO, counterfactual
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+世界モデルの画像を観測するVLAが生成した行動列を同じ初期状態のシミュレータで再生し、画像評価の成功と実行可能性を分離する。
+
+**主な貢献**
+
+WoVRで選択された4500列のうち視覚評価成功3207件中865件（27.0%）が再生失敗。その865初期状態から実観測feedbackを用いた同方策の成功71.3%。固定列の妥当性と閉ループ能力は異なる。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 HTML表1を確認。視覚判定成功例中の条件付き再生失敗率。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### Selection Regret: Validating Automatic Evaluators for Robot Policies
 

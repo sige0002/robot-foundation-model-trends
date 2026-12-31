@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-166 records · Published date 降順（同日 ID 降順）
+169 records · Published date 降順（同日 ID 降順）
+
+### WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model
+
+- ID: `WAM-0442`
+- Published: 2026-12-30
+- Authors: Guanjie Chen; Runjia Qian; Zile Wang; Kai Zou; Jiaxing Li; Fan Wu; Yuhan Zhou; Boyi Jiang; Yunyi Li; Yuzhong Wu; Fan Xie; Yaokun Li; Xingyu Lai; Jihai Zhang; Zidong Wang; Ping Liu; Jingqi Tong; Yurong Mou; Zexiang Liu; Fei Kang; Mengyin An; Jiancheng He; Hua Xue; Bolun Wang; Yu Cheng; Yang Liu; Yaohui Wang; Yangguang Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48085) · [PDF](https://arxiv.org/pdf/2612.48085) · [Project](https://guanjiechen118.github.io/WeaveWAM/)
+- Tags: WeaveWAM, public-data, causal-video, goal-reuse, flow-matching
+- Model size: ~31B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+公開の人・手持ち・ロボット動画を因果WAMへ統合し、生成した目標映像と行動条件付き世界予測を分離して必要時のみ映像目標を更新する。
+
+**主な貢献**
+
+約31B、6万時間超の一人称映像を選別し3D手・カメラ復元、後知恵を抑えたcaptionと観測手先軌道を利用。RoboTwin96.37%、RoboDojo裸28.53%・補助31.48%、RTX5090 W4A16実機2設定90/80%。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。公式プロジェクトの到達確認。 公開データで事前学習したこととWeaveWAMのコード・重みの公開は別。公式projectにモデル配布リンク未確認。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot
+
+- ID: `WAM-0440`
+- Published: 2026-12-30
+- Authors: Yichen Jiang; Tian Lyu; Hong Cheng; Jinzheng Dai; Zhi Zeng; Qingwei Ji; Caiyan Qin; Alois Knoll; Fan Mo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47760) · [PDF](https://arxiv.org/pdf/2612.47760)
+- Tags: ABBpy, industrial-robot, controller-contract, watchdog, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+学習済み残差動作方策と工業用コントローラの境界に観測フィールド、単位、座標、指令鮮度、実行所有権を定義する。
+
+**主な貢献**
+
+105シミュレーションでDreamerV3 RMSE3.284mm、PD2.585mm。ガード有/無で不正13件の検出13/0。既収録実機9件は非溶接cold-runで平均11.84Hz、25Hz契約未達。品質・安全認証の実証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 HTML契約表と105回の比較表を確認。実機の非溶接既収録ログとsimの別評価を混同しない。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner
+
+- ID: `WAM-0438`
+- Published: 2026-12-30
+- Authors: Lei Huang; Zihan Zhu; Tong Ren; Zhengbo Zou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47745) · [PDF](https://arxiv.org/pdf/2612.47745)
+- Tags: IRL4IDM, video-planning, inverse-dynamics, online-RL
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動ラベルのない動画から報酬を推定し、動画の未来目標を実際に実行できる逆動力学方策をオンラインRLで学習する。
+
+**主な貢献**
+
+時間整合した密報酬、動画からの擬似副目標、生成動画を使う追加学習で分布差に対応。Meta-World5・LIBERO4タスクの操作を評価。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models
 
@@ -183,7 +258,7 @@ Fast-WAMのdenoising途中で、次回観測までの実行予定区間の手先
 ### Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence
 
 - ID: `WAM-0415`
-- Published: 2026-12-28
+- Published: 2026-12-28 · Updated: 2026-12-30
 - Authors: Genmo Team
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.44398) · [PDF](https://arxiv.org/pdf/2612.44398) · [Project](https://www.genmo.ai/blog/mochi2)
@@ -202,8 +277,8 @@ Fast-WAMのdenoising途中で、次回観測までの実行予定区間の手先
 
 **確認記録**
 
-- Checked: 2026-12-29 · Review: verified
-- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。 公式project到達確認。 Genmo公式ブログはMochi 1の実装・重みリンクあり。Mochi 2とは区別。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。
+- Checked: 2026-12-31 · Review: verified
+- arXiv初稿日・書誌・著者と要旨を確認（PDFリンクのみ、PDF未取得）。 数値・条件は要旨の記載範囲。本文詳細は未検証。 公式project到達確認。 Genmo公式ブログはMochi 1の実装・重みリンクあり。Mochi 2とは区別。 未確認のコード・重み・実装ライセンスはunknown。自前の学習・実機再現なし。 12/31：v2 12/30改訂の要旨・公開HTMLとGenmo公式ブログを確認。Mochi 1へのリンクと区別し、Mochi 2コード・重みは引き続きunknown。全変更箇所未監査。
 
 ### AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation
 

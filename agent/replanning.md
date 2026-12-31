@@ -3,7 +3,57 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-28 records · Published date 降順（同日 ID 降順）
+30 records · Published date 降順（同日 ID 降順）
+
+### RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps
+
+- ID: `AGENT-0337`
+- Published: 2026-12-30
+- Authors: Zhiquan Wu; Kaining Ying; Guanglu Wan; Jie Hu; Henghui Ding
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47970) · [PDF](https://arxiv.org/pdf/2612.47970) · [Code](https://github.com/FudanCVL/RoboMurphy) · [Project](https://FudanCVL.github.io/robotics/robomurphy/)
+- Tags: RoboMurphy, physical-traps, paired-benchmark, recovery
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+通常環境と同じ場面に重量・ロック・電源等の隠れた物理条件を加え、検出、原因の推定、回復を区別する双腕操作ベンチマーク。
+
+**主な貢献**
+
+Isaac Sim101タスク202場面、5モデル886試行。全タスク対象4モデル平均、単一障害64.4%から4障害27.0%。正常場面との差や過剰な警戒も測定。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。公式プロジェクトの到達確認。公式repo 8bb8872c74c2：robomurphy/・agents/の実装確認。外部モデル・Isaac Sim資産は別。 実装Apache-2.0 https://github.com/FudanCVL/RoboMurphy/blob/8bb8872c74c2a7615028430d66b5d0572cbfa3b8/LICENSE 。 HTML表の全101タスク対象4モデルと36タスクの第5モデル、参照controllerを区別。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion
+
+- ID: `AGENT-0336`
+- Published: 2026-12-30
+- Authors: Hao Yang; Zhixuan Zhao; Weiming Tang; Xiaoshi Li; Yunxiao Shan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47916) · [PDF](https://arxiv.org/pdf/2612.47916)
+- Tags: RASP, task-insertion, scheduling, recovery
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+新規要求が途中で入る移動操作を部分順序計画で扱い、把持状態や位置・時間を考慮して中断と復帰を選択する。
+
+**主な貢献**
+
+AI2-THOR 233挿入エピソードでQwen3.7 92.27%、DeepSeek V4.1 94.85%の共同成功。順次実行/即時切替との待ち時間・残り時間比較、実機3室は実現可能性評価。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### DuoRUA: Full-Duplex Human-Robot Interaction While Acting
 

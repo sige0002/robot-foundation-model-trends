@@ -233,27 +233,27 @@ PhyRC 2027 Phase 1の未見配置で全50点を取得し、0.39点/秒と報告�
 ### Hidden Solver Dependencies in LLM-Generated Manipulation Controllers
 
 - ID: `AGENT-0285`
-- Published: 2026-12-19
+- Published: 2026-12-19 · Updated: 2026-12-30
 - Authors: Zijian Yang; Jianqin Yin
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.32182) · [PDF](https://arxiv.org/pdf/2612.32182)
-- Tags: IK, generated-controller, regression
+- Links: [Paper](https://arxiv.org/abs/2612.32182)
+- Tags: IK, generated-controller, regression, withdrawn
 - Model size: unknown / 未確認
 - Open-source: unknown
 - Code / weights / license: unknown / unknown / unknown
 
 **概要（日本語）**
 
-LLM生成の双腕制御プログラムを固定し、逆運動学ソルバー設定だけを変えた場合の成功変化をシミュレーションで分析。
+【撤回】LLM生成の双腕制御プログラムにおける逆運動学ソルバー設定の依存を分析した旧稿。2026-12-30に評価実験の欠陥を理由として著者が撤回した。
 
 **主な貢献**
 
-引出しタスクで副目的変更により82.8%→47.5%。最初に候補が異なる問い合わせだけを復元する介入で失敗原因を追跡し、成功済み配置での回帰検証の必要性を示す。
+撤回済みv1の定量結果は検証済み研究成果として扱わない。履歴を残すため既存IDを保持。
 
 **確認記録**
 
-- Checked: 2026-12-22 · Review: verified
-- arXiv初稿日・著者・要旨を確認。 公開HTMLを取得し、要旨と関連手法・評価記述を照合。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+- Checked: 2026-12-31 · Review: needs-review
+- arXiv公開ページのCommentsと版履歴のwithdrawn表示で2026-12-30 v2の撤回を確認。理由は評価実験上の欠陥。旧v1の結果は無効な可能性があり数値を削除。現在のPDFリンクは撤回版のため登録しない。
 
 ### Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
 

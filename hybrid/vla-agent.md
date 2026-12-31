@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-82 records · Published date 降順（同日 ID 降順）
+84 records · Published date 降順（同日 ID 降順）
+
+### Interject: Measuring the Value of Interrupting a Robot Policy
+
+- ID: `HYBRID-0288`
+- Published: 2026-12-30
+- Authors: Ziying Song; Zejian Kang; Lei Yang; Lin Liu; Shaoqing Xu; Mingyu Ma; Helong Huang; Peiliang Wu; Caiyan Jia; Xiangru Huang; Chen Lv
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48327) · [PDF](https://arxiv.org/pdf/2612.48327) · [Code](https://github.com/modaxiansheng/Interject) · [Project](https://modaxiansheng.github.io/Interject-Project/)
+- Tags: Interject, frozen-VLA, intervention, counterfactual, evaluation
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+同一sim状態からVLAへ補正を加える分岐と中断しない分岐を同じ期限で比較し、自然回復による見かけの功績を除く。
+
+**主な貢献**
+
+LIBERO-PROでは失敗しそうな状態で再配置+9.0pp、成功しそうな状態−38.3pp。stall時−2.4pp（CI−8.3〜4.2）。task lookupや未見タスク対照を用いて監督の追加価値を測る。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。公式プロジェクトの到達確認。公式repo 8b91219a312e：analysis/の比較実装とライセンス確認。外部モデルの重みは別。 実装Apache-2.0 https://github.com/modaxiansheng/Interject/blob/8b91219a312e0acbfc1c7554188fcf5d11681575/LICENSE 。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation
+
+- ID: `HYBRID-0286`
+- Published: 2026-12-30
+- Authors: Yizhuo Wu; Bingxuan Li; Huan Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47921) · [PDF](https://arxiv.org/pdf/2612.47921) · [Project](https://premo-motion.github.io/)
+- Tags: PreMo, motion-tokenization, frozen-VLM, B-spline
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結VLMのテキスト生成前の隠れ表現から粗い手先経路を読み出し、幾何条件付き軽量方策で細かい軌道へ変換する。
+
+**主な貢献**
+
+任意のprefixで全軌道が復号できる階層B-spline。LIBERO同一VLM/harnessのテキストagent比+8.8pp、成功までの時間54%減。実機4タスク平均93.3%と報告。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式プロジェクトの到達確認。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### Code-Guided Policy Learning
 

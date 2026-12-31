@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-80 records · Published date 降順（同日 ID 降順）
+84 records · Published date 降順（同日 ID 降順）
+
+### When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models
+
+- ID: `VLA-0440`
+- Published: 2026-12-30
+- Authors: Xiyue Xu; Xuanhan Wang; Taotao Lu; Duo Peng; Pengpeng Zeng; Ying Cheng; Peng-Fei Zhang; Yinjie Lei; Jingkuan Song
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48454) · [PDF](https://arxiv.org/pdf/2612.48454)
+- Tags: COPC, object-shortcut, attention, training-free
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+訓練中に頻出した接触物体へ注意が偏り、言語指定外の物体に引かれる問題を、意味矛盾する指示への反応と対象groundingで診断する。
+
+**主な貢献**
+
+指示に依存しないsaliencyを抑制し対象の根拠で再配分する学習不要プラグイン。VLA/WAMのsimと実機の検証を報告。任意の方策への効果保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 要旨に論文と関係の確認できない自動リンク表記があり、プロジェクトとして登録しない。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment
+
+- ID: `VLA-0439`
+- Published: 2026-12-30
+- Authors: Chang Wu; Yuqi Zhu; Gang He; Jiahao Shi; Guancheng Quan; Kepeng Xu; Weiran Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48262) · [PDF](https://arxiv.org/pdf/2612.48262)
+- Tags: CR-VLA, compression, remote-deployment, visual-adapter
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+帯域制約で圧縮された映像から圧縮条件の特徴を抽出し、VLMと行動expertの条件を調整する。
+
+**主な貢献**
+
+清浄画像と中間特徴を整合する補助学習と圧縮priorの注入を組合せ、異なる圧縮度での操作をsim・実機で評価。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies
+
+- ID: `VLA-0438`
+- Published: 2026-12-30
+- Authors: Yunfei Feng; Chunyi Li; Shengyu Guo; Rui Qing; Jianbo Zhang; Zicheng Zhang; Xiaohong Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48206) · [PDF](https://arxiv.org/pdf/2612.48206) · [Code](https://github.com/ImagineerFeng/VisuoSelf) · [Project](https://imagineerfeng.github.io/VisuoSelfPage/)
+- Tags: VisuoSelf, self-recognition, visuomotor, benchmark
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+指令系列と観測により自分が操作する腕を他の腕から特定できるかを、視覚手掛かりの段階的除去と単独判定で検査する。
+
+**主な貢献**
+
+2592 simエピソード・27648ステップ、14 MLLMで比較。二択評価でよいモデルでも非自己腕単独を自己と受理する傾向。実機記録にも同傾向。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式プロジェクトの到達確認。公式repo 2d01c591f2b5：評価・生成コード確認。HF https://huggingface.co/datasets/ImagineerFeng/VisuoSelf にデータ（MITメタデータ）。データ・外部MLLM重みは別。 実装MIT https://github.com/ImagineerFeng/VisuoSelf/blob/2d01c591f2b5910c46ec57edcbca10939d948bf8/LICENSE 。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching
+
+- ID: `VLA-0434`
+- Published: 2026-12-30
+- Authors: Matthew H. Taylor; Hongzhan Yu; Sicun Gao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47505) · [PDF](https://arxiv.org/pdf/2612.47505)
+- Tags: flow-matching, Jacobian, robustness, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚条件の微小摂動がflow matchingによりサンプルされる行動chunkの分布に与える変化を局所的に解析する。
+
+**主な貢献**
+
+摂動方向・大きさと条件Jacobianから分布変化の局所境界を導き、LIBEROで観測される変化と比較。下流タスク成功率の保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 要旨の局所解析のみ。最悪ケースの大摂動や物理安全保証ではない。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### When and How to Apply Visual Instructions for Vision-Language-Action Models
 

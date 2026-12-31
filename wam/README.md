@@ -3,18 +3,33 @@
 
 [← データベース](../README.md)
 
-430 records · 正本: [papers.csv](../papers.csv)
+445 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 83 |
-| [dynamics](dynamics.md) | 58 |
-| [action-coupling](action-coupling.md) | 166 |
-| [planning](planning.md) | 70 |
-| [temporal-modeling](temporal-modeling.md) | 53 |
+| [world-representation](world-representation.md) | 87 |
+| [dynamics](dynamics.md) | 63 |
+| [action-coupling](action-coupling.md) | 169 |
+| [planning](planning.md) | 71 |
+| [temporal-modeling](temporal-modeling.md) | 55 |
 
 ## 論文
 
+- 2026-12-30 · [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](dynamics.md) · `WAM-0448`
+- 2026-12-30 · [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](world-representation.md) · `WAM-0447`
+- 2026-12-30 · [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](world-representation.md) · `WAM-0446`
+- 2026-12-30 · [S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](world-representation.md) · `WAM-0445`
+- 2026-12-30 · [Successor Targets for Representation Alignment in Decoder-Free World Models](temporal-modeling.md) · `WAM-0444`
+- 2026-12-30 · [Test-Time Morphology Adaptation for Shared Model-Based Control](dynamics.md) · `WAM-0443`
+- 2026-12-30 · [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](action-coupling.md) · `WAM-0442`
+- 2026-12-30 · [TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](dynamics.md) · `WAM-0441`
+- 2026-12-30 · [A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot](action-coupling.md) · `WAM-0440`
+- 2026-12-30 · [Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory](world-representation.md) · `WAM-0439`
+- 2026-12-30 · [IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner](action-coupling.md) · `WAM-0438`
+- 2026-12-30 · [TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation](temporal-modeling.md) · `WAM-0437`
+- 2026-12-30 · [SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models](planning.md) · `WAM-0436`
+- 2026-12-29 · [Outcome Testing and Grounding for Action-Conditioned Video World Models](dynamics.md) · `WAM-0435`
+- 2026-12-29 · [Pain as a Common Interface Between Failure Models and Robot Policies](dynamics.md) · `WAM-0434`
 - 2026-12-29 · [Auditing world models with limited controller access](planning.md) · `WAM-0433`
 - 2026-12-29 · [JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models](world-representation.md) · `WAM-0432`
 - 2026-12-29 · [On JEPA Isotropy](world-representation.md) · `WAM-0431`

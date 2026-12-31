@@ -3,17 +3,23 @@
 
 [← データベース](../README.md)
 
-186 records · 正本: [papers.csv](../papers.csv)
+192 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 82 |
-| [vla-wam](vla-wam.md) | 59 |
+| [vla-agent](vla-agent.md) | 84 |
+| [vla-wam](vla-wam.md) | 61 |
 | [wam-agent](wam-agent.md) | 27 |
-| [vla-wam-agent](vla-wam-agent.md) | 18 |
+| [vla-wam-agent](vla-wam-agent.md) | 20 |
 
 ## 論文
 
+- 2026-12-30 · [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](vla-wam.md) · `HYBRID-0289`
+- 2026-12-30 · [Interject: Measuring the Value of Interrupting a Robot Policy](vla-agent.md) · `HYBRID-0288`
+- 2026-12-30 · [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](vla-wam-agent.md) · `HYBRID-0287`
+- 2026-12-30 · [PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation](vla-agent.md) · `HYBRID-0286`
+- 2026-12-30 · [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](vla-wam-agent.md) · `HYBRID-0285`
+- 2026-12-29 · [Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO](vla-wam.md) · `HYBRID-0284`
 - 2026-12-29 · [Selection Regret: Validating Automatic Evaluators for Robot Policies](vla-wam.md) · `HYBRID-0283`
 - 2026-12-29 · [Code-Guided Policy Learning](vla-agent.md) · `HYBRID-0282`
 - 2026-12-29 · [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](wam-agent.md) · `HYBRID-0281`

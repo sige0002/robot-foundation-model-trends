@@ -3,7 +3,57 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-18 records · Published date 降順（同日 ID 降順）
+20 records · Published date 降順（同日 ID 降順）
+
+### Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies
+
+- ID: `HYBRID-0287`
+- Published: 2026-12-30
+- Authors: Weifeng Lin; Xuecheng Wu; Ruiqi Yan; Chaojun Ni; Haotian Hou; Ganlong Zhao; Yuning Zhang; Yufei Liu; Hao Li; Huangxuan Lin; Xuanyao Tian; Yitao Huang; Siyuan Huang; Jianbo Liu; Xiaogang Wang; Hongsheng Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47935) · [PDF](https://arxiv.org/pdf/2612.47935)
+- Tags: Reflex-RUA, ReflexWAM, fast-slow, judge, harness-evolution
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+高速WAMとVLM駆動の3D操作枝を使い分け、軽量advisorが指示を調整しjudgeが異常時に上位を呼ぶ。失敗ログからharnessとwrapperも改善する。
+
+**主な貢献**
+
+RoboDojo全5軸でTurbo成功80.1%・進行83.5、Flash71.5%・77.6。推定API費$3.42/$1.52対HexaShell$5.02。高速枝のみ29.8%、advisorなし72.3%、judgeなし75.7%（同著者ablation）。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 表の外部比較モデル・baselineのGitHubは当該Reflex-RUAの公開実装と区別。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks
+
+- ID: `HYBRID-0285`
+- Published: 2026-12-30
+- Authors: Dooyeol Koh; Yeong Sang Park; Jieyeon Woo; Yerin Kim; Sungho Jung; Chang-Hyun Kim; Byungtae Ahn; Jae-Won Im; Jeong-Jung Kim
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47917) · [PDF](https://arxiv.org/pdf/2612.47917)
+- Tags: RoGeTA, real2sim2real, agent-harness, skill-library
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物理scene virtualizationと高位LLM/VLM計画・監視、通常制御とVLA/IL/RLのスキルを統合する階層実行基盤。
+
+**主な貢献**
+
+タスク抽出、仮想化、動作実行を接続。著者Living Labの移動双腕で片付け・リサイクル・配送を評価し90%超と報告。実機全般の成功保証ではない。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications
 

@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-119 records · Published date 降順（同日 ID 降順）
+122 records · Published date 降順（同日 ID 降順）
+
+### BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces
+
+- ID: `VLA-0437`
+- Published: 2026-12-30
+- Authors: Weidong Wang; Yifan Han; Ruojiang Bai; Lu Yin; Hanqing Wang; Weiyu Guo; Qianyi Cai; Keyu Zhu; Weiqing Shen; Wenzhao Lian
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47872) · [PDF](https://arxiv.org/pdf/2612.47872) · [Project](https://basismerge.github.io/)
+- Tags: BasisMerge, continual-learning, low-rank, singular-subspaces
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+共通基盤から得た複数のVLA更新を低ランク容量内で統合し、既存方策が利用していた応答を保つ。
+
+**主な貢献**
+
+既存更新の主要左右特異部分空間を保護して残差を最小二乗で計算し、個別action headと適合する実行枝を復元。LIBERO/Plus・RoboTwin・実機で評価。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式プロジェクトの到達確認。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### AirDive: Selective Corrections for Frozen Robot Policies
+
+- ID: `VLA-0436`
+- Published: 2026-12-30
+- Authors: Ziying Song; Wanshui Gan; Lei Yang; Lin Liu; Zirui Li; Zhuoran Xu; Caiyan Jia; Chen Lv
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47757) · [PDF](https://arxiv.org/pdf/2612.47757) · [Code](https://github.com/modaxiansheng/AirDive) · [Project](https://modaxiansheng.github.io/AirDive/)
+- Tags: AirDive, selective-correction, paired-evaluation, frozen-policy
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+凍結方策に対し同じ初期状態から補助動作の有無を評価し、救済と悪化の差で補助対象を選ぶ。
+
+**主な貢献**
+
+LIBERO-PROのπ0.5で27中7タスク補助57.8→78.2%、全タスク補助71.4%。比較する方策に適合させたリストで方策間差も変化し、補助条件の公平な比較が必要。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。公式プロジェクトの到達確認。公式repo 65476d3e412a：airdive/・実験コードと自作実装のライセンス確認。外部方策・simは別。 実装Apache-2.0 https://github.com/modaxiansheng/AirDive/blob/65476d3e412a2cd7e0a09214203d1d22a972c61b/LICENSE 。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation
+
+- ID: `VLA-0433`
+- Published: 2026-12-29
+- Authors: Shaokai Wu; Yong Deng; Zeyu Huang; Yubo Dong; Yue Ding; He Zhang; Hongtao Lu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47340) · [PDF](https://arxiv.org/pdf/2612.47340)
+- Tags: HY-VLA-Geo, Clean2Random, contact, stereo, chunk-alignment
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+白い机のデモだけでは支持面高さ・外観・接触時の誤差を識別しにくい問題を、VLM構造を変えずに幾何損失と軌道蒸留で扱う。
+
+**主な貢献**
+
+高さ輸送、外観変化の軌道蒸留、重複chunkの共有ノイズ、接触前のhorizon切替を組み合わせる。RoboTwin 50タスク・2500共通初期状態で同著者の整合済み比較66.40→79.08%（未整合60.40%）。ターゲットデモなしのシミュレーション。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations
 
@@ -408,7 +483,7 @@ LLMが重み編集規則をコードとして生成し、清浄画像と変化�
 ### Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations
 
 - ID: `VLA-0384`
-- Published: 2026-12-22
+- Published: 2026-12-22 · Updated: 2026-12-30
 - Authors: Jie Zhang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.36489) · [PDF](https://arxiv.org/pdf/2612.36489)
@@ -423,12 +498,12 @@ LLMが重み編集規則をコードとして生成し、清浄画像と変化�
 
 **主な貢献**
 
-挿入2タスク4アームのデモを調査し、flagされた905件中677件に頑健な代替を確認。Square-IIWAで380/1000件を修復し物理摂動下BC58.0→80.3%（シミュレーション）。
+挿入2タスク4アームのデモを調査し、flagされた905件中677件に頑健な代替を確認。Square-IIWAで380/1000件を修復し物理摂動下BC58.0→80.3%（シミュレーション）。 v2追加比較：同一配置・source比の10seedで再検査なし70.2%、あり79.7%（物理摂動+9.5pp）。
 
 **確認記録**
 
-- Checked: 2026-12-23 · Review: verified
-- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公開コード・重み・実装ライセンスは個別未確認（unknown）。
+- Checked: 2026-12-31 · Review: verified
+- arXiv書誌・初稿日・著者・要旨を確認。 公開HTMLを取得し、関連する手法・評価記述を照合。全比較の追試なし。 公開コード・重み・実装ライセンスは個別未確認（unknown）。 12/31：v2 12/30の要旨とnominal/mass&amp;friction/impulse/CoMの10seed再検査表を確認。元の5seed比較と区別。
 
 ### HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation
 

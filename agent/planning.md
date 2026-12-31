@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-36 records · Published date 降順（同日 ID 降順）
+39 records · Published date 降順（同日 ID 降順）
+
+### Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
+
+- ID: `AGENT-0344`
+- Published: 2026-12-30
+- Authors: Liwei Zhu; Sen Wang; Leyan Zhou; Yunfei Bao; Miao Kang; Jie Wang; Sanping Zhou
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49133) · [PDF](https://arxiv.org/pdf/2612.49133) · [Project](https://Liwei-Zhu.github.io/A2G/)
+- Tags: A2G, offline-agent, policy-graph, VLN
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+複数agentによる推論と失敗分析を事前に行い、実行時に新たな上位plannerを呼ばなくても観測に応じて分岐する方策グラフへ変換する。
+
+**主な貢献**
+
+R2R-CE訓練split5%使用で単眼Val-Unseen成功82.1%。固定graphだが実行分岐は観測に依存。G1実機コード等の公開予告は実物確認と区別。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。公式プロジェクトの到達確認。 公式repo https://github.com/Liwei-Zhu/A2G はREADME・プロジェクトサイト素材等で、READMEは実装・グラフ・重みの将来公開を予告。現在の公開実装と区別。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### ThinkTime-Bench: How Fast Must a Robot Think?
+
+- ID: `AGENT-0339`
+- Published: 2026-12-30
+- Authors: Junheng Liang; Yuhang Yao; Tianyu Shi; Noah Feng; Pengbin Feng; Anna Min; Yuxuan Li; Xian Wang; Yuyi Zhi; Yujia Zhang; Zeyu Wang; Dangen She; Junfan Zhu; Xiaotong Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.48092) · [PDF](https://arxiv.org/pdf/2612.48092) · [Code](https://github.com/Vincent-Leon/ThinkTime-Bench) · [Project](https://vincent-leon.github.io/ThinkTime-Bench/)
+- Tags: ThinkTime-Bench, inference-latency, real-time-evaluation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / unknown / unspecified
+
+**概要（日本語）**
+
+推論中も時間が進むシミュレーションで、モデル呼出し時間を課したときの操作性能を意思決定の品質と時間効率に分ける。
+
+**主な貢献**
+
+同一GPU想定の1分予算で毎回熟考する方式のスコア保持39–64%。従来の停止中の推論から時間制約スコアを近似（MAE0.005–0.031）。ハードウェア実機の測定とは別。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。公式プロジェクトの到達確認。公式repo f78d65e965b4：exp/の実装を確認。リポジトリに明示ライセンスファイル・READMEのライセンス記述を確認できず。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+
+### CellRUA: A shared runtime for industrial robot-use agents
+
+- ID: `AGENT-0335`
+- Published: 2026-12-30
+- Authors: Fan Mo; Yichen Jiang; Tian Lyu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.47752) · [PDF](https://arxiv.org/pdf/2612.47752)
+- Tags: CellRUA, industrial-runtime, scheduling, calibration, evidence
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+工場セルの複数ジョブを対象に、割当と任意の再計測・工程別の完了報告受理を統合する共有実行環境。
+
+**主な貢献**
+
+MuJoCo三腕144ボードで期日優先1215/1728→rollout1250/1728。queue-aware計測で同数納期内かつ39回減。製品群間で+61と−26のトレードオフ。実時間保証・実機安全は未検証。
+
+**確認記録**
+
+- Checked: 2026-12-31 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。公開HTMLの関連手法・評価記述を照合（全節の再検証ではない）。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
 
 ### WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
 
