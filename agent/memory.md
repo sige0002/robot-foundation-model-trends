@@ -3,7 +3,32 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-34 records · Published date 降順（同日 ID 降順）
+35 records · Published date 降順（同日 ID 降順）
+
+### Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations
+
+- ID: `AGENT-0348`
+- Published: 2026-12-31
+- Authors: Sheng Wang; Yong Yin; Yiyang Yu; Yanxi Lu; Guangrui Shen; Yingzhe Li; Yuanjun Sun; Guanxiong Sun; Qing Yu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49828) · [PDF](https://arxiv.org/pdf/2612.49828)
+- Tags: demonstration-to-text, proprioception, code-agent, RoboCasa
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+TermiAgent-RSIは人の遠隔操作記録を評価前にテキスト知識化し、関連ページを検索してコード実行し、固有受容から滑り・停止を検知する。
+
+**主な貢献**
+
+モデル重みを更新せずRoboCasa365 leaderboard93.2%、未実演16課題93.3%と著者報告。知識抽出用実演あり、実機結果ではない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
 
 ### MEMI: Reverse-Engineering What Robots Should Remember
 

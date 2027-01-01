@@ -3,18 +3,32 @@
 
 [← データベース](../README.md)
 
-445 records · 正本: [papers.csv](../papers.csv)
+459 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [world-representation](world-representation.md) | 87 |
-| [dynamics](dynamics.md) | 63 |
-| [action-coupling](action-coupling.md) | 169 |
-| [planning](planning.md) | 71 |
+| [world-representation](world-representation.md) | 90 |
+| [dynamics](dynamics.md) | 64 |
+| [action-coupling](action-coupling.md) | 175 |
+| [planning](planning.md) | 75 |
 | [temporal-modeling](temporal-modeling.md) | 55 |
 
 ## 論文
 
+- 2026-12-31 · [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](action-coupling.md) · `WAM-0462`
+- 2026-12-31 · [Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens](action-coupling.md) · `WAM-0461`
+- 2026-12-31 · [Reversed Action Effects in Driving World Models](dynamics.md) · `WAM-0460`
+- 2026-12-31 · [Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most](planning.md) · `WAM-0459`
+- 2026-12-31 · [L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation](planning.md) · `WAM-0458`
+- 2026-12-31 · [From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources](world-representation.md) · `WAM-0457`
+- 2026-12-31 · [KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models](action-coupling.md) · `WAM-0456`
+- 2026-12-31 · [From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies](action-coupling.md) · `WAM-0455`
+- 2026-12-31 · [One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models](world-representation.md) · `WAM-0454`
+- 2026-12-31 · [FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning](planning.md) · `WAM-0453`
+- 2026-12-30 · [Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning](world-representation.md) · `WAM-0452`
+- 2026-12-30 · [ASTER: Interaction Pretraining for Video World Simulator](action-coupling.md) · `WAM-0451`
+- 2026-12-30 · [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](action-coupling.md) · `WAM-0450`
+- 2026-12-30 · [Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA](planning.md) · `WAM-0449`
 - 2026-12-30 · [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](dynamics.md) · `WAM-0448`
 - 2026-12-30 · [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](world-representation.md) · `WAM-0447`
 - 2026-12-30 · [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](world-representation.md) · `WAM-0446`

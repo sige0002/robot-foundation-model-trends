@@ -3,7 +3,107 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-50 records · Published date 降順（同日 ID 降順）
+54 records · Published date 降順（同日 ID 降順）
+
+### The Weight of Intelligence: How Many Experts Does a Robot Need?
+
+- ID: `AGENT-0357`
+- Published: 2026-12-31
+- Authors: Zaijia Yang; Chuanrui Zhang; Dikai Liu; Lu Shi; Ruihua Zhang; Duomin Wang; Ziwei Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51082) · [PDF](https://arxiv.org/pdf/2612.51082) · [Code](https://github.com/NVlabs/USDCraft/tree/woi-rua) · [Project](https://nvlabs.github.io/USDCraft/woi-rua/)
+- Tags: MoE, expert-pruning, local-inference, RUA
+- Model size: 763B base
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+ロボット実行中のexpert選択頻度で低頻度MoE expertを削除し、追加学習なしにローカル推論を軽量化する。
+
+**主な貢献**
+
+DeepSeek 763B元500 sim試行57.6→56.0%（2/3 expert削除）、メモリ140→51GB。別の1bit構成はRTX5090 32GBで60token/s。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 著者公式projectページ確認。 公式woi-rua branchにharness/tools、Apache-2.0（LICENSE）。上流DeepSeek MIT別、pruned配布重みは未確認。 独立追試なし。
+
+### DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation
+
+- ID: `AGENT-0353`
+- Published: 2026-12-31
+- Authors: Shuaijie Li; Zezhi Liu; Jiaxing Yin; Hanqian Luo; Deyun Qin; Yupeng Zhou; Yongchun Fang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50100) · [PDF](https://arxiv.org/pdf/2612.50100)
+- Tags: tactile, in-context-learning, dexterous, phase
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+同期実演の画像・触覚・動作を工程別の指示・参照・toolとして保存し、実行時agentが生の触覚を工程に応じ解釈する。
+
+**主な貢献**
+
+Bench2Dex78episodeで88.5%（RoboRSI報告25.6%）、DexJoCo2の11選択課題220対評価で90.5%対視覚のみ87.3%。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent
+
+- ID: `AGENT-0351`
+- Published: 2026-12-31
+- Authors: Yubo Wang; Yunkai Ma; Fengshui Jing
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49932) · [PDF](https://arxiv.org/pdf/2612.49932) · [Code](https://github.com/AsakiSamaa/InsertHarness)
+- Tags: insert, active-contact, verification, recovery, force
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / unknown / open-source
+
+**概要（日本語）**
+
+挿入停止を噛み込みか着座か判断するため、力と変位のprobe履歴を凍結VLMが利用する接触interface。
+
+**主な貢献**
+
+3種sim connectorで同一9開始の瞬時力0/9、動作履歴3/9、位相付きraw8/9、構造化9/9。18新規開始14/18成功、着座確認13/14。ハード実証ではない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 公式実装の新規コード部分はMIT（LICENSE、上流コード・asset別条項）。重み未確認。 HTMLの評価と同一開始の介入比較を確認。18開始の評価はsimのみ。接触・着座の実機安全保証なし。 独立追試なし。
+
+### Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents
+
+- ID: `AGENT-0350`
+- Published: 2026-12-31
+- Authors: Yifan Wang; Zekun Wu; Kleyton Da Costa; Clara Crommen; Hana Emma Hadidi; Philip Colin Treleaven; Adriano Koshiyama
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49914) · [PDF](https://arxiv.org/pdf/2612.49914)
+- Tags: driver-synthesis, simulator-validation, robot-API
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+MJCF/URDFからLLMが運動・知覚tool用driverを生成し、simの固定test harnessで修正する。
+
+**主な貢献**
+
+8機種の構造検証とsmoke testで平均2.98ドル、7.8分。7モデル全てが生成APIを操作できるが自己生成し検証を通せたのは3つ。実機driverの安全保証ではない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 要旨の匿名artifact https://anonymous.4open.science/r/auto-adapter-2521 は公開を主張するが実体未確認。 独立追試なし。
 
 ### AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI
 

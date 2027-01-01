@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-27 records · Published date 降順（同日 ID 降順）
+28 records · Published date 降順（同日 ID 降順）
+
+### When Does Prediction Help Planning? A Survey of World Models for Language Agents
+
+- ID: `HYBRID-0296`
+- Published: 2026-12-31
+- Authors: Tusher Bhomik; Soumik Bhattacharjee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51004) · [PDF](https://arxiv.org/pdf/2612.51004)
+- Tags: survey, prediction-vs-planning, selection
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+言語agentにおける世界モデル126研究を分類し、予測評価と下流意思決定の関係を比較。
+
+**主な貢献**
+
+41研究1431対からの探索的統合。非同点の該当26研究平均一致75%、小予測差では17研究57%。予測score最上位が下流最上位に一致する割合46%（14研究）。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
 
 ### Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement
 

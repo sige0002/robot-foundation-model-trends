@@ -3,17 +3,25 @@
 
 [← データベース](../README.md)
 
-192 records · 正本: [papers.csv](../papers.csv)
+200 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [vla-agent](vla-agent.md) | 84 |
-| [vla-wam](vla-wam.md) | 61 |
-| [wam-agent](wam-agent.md) | 27 |
+| [vla-agent](vla-agent.md) | 90 |
+| [vla-wam](vla-wam.md) | 62 |
+| [wam-agent](wam-agent.md) | 28 |
 | [vla-wam-agent](vla-wam-agent.md) | 20 |
 
 ## 論文
 
+- 2026-12-31 · [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](vla-wam.md) · `HYBRID-0297`
+- 2026-12-31 · [When Does Prediction Help Planning? A Survey of World Models for Language Agents](wam-agent.md) · `HYBRID-0296`
+- 2026-12-31 · [TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents](vla-agent.md) · `HYBRID-0295`
+- 2026-12-31 · [ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies](vla-agent.md) · `HYBRID-0294`
+- 2026-12-31 · [ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation](vla-agent.md) · `HYBRID-0293`
+- 2026-12-31 · [Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation](vla-agent.md) · `HYBRID-0292`
+- 2026-12-31 · [RoGE: Benchmarking Robot Adaptation in a Changing World](vla-agent.md) · `HYBRID-0291`
+- 2026-12-31 · [DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation](vla-agent.md) · `HYBRID-0290`
 - 2026-12-30 · [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](vla-wam.md) · `HYBRID-0289`
 - 2026-12-30 · [Interject: Measuring the Value of Interrupting a Robot Policy](vla-agent.md) · `HYBRID-0288`
 - 2026-12-30 · [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](vla-wam-agent.md) · `HYBRID-0287`
@@ -44,7 +52,7 @@
 - 2026-12-24 · [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](vla-agent.md) · `HYBRID-0262`
 - 2026-12-23 · [Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](vla-agent.md) · `HYBRID-0261`
 - 2026-12-23 · [O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video](vla-wam.md) · `HYBRID-0260`
-- 2026-12-23 · [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](vla-wam.md) · `HYBRID-0259`
+- 2026-12-23 · [Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination](vla-wam.md) · `HYBRID-0259`
 - 2026-12-23 · [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](vla-wam.md) · `HYBRID-0258`
 - 2026-12-23 · [RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation](vla-agent.md) · `HYBRID-0257`
 - 2026-12-23 · [ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency](vla-wam.md) · `HYBRID-0256`

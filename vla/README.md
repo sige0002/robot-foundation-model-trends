@@ -3,18 +3,32 @@
 
 [← データベース](../README.md)
 
-341 records · 正本: [papers.csv](../papers.csv)
+355 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [perception-representation](perception-representation.md) | 84 |
+| [perception-representation](perception-representation.md) | 87 |
 | [reasoning-system2](reasoning-system2.md) | 17 |
-| [action-system1](action-system1.md) | 87 |
-| [memory-temporal](memory-temporal.md) | 31 |
-| [adaptation](adaptation.md) | 122 |
+| [action-system1](action-system1.md) | 91 |
+| [memory-temporal](memory-temporal.md) | 34 |
+| [adaptation](adaptation.md) | 126 |
 
 ## 論文
 
+- 2026-12-31 · [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](adaptation.md) · `VLA-0455`
+- 2026-12-31 · [CFG-DAgger: Learning from Corrections, Steering Away from Mistakes](adaptation.md) · `VLA-0454`
+- 2026-12-31 · [Splice: Vision-Language Models Share Perception, Not Reasoning](perception-representation.md) · `VLA-0453`
+- 2026-12-31 · [PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation](adaptation.md) · `VLA-0452`
+- 2026-12-31 · [StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies](memory-temporal.md) · `VLA-0451`
+- 2026-12-31 · [RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory](memory-temporal.md) · `VLA-0450`
+- 2026-12-31 · [Serving {\\pi}0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes](action-system1.md) · `VLA-0449`
+- 2026-12-31 · [FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift](adaptation.md) · `VLA-0448`
+- 2026-12-31 · [Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing](perception-representation.md) · `VLA-0447`
+- 2026-12-31 · [MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera](memory-temporal.md) · `VLA-0446`
+- 2026-12-31 · [A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](action-system1.md) · `VLA-0445`
+- 2026-12-31 · [When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection](perception-representation.md) · `VLA-0444`
+- 2026-12-30 · [Ora: Real-Time, Long-Context Robot Intelligence](action-system1.md) · `VLA-0443`
+- 2026-12-30 · [PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation](action-system1.md) · `VLA-0442`
 - 2026-12-30 · [AnthroVLA: Towards Human-Like Whole-Body Intelligence](action-system1.md) · `VLA-0441`
 - 2026-12-30 · [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](perception-representation.md) · `VLA-0440`
 - 2026-12-30 · [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](perception-representation.md) · `VLA-0439`

@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-54 records · Published date 降順（同日 ID 降順）
+57 records · Published date 降順（同日 ID 降順）
+
+### Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents
+
+- ID: `AGENT-0358`
+- Published: 2026-12-31
+- Authors: Qingxiang Zhu; Junjie Lu; Chuheng Zhang; Yaowei Zheng; Chonghan Liu; Ge Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51095) · [PDF](https://arxiv.org/pdf/2612.51095)
+- Tags: spatial-noise, visual-feedback, robustness, coding-agent
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+コード生成型RUAでdepth/カメラ変換に由来する目標位置の欠落・系統偏差に対する耐性をsim比較する。
+
+**主な貢献**
+
+短い増分移動と視覚再観測による修正を説明候補として挙げる。ロボット実機校正の不要性や因果的改善は未証明。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees
+
+- ID: `AGENT-0355`
+- Published: 2026-12-31
+- Authors: Yoshihiro Sato; Sunhwi Kang; Katsushi Ikeuchi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50728) · [PDF](https://arxiv.org/pdf/2612.50728) · [Code](https://github.com/katsushi-ikeuchi/LFO-BTG)
+- Tags: behavior-tree, skill-library, contact-state, typed-DAG
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / available / unspecified
+
+**概要（日本語）**
+
+VLMの確率的計画から型付きDAGを生成し、既存GaP runtimeとLfO接触状態・把持理論に基づく技能で実行する。
+
+**主な貢献**
+
+人の実演なしのbottle transfer、pick-handover-insertの技能構成。動画を使った自己修正3 subgraph 2–3 turnと元GaP27 API callsの比較。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 公式実装とREADMEが示すSAC把持policy重みmodels/active\_size.zipをgit treeで確認。全体ライセンス明記未発見。上流GaP・技能モデル条項は別。 独立追試なし。
+
+### What Can a Robot Teach Itself in Simulation Between Real-World Trials?
+
+- ID: `AGENT-0349`
+- Published: 2026-12-31
+- Authors: Jie Lu; Wei Bai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49850) · [PDF](https://arxiv.org/pdf/2612.49850)
+- Tags: physical-RSI, simulation, curriculum, real-robot
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+通常課題に合格した組立controllerに対し、LLMがsimで新しい不安定構造を生成・診断しコードを更新する。
+
+**主な貢献**
+
+6独立runの凍結プログラムが初見崩壊リスク構造15/24、元・preset/random条件0/28。実機の2改訂プログラム7/12対元0/6。物理試験間のsim改善。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTML表: starting/preset/random計28 at-risk試行、agent生成カリキュラム24試行。full vs rule removedは16/18 vs0/18のsim比較。実機は2プログラムのみ。 独立追試なし。
 
 ### Can Large Language Models Directly Construct Neural Robot Policies?
 

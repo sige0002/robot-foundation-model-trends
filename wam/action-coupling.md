@@ -3,7 +3,157 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-169 records · Published date 降順（同日 ID 降順）
+175 records · Published date 降順（同日 ID 降順）
+
+### LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+
+- ID: `WAM-0462`
+- Published: 2026-12-31
+- Authors: Ciem Cornelissen; Sam Leroux; Pieter Simoens
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51122) · [PDF](https://arxiv.org/pdf/2612.51122)
+- Tags: JEPA, latent-action, unlabeled-video, lightweight, change-target
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+ラベルなし動画から離散変化codeを逆モデルで学び、潜在世界モデルを事前学習して少数の真の行動ラベルで接続する。
+
+**主な貢献**
+
+4benchmarkでラベル1% episode平均75%計画成功、全ラベルLeWM64–66%。背景写真固有のshortcutには可視差分の第二目的を導入。DINO-WM比計画70倍以上高速と報告。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTML表1: 1%ラベル LaFreeWM75.3%、LeWM66.0%、PushT53.4 vs16.6%。背景写真は表2、追加motion targetあり/なしで評価。RoboTwin実機やVAEの次元崩壊の実証ではない。 独立追試なし。
+
+### Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens
+
+- ID: `WAM-0461`
+- Published: 2026-12-31
+- Authors: Jun Liu; Yixun Hu; Weihao Zeng; Zhenjiang Fan; Dajie Sun; Zhenglun Kong; Peiyan Dong; Wenbin Zhang; Geng Yuan; Hao Tang; Xue Lin; Yanzhi Wang; Dong Huang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51037) · [PDF](https://arxiv.org/pdf/2612.51037)
+- Tags: language-grounding, attention-intervention, video-token, WAM
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+公開WAMの言語条件を層・query種類別に遮断し、動画hidden stateを入れ替えて言語が行動へ伝わる経路を調べる。
+
+**主な貢献**
+
+Cosmos3 Nano RoboLab120課題で層7–13の言語を動画queryから隠すと11%、action queryだけ40%。他2モデルでも同種の経路。attention量と機能を区別。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTML query別遮断表: Nano35.4%既定、window2動画query11.2%、action query39.6%。FLUX3 40.0→25.8/40.8、Praxis1 45.0→9.6/43.8。対象モデルに限る。 独立追試なし。
+
+### KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models
+
+- ID: `WAM-0456`
+- Published: 2026-12-31
+- Authors: Chupeng Liu; Jialin Liu; Zijun Qiu; Yinchen Tian; Yantong Hao; Runkai Zhao; Weijian Xie; Donghui Shen; Zhichao Ye; Nan Wang; Weidong Cai; Guofeng Zhang; Haomin Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49933) · [PDF](https://arxiv.org/pdf/2612.49933)
+- Tags: kinematics, 3D-velocity, occlusion, MoT
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画・depthと行動branch間に橋渡しqueryを置き、順運動学によるgripper表面点の3D速度で教師付けする。
+
+**主な貢献**
+
+LIBERO-Occの遮蔽条件、RoboTwin2平均92.73%と報告。実行時action-only推論。学習時のdepth・関節軌跡を実行時入力条件と混同しない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 著者リンク https://github.com/ViTracing/research-kinebridge-wam は取得不可。コード・重み・ライセンス未確認。 独立追試なし。
+
+### From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies
+
+- ID: `WAM-0455`
+- Published: 2026-12-31
+- Authors: Chupeng Liu; Jialin Liu; Buqing Nie; Runkai Zhao; Yinchen Tian; Yicheng Zhu; Haoxiang Yang; Zihao Yuan; Weidong Cai; Guofeng Zhang; Haomin Liu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49918) · [PDF](https://arxiv.org/pdf/2612.49918)
+- Tags: consequence, action-latent, test-time-adaptation, controller-mismatch
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+指令chunkの潜在に実現した手先運動・gripper状態の教師を与え、凍結方策の実行時に結果差から小型adapterを更新する。
+
+**主な貢献**
+
+意図結果と実現結果の乖離をlatentへ戻し、4 LIBERO suiteのランダムcontroller擾乱でFastWAM+16.0pt、π0.5+7.3pt。無擾乱・実機は別条件。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTML表と要旨: 擾乱下FastWAM +16.0pt、π0.5 +7.3pt。無擾乱ではFastWAM95.28→95.18%、π0.5 96.50→96.20%（CGAE+TTCA）。実機未確認。 独立追試なし。
+
+### ASTER: Interaction Pretraining for Video World Simulator
+
+- ID: `WAM-0451`
+- Published: 2026-12-30
+- Authors: Haoyang Li; Yu-Wei Chao; Zhaoshuo Li; Jinwei Gu; Tsung-Yi Lin; Ming-Yu Liu; Shuran Song; Kaichun Mo
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49319) · [PDF](https://arxiv.org/pdf/2612.49319)
+- Tags: video-world-simulator, 3D-motion, interaction-pretraining, cross-domain
+- Model size: 8B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+駆動物体上の3D点運動とカメラ幾何を共通行動条件にし、13種類の人間・ロボット・simデータで動画世界モデルを学習。
+
+**主な貢献**
+
+作用主体の運動を指定し結果のみ予測する共通interface。平均動画予測誤差19.3%減、painting/cuttingの動画内接触73%対text条件17%。実行制御成功とは別。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control
+
+- ID: `WAM-0450`
+- Published: 2026-12-30
+- Authors: Zuojin Tang; Yunchuan Peng; Jingzhou You; Zeyu Guo; Yechi Liu; Renwen Cui; Siyi Lang; Feifan Luo; Haisen He; Tiancai Jiao; Yifan Bai; Xizhou Bu; Bin Liu; De Ma; Zhengqin Lai; Xinpan Meng; Haoyun Liu; Zihao Liu; Songlin Dong; De Cheng; Zhijie Kang; Hanqi Zhang; Chunsen Huang; Gangcheng Zhang; Xinyuan Chang; Zhiheng Ma; Gang Pan
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49308) · [PDF](https://arxiv.org/pdf/2612.49308)
+- Tags: latent-action, cross-embodiment, video-pretraining, scaling
+- Model size: 1B–14B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+人間一人称映像・ロボット・シミュレーションの行動ラベルなし約21,968時間から2フレーム間の連続潜在行動を学ぶ。
+
+**主な貢献**
+
+固定潜在次元の1–14B系列について学習初期のスケーリングと後期の指標差を評価。凍結潜在行動のオフライン教師がWMの動作再現とVLA/WAMの制御を支援する。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 arXivがリンクする公式候補 https://github.com/primotion-ai/OpenLAM を確認試行したが取得不可。重み・実装ライセンス未確認。HTML取得不可のため要旨範囲。 独立追試なし。
 
 ### WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model
 

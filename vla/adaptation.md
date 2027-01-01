@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-122 records · Published date 降順（同日 ID 降順）
+126 records · Published date 降順（同日 ID 降順）
+
+### It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers
+
+- ID: `VLA-0455`
+- Published: 2026-12-31
+- Authors: Zengyi Wo; Yukang Cao; Shiyu Zhang; Zeyu Lou; Chengjing Yuan; Wende Tan; ZY Cui; Jingkang Yang; Shiqi Yang; Liang Wang; Chenyang Si
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51119) · [PDF](https://arxiv.org/pdf/2612.51119)
+- Tags: DAgger, failure-replay, proactive-reactive, physical-RSI
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗を再生して誤り前の予防と誤り発生時の回復を別々に教師化し、再生部分と局所的欠陥をmaskして学習する。
+
+**主な貢献**
+
+RoboTwin2 50課題で2round後Clean70.68→83.28%、Random43.74→57.14%。物理5課題平均14→67→84%。元状態再現・人的介入の条件に依存。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### CFG-DAgger: Learning from Corrections, Steering Away from Mistakes
+
+- ID: `VLA-0454`
+- Published: 2026-12-31
+- Authors: Xi Zhang; Caicheng Wang; Ziyuan Qin; Shuo Li; Zipeng Ye; Jie Hu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51021) · [PDF](https://arxiv.org/pdf/2612.51021)
+- Tags: CFG, failed-rollouts, DAgger, flow-policy
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗直前からの負例と必要な遠隔修正を分けて収集し、正負条件付きflow方策のclassifier-free guidanceで誤り方向を避ける。
+
+**主な貢献**
+
+RoboTwin7課題で遠隔修正0%でもSFT比+7.50pt、25%修正では78.14%対HG-DAgger71.79%・RECAP70.14%。100%修正条件では同程度。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation
+
+- ID: `VLA-0452`
+- Published: 2026-12-31
+- Authors: Jian Liu; Shujuan Chen; Jian Xiao; Junyao Song; Yuchang Zhu; Na Zhao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50682) · [PDF](https://arxiv.org/pdf/2612.50682) · [Project](https://cnjianliu.github.io/PoseAdapt/)
+- Tags: object-pose, 6DoF, 3D, test-time-optimization
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+物体の6DoF poseを3D visuomotor方策の明示条件とし、実行時最適化で未見の物体・ロボット配置に適合させる。
+
+**主な貢献**
+
+局所的に自然な行動と大域的な相対幾何の不整合を扱う。benchmarkと実機評価を実施。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 著者公式projectページ確認。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift
+
+- ID: `VLA-0448`
+- Published: 2026-12-31
+- Authors: Jingliang Gu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50536) · [PDF](https://arxiv.org/pdf/2612.50536)
+- Tags: flow-matching, online-distillation, nested-drift, DAgger
+- Model size: student 0.45B / 0.24B
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動chunk内のODE誤差と外側閉ループ状態ずれを同時に扱うオンライン蒸留。連続時刻速度と共有noiseの全軌跡を教師と合わせる。
+
+**主な貢献**
+
+自律評価でSmolVLA0.45B LIBERO81.15→97.30%、CALVIN-D 2.534→4.514、実機Piper3課題61.7→80.0%。追加推論moduleなし。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTML表：0.45B 100M trainable、0.24B 37M。π0.5 teacher LIBERO97.00%、両loss統合97.30%。CALVIN平均連続成功数であり百分率ではない。 独立追試なし。
 
 ### BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces
 

@@ -3,7 +3,32 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-61 records · Published date 降順（同日 ID 降順）
+62 records · Published date 降順（同日 ID 降順）
+
+### DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models
+
+- ID: `HYBRID-0297`
+- Published: 2026-12-31
+- Authors: Junyu Zhang; Mingtong Zhang; Runpei Dong; Xialin He; Edison Zhu; Yuchen Zhou; Saurabh Gupta; C. Karen Liu; Dhruv Shah; Huan Zhang; Jiayuan Mao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.51192) · [PDF](https://arxiv.org/pdf/2612.51192) · [Project](https://projects.thelabone.org/dreamone/)
+- Tags: video-dreaming, test-time-adaptation, self-reward, WAM
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+統合WAMが未見指示の未来動画を生成し、映像理解で選別した成功候補動画だけを実行時微調整に使う。
+
+**主な貢献**
+
+追加行動実演や物理interactionを要求せず動画のみの学習で未知課題制御を改善する。simとFrankaで検証、映像成功判定は物理結果と別。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 著者公式projectページ確認。 未確認の実装・重み・実装ライセンスはunknown。 公式projectの https://github.com/jyzhang1208/DreamOne はREADME・assetsのみ、code公開準備中。実装・重み未確認。 独立追試なし。
 
 ### ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation
 
@@ -280,30 +305,30 @@ DexMimicGen6タスクの摩擦変化・遮蔽を含む評価で55.0%対再帰BC5
 - Checked: 2026-12-25 · Review: verified
 - arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。一次資料リンク先の公式projectを確認。 公式projectのCode欄が無効。公開実体未確認、重み・実装ライセンス未確認。
 
-### Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks
+### Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination
 
 - ID: `HYBRID-0259`
-- Published: 2026-12-23
+- Published: 2026-12-23 · Updated: 2026-12-31
 - Authors: Haoyi Zhang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.39582) · [PDF](https://arxiv.org/pdf/2612.39582)
 - Tags: Intuit-WAM, mixture-of-experts, adaptive-compute, uncertainty
-- Model size: unknown / 未確認
+- Model size: 0.08B excluding text encoder (per-suite or unified)
 - Open-source: unknown
 - Code / weights / license: unknown / unknown / unknown
 
 **概要（日本語）**
 
-小型記憶アンサンブルが動作と許容度・無知・曖昧さを見積もり、固定WAMの省略、一回修正、通常予測の3状態を選ぶ。
+最初のdenoise stepの経験平均を物体相対の直観記憶として使い、観測と予測の不一致から視点の重み・物体frameを更新して、必要な場合だけ後続想像を実行する。
 
 **主な貢献**
 
-実演保持集合だけでゲート校正し、LIBERO-Plusで記憶単独49.5%から統合86.7%、44%の判断でWAM全計算回避。シミュレーション評価。
+v2表1：LIBERO-Plus変化1518課題で98.1%対9公開WAM67.9–94.8%、RTX4090判断median30ms。1モデル全40課題は97.2%/32ms、LIBERO-PRO移動物体75.7%は別条件。
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 HTML表1,3,5: Fast-WAM及び独自compact WAM別々に比較。44%はLIBERO-Plusの判断割合で、壁時計速度や実機成功の保証ではない。
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿・v2改訂日・正式タイトル・要旨及びHTML表1などを確認（2027-01-01）。v2でタイトルと手法・数値を大幅改訂、v1の数値は置換。表1比較は同じ1518変化課題を著者実行、全10030件とは区別。公開実装・重み・実装ライセンス未確認。
 
 ### Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents
 

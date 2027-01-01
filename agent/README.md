@@ -3,19 +3,33 @@
 
 [← データベース](../README.md)
 
-244 records · 正本: [papers.csv](../papers.csv)
+258 records · 正本: [papers.csv](../papers.csv)
 
 | Subcategory | Papers |
 | --- | ---: |
-| [planning](planning.md) | 39 |
-| [code](code.md) | 54 |
+| [planning](planning.md) | 42 |
+| [code](code.md) | 57 |
 | [skill](skill.md) | 37 |
-| [tool](tool.md) | 50 |
-| [memory](memory.md) | 34 |
-| [replanning](replanning.md) | 30 |
+| [tool](tool.md) | 54 |
+| [memory](memory.md) | 35 |
+| [replanning](replanning.md) | 33 |
 
 ## 論文
 
+- 2026-12-31 · [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](code.md) · `AGENT-0358`
+- 2026-12-31 · [The Weight of Intelligence: How Many Experts Does a Robot Need?](tool.md) · `AGENT-0357`
+- 2026-12-31 · [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](replanning.md) · `AGENT-0356`
+- 2026-12-31 · [LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees](code.md) · `AGENT-0355`
+- 2026-12-31 · [KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation](planning.md) · `AGENT-0354`
+- 2026-12-31 · [DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation](tool.md) · `AGENT-0353`
+- 2026-12-31 · [RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](replanning.md) · `AGENT-0352`
+- 2026-12-31 · [InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent](tool.md) · `AGENT-0351`
+- 2026-12-31 · [Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents](tool.md) · `AGENT-0350`
+- 2026-12-31 · [What Can a Robot Teach Itself in Simulation Between Real-World Trials?](code.md) · `AGENT-0349`
+- 2026-12-31 · [Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations](memory.md) · `AGENT-0348`
+- 2026-12-31 · [RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents](replanning.md) · `AGENT-0347`
+- 2026-12-30 · [Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty](planning.md) · `AGENT-0346`
+- 2026-12-30 · [Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](planning.md) · `AGENT-0345`
 - 2026-12-30 · [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](planning.md) · `AGENT-0344`
 - 2026-12-30 · [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](skill.md) · `AGENT-0343`
 - 2026-12-30 · [MEMI: Reverse-Engineering What Robots Should Remember](memory.md) · `AGENT-0342`

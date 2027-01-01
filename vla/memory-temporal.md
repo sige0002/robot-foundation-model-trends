@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-31 records · Published date 降順（同日 ID 降順）
+34 records · Published date 降順（同日 ID 降順）
+
+### StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies
+
+- ID: `VLA-0451`
+- Published: 2026-12-31
+- Authors: Xuji Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50662) · [PDF](https://arxiv.org/pdf/2612.50662)
+- Tags: KV-cache, occlusion, state-table, event-log
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+隠れる前の視覚KVを空間cell別に管理し、腕の運動は変化点event logへ分離する有界記憶。
+
+**主な貢献**
+
+512slotのRoboMME800試行で455成功対364（+11.4pt）、128slot55.4%。可視性に応じた更新とrank16 adapterを行動lossだけで学習。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory
+
+- ID: `VLA-0450`
+- Published: 2026-12-31
+- Authors: Xuji Zhang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50651) · [PDF](https://arxiv.org/pdf/2612.50651)
+- Tags: event-memory, temporal-shortcut, RoboMME, benchmark
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+事象順序を維持して実行テンポを変える16課題17条件のRoboMME-Tempoを導入し、時刻bufferではなく離散工程graphで記憶を更新する。
+
+**主な貢献**
+
+FrameSamp+Modulのテンポ変化時31.86%→64.39%、標準成功の97.7%を維持。遅い操作による古い証拠の追出しも分析。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera
+
+- ID: `VLA-0446`
+- Published: 2026-12-31
+- Authors: Hsuan-I Ho; Can Zhang; Yu-Chiang Frank Wang; GimHee Lee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49995) · [PDF](https://arxiv.org/pdf/2612.49995) · [Project](https://memowrist.github.io/)
+- Tags: wrist-camera, 3D-memory, occlusion, VLA
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+操作前の短い手首カメラscanで3D空間記憶を構築し、視野外を補う入力として現在の手首画像と組み合わせる。
+
+**主な貢献**
+
+実機30未見配置で93.3%対手首画像だけ56.7%。外部カメラ不要の微調整・実行、外観や配置変化に対する評価。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 著者公式projectページ確認。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
 
 ### When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models
 

@@ -3,7 +3,107 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-71 records · Published date 降順（同日 ID 降順）
+75 records · Published date 降順（同日 ID 降順）
+
+### Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most
+
+- ID: `WAM-0459`
+- Published: 2026-12-31
+- Authors: Naoshi Nishihashi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50477) · [PDF](https://arxiv.org/pdf/2612.50477) · [Code](https://github.com/Nishina-N/Physics-Informed-Touch-Selection)
+- Tags: active-touch, grasp, information-gain, occlusion
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: available / available / unspecified
+
+**概要（日本語）**
+
+見えない部品の把持可能箇所を候補形状集合から推定し、接触後の期待把持成功を最大化するprobe点を選ぶ。
+
+**主な貢献**
+
+MuJoCo G1の2部品各240配置を評価。低フランジの一接触後91.7%対形状不確かさ最大75.8%。接触結果の情報と把持判断の情報を区別。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式実装・学習済み成功予測器predictor.pkl（READMEとgit tree）を確認。実装・重みライセンス明記未発見。 独立追試なし。
+
+### L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation
+
+- ID: `WAM-0458`
+- Published: 2026-12-31
+- Authors: Jeong-Jung Kim; Dooyeol Koh; Changki Sung; Chang-Hyun Kim
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50474) · [PDF](https://arxiv.org/pdf/2612.50474)
+- Tags: lightweight-WAM, warm-start, looped-transformer, latent-prediction
+- Model size: 0.2B total; 53–54M policy
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結視覚特徴空間で未来を1回予測し、共有重みaction Transformerを反復する。残り軌跡を最新状態へ整合しflowをwarm-startする。
+
+**主な貢献**
+
+単腕LIBERO4 suite各設定2000rolloutで97.7%、desktop GPU推論14.3ms。0.46GB peak表記。制御周期全体の保証ではない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTML表1: RTX5090、40課題×50初期状態=2000/設定。LaWAM参照98.6%は精度上回らず、14.3msはsingle-worker BF16推論。 独立追試なし。
+
+### FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning
+
+- ID: `WAM-0453`
+- Published: 2026-12-31
+- Authors: Yiqian Liang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49636) · [PDF](https://arxiv.org/pdf/2612.49636)
+- Tags: prediction-error, score-intervention, ranking, planning-regret
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+候補行動と他の得点項を固定し、共有誤差と候補固有誤差の相互作用だけに介入して世界モデルの選択価値を測る。
+
+**主な貢献**
+
+MetaWorldで順位・実際の選択コスト・有害な勝者変更を区別。予測誤差の大きさだけでなく方向や状態依存性が重要で、閉ループの改善は別途評価。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA
+
+- ID: `WAM-0449`
+- Published: 2026-12-30
+- Authors: Olivier Sagit
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49238) · [PDF](https://arxiv.org/pdf/2612.49238) · [Code](https://github.com/osagit/OS-JEPA)
+- Tags: JEPA, episodic-graph, reflex, MiniGrid, supporting-foundation
+- Model size: 60,680 predictor+encoder; 7,760 active RGB encoder
+- Open-source: false
+- Code / weights / license: available / unknown / non-open-source
+
+**概要（日本語）**
+
+空の部屋で潜在予測器と運動規則を学び、凍結規則とエピソードグラフから未見MiniGridタスクを制御する。
+
+**主な貢献**
+
+5seedで予測器を使わない実行が8非FourRooms課題100%。FourRooms RGB66.8%。予測器を追加しても改善しない安全な格子世界での検証。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 公式実装はCC BY-NC 4.0（LICENSE、商用制限）。学習済み重み未確認。 独立追試なし。
 
 ### SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models
 

@@ -3,7 +3,82 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-84 records · Published date 降順（同日 ID 降順）
+87 records · Published date 降順（同日 ID 降順）
+
+### Splice: Vision-Language Models Share Perception, Not Reasoning
+
+- ID: `VLA-0453`
+- Published: 2026-12-31
+- Authors: Qiang Zhou; Heng Zhang; Jingtong Hu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50862) · [PDF](https://arxiv.org/pdf/2612.50862)
+- Tags: VLM, representation-transfer, video, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+異なる凍結VLM間で途中hidden stateを閉形式の線形写像で接続し、受け手は映像を直接見ずに動画QAを行う。
+
+**主な貢献**
+
+VSI-BenchとRoboMMEで8B受け手の映像による改善分79–97%を保持（層別KV転送34–72%）。認知の共有と時間推論の交換可能性を区別。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing
+
+- ID: `VLA-0447`
+- Published: 2026-12-31
+- Authors: Kanghee Lee; JaeHyeong Bae; Seungmin Park; Seungjin Jung; Jongwon Choi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50011) · [PDF](https://arxiv.org/pdf/2612.50011)
+- Tags: video-LLM, token-compression, visual-grounding, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+動画token圧縮で総正答率が維持されても映像なしモデルに解答が近づくBlind Driftを測定し、映像依存のtokenを選ぶ。
+
+**主な貢献**
+
+完全モデルのattention bias勾配を小型selectorに蒸留。映像が必要な問いに絞るMustSeeとQA/時間位置評価。ロボット成功は未評価。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection
+
+- ID: `VLA-0444`
+- Published: 2026-12-31
+- Authors: Rui Peng
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49553) · [PDF](https://arxiv.org/pdf/2612.49553)
+- Tags: token-compression, rate-distortion, VLM, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+画像のリサイズ歪みと特徴の有効rankから解像度変更とtoken削減を選択し、残すtokenをmedoid型に選ぶ訓練不要のVLM圧縮。
+
+**主な貢献**
+
+固定圧縮では微小物体や密な画像を失う問題を可変routingで扱い、Qwen3.5-9B/Qwen3-VL-4Bのベンチマークで同token数の比較を実施。ロボット行動評価ではない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
 
 ### When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models
 
@@ -208,8 +283,8 @@
 ### A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing
 
 - ID: `VLA-0414`
-- Published: 2026-12-24
-- Authors: Shuyuan Zhang; Zizhu Chen; Tengxun Ye; Yuan Yin; Yixuan Li; Hanqing Lu; Keyu Guo; Huazhong Yang; Yongpan Liu; Jiancheng Lai; Hongyang Jia
+- Published: 2026-12-24 · Updated: 2026-12-31
+- Authors: Shuyuan Zhang; Xizhu Chen; Tengxun Ye; Yuan Yin; Yixuan Li; Hanqing Lu; Keyu Guo; Huazhong Yang; Yongpan Liu; Jiancheng Lai; Hongyang Jia
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.40755) · [PDF](https://arxiv.org/pdf/2612.40755)
 - Tags: tactile-to-control, edge-processor, contact-monitoring, ASIC, supporting-foundation
@@ -227,8 +302,8 @@
 
 **確認記録**
 
-- Checked: 2026-12-25 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。
+- Checked: 2027-01-01 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/25告知）。要旨の範囲。 公開実装・重み・実装ライセンスは独立未確認（unknown）。 2027-01-01: arXiv v2の書誌・要旨・改訂日2026-12-31を確認。 v2 HTML取得不可、要旨上の主要結果変更なし。
 
 ### History-Guided Cross-Sensor Attention for Fault-Tolerant Robot State Estimation
 

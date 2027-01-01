@@ -3,7 +3,157 @@
 
 [← hybrid](README.md) · [CSV master](../papers.csv)
 
-84 records · Published date 降順（同日 ID 降順）
+90 records · Published date 降順（同日 ID 降順）
+
+### TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents
+
+- ID: `HYBRID-0295`
+- Published: 2026-12-31
+- Authors: Jingqiu Wu; Lei Yao; Yirui Zhou; Lap-Pui Chau; Yi Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50648) · [PDF](https://arxiv.org/pdf/2612.50648)
+- Tags: streaming-verifier, Wait-Success-Failure, recurrent-memory
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚履歴から待機・成功・失敗を連続採点するverifier。近傍詳細と再帰圧縮された古い履歴を組み合わせる。
+
+**主な貢献**
+
+3sim benchmarkで周期的VLM照会と比較し、Piper実機で相対成功改善58.3%。絶対pt及び長時間性能は同一評価条件で解釈。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies
+
+- ID: `HYBRID-0294`
+- Published: 2026-12-31
+- Authors: Jianyu Chen; Chenyang Jiang; Junyu Long; Guoying Sun; Yandong Guo; Yiren Zhao; Ziyang Rao; Yiling Wu; Hongyang Yu; Weiyu Guo; Jingyong Su
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50263) · [PDF](https://arxiv.org/pdf/2612.50263)
+- Tags: post-recovery-routing, failure-alarm, matched-counterfactual
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗alarmでVLMの短い修正を行い、その修正後の同一状態から各凍結VLAを継続させた教師で次の方策を選択する。
+
+**主な貢献**
+
+RoboCasa365 2500試行52.44%、LIBERO-Pro 2000試行58.70%、単独最良比+6.84/+4.95pt。双腕humanoid実機の3課題71.67%は進捗ベースrouting。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation
+
+- ID: `HYBRID-0293`
+- Published: 2026-12-31
+- Authors: Wanyou Wang; Qichen Tan; Ziyi Liu; Sen Wang; Jiajie Xu; He Huang; Min Zhang; Zhijun Li
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50045) · [PDF](https://arxiv.org/pdf/2612.50045)
+- Tags: constraint, capability, handover, frozen-VLA, experience
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+高位計画を測定可能な空間・運動制約で表し、開始状態ごとの技能能力と要求の共通部分を用いて技能選択と引継ぎを計画する。
+
+**主な貢献**
+
+凍結VLAと運動学toolでLIBERO95.8%、PRO94.9%、RoboCasa365 93.8%。試行から能力モデルを更新し方策重みを固定する。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTML表1等：RoboCasa365 unseen91.9%、all93.8%は異なる集計。課題制約と技能能力のデータ駆動計画であり実機制約充足保証ではない。 独立追試なし。
+
+### Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation
+
+- ID: `HYBRID-0292`
+- Published: 2026-12-31
+- Authors: Yaoting Huang; Yifu Yuan; Yue Wang; Yutong Li; Shuoheng Zhang; Hongyao Tang; Pengyi Li; Yi Ma; Yan Zheng; Jiangye Hao
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49986) · [PDF](https://arxiv.org/pdf/2612.49986)
+- Tags: memory, subtask-index, object-memory, long-horizon
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+OnCueは工程の言語記録から関連した過去段階を検索し、シーン記憶と物体記憶を現在画像・指示とともに低レベルexecutorへ渡す。
+
+**主な貢献**
+
+RMBench84.0%、RoboTwin-MeM95.8%、2実機platformの3課題88.3%平均。タスク条件付き検索と段階対応が貢献。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### RoGE: Benchmarking Robot Adaptation in a Changing World
+
+- ID: `HYBRID-0291`
+- Published: 2026-12-31
+- Authors: Xuanya Zhu; Feifan Song; Wenqing Wang; Haosen Yang; Da Li; Xiatian Zhu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49708) · [PDF](https://arxiv.org/pdf/2612.49708)
+- Tags: benchmark, goal-change, environment-change, adaptation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+実行済みの共通prefixから目標変更と環境変化を交差させ、既済作業の維持・変更・破棄を評価するRoGE。
+
+**主な貢献**
+
+目標と物理環境の各変更を単独で扱えても組合せで失敗することをVLA/WAMとagentの比較で示す。agentには推論コストも発生。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation
+
+- ID: `HYBRID-0290`
+- Published: 2026-12-31
+- Authors: Zhaoyan Qian; Yanan Zhou; Jinhe Tang; Ruixiao Dai; Weiming Zhi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49599) · [PDF](https://arxiv.org/pdf/2612.49599) · [Project](https://aus.bot/research/dexfacet/)
+- Tags: dexterity, bimanual, capability-factorization, RL
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+段階ごとの左右手の目標をagentが割り当て、双腕協調を模倣、手内操作を局所RLで学ぶ。
+
+**主な貢献**
+
+異なる学習信号で不足能力を補う構成を実機のブラッシング、バーコード読取、ねじ回しで検証。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 著者公式projectページ確認。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
 
 ### Interject: Measuring the Value of Interrupting a Robot Policy
 

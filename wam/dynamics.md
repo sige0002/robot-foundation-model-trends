@@ -3,7 +3,32 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-63 records · Published date 降順（同日 ID 降順）
+64 records · Published date 降順（同日 ID 降順）
+
+### Reversed Action Effects in Driving World Models
+
+- ID: `WAM-0460`
+- Published: 2026-12-31
+- Authors: Jewel Benny
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50937) · [PDF](https://arxiv.org/pdf/2612.50937) · [Code](https://github.com/jewelben/reversed-action-effects) · [Project](https://jewelben.vercel.app/reversed-action-effects)
+- Tags: causal-confounding, action-effect, counterfactual, driving
+- Model size: unknown / 未確認
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+専門家の状態依存行動ログから学んだ世界モデルが、部分観測により作用の符号を逆に学び得ることを示す。
+
+**主な貢献**
+
+高速道路simの1step作用推定が真値の−14倍。適切な行動摂動と可視運動を併用した条件ではlatent0.58倍、画像1.05倍。通常予測誤差だけでは判別困難。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 著者公式projectページ確認。 自作実装MIT（LICENSE）。https://huggingface.co/datasets/jewelben/DriveEffect のCC BY-NC 4.0カード・gated（承諾要）・models/\*.safetensors実体を確認。上流LeWMは別MIT。 独立追試なし。
 
 ### Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
 
@@ -33,7 +58,7 @@ video-state MoTの共通flow、物理simの運動をノイズ付加した初期�
 ### Test-Time Morphology Adaptation for Shared Model-Based Control
 
 - ID: `WAM-0443`
-- Published: 2026-12-30
+- Published: 2026-12-30 · Updated: 2026-12-31
 - Authors: Bingsheng Wei; Ziqing Zhou; Yuning Chen; Yuanjun Zhou; Zhongxue Gan; Chun Ouyang
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.48252) · [PDF](https://arxiv.org/pdf/2612.48252)
@@ -52,8 +77,8 @@ DMC10身体で学習し18未見身体で1000実行stepを用いて予測誤差�
 
 **確認記録**
 
-- Checked: 2026-12-31 · Review: verified
-- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。
+- Checked: 2027-01-01 · Review: verified
+- arXiv v1書誌・初稿日・著者・要旨・PDFリンク確認（PDF未取得）。要旨記載範囲。 未確認の実装・重み・ライセンスはunknown（明示ライセンス未発見はunspecified）。独立追試なし。 2027-01-01: arXiv v2の書誌・要旨・改訂日2026-12-31を確認。 v2 HTMLの構成表および要旨確認。主要な数値は要旨上同じ。
 
 ### TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation
 

@@ -3,7 +3,82 @@
 
 [← wam](README.md) · [CSV master](../papers.csv)
 
-87 records · Published date 降順（同日 ID 降順）
+90 records · Published date 降順（同日 ID 降順）
+
+### From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources
+
+- ID: `WAM-0457`
+- Published: 2026-12-31
+- Authors: Long Wang
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50135) · [PDF](https://arxiv.org/pdf/2612.50135)
+- Tags: JEPA, metric-learning, physical-distance, few-labels
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+凍結JEPA距離を少数の物理距離ラベルから校正する。非線形teacherの擬似距離を大域線形Mahalanobis残差へ蒸留する。
+
+**主な貢献**
+
+PushTの1/2/5%ラベルで距離Spearman0.8098/0.8292/0.8408（10seed）。rankと物理距離の一致を別に測定し、CEM計画は別評価。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 著者リンク https://github.com/alueas42-oss/jepa-relation-geometry は取得不可。数値は10 seedと3 backbone別検討。表7 CEMは固定student seedで別評価。 独立追試なし。
+
+### One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models
+
+- ID: `WAM-0454`
+- Published: 2026-12-31
+- Authors: Shubh Garg; Divyansh Pandey; Kapil Wanaskar; Aman Chadha; Vinija Jain; Gaytri Jena; Amit Sheth
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49893) · [PDF](https://arxiv.org/pdf/2612.49893)
+- Tags: nuisance, identifiability, interaction-contrast, JEPA
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+環境の物理変化と照明・視点変化を区別できる表現を、予測に加え相互作用対比目的で学習する。
+
+**主な貢献**
+
+9311対の6評価set。revisit AUC0.54→0.77、暗所0.54。通常照明でDINOv3との差は有意でない。仮定付き同定命題を提示。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 HTMLの要旨・評価関連抜粋を確認。DINOv3通常照明との差は有意でなく、物理変化同定の保証は仮定と被覆範囲内。 独立追試なし。
+
+### Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning
+
+- ID: `WAM-0452`
+- Published: 2026-12-30
+- Authors: Viet Dung Nguyen; Alexander Ororbia
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49355) · [PDF](https://arxiv.org/pdf/2612.49355)
+- Tags: SNN, active-inference, JEPA, neuromorphic, supporting-foundation
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+スパイク列で潜在状態を学習するencoder-only active inferenceを構成し、情報獲得と選好を用いた制御を検討する。
+
+**主な貢献**
+
+センサ再構築decoderを必須とせず、surrogate gradientでスパイク回路を訓練。MuJoCoの制御課題による検証で実チップ省電力は未確認。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
 
 ### COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy
 
@@ -158,8 +233,8 @@ Noisy-OR予測エネルギーと文脈key・外観valueの分離を使用。室�
 ### MixWorld: Sim-and-Real Co-Training for Robotic World Models
 
 - ID: `WAM-0428`
-- Published: 2026-12-29
-- Authors: Lei Huang; Abhay Deshpande; Samuel M. Batema; Edison Zhu; Muhammad Zubair Irshad; Sergey Zakharov; Zhengbo Zou; Dhruv Shah
+- Published: 2026-12-29 · Updated: 2026-12-31
+- Authors: Lei Huang; Abhay Deshpande; Samuel M. Bateman; Edison Zhu; Muhammad Zubair Irshad; Sergey Zakharov; Zhengbo Zou; Dhruv Shah
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.47093) · [PDF](https://arxiv.org/pdf/2612.47093)
 - Tags: MixWorld, sim-real, off-nominal, policy-evaluation
@@ -177,8 +252,8 @@ Noisy-OR予測エネルギーと文脈key・外観valueの分離を使用。室�
 
 **確認記録**
 
-- Checked: 2026-12-30 · Review: verified
-- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。 2027-01-01: arXiv v2の書誌・要旨・改訂日2026-12-31を確認。 v2 HTML取得不可、要旨上の主要結果変更なし。
 
 ### Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It
 
@@ -333,7 +408,7 @@ Gaussian化した潜在ヘッドが高rank・低共分散誤差でもJacobian lo
 ### MV-JEPA: A World Model for Planning across Observation Conditions
 
 - ID: `WAM-0373`
-- Published: 2026-12-23
+- Published: 2026-12-23 · Updated: 2026-12-31
 - Authors: Kaibo Xiang; Qingfeng Liu
 - Venue: arXiv
 - Links: [Paper](https://arxiv.org/abs/2612.39254) · [PDF](https://arxiv.org/pdf/2612.39254) · [Code](https://github.com/Qingfeng-Liu/MV-JEPA)
@@ -352,8 +427,8 @@ Gaussian化した潜在ヘッドが高rank・低共分散誤差でもJacobian lo
 
 **確認記録**
 
-- Checked: 2026-12-24 · Review: verified
-- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公式code/overlayと再現手順を確認。上流H-JEPAのMITライセンスは追加実装全体に自動適用しない。READMEは専用重みがリポジトリ外と記載、公開実体未確認。 HTML表2–3: 各視点条件50episode、3seed×3環境×2容量。MV-JEPA対Aug +28pp、18/18改善。ただしCube D192は1.7%、改善は一致学習条件内の評価で未知カメラ校正と異なる。
+- Checked: 2027-01-01 · Review: verified
+- arXiv書誌・版履歴・要旨を確認（12/24告知）。HTMLの関連する手法・評価箇所を選択確認。 公式code/overlayと再現手順を確認。上流H-JEPAのMITライセンスは追加実装全体に自動適用しない。READMEは専用重みがリポジトリ外と記載、公開実体未確認。 HTML表2–3: 各視点条件50episode、3seed×3環境×2容量。MV-JEPA対Aug +28pp、18/18改善。ただしCube D192は1.7%、改善は一致学習条件内の評価で未知カメラ校正と異なる。 2027-01-01: arXiv v2の書誌・要旨・改訂日2026-12-31を確認。 v2 HTMLと公式repo再確認。READMEによると原稿改訂もコード・設定・episode結果は同一。専用checkpointは外部、提供実体未確認。上流MITは別。
 
 ### Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation
 

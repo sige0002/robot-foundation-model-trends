@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-30 records · Published date 降順（同日 ID 降順）
+33 records · Published date 降順（同日 ID 降順）
+
+### Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement
+
+- ID: `AGENT-0356`
+- Published: 2026-12-31
+- Authors: Fan Yang; Junsong Wu; Yihui Cai; Chenyang Fu; Ruiyuan Zhang; Xianyang Liu; Ge Yan; Qian Feng; Xinyang Han; Jiankai Sun; Guanchu Wang; Boyi Li; Tianyu Shi; Zhenya Lin; Guang Chen; Weinan Zhang; Xia Hu; Jun Wang; Shangding Gu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50975) · [PDF](https://arxiv.org/pdf/2612.50975)
+- Tags: physical-RSI, benchmark, forgetting, transfer
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+7つの物理自己改善手法・3ロボットbenchmarkを統合し、改善量に加え継続性・能力保持・転移を区別する。
+
+**主な貢献**
+
+複数回更新軌跡の66.7%に後退、タスク間で忘却は過適合の2.6倍。正の転移事例83%で適応中に初期優位縮小。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 未確認の実装・重み・実装ライセンスはunknown。 著者リンク https://github.com/SAIL-Research-Lab/RSI-Gym はREADMEのみ（coming soon）。実装未確認。 独立追試なし。
+
+### RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula
+
+- ID: `AGENT-0352`
+- Published: 2026-12-31
+- Authors: Rongkang Chen; Yuchen Kang; Ning Zhang; Yu Qiu; Chenhui Wang; Xiaoyu Yue; Lei Yi; Wenwei Zhang; Yixiao Ge
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50057) · [PDF](https://arxiv.org/pdf/2612.50057)
+- Tags: physical-RSI, adaptive-curriculum, simulation, learning
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+完全なsim実行で弱点を診断し、環境条件と訂正すべき判断を同時選択する自動学習ループ。
+
+**主な貢献**
+
+2B/27B/35B Qwenの静的curriculum、場面のみ、行動のみの比較と独立held-out再評価を実施。実機の自律継続学習ではない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents
+
+- ID: `AGENT-0347`
+- Published: 2026-12-31
+- Authors: Jiaqi Fan; Xuyu Fan; Rui Xu; Qing Wang; Xu Li; Yili Fu
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49571) · [PDF](https://arxiv.org/pdf/2612.49571)
+- Tags: recovery, matched-counterfactual, physical-state, skill-library
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+失敗時の物理観測状態ごとに救済skillの有効範囲を学び、凍結VLMの実行中に三値検証で選択する。
+
+**主な貢献**
+
+開発3課題の同一失敗checkpointから候補と通常retryを対に比較。未見RoboCasa10課題でオンラインVLM修正比実行時間29.6%、token50.2%削減。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 著者リンクの https://github.com/Jq-F/RecoverScope はREADME・videosのみ、code coming soon。実装・重み未確認。 独立追試なし。
 
 ### RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps
 
@@ -58,10 +133,10 @@ AI2-THOR 233挿入エピソードでQwen3.7 92.27%、DeepSeek V4.1 94.85%の共�
 ### DuoRUA: Full-Duplex Human-Robot Interaction While Acting
 
 - ID: `AGENT-0330`
-- Published: 2026-12-29
-- Authors: Yicheng Shi; Zhe Wu; Shiyuan Dong; Jianrong Cai; Yirun Sun; Xintao Chao; Peibo Sun; Yunkai Gao; Fang Chen; Yan Wang
+- Published: 2026-12-29 · Updated: 2026-12-31
+- Authors: Yicheng Shi; Zhe Wu; Shiyuan Dong; Jianrong Cai; Yirui Sun; Xintao Chao; Peibo Sun; Yunkai Gao; Fang Chen; Yan Wang
 - Venue: arXiv
-- Links: [Paper](https://arxiv.org/abs/2612.46803) · [PDF](https://arxiv.org/pdf/2612.46803)
+- Links: [Paper](https://arxiv.org/abs/2612.46803) · [PDF](https://arxiv.org/pdf/2612.46803) · [Project](https://wire-byte.github.io/DuoRUA/)
 - Tags: DuoRUA, full-duplex, human-feedback, interruptibility
 - Model size: unknown / 未確認
 - Open-source: unknown
@@ -69,16 +144,16 @@ AI2-THOR 233挿入エピソードでQwen3.7 92.27%、DeepSeek V4.1 94.85%の共�
 
 **概要（日本語）**
 
-ロボットが次の工程を早期に発話し、動作と発話中にも割込み指示を受けて対象工程だけを更新する。
+次工程を事前発話し、動作・発話・聴取を並行して共通agendaを更新する。把持・解放後は既済工程として扱い、指示対象の工程だけを修正する。
 
 **主な貢献**
 
-合成音声・模擬人間によるsimで誤った初手後の期限内成功44.0→67.8%。Fast-RUAの変更指示120件で期限内1→44、停止時間の多い設定では予告単独の利益なし。
+v2要旨・図4等：模擬人間とのLIBERO/RoboTwin評価で誤った初手の期限内成功67.8→85.8%、進行中の指示変更37.5→86.0%。実機例追加は定量sim成績と区別。
 
 **確認記録**
 
-- Checked: 2026-12-30 · Review: verified
-- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンクを確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認のコード・重み・実装ライセンスはunknown。独立追試なし。 2027-01-01: arXiv v2の書誌・要旨・改訂日2026-12-31を確認。 v2 HTML図・要旨及び公式project確認。旧v1の数値はv2と混在させず更新。実機例追加の改訂コメント。
 
 ### REGAIN: Understanding Failure Handling in Robot Foundation Models
 

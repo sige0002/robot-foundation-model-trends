@@ -3,7 +3,107 @@
 
 [← vla](README.md) · [CSV master](../papers.csv)
 
-87 records · Published date 降順（同日 ID 降順）
+91 records · Published date 降順（同日 ID 降順）
+
+### Serving {\\pi}0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes
+
+- ID: `VLA-0449`
+- Published: 2026-12-31
+- Authors: Marcin Spoczynski; Selvakumar Panneer; Alexander Heinecke
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50598) · [PDF](https://arxiv.org/pdf/2612.50598) · [Code](https://github.com/codestrongestx/vla-lag-bench)
+- Tags: edge, Intel-GPU, quantization, action-normalization, latency
+- Model size: unknown / 未確認
+- Open-source: false
+- Code / weights / license: available / unknown / non-open-source
+
+**概要（日本語）**
+
+π0.5のIntel Arc Pro B70実行をSYCL最適化と混合量子化で比較し、動的sceneでは公開GGUFの行動正規化統計の違いを調べる。
+
+**主な貢献**
+
+10 denoiseのbatch1合成request p50 BF16 52.8ms、hybrid24.0ms。LIBERO2000で98.1%。動的試験480対の統計補正+15pt。異なるGPU測定protocol、電力はrated power proxy。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 関連公式評価実装vla-lag-benchのCC BY-NC 4.0（LICENSE）。本文記載の変換済み重み・全B70 serving設定の公開実体は未確認、外部モデルは別ライセンス。 HTML表I/III/V/VI。B70合成requestと別stack RTX5090参考値のprotocol差あり。電力proxyで実電力量測定ではない。公開GGUF正規化範囲幅は訓練時の0.46–0.84倍。 独立追試なし。
+
+### A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision
+
+- ID: `VLA-0445`
+- Published: 2026-12-31
+- Authors: Seongjin Yun; Seungtae Hong; Jeong-Si Kim
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49644) · [PDF](https://arxiv.org/pdf/2612.49644)
+- Tags: edge, mixed-precision, quantization, Jetson
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+行動誤差への層ごとの一次寄与に基づいてbitを配分し、メモリ予算変化にも一定レイテンシで対応する実行系を組む。
+
+**主な貢献**
+
+LIBERO-Plusで3モデル平均3bit時の成功低下4ポイントと報告。固定module単位配分のモデル間差とJetson AGX Orinの実行時間を評価。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### Ora: Real-Time, Long-Context Robot Intelligence
+
+- ID: `VLA-0443`
+- Published: 2026-12-30
+- Authors: Haoru Xue; Tonghe Zhang; Douglas Chen; Wenli Xiao; Chaoyi Pan; Ziqi Pang; Toru Lin; Sumedh Sontakke; Max Fu; Ken Goldberg; Pieter Abbeel; Rocky Duan; Peter Chen; Max Simchowitz; Shankar Sastry; Guanya Shi
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49210) · [PDF](https://arxiv.org/pdf/2612.49210) · [Code](https://github.com/amazon-far/Ora) · [Project](https://ora-omni.github.io/)
+- Tags: discrete-action, OMNI, long-context, real-time, RL
+- Model size: 9B
+- Open-source: true
+- Code / weights / license: available / available / open-source
+
+**概要（日本語）**
+
+Oraは推論言語と離散行動を同じ自己回帰系列に入れ、別の拡散行動expertを用いずに画像・動画・言語の履歴から動作を生成する。
+
+**主な貢献**
+
+5 FSQ tokenで30Hzの5step双腕chunkを符号化し、6Hzで推論/行動を切替。RoboCurve RoboDojo-RC Tier1実機53.5% score、32s、別指標のXDOF Ember-0はsubtask達成44.7%。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 HTMLの要旨および関連図表・本文抜粋を選択確認。全本文精読ではない。 著者公式projectページ確認。 公式実装 Apache-2.0（LICENSE）。HF https://huggingface.co/Amazon-FAR/Ora-BF16 のApache-2.0カードと公開model.safetensorsを確認。 独立追試なし。
+
+### PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation
+
+- ID: `VLA-0442`
+- Published: 2026-12-30
+- Authors: Hongyu Lan; Chengxiao Dong; Alessio Caporali; Lei Zhang; Xingbang Tang; Qian Chen; Lisha Huang; Fabio Tosi; Stefano Mattoccia; Jianwei Zhang; Gianluca Palli; Claudio Melchiorri; Matteo Poggi; Ziren Gong
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49205) · [PDF](https://arxiv.org/pdf/2612.49205) · [Project](https://pivla-robot.github.io/)
+- Tags: force, contact, safe-grasp, flow-matching
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚・言語・接触を合わせた物理相互作用tokenを安全な接触分布で教師付けし、flow matching行動生成を直接条件付けする。
+
+**主な貢献**
+
+外観が同じで安全把持力が異なる箱と6品種の傷みやすい農作物を実機評価。接触後に隠れた荷重を区別する。安全性の一般保証ではない。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 著者公式projectページ確認。 未確認の実装・重み・実装ライセンスはunknown。 著者の公式projectを確認。要旨は採択後のcode公開予定と記載、現時点で実体未確認。 独立追試なし。
 
 ### AnthroVLA: Towards Human-Like Whole-Body Intelligence
 

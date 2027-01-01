@@ -3,7 +3,82 @@
 
 [← agent](README.md) · [CSV master](../papers.csv)
 
-39 records · Published date 降順（同日 ID 降順）
+42 records · Published date 降順（同日 ID 降順）
+
+### KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation
+
+- ID: `AGENT-0354`
+- Published: 2026-12-31
+- Authors: Qijin Song; Weibang Bai
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.50234) · [PDF](https://arxiv.org/pdf/2612.50234)
+- Tags: moving-target, adaptive-sampling, prediction-update, latency
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+KalmanAgentは古い観測からの予測を新しい観測で独立検査し、予測不確かさに応じ観測頻度を変える凍結agent用framework。
+
+**主な貢献**
+
+16速度条件simで動的把持を評価し、四足manipulatorでも検証。推論から把持までの時間を含む観測・コミット判断が貢献。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty
+
+- ID: `AGENT-0346`
+- Published: 2026-12-30
+- Authors: Yeseul E. Chang; Woosang Lim; Jaewoo Lee
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49213) · [PDF](https://arxiv.org/pdf/2612.49213)
+- Tags: authorization, uncertainty, benchmark, first-action
+- Model size: unknown / 未確認
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+視覚から識別できない二物体について、権限と識別情報を独立に交差させた評価で、不確実な状態から許可された行動だけを選べるかを測る。
+
+**主な貢献**
+
+16厨房384件と72住宅6120件。候補明示で一部APIモデルの4条件全正答率72%以上だが、単純な低違反率は誤認を隠し得る。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
+
+### Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent
+
+- ID: `AGENT-0345`
+- Published: 2026-12-30
+- Authors: Pengchong Qiao; Kehan Li; Zesen Cheng; Minghao Zhu; Kun Xiang; Bohan Hou; Xin Li; Siteng Huang; Minghua Zeng; Min Fu; Yaxi Zhao; Siheng Li; Chengju Liu; Jianfei Yang; Deli Zhao; Mingxiu Chen
+- Venue: arXiv
+- Links: [Paper](https://arxiv.org/abs/2612.49170) · [PDF](https://arxiv.org/pdf/2612.49170)
+- Tags: RUA, Thinker-Actor, hierarchical-RL, inference-efficiency
+- Model size: 27B base
+- Open-source: unknown
+- Code / weights / license: unknown / unknown / unknown
+
+**概要（日本語）**
+
+Nesoの同一モデル内で推論を担うThinkerと非思考モードで閉ループ操作するActorを分離し、文脈を引き継いで小課題ごとに実行・報告する。
+
+**主な貢献**
+
+LIBEROで元のNeso-27B比4.17倍行動スループット、成功episodeの壁時計2.18倍高速（sim overhead除外）。階層進捗報酬と共有prefix学習を組み合わせる。
+
+**確認記録**
+
+- Checked: 2027-01-01 · Review: verified
+- arXiv初稿日・正式タイトル・著者・要旨・PDFリンク確認（PDF未取得）。 内容と数値は要旨記載範囲。 未確認の実装・重み・実装ライセンスはunknown。 独立追試なし。
 
 ### Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
 
